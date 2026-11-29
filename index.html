@@ -4501,7 +4501,7 @@
               <h3 class="font-serif font-semibold text-xl sm:text-2xl text-white tracking-tight">${esc(d.title)}</h3>
               <p class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line">${esc(desc)}</p>
             </div>
-            ${d.tags && d.tags.length ? `<div class="flex flex-wrap gap-x-2.5 gap-y-1 pt-1 text-xs text-muted">${d.tags.map(tag => `<span>#${esc(tag)}</span>`).join('')}</div>` : ''}
+            ${d.tags && d.tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${d.tags.map(tag => `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
           </div>`;
       }).join('');
     }
