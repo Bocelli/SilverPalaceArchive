@@ -88,3 +88,6 @@ curl -s "https://bocelli.github.io/SilverPalaceArchive/?cb=$(date +%s)" | grep -
 | 2026-11-26 | `d01e22b` | sync 2–9 | ordine di lettura stabile, niente gitlink del vault |
 | 2026-11-27 | `78232b5` | sync 2/4b/4c/7/9, `index.html` (roster, sommario tag, router, drawer), `status.html`, docs | tab NPC, tag e legami cliccabili, storico proprio |
 | 2026-11-27 | locale | `index.html` `renderRosterTabs`, listener `Escape`, `consumeHistoryEntry` | `aria-label` coerente con la tab; Esc un livello per volta; i link incollati non portano fuori dal sito |
+| 2026-11-29 | `fb68583` | sync 1–10, `data/*.json`, `DEFAULT_*`, 3 asset + miniature | Skink e Susan Hidden Pages, Official Launch Special Preview e Lore Trailer dal vault; post 21 → 23, asset 85 → 88 |
+| 2026-11-29 | `ca63020` + `939b194` (fork `Bocelli/SPVault`) | `.github/workflows/sync-upstream.yaml` | `--ff-only` impossibile: il fork ha un commit suo, quindi il sync si fermava appena upstream avanzava; ora merge normale |
+| 2026-11-29 | `c4a89f4` | `index.html` `renderTimeline` | i tag dei post erano `<span>` morti, ora aprono il sommario come nel resto del sito |
