@@ -7,6 +7,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Commit anche senza modifiche dal vault (prova il percorso commit+push)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -51,18 +56,36 @@ jobs:
 
       - name: Commit e push su main e gh-pages
         id: push
+        env:
+          FORCE: ${{ inputs.force || 'false' }}
         run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          before="$(git rev-parse HEAD)"
           if [ -z "$(git status --porcelain)" ]; then
-            echo "nessuna modifica dal vault: niente commit"
-            echo "pushed=false" >> "$GITHUB_OUTPUT"
-            exit 0
+            if [ "$FORCE" != "true" ]; then
+              echo "nessuna modifica dal vault: niente commit"
+              echo "pushed=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            # force: non c'è niente da committare, ma il percorso che si rompe
+            # (identità, commit, push) deve essere esercitato davvero
+            echo "force: commit vuoto"
+            git commit --allow-empty -m "chore(sync): commit di prova (force)"
+          else
+            git add -A
+            VERSION="$(node -p "require('./data/archive.json').version")"
+            git commit -m "chore(sync): vault ${VERSION}"
           fi
-          git add -A
-          VERSION="$(node -p "require('./data/archive.json').version")"
-          git commit -m "chore(sync): vault ${VERSION}"
+
+          # un run force è verde solo se il commit esiste davvero
+          if [ "$FORCE" = "true" ] && [ "$(git rev-parse HEAD)" = "$before" ]; then
+            echo "::error::force non ha creato nessun commit"
+            exit 1
+          fi
+          echo "commit: $(git rev-parse --short HEAD)"
+
           git push origin HEAD:main
           git push origin HEAD:gh-pages
           echo "pushed=true" >> "$GITHUB_OUTPUT"
