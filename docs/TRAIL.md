@@ -52,7 +52,7 @@ Due `<script>`: config Tailwind e app (quella lunga). Nell'app, in ordine:
 | viste | `setView`, `renderRoster`, `renderTimeline`, `renderFactions`, `renderLexicon`, `renderMultimedia` | una vista = un `render*` |
 | roster | `renderRosterTabs`, `setRosterTab`, `renderNpcs`, `populateFactionFilter`, `updateRosterCount` | la tendina fazioni è tab-aware |
 | scheda | `_openCharacterDrawer`, `_closeCharacterDrawer`, `drawerCloseTimer` | annulla il timer di chiusura all'apertura |
-| sommario tag | `tagIndex`, `openTagDrawer`, `closeTagDrawer`, `openLinked{Character,Faction,Npc}`, `openMediaFromTag` | hash `#/tag/<tag>` |
+| sommario tag | `tagIndex`, `openTagDrawer`, `closeTagDrawer`, `openLinked{Character,Faction,Npc,Concept}`, `openMediaFromTag` | hash `#/tag/<tag>` |
 | media | `openLightbox`, `closeLightbox`, `openImageLightbox`, `openVideoLightbox` | hash `#/art/<src>` |
 
 ## 4. Ricette
@@ -94,4 +94,5 @@ curl -s "https://bocelli.github.io/SilverPalaceArchive/?cb=$(date +%s)" | grep -
 | 2026-11-30 | `17f5a47` (fork `Bocelli/SPVault`) | `.github/workflows/sync-upstream.yaml` | il merge di upstream moriva in 13 s con `empty ident name`: nel runner non esiste identità git. I run "verdi" erano solo quelli senza nulla da mergiare |
 | 2026-11-30 | `2e9b357` (fork `Bocelli/SPVault`) | `.github/workflows/sync-upstream.yaml` | input `force`: a upstream fermo costruisce un merge vuoto con `commit-tree` (per `merge` non esiste `--allow-empty`) e una guardia sui due parent rende rosso il run se il merge commit non nasce. **Prova**: un run `force` verde significa che il percorso di merge è stato davvero eseguito |
 | 2026-11-30 | `dad6809` | `sync_spvault.js` 4c + `POST_CATEGORY`, `index.html` `renderLexicon`, `data/*.json`, `docs/DATA-CONTRACT.md` | due drift chiusi: Silverium (nota di soli tag) ora è card del Glossario con i tag; `Trailers/Lore` → `Lore Trailer`, così il post ha un tipo nel filtro Timeline |
+| 2026-11-30 | `aeb2adf` | `index.html` `tagIndex`, `openTagDrawer`, `renderLexicon`, `openLinkedConcept`, i18n | i tag della card di soli tag aprivano un sommario vuoto: ora `lexicon` è indicizzato e il drawer ha la sezione Glossario che porta alla card |
 | 2026-11-30 | `b14b2a1` (sito), poi `0098143` | `.github/workflows/sync.yml` | input `force`: senza drift fa `git commit --allow-empty` e una guardia su `HEAD` fa fallire il run se il commit non nasce. **Prova**: un run `force` verde significa che commit e push su `main`+`gh-pages` sono passati, non il solo ramo "niente da fare" |
