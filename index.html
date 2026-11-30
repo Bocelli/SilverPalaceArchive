@@ -3547,6 +3547,7 @@
         'tag.section.factions': 'Fazioni',
         'tag.section.timeline': 'Timeline & Notizie',
         'tag.section.multimedia': 'Multimedia',
+        'tag.section.lexicon': 'Glossario',
         'tag.related': 'Diramazioni del tag',
         'tag.empty': 'Nessun contenuto porta questo tag.',
         'link.character': 'Personaggio',
@@ -3616,6 +3617,7 @@
         'tag.section.factions': 'Factions',
         'tag.section.timeline': 'Timeline & News',
         'tag.section.multimedia': 'Multimedia',
+        'tag.section.lexicon': 'Glossary',
         'tag.related': 'Tag branches',
         'tag.empty': 'No content carries this tag.',
         'link.character': 'Character',
@@ -4599,7 +4601,7 @@
       const add = (tag, kind, item) => {
         const key = String(tag || '').toLowerCase().trim();
         if (!key) return;
-        if (!idx.has(key)) idx.set(key, { cases: [], npcs: [], factions: [], dispatches: [], multimedia: [] });
+        if (!idx.has(key)) idx.set(key, { cases: [], npcs: [], factions: [], dispatches: [], multimedia: [], lexicon: [] });
         idx.get(key)[kind].push(item);
       };
       cases.forEach(c => (c.tags || []).forEach(t => add(t, 'cases', c)));
@@ -4607,6 +4609,7 @@
       factions.forEach(f => (f.tags || []).forEach(t => add(t, 'factions', f)));
       dispatches.forEach(d => (d.tags || []).forEach(t => add(t, 'dispatches', d)));
       (typeof DEFAULT_MULTIMEDIA !== 'undefined' ? DEFAULT_MULTIMEDIA : []).forEach(m => (m.tags || []).forEach(t => add(t, 'multimedia', m)));
+      lexicon.forEach(l => (l.tags || []).forEach(t => add(t, 'lexicon', l)));
       tagIndexCache = idx;
       return idx;
     }
@@ -4633,8 +4636,8 @@
 
     function openTagDrawer(rawTag, opts) {
       const key = String(rawTag || '').toLowerCase().trim();
-      const entry = tagIndex().get(key) || { cases: [], npcs: [], factions: [], dispatches: [], multimedia: [] };
-      const total = entry.cases.length + entry.npcs.length + entry.factions.length + entry.dispatches.length + entry.multimedia.length;
+      const entry = tagIndex().get(key) || { cases: [], npcs: [], factions: [], dispatches: [], multimedia: [], lexicon: [] };
+      const total = entry.cases.length + entry.npcs.length + entry.factions.length + entry.dispatches.length + entry.multimedia.length + entry.lexicon.length;
       const parts = [];
 
       parts.push('<p class="text-xs text-muted">' + total + ' ' + esc(t('tag.items')) + '</p>');
@@ -4651,10 +4654,12 @@
       parts.push(tagSection(t('tag.section.multimedia'), entry.multimedia.slice(0, 8).map(m =>
         tagRow(m.title || m.file || '', mmCategoryLabel(m.category),
           'openMediaFromTag(' + (typeof DEFAULT_MULTIMEDIA !== 'undefined' ? DEFAULT_MULTIMEDIA.indexOf(m) : -1) + ')'))));
+      parts.push(tagSection(t('tag.section.lexicon'), entry.lexicon.map(l =>
+        tagRow(l.term, categoryLabel(l.category), "openLinkedConcept('" + esc(l.term) + "')"))));
 
       // diramazioni: gli altri tag che compaiono sulle stesse entità
       const related = new Map();
-      [...entry.cases, ...entry.npcs, ...entry.factions, ...entry.dispatches, ...entry.multimedia].forEach(item => {
+      [...entry.cases, ...entry.npcs, ...entry.factions, ...entry.dispatches, ...entry.multimedia, ...entry.lexicon].forEach(item => {
         (item.tags || []).forEach(tag => {
           const k = String(tag).toLowerCase().trim();
           if (!k || k === key) return;
@@ -4693,6 +4698,12 @@
       if (!silent && wasOpen && location.hash.indexOf('#/tag/') === 0) {
         consumeHistoryEntry('tag', decodeURIComponent(location.hash.slice(6)));
       }
+    }
+
+    function openLinkedConcept(term) {
+      setView('lexicon');
+      const el = document.getElementById('lex-' + slugifyClient(term));
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
 
     function openLinkedCharacter(id) {
@@ -4754,7 +4765,7 @@
         const tags = Array.isArray(l.tags) ? l.tags : [];
 
         return `
-          <div class="p-5 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3 flex flex-col justify-between shadow-sm">
+          <div id="lex-${esc(slugifyClient(l.term))}" class="p-5 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3 flex flex-col justify-between shadow-sm">
             <div class="space-y-2">
               ${l.image ? `
                 <div class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[16/9] mb-3 cursor-pointer group relative shadow-inner" onclick="openLightbox('${esc(l.image)}')">

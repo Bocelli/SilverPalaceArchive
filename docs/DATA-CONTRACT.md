@@ -11,7 +11,7 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 | `content/Personaggi/<Nome>/<Nome> Hidden Page.md` | lore segreta | opzionale |
 | `content/Fazioni/<NOME>/*.md` | fazione | primo file o file che inizia con `ATOTS` |
 | `content/Dizionario/*.md` | termine | un termine per file, nome file = termine |
-| `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa resta `drift` `nota-vuota` |
+| `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; senza prosa **e** senza tag resta `drift` `nota-vuota` |
 | `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami |
 | `content/Mappe/Footnotes/*.md` | luogo | embed `![[immagine]]` per la mappa |
 | `content/Mappe/Distretti ed Aree Menzionate/*.md` | distretto | testo semplice |
@@ -73,6 +73,10 @@ Le fazioni senza cartella nel vault ma presenti nei tag dei personaggi esistono 
 ### dispatches[]
 `id`, `title`, `type`, `date` (`YYYY-MM-DD`), `desc_it`, `desc_en`, `cover_img`, `link`, `tags[]`.
 `link` può essere vuoto: in quel caso la UI non mostra un bottone cliccabile.
+`type` viene dalla cartella padre del file, tradotta da `POST_CATEGORY` in `sync_spvault.js`
+(es. `Trailers/Lore` → `Lore Trailer`). Una cartella nuova non mappata produce `drift`
+`categoria-post-nuova`: va aggiunta a `POST_CATEGORY`, non alla UI (il filtro Timeline si
+popola da `type`).
 
 ### npcs[]
 `id` (`npc_<slug>`), `name`, `bio_it`, `bio_en` (può essere vuota: la UI usa l'IT), `tags[]`,
@@ -80,8 +84,18 @@ Le fazioni senza cartella nel vault ma presenti nei tag dei personaggi esistono 
 `#queen`/`#royaltyandaristocracy` → Casa Reale & Nobiltà). Un tag non censito resta in `tags[]`
 ma non diventa un legame. Nota con soli tag/metadati → `drift` `nota-vuota`, nessuna voce.
 
-### lexicon[] / multimedia[]
-`lexicon[].category` include `Concetti Chiave` (nota senza prosa → `drift`, nessuna card);
+### lexicon[]
+| Campo | Tipo | Obbligatorio | Note |
+|---|---|---|---|
+| `term` | string | sì | nome del file |
+| `category` | string | sì | `Terminologia & Concetti`, `Mappe & Ambientazione`, `Distretti & Aree Notabili`, `Concetti Chiave` |
+| `def_it` / `def_en` | string | no | vuote su una nota di soli tag |
+| `tags[]` | string | no | nel Glossario sono chip cliccabili (`openTagDrawer`) |
+| `date`, `source_file` | string | no | |
+
+Una nota di `Concetti Chiave` senza prosa ma con tag produce comunque la card (solo tag).
+
+### multimedia[]
 `multimedia[].thumb` punta a `_thumbs/`.
 
 ## Derivazione fazione dai tag
