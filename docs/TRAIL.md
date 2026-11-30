@@ -27,7 +27,7 @@ il problema è in `sync_spvault.js`, non nella UI.
 | `// 3.` | fazioni derivate dai tag | nuove fazioni |
 | `// 4.` | lessico (Dizionario, Distretti, Terminologia) | nuove categorie di card |
 | `// 4b.` | NPC & Menzionati | tab NPC |
-| `// 4c.` | Concetti Chiave (solo con prosa) | nuova categoria glossario |
+| `// 4c.` | Concetti Chiave (prosa o soli tag) | nuova categoria glossario |
 | `// 5.` | dispatch da `Post Ufficiali` | post, trailer, eventi |
 | `// 6.` | scansione multimedia | gallerie, sticker |
 | `// 7.` | `knownRoots` + drift strutturale | nuova cartella nel vault |
@@ -93,4 +93,5 @@ curl -s "https://bocelli.github.io/SilverPalaceArchive/?cb=$(date +%s)" | grep -
 | 2026-11-29 | `c4a89f4` | `index.html` `renderTimeline` | i tag dei post erano `<span>` morti, ora aprono il sommario come nel resto del sito |
 | 2026-11-30 | `17f5a47` (fork `Bocelli/SPVault`) | `.github/workflows/sync-upstream.yaml` | il merge di upstream moriva in 13 s con `empty ident name`: nel runner non esiste identità git. I run "verdi" erano solo quelli senza nulla da mergiare |
 | 2026-11-30 | `2e9b357` (fork `Bocelli/SPVault`) | `.github/workflows/sync-upstream.yaml` | input `force`: a upstream fermo costruisce un merge vuoto con `commit-tree` (per `merge` non esiste `--allow-empty`) e una guardia sui due parent rende rosso il run se il merge commit non nasce. **Prova**: un run `force` verde significa che il percorso di merge è stato davvero eseguito |
+| 2026-11-30 | `dad6809` | `sync_spvault.js` 4c + `POST_CATEGORY`, `index.html` `renderLexicon`, `data/*.json`, `docs/DATA-CONTRACT.md` | due drift chiusi: Silverium (nota di soli tag) ora è card del Glossario con i tag; `Trailers/Lore` → `Lore Trailer`, così il post ha un tipo nel filtro Timeline |
 | 2026-11-30 | `b14b2a1` (sito), poi `0098143` | `.github/workflows/sync.yml` | input `force`: senza drift fa `git commit --allow-empty` e una guardia su `HEAD` fa fallire il run se il commit non nasce. **Prova**: un run `force` verde significa che commit e push su `main`+`gh-pages` sono passati, non il solo ramo "niente da fare" |
