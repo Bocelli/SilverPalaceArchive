@@ -1395,7 +1395,7 @@
   {
     "id": "disp_16",
     "title": "The Opening of a Fairy Tale Lore Trailer",
-    "type": "Lore",
+    "type": "Lore Trailer",
     "date": "2026-11-29",
     "desc_en": "The printed word, like ivy, creeps across the withered pages. A blackbird alights upon the window lattice, whispering the ending, ever unchanged. Until, at last, those very words find their way into your song. In the fathomless depths of night, only silver and blood murmur to one another: \"The fable shall, in time, be fulfilled.\"",
     "desc_it": "La parola stampata, come l'edera, striscia sulle pagine ingiallite. Un merlo si posa sull'intelaiatura della finestra e sussurra il finale, che resta immutato. Finché, infine, quelle stesse parole non trovano la via per entrare nel tuo canto. Nell'abisso insondabile della notte, solo l'argento e il sangue si sussurrano a vicenda: \"La favola, col tempo, si compirà\".",
@@ -1952,6 +1952,19 @@
     "def_it": "FIERA COMMERCIALE DEL TOROID SPINE\n\nCuriosi di scoprire le ultime novità nella tecnologia dei Reactor? Non perdetevi questa spettacolare vetrina dell'innovazione.",
     "def_en": "TOROID SPINE TRADE FAIR\n\nCurious about the latest in Reactor technology? Don't miss this spectacular showcase of innovation.",
     "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/Toroid Spine Traid Fair.md"
+  },
+  {
+    "term": "Silverium",
+    "category": "Concetti Chiave",
+    "def_it": "",
+    "def_en": "",
+    "tags": [
+      "silverium",
+      "silveriumlifeforms",
+      "silvernia"
+    ],
+    "date": "2026-11-23",
+    "source_file": "Concetti Chiave/Silverium.md"
   }
 ];
 
@@ -3490,7 +3503,7 @@
 ];
 
     // Auto-sync with SPVault DB Version
-    const SDB_VERSION = "spvault_sync_0dc9ba324273";
+    const SDB_VERSION = "spvault_sync_497ddd4150d8";
     const cases = DEFAULT_CASES;
     const dispatches = DEFAULT_DISPATCHES;
     const factions = DEFAULT_FACTIONS;
@@ -4736,7 +4749,9 @@
       const items = [...lexicon].sort((a, b) =>
         catOrder.indexOf(a.category) - catOrder.indexOf(b.category) || String(a.term).localeCompare(String(b.term)));
       container.innerHTML = items.map(l => {
-        const def = currentLocale === 'it' ? (l.def_it || l.def) : (l.def_en || l.def_it || l.def);
+        const def = (currentLocale === 'it' ? (l.def_it || l.def_en || l.def) : (l.def_en || l.def_it || l.def)) || '';
+        // una nota di soli tag non ha prosa: la card resta e mostra i tag
+        const tags = Array.isArray(l.tags) ? l.tags : [];
 
         return `
           <div class="p-5 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3 flex flex-col justify-between shadow-sm">
@@ -4753,7 +4768,8 @@
               ` : ''}
               <span class="text-xs font-medium text-muted inline-block">${esc(categoryLabel(l.category))}</span>
               <h4 class="font-serif font-semibold text-lg text-white pt-0.5">${esc(l.term)}</h4>
-              <p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line font-sans">${def}</p>
+              ${def ? `<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line font-sans">${def}</p>` : ''}
+              ${tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${tags.map(tag => `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
             </div>
           </div>
         `;

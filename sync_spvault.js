@@ -281,7 +281,8 @@ const POST_CATEGORY = {
   'Stickers': 'Extra Multimediali',
   'Drip Marketing': 'Drip Marketing',
   'Extra Multimediali': 'Extra Multimediali',
-  'Character Trailer': 'Character Trailer'
+  'Character Trailer': 'Character Trailer',
+  'Lore': 'Lore Trailer'
 };
 
 const FOLDER_LABELS = {
@@ -662,7 +663,8 @@ if (fs.existsSync(npcDir)) {
   });
 }
 
-// 4c. Concetti Chiave: stessa card del Glossario, ma solo se la nota ha prosa
+// 4c. Concetti Chiave: card del Glossario. Anche una nota di soli tag è una
+// card (nome e tag sono contenuto): senza prosa si mostrano solo i tag.
 const concettiDir = path.join(repoContent, 'Concetti Chiave');
 if (fs.existsSync(concettiDir)) {
   ls(concettiDir).filter(f => f.endsWith('.md')).forEach(f => {
@@ -671,16 +673,18 @@ if (fs.existsSync(concettiDir)) {
     const p = splitBilingual(raw);
     const term = path.basename(f, '.md');
     const it = p.it || p.en;
-    if (!it) {
+    const tags = noteTags(raw);
+    if (!it && tags.length === 0) {
       drift('nota-vuota', `${term}: nota senza prosa`, `content/Concetti Chiave/${f}`,
-        'La nota contiene solo tag/metadati: la card del Glossario nasce quando c\'è una descrizione.', noteTags(raw).map(t => '#' + t).join(' '));
+        'La nota non ha né prosa né tag: niente da mostrare.', '');
       return;
     }
     lexicon.push({
       term: term,
       category: 'Concetti Chiave',
-      def_it: it,
+      def_it: it || '',
       def_en: p.en || '',
+      tags: tags,
       date: gitIsoDate(full),
       source_file: 'Concetti Chiave/' + f
     });
