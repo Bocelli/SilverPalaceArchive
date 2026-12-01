@@ -3507,6 +3507,8 @@
     const cases = DEFAULT_CASES;
     const dispatches = DEFAULT_DISPATCHES;
     const factions = DEFAULT_FACTIONS;
+    // senza prosa la fazione non si mostra: compare da sola quando il vault riempie desc_it/desc_en
+    const factionHasText = f => !!((f.desc_it || f.desc || '').trim() || (f.desc_en || '').trim());
     const lexicon = DEFAULT_LEXICON;
     const npcs = DEFAULT_NPCS;
 
@@ -3853,7 +3855,7 @@
       const cells = [
         [cases.length, 'register.cases'],
         [npcs.length, 'register.npcs'],
-        [factions.length, 'register.factions'],
+        [factions.filter(factionHasText).length, 'register.factions'],
         [dispatches.length, 'register.dispatches'],
         [assets, 'register.assets']
       ];
@@ -4529,7 +4531,7 @@
           factionCards.push({ name: c.faction, alias: '', desc_it: '', desc_en: '', banner: '' });
         }
       });
-      container.innerHTML = factionCards.map(f => {
+      container.innerHTML = factionCards.filter(factionHasText).map(f => {
         const hasBanner = !!f.banner;
         const members = cases.filter(c => c.faction && c.faction.toLowerCase().trim() === f.name.toLowerCase().trim());
 
@@ -4558,7 +4560,7 @@
                 </button>
               </div>
 
-              ${(f.desc_it || f.desc || f.desc_en) ? `<p class="text-sm text-slate-300 leading-relaxed font-sans pt-1 whitespace-pre-line">${esc(currentLocale === 'it' ? (f.desc_it || f.desc || f.desc_en) : (f.desc_en || f.desc_it || f.desc))}</p>` : `<p class="text-sm text-slate-500 leading-relaxed font-sans pt-1 italic">${currentLocale === 'it' ? 'Fazione presente nel vault solo tramite tag: nessuna scheda dedicata.' : 'Faction present in the vault via tags only: no dedicated entry yet.'}</p>`}
+              <p class="text-sm text-slate-300 leading-relaxed font-sans pt-1 whitespace-pre-line">${esc(currentLocale === 'it' ? (f.desc_it || f.desc || f.desc_en) : (f.desc_en || f.desc_it || f.desc))}</p>
             </div>
 
             <div class="space-y-2 pt-2">
@@ -4606,7 +4608,7 @@
       };
       cases.forEach(c => (c.tags || []).forEach(t => add(t, 'cases', c)));
       npcs.forEach(n => (n.tags || []).forEach(t => add(t, 'npcs', n)));
-      factions.forEach(f => (f.tags || []).forEach(t => add(t, 'factions', f)));
+      factions.filter(factionHasText).forEach(f => (f.tags || []).forEach(t => add(t, 'factions', f)));
       dispatches.forEach(d => (d.tags || []).forEach(t => add(t, 'dispatches', d)));
       (typeof DEFAULT_MULTIMEDIA !== 'undefined' ? DEFAULT_MULTIMEDIA : []).forEach(m => (m.tags || []).forEach(t => add(t, 'multimedia', m)));
       lexicon.forEach(l => (l.tags || []).forEach(t => add(t, 'lexicon', l)));
