@@ -58,6 +58,10 @@
   </script>
 
   <style>
+    /* La riga non ancora aperta ha una barra oro a sinistra; il fatto che sia
+       nuova lo dice anche il testo per gli screen reader dentro la riga. */
+    #whatsnew-body button.is-fresh { border-left-color: #d4af37; box-shadow: inset 3px 0 0 #d4af37; }
+
     /* Hide scrollbars for touch-scrolling tab bars */
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
@@ -240,14 +244,14 @@
             <button id="lang-en" onclick="setLanguage('en')" aria-pressed="false" class="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold text-slate-400 hover:text-white transition-colors">EN</button>
           </div>
           <button id="whatsnew-btn" type="button" onclick="openWhatsNew()" aria-label="Novità"
-             class="relative flex items-center gap-1.5 px-1 sm:px-2 py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
+             class="relative flex items-center justify-center gap-1.5 p-3 sm:px-2 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
             <span class="hidden sm:inline" data-i18n="nav.whatsnew">Novità</span>
-            <span id="whatsnew-count" class="hidden absolute -top-1.5 -right-2 min-w-[18px] h-[18px] px-1 rounded-full bg-gold text-canvas text-[10px] font-bold leading-[18px] text-center shadow">0</span>
+            <span id="whatsnew-count" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-gold text-canvas text-[10px] font-bold leading-[18px] text-center shadow">0</span>
           </button>
           <a href="status.html" aria-label="Stato archivio e drift del vault" title="Stato archivio e drift del vault"
-             class="relative flex items-center gap-1.5 px-1 sm:px-2 py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
-            <span id="status-dot" class="hidden absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-gold"></span>
+             class="relative flex items-center justify-center gap-1.5 p-3 sm:px-2 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
+            <span id="status-dot" class="hidden absolute top-1 right-1 w-2 h-2 rounded-full bg-gold"></span>
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
             <span class="hidden sm:inline" data-i18n="nav.status">Stato</span>
           </a>
@@ -606,7 +610,6 @@
     <div class="w-full max-w-xl h-full bg-surface border-l border-border shadow-2xl flex flex-col">
       <div class="flex-shrink-0 flex items-center justify-between gap-3 px-4 sm:px-6 py-3 border-b border-border bg-canvas/90 backdrop-blur-md">
         <div class="min-w-0">
-          <p class="text-[10px] uppercase tracking-wider text-muted" data-i18n="whatsnew.eyebrow">Ultime aggiunte dal vault</p>
           <h2 id="whatsnew-title" class="font-serif text-xl font-semibold text-white truncate">Novità</h2>
           <p id="whatsnew-sub" class="text-[11px] text-muted mt-0.5"></p>
           <button id="whatsnew-markall" type="button" onclick="markAllWhatsNewSeen()" class="hidden mt-1.5 text-[11px] font-medium text-gold hover:text-white underline underline-offset-2 transition-colors" data-i18n="whatsnew.markall">Segna tutto come letto</button>
@@ -3775,9 +3778,12 @@
         'nav.multimedia': 'Multimedia',
         'nav.status': 'Stato',
         'nav.whatsnew': 'Novità',
-        'whatsnew.eyebrow': 'Ultime aggiunte dal vault',
         'whatsnew.title': 'Novità',
-        'whatsnew.sub': 'Dalla più recente: clicca per aprire il punto esatto.',
+        'whatsnew.count.one': 'voce',
+        'whatsnew.count.many': 'voci',
+        'whatsnew.unread.one': 'non letta',
+        'whatsnew.unread.many': 'non lette',
+        'whatsnew.allread': 'tutto letto',
         'whatsnew.empty': 'Nessuna aggiunta registrata.',
         'whatsnew.type.character': 'Personaggio',
         'whatsnew.type.npc': 'NPC',
@@ -3786,7 +3792,6 @@
         'whatsnew.type.term': 'Glossario',
         'whatsnew.type.multimedia': 'Asset',
         'whatsnew.filter.all': 'Tutti',
-        'whatsnew.unread': 'non viste',
         'whatsnew.markall': 'Segna tutto come letto',
         'header.eyebrow': 'Archivio ufficiale',
         'header.tagline': 'Dossier investigativi, cronache e lore del multiverso',
@@ -3866,9 +3871,12 @@
         'nav.multimedia': 'Multimedia',
         'nav.status': 'Status',
         'nav.whatsnew': 'What’s new',
-        'whatsnew.eyebrow': 'Latest additions from the vault',
         'whatsnew.title': 'What’s new',
-        'whatsnew.sub': 'Newest first: click to jump to the exact item.',
+        'whatsnew.count.one': 'entry',
+        'whatsnew.count.many': 'entries',
+        'whatsnew.unread.one': 'unread',
+        'whatsnew.unread.many': 'unread',
+        'whatsnew.allread': 'all read',
         'whatsnew.empty': 'No additions recorded yet.',
         'whatsnew.type.character': 'Character',
         'whatsnew.type.npc': 'NPC',
@@ -3877,7 +3885,6 @@
         'whatsnew.type.term': 'Glossary',
         'whatsnew.type.multimedia': 'Asset',
         'whatsnew.filter.all': 'All',
-        'whatsnew.unread': 'unread',
         'whatsnew.markall': 'Mark all as read',
         'header.eyebrow': 'Official archive',
         'header.tagline': 'Investigative dossiers, chronicles and multiverse lore',
@@ -4161,6 +4168,7 @@
     // --- NOVITA: le ultime aggiunte del vault, ognuna cliccabile ---
     let whatsNewOpen = false;
     let whatsNewFilter = 'all';
+    let whatsNewScroll = 0;
     const WHATSNEW_SEEN_KEY = 'sdb_whatsnew_seen_ids';
     const WHATSNEW_TYPES = ['character', 'npc', 'faction', 'post', 'term', 'multimedia'];
     const WHATSNEW_ORDER = WHATSNEW_TYPES;
@@ -4261,19 +4269,23 @@
       const fresh = {};
       unreadWhatsNew().forEach(r => { fresh[r.kind] = (fresh[r.kind] || 0) + 1; });
       fresh.all = Object.keys(fresh).reduce((n, k) => n + fresh[k], 0);
+      const countText = (n, kind) => n + ' ' + t('whatsnew.' + kind + '.' + (n === 1 ? 'one' : 'many'));
       const defs = [{ id: 'all', label: t('whatsnew.filter.all') }]
         .concat(WHATSNEW_TYPES.map(k => ({ id: k, label: t('whatsnew.type.' + k) })));
+      // Un numero solo a vista, quello delle non lette: il totale resta nello screen reader.
       box.innerHTML = defs.map(d => {
         const on = whatsNewFilter === d.id;
         const cls = on
           ? 'bg-gold text-canvas font-semibold border-gold'
           : 'bg-surface text-slate-400 hover:text-white hover:border-border-active border-border';
+        const total = counts[d.id] || 0;
         const pending = fresh[d.id] || 0;
+        const sr = ', ' + countText(total, 'count') + (pending ? ', ' + countText(pending, 'unread') : '');
         const pill = pending > 0
-          ? ' <span class="ml-1 inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[10px] font-bold ' + (on ? 'bg-canvas text-gold' : 'bg-gold text-canvas') + '" title="' + pending + ' ' + esc(t('whatsnew.unread')) + '">' + (pending > 99 ? '99+' : pending) + '</span>'
+          ? ' <span aria-hidden="true" class="ml-1 inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[10px] font-bold ' + (on ? 'bg-canvas text-gold' : 'bg-gold text-canvas') + '">' + (pending > 99 ? '99+' : pending) + '</span>'
           : '';
         return '<button type="button" data-wfilter="' + d.id + '" aria-pressed="' + on + '" class="px-3 py-1 rounded-full border text-xs whitespace-nowrap transition-colors ' + cls + '">'
-          + esc(d.label) + ' <span class="opacity-70">(' + (counts[d.id] || 0) + ')</span>' + pill + '</button>';
+          + esc(d.label) + '<span class="sr-only">' + esc(sr) + '</span>' + pill + '</button>';
       }).join('');
       box.querySelectorAll('[data-wfilter]').forEach(btn => btn.addEventListener('click', () => {
         whatsNewFilter = btn.getAttribute('data-wfilter');
@@ -4287,8 +4299,12 @@
       const all = whatsNewEntries();
       renderWhatsNewFilters(all);
       const rows = whatsNewFilter === 'all' ? all : all.filter(r => r.kind === whatsNewFilter);
+      const seen = seenWhatsNew();
+      const pending = all.filter(r => !seen.has(whatsNewKey(r))).length;
+      const countText = (n, kind) => n + ' ' + t('whatsnew.' + kind + '.' + (n === 1 ? 'one' : 'many'));
       document.getElementById('whatsnew-title').textContent = t('whatsnew.title');
-      document.getElementById('whatsnew-sub').textContent = t('whatsnew.sub');
+      document.getElementById('whatsnew-sub').textContent = countText(all.length, 'count') + ' · '
+        + (pending ? countText(pending, 'unread') : t('whatsnew.allread'));
       if (!rows.length) {
         body.innerHTML = '<p class="text-sm text-muted">' + esc(t('whatsnew.empty')) + '</p>';
         return;
@@ -4296,12 +4312,20 @@
       let lastDay = '';
       body.innerHTML = rows.map((r, i) => {
         const head = r.date === lastDay ? ''
-          : '<p class="pt-3 first:pt-0 pb-1 text-[10px] uppercase tracking-[0.14em] text-gold/80 font-semibold">' + esc(whatsNewDay(r.date)) + '</p>';
+          : '<p class="pt-3 first:pt-0 pb-1 text-[11px] uppercase tracking-[0.12em] text-gold/80 font-semibold">' + esc(whatsNewDay(r.date)) + '</p>';
         lastDay = r.date;
-        return head + '<button type="button" data-whatsnew="' + i + '" class="w-full text-left px-3 py-2 rounded-lg bg-surface-raised border border-border hover:border-gold/60 transition-colors flex items-start justify-between gap-3">'
-          + '<span class="min-w-0"><span class="block text-[10px] uppercase tracking-wider text-muted font-semibold">' + esc(t('whatsnew.type.' + r.kind)) + '</span>'
-          + '<span class="block text-sm text-white font-medium truncate">' + esc(r.name) + '</span>'
-          + (r.sub ? '<span class="block text-[11px] text-muted truncate">' + esc(r.sub) + '</span>' : '')
+        const fresh = !seen.has(whatsNewKey(r));
+        // La sottovoce di una scheda ripete il nome: sulla riga della novita' basta la qualifica.
+        let subText = r.sub || '';
+        if (subText.indexOf(r.name) === 0) {
+          subText = subText.slice(r.name.length).trim();
+          if (subText.charAt(0) === '(' && subText.charAt(subText.length - 1) === ')') subText = subText.slice(1, -1);
+        }
+        const line = t('whatsnew.type.' + r.kind) + (subText ? ' · ' + subText : '');
+        return head + '<button type="button" data-whatsnew="' + i + '" class="w-full text-left px-3 py-2 rounded-lg bg-surface-raised border border-border ' + (fresh ? 'is-fresh ' : '') + 'hover:border-gold/60 transition-colors flex items-start gap-3">'
+          + '<span class="min-w-0"><span class="block text-sm text-white font-medium truncate">' + esc(r.name) + '</span>'
+          + '<span class="block text-[11px] text-muted truncate">' + esc(line) + '</span>'
+          + (fresh ? '<span class="sr-only">, ' + esc(t('whatsnew.unread.one')) + '</span>' : '')
           + '</span></button>';
       }).join('');
       body.querySelectorAll('[data-whatsnew]').forEach(btn => btn.addEventListener('click', () => {
@@ -4319,6 +4343,8 @@
       const fromHistory = !!(opts && opts.fromHistory);
       whatsNewFilter = 'all';
       renderWhatsNew();
+      const wbody = document.getElementById('whatsnew-body');
+      if (wbody) wbody.scrollTop = whatsNewScroll;
       const drawer = document.getElementById('whatsnew-drawer');
       if (!drawer) return;
       if (!whatsNewOpen) lastWhatsNewFocus = document.activeElement;
@@ -4336,6 +4362,8 @@
       if (!drawer) return;
       const wasOpen = whatsNewOpen;
       const silent = !!(opts && opts.silent);
+      const wbody = document.getElementById('whatsnew-body');
+      if (wbody && wasOpen) whatsNewScroll = wbody.scrollTop;
       drawer.classList.add('opacity-0', 'pointer-events-none');
       whatsNewOpen = false;
       if (!drawerOpen && !tagDrawerOpen) document.body.style.overflow = '';
