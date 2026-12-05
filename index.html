@@ -66,6 +66,13 @@
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
 
+    /* Sfumatura sul bordo destro delle strisce che scorrono: dice che c'e'
+       altro senza mandare niente a capo. Si attiva solo se resta roba da vedere. */
+    .scroll-fade {
+      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+      mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
+    }
+
     /* La X del campo di ricerca la disegniamo noi (#clear-search-btn):
        quella nativa del browser comparirebbe doppia (e bluastra). */
     input[type="search"]::-webkit-search-cancel-button,
@@ -259,7 +266,7 @@
       </div>
 
       <!-- Navigazione: riga singola che scorre, mai a capo -->
-      <nav class="mt-4 pt-3 border-t border-border/40 flex items-center justify-start gap-1.5 sm:gap-2 text-xs sm:text-sm font-medium overflow-x-auto no-scrollbar" aria-label="Sezioni dell'archivio" style="-webkit-overflow-scrolling: touch;">
+      <nav data-scrollfade class="mt-4 pt-3 border-t border-border/40 flex items-center justify-start gap-1.5 sm:gap-2 text-xs sm:text-sm font-medium overflow-x-auto no-scrollbar" aria-label="Sezioni dell'archivio" style="-webkit-overflow-scrolling: touch;">
         <button onclick="setView('characters')" id="nav-characters" data-i18n="nav.characters" class="px-3.5 py-1.5 rounded-md text-white bg-surface-raised border border-border whitespace-nowrap flex-shrink-0 transition-colors">
           Personaggi
         </button>        <button onclick="setView('timeline')" id="nav-timeline" data-i18n="nav.timeline" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">
@@ -408,7 +415,7 @@
 
       <!-- Controls: Category Filter Pills (Full Width, Wrapped on Desktop & Touch-Scroll on Mobile) -->
       <div class="w-full">
-        <div id="mm-filter-pills" class="flex sm:flex-wrap items-center gap-2 overflow-x-auto sm:overflow-visible no-scrollbar py-1 text-xs pr-4 sm:pr-0" style="-webkit-overflow-scrolling: touch;">
+        <div id="mm-filter-pills" data-scrollfade class="flex sm:flex-wrap items-center gap-2 overflow-x-auto sm:overflow-visible no-scrollbar py-1 text-xs pr-4 sm:pr-0" style="-webkit-overflow-scrolling: touch;">
           <!-- Rendered by JS -->
         </div>
       </div>
@@ -3970,6 +3977,14 @@
       show('drawer-bio-en-wrap', currentLocale === 'en');
     }
 
+    // La sfumatura compare solo quando la striscia ha ancora contenuto oltre il bordo.
+    function syncScrollFades() {
+      document.querySelectorAll('[data-scrollfade]').forEach(el => {
+        const more = el.scrollWidth - el.clientWidth - el.scrollLeft > 4;
+        el.classList.toggle('scroll-fade', more);
+      });
+    }
+
     function applyChrome() {
       document.documentElement.lang = currentLocale;
       document.title = t('doc.title');
@@ -3984,6 +3999,7 @@
       if (itBtn) { itBtn.className = langClass('it'); itBtn.setAttribute('aria-pressed', String(currentLocale === 'it')); }
       if (enBtn) { enBtn.className = langClass('en'); enBtn.setAttribute('aria-pressed', String(currentLocale === 'en')); }
       syncDrawerLanguage();
+      syncScrollFades();
     }
 
     // --- ROUTER (deep link: #/personaggi/case_alf) ---
@@ -4093,6 +4109,10 @@
       route();
       refreshWhatsNewBadge();
       refreshStatusDot();
+      syncScrollFades();
+      document.querySelectorAll('[data-scrollfade]').forEach(el => el.addEventListener('scroll', syncScrollFades, { passive: true }));
+      window.addEventListener('resize', syncScrollFades);
+      window.addEventListener('load', syncScrollFades);
 
       // Esc chiude un livello per volta: prima il lightbox, poi il sommario tag, poi la scheda.
       // Chiudere tutti insieme faceva perdere la scheda sotto la foto e lasciava una voce di storico.
@@ -4464,6 +4484,7 @@
         setHash('#/' + VIEW_SLUG[view]);
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
+      syncScrollFades();
     }
     // --- ROSTER RENDERING (GACHA CARDS) ---
     function renderRoster() {
@@ -5478,6 +5499,7 @@
           </button>
         `;
       }).join('');
+      syncScrollFades();
     }
 
     function setMultimediaCategory(catId) {
