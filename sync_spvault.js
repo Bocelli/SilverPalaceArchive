@@ -83,6 +83,32 @@ function frontmatterDate(raw) {
   return "";
 }
 
+// Una sola passata di git log su tutto il vault: path -> data dell'ultimo commit.
+// Serve alle Novita: una data per contenuto, senza un processo git per file.
+let COMMIT_DATES = null;
+function commitDates() {
+  if (COMMIT_DATES) return COMMIT_DATES;
+  COMMIT_DATES = new Map();
+  try {
+    const out = execSync(`git -C "${VAULT_REPO}" log --format=%cs --name-only --no-renames`, {
+      encoding: 'utf8', maxBuffer: 128 * 1024 * 1024
+    });
+    let date = '';
+    out.split(String.fromCharCode(10)).forEach(line => {
+      const l = line.trim();
+      if (!l) return;
+      if (/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/.test(l)) { date = l; return; }
+      if (!COMMIT_DATES.has(l)) COMMIT_DATES.set(l, date);
+    });
+  } catch (_) {}
+  return COMMIT_DATES;
+}
+
+function changedAt(absPath) {
+  const relPath = path.relative(VAULT_REPO, absPath).split(path.sep).join('/');
+  return commitDates().get(relPath) || '';
+}
+
 function gitIsoDate(absPath) {
   const rel = path.relative(VAULT_REPO, absPath).replace(/\\/g, '/');
   try {
@@ -503,6 +529,9 @@ charFolders.forEach(name => {
     trailer_url: ytLink,
     x_url: xLink,
     x_post_url: xLink,
+    // ultimo commit del vault sui file del personaggio (drip + pagine nascoste)
+    changed_at: [changedAt(path.join(cDir, dripFile)), hiddenFile ? changedAt(path.join(cDir, hiddenFile)) : '']
+      .filter(Boolean).sort().pop() || '',
     tags
   });
 });
@@ -553,6 +582,7 @@ factionFolders.forEach(fDirName => {
     desc_en: prose(en),
     banner,
     thumb: banner ? thumbPath(banner) : '',
+    changed_at: changedAt(path.join(fPath, mainFile)),
     tags: [fDirName.toLowerCase().replace(/[^a-z0-9]/g, '')]
   });
 });
@@ -602,6 +632,7 @@ if (fs.existsSync(dizDir)) {
       def_it: p.it || p.en,
       def_en: p.en,
       date: gitIsoDate(path.join(dizDir, f)),
+      changed_at: changedAt(path.join(dizDir, f)),
       source_file: 'Dizionario/' + f
     });
   });
@@ -652,6 +683,7 @@ if (fs.existsSync(distrettiDir)) {
       category: 'Distretti & Aree Notabili',
       def_it: it || 'Distretto censito negli atti ufficiali del database.',
       def_en: en || 'District registered in official database records.',
+      changed_at: changedAt(full),
       source_file: path.relative(repoContent, full).replace(/\\/g, '/')
     });
   });
@@ -682,6 +714,7 @@ if (fs.existsSync(npcDir)) {
       name: name,
       bio_it: bioIt,
       bio_en: bioEn,
+      changed_at: changedAt(full),
       tags: tags,
       links: resolveLinks(tags),
       source_file: 'NPC & Menzionati/' + f
@@ -712,10 +745,14 @@ if (fs.existsSync(concettiDir)) {
       def_en: p.en || '',
       tags: tags,
       date: gitIsoDate(full),
+      changed_at: changedAt(full),
       source_file: 'Concetti Chiave/' + f
     });
   });
 }
+
+// le mappe del glossario hanno gia' la loro date: niente seconda passata git
+lexicon.forEach(l => { if (!l.changed_at) l.changed_at = l.date || ''; });
 
 // 5. dispatch
 const dispatches = [];
@@ -770,6 +807,7 @@ function parsePost(fullPath, folder) {
     date: frontmatterDate(raw) || gitIsoDate(fullPath),
     desc_en: p.en,
     desc_it: p.it || p.en,
+    changed_at: changedAt(fullPath),
     cover_img: img,
     thumb: img ? thumbPath(img) : '',
     link: yt || (links[0] || ''),
@@ -950,7 +988,15 @@ try {
   const prev = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'archive.json'), 'utf8'));
   if (prev.version === version && prev.generated_at) generatedAt = prev.generated_at;
 } catch (_) {}
-const archive = { version, generated_at: generatedAt, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, multimedia };
+// Novita: le ultime aggiunte del vault, con il link esatto a ogni contenuto.
+const recent = [
+  ...cases.map(c => ({ kind: 'character', name: c.name, date: c.changed_at, hash: `#/personaggi/${c.id}` })),
+  ...npcs.map(n => ({ kind: 'npc', name: n.name, date: n.changed_at, hash: '#/personaggi/npc' })),
+  ...allFactions.filter(f => !f.derived).map(f => ({ kind: 'faction', name: f.name, date: f.changed_at, hash: '#/fazioni' })),
+  ...dispatches.map(d => ({ kind: 'post', name: d.title, date: d.changed_at, hash: '#/timeline' })),
+  ...lexicon.map(l => ({ kind: 'term', name: l.term, date: l.changed_at, hash: '#/lessico' }))
+].filter(r => r.date).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
+const archive = { version, generated_at: generatedAt, drift_count: DRIFT.length, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, multimedia };
 fs.writeFileSync(path.join(DATA_DIR, 'archive.json'), JSON.stringify(archive, null, 2), 'utf8');
 fs.writeFileSync(path.join(DATA_DIR, 'drift.json'), JSON.stringify({ version, generated_at: archive.generated_at, count: DRIFT.length, items: DRIFT }, null, 2), 'utf8');
 log(`data/archive.json + data/drift.json scritti (${DRIFT.length} voci di drift).`);
@@ -978,6 +1024,7 @@ const block = [
 
 html = html.slice(0, start) + block + html.slice(end);
 html = html.replace(/const SDB_VERSION = "[^"]+";/, `const SDB_VERSION = "${version}";`);
+html = html.replace(/const SDB_DRIFT_COUNT = [0-9]+;/, `const SDB_DRIFT_COUNT = ${DRIFT.length};`);
 fs.writeFileSync(INDEX_HTML, html, 'utf8');
 log(`index.html aggiornato a ${version}`);
 
@@ -990,7 +1037,7 @@ if (fs.existsSync(STATUS_HTML)) {
     const ms = st.indexOf('/*META_START*/');
     const me = st.indexOf('/*META_END*/');
     if (ms !== -1 && me !== -1) {
-      const meta = JSON.stringify({ version, generated_at: archive.generated_at, counts: archive.counts });
+      const meta = JSON.stringify({ version, generated_at: archive.generated_at, counts: archive.counts, drift_count: DRIFT.length, recent: recent.slice(0, 12) });
       st = st.slice(0, ms) + '/*META_START*/' + meta + '/*META_END*/' + st.slice(me + '/*META_END*/'.length);
     } else {
       log('ATTENZIONE: marker META non trovati in status.html');

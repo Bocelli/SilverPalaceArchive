@@ -47,6 +47,11 @@ il drift detector lo accetta come equivalente di `###### Immagini`.
 
 ## Schema `data/archive.json`
 
+Ogni record di `cases`, `npcs`, `factions`, `dispatches` e `lexicon` porta `changed_at` (`YYYY-MM-DD`):
+data dell'ultimo commit del vault sul file sorgente. È la data usata dal tasto **Novità** e dalla
+pagina di stato (non è la data di pubblicazione del post, che resta in `date`). Il meta ha
+`version`, `generated_at`, `counts` e `drift_count`; `status.html` riceve anche `recent`.
+
 ### cases[]
 | Campo | Tipo | Obbligatorio | Note |
 |---|---|---|---|

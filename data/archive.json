@@ -1,6 +1,7 @@
 {
-  "version": "spvault_sync_92ad7d8cf401",
-  "generated_at": "2026-12-05T11:32:42.367Z",
+  "version": "spvault_sync_51c07bd374ce",
+  "generated_at": "2026-12-05T11:45:33.556Z",
+  "drift_count": 0,
   "counts": {
     "cases": 20,
     "npcs": 2,
@@ -43,6 +44,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=_jgw-zHYyTw",
       "x_url": "https://x.com/SilverPalace_EN/status/2116734476298674523",
       "x_post_url": "https://x.com/SilverPalace_EN/status/2116734476298674523",
+      "changed_at": "2026-11-18",
       "tags": [
         "alf",
         "miss",
@@ -80,6 +82,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=mmvOmNaBZAc",
       "x_url": "https://x.com/SilverPalace_EN/status/2117459251991888125",
       "x_post_url": "https://x.com/SilverPalace_EN/status/2117459251991888125",
+      "changed_at": "2026-11-17",
       "tags": [
         "argos",
         "miss"
@@ -116,6 +119,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=b8KzcX_peqs",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-23",
       "tags": [
         "bentham",
         "secretary",
@@ -155,6 +159,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=aPdFyArmMUE",
       "x_url": "https://x.com/SilverPalace_EN/status/2118546413600862716",
       "x_post_url": "https://x.com/SilverPalace_EN/status/2118546413600862716",
+      "changed_at": "2026-11-17",
       "tags": [
         "captainkaboom",
         "spinotrodes",
@@ -195,6 +200,7 @@
       "trailer_url": "",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-17",
       "tags": [
         "fableborn",
         "cinderella"
@@ -233,6 +239,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=RkB5i6PvwJ4",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-23",
       "tags": [
         "cordelia",
         "delinquent",
@@ -272,6 +279,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=ooik-NFEYRY",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-17",
       "tags": [
         "goldbud",
         "cynthia",
@@ -314,6 +322,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=X613mQHuQaA",
       "x_url": "https://x.com/SilverPalace_EN/status/2115775664725049627",
       "x_post_url": "https://x.com/SilverPalace_EN/status/2115775664725049627",
+      "changed_at": "2026-11-29",
       "tags": [
         "detective",
         "stats",
@@ -356,6 +365,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=Ef-XmdduWok",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-24",
       "tags": [
         "feys",
         "host",
@@ -393,6 +403,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=8jLgmoY1Z_A",
       "x_url": "https://x.com/SilverPalace_EN/status/2118184030931747274",
       "x_post_url": "https://x.com/SilverPalace_EN/status/2118184030931747274",
+      "changed_at": "2026-11-17",
       "tags": [
         "firtho",
         "doctor",
@@ -431,6 +442,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=aR_OE6R1_gA",
       "x_url": "https://x.com/SilverPalace_EN/status/2116017248725086680",
       "x_post_url": "https://x.com/SilverPalace_EN/status/2116017248725086680",
+      "changed_at": "2026-11-17",
       "tags": [
         "gratia",
         "queen",
@@ -469,6 +481,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=d9UavBwEqYw",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-17",
       "tags": [
         "grimm",
         "journalist",
@@ -506,6 +519,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=poJFBBF8rnY&pp=0gcJCcgHAYcqIYzv",
       "x_url": "https://x.com/SilverPalace_EN/status/2118908805274857564",
       "x_post_url": "https://x.com/SilverPalace_EN/status/2118908805274857564",
+      "changed_at": "2026-11-17",
       "tags": [
         "gucia",
         "ivorytower",
@@ -544,6 +558,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=qk5pR5im4cU",
       "x_url": "https://x.com/SilverPalace_EN/status/2117821641837498553",
       "x_post_url": "https://x.com/SilverPalace_EN/status/2117821641837498553",
+      "changed_at": "2026-11-17",
       "tags": [
         "riverconstabulary",
         "lorin",
@@ -583,6 +598,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=LCe_aloqHbM",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-12-01",
       "tags": [
         "huntersguild",
         "morgane",
@@ -624,6 +640,7 @@
       "trailer_url": "",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-19",
       "tags": [
         "redrose",
         "royaltyandaristocracy",
@@ -661,6 +678,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=w_ozRoQ4tDQ",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-17",
       "tags": [
         "rex",
         "superintendent",
@@ -701,6 +719,7 @@
       "trailer_url": "https://youtu.be/m3u_pNMr9-I?si=qNFodiCneawVDPe9",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-29",
       "tags": [
         "skink",
         "cragedgers",
@@ -741,6 +760,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=dq6IOKZw6nE",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-11-29",
       "tags": [
         "susan",
         "messenger",
@@ -781,6 +801,7 @@
       "trailer_url": "https://www.youtube.com/watch?v=r7Ek-isivuk",
       "x_url": "",
       "x_post_url": "",
+      "changed_at": "2026-12-01",
       "tags": [
         "ozschoolofmetallurgy",
         "tinsley",
@@ -794,6 +815,7 @@
       "name": "Erwing",
       "bio_it": "Studioso della Royal Academy, padre di Firtho.",
       "bio_en": "",
+      "changed_at": "2026-11-23",
       "tags": [
         "firtho",
         "royalacademy"
@@ -814,6 +836,7 @@
       "name": "Queen Feliana",
       "bio_it": "Regina di Silvernia, cugina di Cynthia",
       "bio_en": "",
+      "changed_at": "2026-11-23",
       "tags": [
         "silvernia",
         "queen",
@@ -841,6 +864,7 @@
       "date": "2026-11-29",
       "desc_en": "The printed word, like ivy, creeps across the withered pages. A blackbird alights upon the window lattice, whispering the ending, ever unchanged. Until, at last, those very words find their way into your song. In the fathomless depths of night, only silver and blood murmur to one another: \"The fable shall, in time, be fulfilled.\"",
       "desc_it": "La parola stampata, come l'edera, striscia sulle pagine ingiallite. Un merlo si posa sull'intelaiatura della finestra e sussurra il finale, che resta immutato. Finché, infine, quelle stesse parole non trovano la via per entrare nel tuo canto. Nell'abisso insondabile della notte, solo l'argento e il sangue si sussurrano a vicenda: \"La favola, col tempo, si compirà\".",
+      "changed_at": "2026-11-29",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=0f81JRlfDEg",
@@ -865,6 +889,7 @@
       "date": "2026-11-29",
       "desc_en": "Silver Palace Official Launch Special Preview | Livestream Announcement",
       "desc_it": "Silver Palace Official Launch Special Preview | Livestream Announcement",
+      "changed_at": "2026-11-29",
       "cover_img": "_multimedia/Art Per Eventi/Official Launch Special Preview.webp",
       "thumb": "_thumbs/Art Per Eventi/Official Launch Special Preview.jpg",
       "link": "",
@@ -877,6 +902,7 @@
       "date": "2026-11-22",
       "desc_en": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1",
       "desc_it": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1",
+      "changed_at": "2026-11-22",
       "cover_img": "",
       "thumb": "",
       "link": "https://x.com/SilverPalace_EN/status/2100057090899558681",
@@ -889,6 +915,7 @@
       "date": "2026-11-17",
       "desc_en": "Fleeing the bores of her private lessons, Cynthia escaped the cushy confines of her gilded cage. She skipped toward the swings that soar high into azure skies, where knights and plush companions wander as they please. For today, each and every house is home to clouds galore. McBarley mascots patrol the skies above, bearing endless sweets for all to enjoy. Well, don't just stand there and gawp, Detective! Even you are allowed to have a little fun today!",
       "desc_it": "Stanca della noia delle sue lezioni private, Cynthia è fuggita dagli agi della sua gabbia dorata. È corsa verso le altalene, che si slanciano alte verso un cielo azzurro, dove cavalieri e compagni di peluche vagano in piena libertà. Per oggi, ogni singola casa ospita una miriade di nuvole. Le mascotte dei McBarley pattugliano il cielo, portando con sé dolciumi a non finire per la gioia di tutti. Ehi, non restare lì a bocca aperta, detective! Anche a te è concesso un po’ di divertimento, oggi!",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Personaggi/Official Art/Cynthia Sky Art.jpg",
       "thumb": "_thumbs/Personaggi/Official Art/Cynthia Sky Art.jpg",
       "link": "",
@@ -904,6 +931,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/Gamescom 2026.jpg",
       "thumb": "_thumbs/Art Per Eventi/Gamescom 2026.jpg",
       "link": "",
@@ -916,6 +944,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/Japan EXPO 2026.jpg",
       "thumb": "_thumbs/Art Per Eventi/Japan EXPO 2026.jpg",
       "link": "",
@@ -928,6 +957,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/Thailand Gameshow 2026.jpg",
       "thumb": "_thumbs/Art Per Eventi/Thailand Gameshow 2026.jpg",
       "link": "",
@@ -942,6 +972,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "",
       "cover_img": "_multimedia/Art Per Festività/April Fool Alf.jpg",
       "thumb": "_thumbs/Art Per Festività/April Fool Alf.jpg",
       "link": "",
@@ -956,6 +987,7 @@
       "date": "2026-11-17",
       "desc_en": "A Night When Magic Lingers Her skirt swirls into a ring of magic, her heartbeat murmuring an incantation. \"Detective, do you think my new dress suits me?\" Spurning the illusory ball, the witch for the night takes matters into her own hands, finding a new purpose for a pumpkin. \"This one's me.\" A little round face. \"And the biggest one is the Detective.\" The most extraordinary eyes. Her pointed hat sits at a jaunty angle, and her knack for mischief quietly takes root. \"Even if you hand over your sweets, don't think you can get rid of me that easily.\"",
       "desc_it": "Una notte in cui aleggia la magia. La sua gonna vortica formando un cerchio incantato, mentre il battito del suo cuore mormora un incantesimo. \"Detective, pensi che questo nuovo vestito mi stia bene?\" Ignorando il ballo illusorio, la strega per una notte prende in mano la situazione, trovando un nuovo scopo per una zucca. \"Questa sono io.\" Un visino tondo. \"E quella più grande è il Detective.\" Occhi straordinari. Il cappello a punta è inclinato con aria sbarazzina, e la sua propensione per i dispetti inizia a farsi strada. \"Anche se mi dai i tuoi dolciumi, non credere di poterti liberare di me così facilmente.\"",
+      "changed_at": "",
       "cover_img": "_multimedia/Art Per Festività/Halloween 2026.jpg",
       "thumb": "_thumbs/Art Per Festività/Halloween 2026.jpg",
       "link": "",
@@ -970,6 +1002,7 @@
       "date": "2026-11-17",
       "desc_en": "The curtain rises on a pageant of human nature laid bare. Some mask their sins upon the dance floor, while others reconstruct truth from ruin and bone. An unseen author has inscribed fate's first stroke. When the final act dissolves into silence, the crowd disperses, twilight descends, and the ravens fly homeward once more. Tell me, Detective, what answer do you hope to find?",
       "desc_it": "Si alza il sipario su uno spettacolo in cui la natura umana viene messa a nudo.\nC’è chi cela i propri peccati sulla pista da ballo, e chi invece ricostruisce la verità partendo da rovine e ossa.\n\nUn autore invisibile ha tracciato il primo segno del destino. Quando l’atto finale svanisce nel silenzio, la folla si disperde, cala il crepuscolo e i corvi tornano, ancora una volta, verso casa. Dimmi, detective: quale risposta speri di trovare?",
+      "changed_at": "2026-11-17",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=ofTnT5Bk1_Y",
@@ -986,6 +1019,7 @@
       "date": "2026-11-17",
       "desc_en": "When gravity turns, so too does the tide of offence and defence. Human relations are like Silverium, ever flowing, ever changing... Yesterday's foe may well be today's friend. And, naturally, today's friend may become tomorrow's foe.",
       "desc_it": "Quando la gravità muta, muta anche la dinamica tra attacco e difesa.\nLe relazioni umane sono come il Silverium: in costante flusso, in continuo mutamento...\nIl nemico di ieri potrebbe benissimo essere l'amico di oggi.\nE, naturalmente, l'amico di oggi potrebbe diventare il nemico di domani.",
+      "changed_at": "2026-11-17",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=5kn2PqGuhY4",
@@ -1005,6 +1039,7 @@
       "date": "2026-11-17",
       "desc_en": "Ashen words upon the wall, in misfortune's wake lies revelation. \"Tis some visitor tapping at your chamber door.\" Only this and nothing more.",
       "desc_it": "Parole color cenere sulla parete; sulla scia della sventura giunge una rivelazione.\n«È un visitatore che bussa alla porta della tua stanza.»\nSolo questo, e nulla più.",
+      "changed_at": "2026-11-17",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=H_mgS0oQQM0",
@@ -1017,6 +1052,7 @@
       "date": "2026-11-17",
       "desc_en": "How did that carrot cake end up in the sky? Looks like I will have to pluck it down so everyone can taste its fluffy sweetness in their dreams. The moon dons the golden cape gifted by the sun and opens its pockets wide. Its gathered light spills forth, illuminating the secrets of the night. But even a loyal knight can have a little soft spot. Detective, I'll leave the tastiest sliver of moonlight just for you.",
       "desc_it": "Come ha fatto quella torta di carote a finire nel cielo?\nMi sa che dovrò tirarla giù, così tutti potranno assaporarne la soffice dolcezza nei propri sogni.\n\nLa luna indossa il mantello dorato donatole dal sole e spalanca le sue tasche.\nLa luce che vi ha raccolto trabocca, illuminando i segreti della notte.\n\nMa anche un cavaliere leale può avere un piccolo punto debole.\nDetective, terrò da parte proprio per te la fetta di chiaro di luna più gustosa.",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Personaggi/Official Art/Gratia Moonlight Post.jpg",
       "thumb": "_thumbs/Personaggi/Official Art/Gratia Moonlight Post.jpg",
       "link": "",
@@ -1031,6 +1067,7 @@
       "date": "2026-11-17",
       "desc_en": "In the third year of Queen Feliana’s reign, the detective returns. Silvernia straddles the crossroads of splendor and decay, where reality blurs with fables. Through diplomacy, deduction, instinct, and steel—trace the origin of that fatal shot. Your choice will carve not just your destiny... but the fate of many.",
       "desc_it": "Nel terzo anno del regno della regina Feliana, il detective fa ritorno. Silvernia si trova al crocevia tra splendore e decadenza, un luogo in cui la realtà si confonde con la favola. Affidandoti alla diplomazia, alla deduzione, all'istinto e all'acciaio, risali all'origine di quel colpo fatale. Le tue scelte non determineranno soltanto il tuo destino... ma anche quello di molti altri.",
+      "changed_at": "2026-11-17",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=ELC4r7fbKEQ",
@@ -1050,6 +1087,7 @@
       "date": "2026-11-17",
       "desc_en": "Emotion is but greed given a name, an obsession we cannot escape. Wealth, fame, or perhaps a relentless pursuit of truth and the regrets that haunt us... Are you ready to place your soul upon the scales, and pay the price for the answer buried within?",
       "desc_it": "L'emozione non è altro che avidità a cui è stato dato un nome, un'ossessione da cui non possiamo sfuggire. Ricchezza, fama, o magari l'incessante ricerca della verità, insieme ai rimpianti che ci perseguitano... Sei pronto a porre la tua anima sulla bilancia e a pagare il prezzo per la risposta che vi giace sepolta?",
+      "changed_at": "2026-11-17",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=hDHFxsh02aE",
@@ -1062,6 +1100,7 @@
       "date": "2026-11-17",
       "desc_en": "A doll's house fashioned from a hundred measures of gold; its young scion has yet to understand that power takes the form of a tightening noose. A hundred keys grant passage to infinite spectacle and privilege. With her head held high and her hands on her hips, she leads a steadfast company of loyal knights. A game within a mirror, a dream within a cage. The Goldbud journeys forth unto the moonlit court.",
       "desc_it": "Una casa delle bambole forgiata con cento misure d’oro; la sua giovane erede deve ancora comprendere che il potere assume le sembianze di un cappio che si stringe. Cento chiavi aprono il varco verso uno spettacolo e un privilegio infiniti. A testa alta e con le mani sui fianchi, ella guida una schiera incrollabile di cavalieri fedeli. Un gioco dentro uno specchio, un sogno dentro una gabbia. Il Germoglio d’Oro muove verso la corte baciata dal chiarore lunare.",
+      "changed_at": "2026-11-17",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=ZcDBkBs7J6g",
@@ -1076,6 +1115,7 @@
       "date": "2026-11-17",
       "desc_en": "What manner of knight deserves to be praised? The bunny knight's ears drooped, as she racked her brains for an answer. Guided by a sage, she ventured forth tentatively, searching step by step. Until... a piercing shriek rang out above the city, and a storm descended without warning. With no time to ponder, she spurred her steed skywards and charged forth, sword in hand. Once again, through her actions and by following her heart, Gratia had found her answer.",
       "desc_it": "Che sorta di cavaliere merita di essere lodato? Le orecchie della cavaliere-coniglio si abbassarono, mentre si scervellava alla ricerca di una risposta. Guidata da un saggio, si avventurò con cautela, procedendo passo dopo passo. Finché... un grido lacerante risuonò sopra la città e, senza alcun preavviso, si scatenò una tempesta. Senza tempo per riflettere, spronò il suo destriero verso il cielo e si lanciò in avanti, spada in pugno. Ancora una volta, attraverso le sue azioni e seguendo il proprio cuore, Gratia aveva trovato la risposta.",
+      "changed_at": "2026-11-17",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=HdbINn5ciIs",
@@ -1090,6 +1130,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/20 Milioni Pre REG.jpg",
       "thumb": "_thumbs/Art Per Eventi/20 Milioni Pre REG.jpg",
       "link": "",
@@ -1104,6 +1145,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/4 Milioni PRE REG.jpg",
       "thumb": "_thumbs/Art Per Eventi/4 Milioni PRE REG.jpg",
       "link": "",
@@ -1116,6 +1158,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/Beta Test End.jpg",
       "thumb": "_thumbs/Art Per Eventi/Beta Test End.jpg",
       "link": "",
@@ -1130,6 +1173,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/Beta Test Artwork.jpg",
       "thumb": "_thumbs/Art Per Eventi/Beta Test Artwork.jpg",
       "link": "",
@@ -1144,6 +1188,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/Global Pre Reg Art.jpg",
       "thumb": "_thumbs/Art Per Eventi/Global Pre Reg Art.jpg",
       "link": "",
@@ -1156,6 +1201,7 @@
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
+      "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/Anime EXPO 2026.jpg",
       "thumb": "_thumbs/Art Per Eventi/Anime EXPO 2026.jpg",
       "link": "",
@@ -1170,6 +1216,7 @@
       "desc_en": "",
       "banner": "",
       "thumb": "",
+      "changed_at": "2026-11-21",
       "tags": [
         "cragedgers"
       ]
@@ -1181,6 +1228,7 @@
       "desc_en": "",
       "banner": "",
       "thumb": "",
+      "changed_at": "2026-11-21",
       "tags": [
         "fableborne"
       ]
@@ -1192,6 +1240,7 @@
       "desc_en": "",
       "banner": "",
       "thumb": "",
+      "changed_at": "2026-11-21",
       "tags": [
         "huntersguild"
       ]
@@ -1203,6 +1252,7 @@
       "desc_en": "Maid Institute Society and Services",
       "banner": "",
       "thumb": "",
+      "changed_at": "2026-11-21",
       "tags": [
         "miss"
       ]
@@ -1214,6 +1264,7 @@
       "desc_en": "",
       "banner": "",
       "thumb": "",
+      "changed_at": "2026-11-21",
       "tags": [
         "ozschoolofmetallurgy"
       ]
@@ -1225,6 +1276,7 @@
       "desc_en": "A Thread of the Story | River Constabulary\n\nA law enforcement agency established by the Navy, at the behest of the Crown, and funded by the United Mining Industry. Its constables operate out of an old office building—vacated when the Navy moved to newer premises—working hard to keep the peace in Silvernia. Despite their efforts, they lack authority and are hampered at every turn by the interests of the rich and powerful, leaving even the common folk to doubt their capabilities. The beam of a flashlight barely reaches far, a truth that night patrol constables know all too well.",
       "banner": "_multimedia/Art Per Fazioni/River Constabulary Art.jpg",
       "thumb": "_thumbs/Art Per Fazioni/River Constabulary Art.jpg",
+      "changed_at": "2026-11-21",
       "tags": [
         "riverconstabulary"
       ]
@@ -1236,6 +1288,7 @@
       "desc_en": "",
       "banner": "",
       "thumb": "",
+      "changed_at": "2026-11-23",
       "tags": [
         "royaltyandaristocracy"
       ]
@@ -1247,6 +1300,7 @@
       "desc_en": "A Thread of the Story | S.T.A.T.S.\n\nThe S.T.A.T.S. office on Morgue Street is where the Detective lives. It was sealed off for three years after a major incident, but the establishment has been reopened for business. The Detective's partners often pay a visit to this place. They gather, collaborate, and carefully guard the secrets they carry within: a truth smothered by conspiracies, a body marked since birth, a scar not to be disclosed, and selves still blurred and undefined... To investigate cases is to unveil the hidden souls. What surfaces in words is but the tip of the iceberg.",
       "banner": "_multimedia/Art Per Fazioni/Stats Faction Art.jpg",
       "thumb": "_thumbs/Art Per Fazioni/Stats Faction Art.jpg",
+      "changed_at": "2026-11-17",
       "tags": [
         "stats"
       ]
@@ -1258,6 +1312,7 @@
       "desc_en": "United Mining Industry",
       "banner": "",
       "thumb": "",
+      "changed_at": "2026-11-21",
       "tags": [
         "umi"
       ]
@@ -1294,6 +1349,7 @@
       "def_it": "Nel suo senso più ampio, si tratta di una qualsiasi convinzione sostenuta in modo definitivo e senza alcuna possibilità di revisione. Può presentarsi sotto forma di un sistema ufficiale di principi o dottrine:\n\ndi una religione, come l'ebraismo, il cristianesimo (cattolicesimo romano, protestantesimo) o l'islam;\ndelle posizioni di un filosofo o di una scuola filosofica, come lo stoicismo o il marxismo;\ndei postulati o degli assiomi politici propri di sistemi di pensiero politico, quali il fascismo, il socialismo, il progressismo, il liberalismo o il conservatorismo",
       "def_en": "in its broadest sense, is any belief held definitively and without the possibility of reform. It may be in the form of an official system of principles or doctrines:\n\nof a religion, such as Judaism, Christianity (Roman Catholicism, Protestantism) or Islam\nof the positions of a philosopher or of a philosophical school, such as Stoicism or Marxism\nof the postulates or political axioms of political belief-systems such as fascism, socialism, progressivism, liberalism, or conservatism",
       "date": "2026-11-19",
+      "changed_at": "2026-11-19",
       "source_file": "Dizionario/Dogma.md"
     },
     {
@@ -1302,6 +1358,7 @@
       "def_it": "L'eloquenza è l'arte e la capacità di parlare o scrivere in modo chiaro, efficace, elegante e persuasivo, così da convincere l'interlocutore o emozionare chi ascolta.",
       "def_en": "Eloquence is the art and ability to speak or write in a clear, effective, elegant, and persuasive manner, so as to convince the person you are addressing or to stir the emotions of those who are listening.",
       "date": "2026-11-19",
+      "changed_at": "2026-11-19",
       "source_file": "Dizionario/Eloquenza.md"
     },
     {
@@ -1310,6 +1367,7 @@
       "def_it": "Metallurgia\ndisciplina tecnico-scientifica che studia i metalli, il loro comportamento chimico-fisico, i processi di estrazione dai minerali e le tecniche di lavorazione e trasformazione per l'uso industriale",
       "def_en": "Science and engineering discipline that studies the physical and chemical behavior of metallic elements, intermetallic compounds, and alloys, as well as the processes used to extract, refine, shape, and treat them.",
       "date": "2026-11-19",
+      "changed_at": "2026-11-19",
       "source_file": "Dizionario/Metallurgy.md"
     },
     {
@@ -1319,7 +1377,8 @@
       "def_en": "Footnotes // High Peers & Spinotrode\n\nHigh Peers. The gleaming, tranquil, and prosperous crowning jewel of Silvernia. Dominating the district stand the Spinotrodes—a type of cone-tipped reactor that convert Silverium into electricity. They are the spinal column of the city's electrical infrastructure and the architects of its modern marvels. This is the place where residents host celebrations and indulge in luxuries while turning a blind eye to the non-humans disguised among them. High Peers is not without its shadows, but the day when the gilded towers fall hasn't arrived... yet.",
       "image": "_multimedia/Art Per Mappe/High Peers e Spinotrodes.jpg",
       "thumb": "_thumbs/Art Per Mappe/High Peers e Spinotrodes.jpg",
-      "source_file": "Mappe/Footnotes/High Peers & Spinotrode.md"
+      "source_file": "Mappe/Footnotes/High Peers & Spinotrode.md",
+      "changed_at": ""
     },
     {
       "term": "The Incynerator Abyss",
@@ -1328,13 +1387,15 @@
       "def_en": "Footnotes // The Incinerator's Abyss\n\nThe underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
       "image": "_multimedia/Art Per Mappe/Incinerator Abyss.jpg",
       "thumb": "_thumbs/Art Per Mappe/Incinerator Abyss.jpg",
-      "source_file": "Mappe/Footnotes/The Incynerator Abyss.md"
+      "source_file": "Mappe/Footnotes/The Incynerator Abyss.md",
+      "changed_at": ""
     },
     {
       "term": "Shadow's End",
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Middensea/Shadow's End.md"
     },
     {
@@ -1342,6 +1403,7 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "BENVENUTI AL GOURMET MARKET\n\nDalle sfrigolanti prelibatezze di strada alle più raffinate delizie culinarie, ogni visitatore può scoprire un sapore che vale la pena assaporare.",
       "def_en": "WELCOME TO THE GOURMET MARKET\n\nFrom sizzling street-side treats to the finest culinary delights, every visitor can discover a flavour worth savouring.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/Gourmet Market.md"
     },
     {
@@ -1349,6 +1411,7 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/Memoir Bar.md"
     },
     {
@@ -1356,6 +1419,7 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/Midsummer Night's Ballroom.md"
     },
     {
@@ -1363,6 +1427,7 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/Pinchgate Cemetery.md"
     },
     {
@@ -1370,6 +1435,7 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "LA LINFA VITALE D'ARGENTO DELLA CITTÀ\n\nSilvernia è una metropoli viva e pulsante; il Silverium scorre nelle vene della città e della sua gente.",
       "def_en": "THE CITY'S SILVER LIFEBLOOD\n\nSilvernia is a living, breathing metropolis; Silverium flows through the veins of the city and its people.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/Silvernia.md"
     },
     {
@@ -1377,6 +1443,7 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/Sparrow Post.md"
     },
     {
@@ -1384,6 +1451,7 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/The Corner Clinic.md"
     },
     {
@@ -1391,6 +1459,7 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "FIERA COMMERCIALE DEL TOROID SPINE\n\nCuriosi di scoprire le ultime novità nella tecnologia dei Reactor? Non perdetevi questa spettacolare vetrina dell'innovazione.",
       "def_en": "TOROID SPINE TRADE FAIR\n\nCurious about the latest in Reactor technology? Don't miss this spectacular showcase of innovation.",
+      "changed_at": "2026-11-23",
       "source_file": "Mappe/Distretti ed Aree Menzionate/Silvernia/Toroid Spine Traid Fair.md"
     },
     {
@@ -1404,6 +1473,7 @@
         "silvernia"
       ],
       "date": "2026-11-23",
+      "changed_at": "2026-11-23",
       "source_file": "Concetti Chiave/Silverium.md"
     }
   ],

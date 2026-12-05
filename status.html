@@ -26,9 +26,23 @@
     ::-webkit-scrollbar-track { background:#090B10; }
     ::-webkit-scrollbar-thumb { background:#23293A; border-radius:3px; }
     .no-scrollbar::-webkit-scrollbar { display:none; }
+    body.locked header, body.locked main { display:none; }
+    body:not(.locked) #gate { display:none; }
   </style>
 </head>
-<body class="min-h-screen antialiased selection:bg-gold/20 selection:text-gold">
+<body class="min-h-screen antialiased selection:bg-gold/20 selection:text-gold locked">
+  <!-- ================= ACCESSO ================= -->
+  <div id="gate" class="fixed inset-0 z-[100] flex items-center justify-center bg-canvas p-6">
+    <form id="gate-form" class="w-full max-w-sm p-6 rounded-2xl bg-surface border border-border space-y-4 shadow-2xl">
+      <h1 class="font-serif text-xl font-bold text-white">Stato archivio</h1>
+      <p class="text-xs text-muted">Pagina riservata: inserisci la password per vedere la diagnostica del vault.</p>
+      <input id="gate-pass" type="password" autocomplete="current-password" aria-label="Password"
+             class="w-full px-3 py-2 rounded-lg bg-canvas border border-border text-sm text-white outline-none focus:border-gold/60" placeholder="Password">
+      <p id="gate-error" class="hidden text-xs text-rose-300"></p>
+      <button type="submit" class="w-full px-3 py-2 rounded-lg bg-gold text-canvas text-sm font-semibold hover:bg-gold/90 transition-colors">Entra</button>
+    </form>
+  </div>
+
 
   <header class="border-b border-border bg-canvas/95 backdrop-blur-md sticky top-0 z-30">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3 flex items-center justify-between gap-3">
@@ -75,6 +89,17 @@
       </div>
     </section>
 
+    <section class="rounded-xl border border-border bg-surface overflow-hidden">
+      <div class="p-4 sm:p-5 border-b border-border flex items-center justify-between gap-3">
+        <div>
+          <h2 class="font-serif text-base font-bold text-white">Ultime aggiunte dal vault</h2>
+          <p class="text-xs text-muted mt-0.5">Le stesse voci del tasto Novità del sito, dalla più recente.</p>
+        </div>
+        <a href="index.html" class="text-xs text-gold hover:underline whitespace-nowrap">Apri archivio</a>
+      </div>
+      <ul id="recent-list" class="divide-y divide-border text-sm"></ul>
+    </section>
+
     <section id="drift-box" class="rounded-xl border border-border bg-surface overflow-hidden">
       <div class="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-border">
         <div class="flex items-start gap-3 min-w-0">
@@ -111,7 +136,7 @@
 
   <script>
     window.VAULT_DRIFT = /*DRIFT_START*/[]/*DRIFT_END*/;
-    const SYNC_META = /*META_START*/{"version":"spvault_sync_92ad7d8cf401","generated_at":"2026-12-05T11:32:42.367Z","counts":{"cases":20,"npcs":2,"dispatches":23,"factions":11,"lexicon":15,"multimedia":90}}/*META_END*/;
+    const SYNC_META = /*META_START*/{"version":"spvault_sync_51c07bd374ce","generated_at":"2026-12-05T11:45:33.556Z","counts":{"cases":20,"npcs":2,"dispatches":23,"factions":11,"lexicon":15,"multimedia":90},"drift_count":0,"recent":[{"kind":"character","name":"Morgane","date":"2026-12-01","hash":"#/personaggi/case_morgane"},{"kind":"character","name":"Tinsley","date":"2026-12-01","hash":"#/personaggi/case_tinsley"},{"kind":"character","name":"Detective","date":"2026-11-29","hash":"#/personaggi/case_detective"},{"kind":"character","name":"Skink","date":"2026-11-29","hash":"#/personaggi/case_skink"},{"kind":"character","name":"Susan","date":"2026-11-29","hash":"#/personaggi/case_susan"},{"kind":"post","name":"The Opening of a Fairy Tale Lore Trailer","date":"2026-11-29","hash":"#/timeline"},{"kind":"post","name":"Official Launch Special Preview","date":"2026-11-29","hash":"#/timeline"},{"kind":"character","name":"Feys","date":"2026-11-24","hash":"#/personaggi/case_feys"},{"kind":"character","name":"Bentham","date":"2026-11-23","hash":"#/personaggi/case_bentham"},{"kind":"character","name":"Cordelia","date":"2026-11-23","hash":"#/personaggi/case_cordelia"},{"kind":"npc","name":"Erwing","date":"2026-11-23","hash":"#/personaggi/npc"},{"kind":"npc","name":"Queen Feliana","date":"2026-11-23","hash":"#/personaggi/npc"}]}/*META_END*/;
 
     const TYPE_LABELS = {
       'file-non-mappato': 'File non mappato',
@@ -263,8 +288,25 @@ Cosa serve: aggiungi la UI mancante (tab, campo o sezione) senza rompere il desi
       document.body.removeChild(ta);
     }
 
+    const KIND_LABELS = { character: 'Personaggio', npc: 'NPC', faction: 'Fazione', post: 'Post', term: 'Glossario' };
+
+    function renderRecent() {
+      const list = document.getElementById('recent-list');
+      if (!list) return;
+      const rows = (SYNC_META && Array.isArray(SYNC_META.recent)) ? SYNC_META.recent : [];
+      if (!rows.length) {
+        list.innerHTML = '<li class="p-4 text-xs text-muted">Nessuna aggiunta registrata.</li>';
+        return;
+      }
+      list.innerHTML = rows.map(r => '<li><a href="index.html' + esc(r.hash || '') + '" class="flex items-center justify-between gap-3 px-4 py-2.5 hover:bg-surface-raised transition-colors">'
+        + '<span class="min-w-0"><span class="block text-[10px] uppercase tracking-wider text-muted font-semibold">' + esc(KIND_LABELS[r.kind] || r.kind) + '</span>'
+        + '<span class="block text-white truncate">' + esc(r.name) + '</span></span>'
+        + '<span class="text-[11px] text-slate-500 whitespace-nowrap">' + esc(r.date) + '</span></a></li>').join('');
+    }
+
     function init() {
       renderSummary();
+      renderRecent();
       renderFilters();
       renderList();
       const list = items();
@@ -288,6 +330,38 @@ Cosa serve: aggiungi la UI mancante (tab, campo o sezione) senza rompere il desi
     }
 
     document.addEventListener('DOMContentLoaded', init);
+  </script>
+
+  <script>
+    (function () {
+      const HASH = 'a9b591ad70acb404df52effaf8d575f7430a9635c2be12ee913d537d9785d0c6';
+      const form = document.getElementById('gate-form');
+      const input = document.getElementById('gate-pass');
+      const err = document.getElementById('gate-error');
+      if (!form) return;
+      async function digest(v) {
+        const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('sdb-status-v1:' + v));
+        return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+      function unlock() {
+        document.body.classList.remove('locked');
+        if (input) input.value = '';
+      }
+      try { if (sessionStorage.getItem('sdb_status_unlocked') === HASH) unlock(); } catch (_) {}
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        if (await digest(input.value) !== HASH) {
+          err.textContent = 'Password errata.';
+          err.classList.remove('hidden');
+          input.select();
+          return;
+        }
+        err.classList.add('hidden');
+        try { sessionStorage.setItem('sdb_status_unlocked', HASH); } catch (_) {}
+        unlock();
+      });
+      if (input) input.focus();
+    })();
   </script>
 </body>
 </html>
