@@ -169,6 +169,30 @@
       #roster-grid.cards-3d article .media-frame::after { display: none; }
     }
 
+    /* --- NOVITA': alone dorato sulle schede non ancora aperte ---
+       Un anello morbido, non un bordo: si nota di lato senza rubare la lettura.
+       Sparisce quando la scheda viene aperta (classe .is-seen, in dissolvenza). */
+    #roster-grid article.is-new { position: relative; }
+    #roster-grid article.is-new::after {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      pointer-events: none;
+      box-shadow: 0 0 0 1px rgba(212, 175, 55, .30), 0 0 16px 1px rgba(212, 175, 55, .18);
+      opacity: .55;
+      animation: newCardGlow 3.2s ease-in-out infinite;
+      transition: opacity .4s ease;
+    }
+    @keyframes newCardGlow {
+      0%, 100% { opacity: .32; }
+      50% { opacity: .82; }
+    }
+    #roster-grid article.is-seen::after { animation: none; opacity: 0; }
+    @media (prefers-reduced-motion: reduce) {
+      #roster-grid article.is-new::after { animation: none; opacity: .68; transition: none; }
+    }
+
     /* --- TAB DEL DRAWER (generate dai dati) --- */
     #drawer-section-nav [data-tab] {
       padding: 12px 14px;
@@ -4083,7 +4107,10 @@
     window.addEventListener('popstate', route);
 
     function openCharacterDrawer(id) {
-      if (!cases.some(c => c.id === id)) return;
+      const opened = cases.find(c => c.id === id);
+      if (!opened) return;
+      markSeenKey('character', opened.name, opened.changed_at);
+      fadeCardGlow(document.querySelector('[data-open-char="' + id + '"]'));
       _openCharacterDrawer(id);
       drawerOpen = true;
       lastFocused = document.activeElement;
@@ -4129,8 +4156,6 @@
     // --- NOVITA: le ultime aggiunte del vault, ognuna cliccabile ---
     let whatsNewOpen = false;
     let whatsNewFilter = 'all';
-    // quante voci erano non viste quando il pannello e' stato aperto, per tipo
-    let whatsNewUnread = {};
     const WHATSNEW_SEEN_KEY = 'sdb_whatsnew_seen_ids';
     const WHATSNEW_TYPES = ['character', 'npc', 'faction', 'post', 'term', 'multimedia'];
     const WHATSNEW_ORDER = WHATSNEW_TYPES;
@@ -4166,8 +4191,21 @@
       return whatsNewEntries().filter(r => !seen.has(whatsNewKey(r)));
     }
 
-    function markWhatsNewSeen() {
-      try { localStorage.setItem(WHATSNEW_SEEN_KEY, JSON.stringify(whatsNewEntries().map(whatsNewKey))); } catch (_) {}
+    function markSeenKey(kind, name, date) {
+      if (!date) return;
+      const key = kind + '|' + name + '|' + date;
+      const seen = seenWhatsNew();
+      if (seen.has(key)) return;
+      seen.add(key);
+      try { localStorage.setItem(WHATSNEW_SEEN_KEY, JSON.stringify([...seen])); } catch (_) {}
+      refreshWhatsNewBadge();
+    }
+
+    // la scheda appena aperta perde l'alone con una dissolvenza, non con uno scatto
+    function fadeCardGlow(el) {
+      if (!el || !el.classList.contains('is-new')) return;
+      el.classList.add('is-seen');
+      setTimeout(() => el.classList.remove('is-new', 'is-seen'), 450);
     }
 
     function refreshWhatsNewBadge() {
@@ -4198,6 +4236,9 @@
       if (!box) return;
       const counts = { all: rows.length };
       rows.forEach(r => { counts[r.kind] = (counts[r.kind] || 0) + 1; });
+      const fresh = {};
+      unreadWhatsNew().forEach(r => { fresh[r.kind] = (fresh[r.kind] || 0) + 1; });
+      fresh.all = Object.keys(fresh).reduce((n, k) => n + fresh[k], 0);
       const defs = [{ id: 'all', label: t('whatsnew.filter.all') }]
         .concat(WHATSNEW_TYPES.map(k => ({ id: k, label: t('whatsnew.type.' + k) })));
       box.innerHTML = defs.map(d => {
@@ -4205,9 +4246,9 @@
         const cls = on
           ? 'bg-gold text-canvas font-semibold border-gold'
           : 'bg-surface text-slate-400 hover:text-white hover:border-border-active border-border';
-        const fresh = whatsNewUnread[d.id] || 0;
-        const pill = fresh > 0
-          ? ' <span class="ml-1 inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[10px] font-bold ' + (on ? 'bg-canvas text-gold' : 'bg-gold text-canvas') + '" title="' + fresh + ' ' + esc(t('whatsnew.unread')) + '">' + (fresh > 99 ? '99+' : fresh) + '</span>'
+        const pending = fresh[d.id] || 0;
+        const pill = pending > 0
+          ? ' <span class="ml-1 inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[10px] font-bold ' + (on ? 'bg-canvas text-gold' : 'bg-gold text-canvas') + '" title="' + pending + ' ' + esc(t('whatsnew.unread')) + '">' + (pending > 99 ? '99+' : pending) + '</span>'
           : '';
         return '<button type="button" data-wfilter="' + d.id + '" aria-pressed="' + on + '" class="px-3 py-1 rounded-full border text-xs whitespace-nowrap transition-colors ' + cls + '">'
           + esc(d.label) + ' <span class="opacity-70">(' + (counts[d.id] || 0) + ')</span>' + pill + '</button>';
@@ -4245,6 +4286,7 @@
         const row = rows[Number(btn.getAttribute('data-whatsnew'))];
         closeWhatsNew({ silent: true });
         if (!row) return;
+        markSeenKey(row.kind, row.name, row.date);
         const dest = { character: 'personaggi', npc: 'personaggi', faction: 'fazioni', post: 'timeline', term: 'lessico', multimedia: 'multimedia' }[row.kind];
         if (dest) history.replaceState(null, '', '#/' + dest);
         row.act();
@@ -4254,10 +4296,6 @@
     function openWhatsNew(opts) {
       const fromHistory = !!(opts && opts.fromHistory);
       whatsNewFilter = 'all';
-      // fotografia delle non viste: il tasto si azzera, le chip dicono dove guardare
-      whatsNewUnread = {};
-      unreadWhatsNew().forEach(r => { whatsNewUnread[r.kind] = (whatsNewUnread[r.kind] || 0) + 1; });
-      whatsNewUnread.all = Object.keys(whatsNewUnread).reduce((n, k) => n + whatsNewUnread[k], 0);
       renderWhatsNew();
       const drawer = document.getElementById('whatsnew-drawer');
       if (!drawer) return;
@@ -4265,7 +4303,6 @@
       drawer.classList.remove('opacity-0', 'pointer-events-none');
       document.body.style.overflow = 'hidden';
       whatsNewOpen = true;
-      markWhatsNewSeen();
       refreshWhatsNewBadge();
       const closeBtn = document.getElementById('whatsnew-close');
       if (closeBtn) closeBtn.focus({ preventScroll: true });
@@ -4292,6 +4329,8 @@
     }
 
     function openMultimediaCard(id) {
+      const m = (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).find(x => String(x.id) === String(id));
+      if (m) markSeenKey('multimedia', m.title, m.changed_at);
       setView('multimedia');
       const input = document.getElementById('mm-search');
       if (input) input.value = '';
@@ -4398,14 +4437,16 @@
         return;
       }
 
+      const seenNow = seenWhatsNew();
       grid.innerHTML = filtered.map(c => {
         const title = titleOf(c);
         const src = c.thumb || c.profile_img || c.drip_img;
+        const isNew = !seenNow.has('character|' + c.name + '|' + c.changed_at);
         return `
           <article data-open-char="${esc(c.id)}" role="button" tabindex="0"
             aria-label="${esc(c.name)} — ${esc(title)}"
             onclick="openCharacterDrawer('${esc(c.id)}')"
-            class="group cursor-pointer rounded-xl bg-surface border border-border card-hover-glow hover:border-gold/60 hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5">
+            class="group cursor-pointer rounded-xl bg-surface border border-border card-hover-glow hover:border-gold/60 hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5${isNew ? ' is-new' : ''}">
             <div class="media-frame aspect-[1/2] w-full rounded-lg overflow-hidden relative shadow-inner">
               <img src="${esc(src)}" alt="${esc(c.name)}" loading="lazy" decoding="async" class="w-full h-full object-cover transition-opacity">
             </div>
@@ -5235,6 +5276,8 @@
     }
 
     function openLinkedFaction(slug) {
+      const f = factions.find(x => slugifyClient(x.name) === slug);
+      if (f) markSeenKey('faction', f.name, f.changed_at);
       setView('factions');
       const el = document.getElementById('faction-' + slug);
       if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -5242,6 +5285,7 @@
 
     function openLinkedNpc(id) {
       const n = npcs.find(x => x.id === id);
+      if (n) markSeenKey('npc', n.name, n.changed_at);
       routeSilent = true;
       setView('characters');
       setRosterTab('npcs');
