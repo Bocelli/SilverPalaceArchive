@@ -591,6 +591,7 @@
           <span data-i18n="ui.back">Indietro</span>
         </button>
       </div>
+      <div id="whatsnew-filters" class="flex-shrink-0 flex items-center gap-2 overflow-x-auto no-scrollbar px-4 sm:px-6 py-3 border-b border-border text-xs"></div>
       <div id="whatsnew-body" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-2"></div>
     </div>
   </div>
@@ -3668,6 +3669,7 @@
         'whatsnew.type.faction': 'Fazione',
         'whatsnew.type.post': 'Post',
         'whatsnew.type.term': 'Glossario',
+        'whatsnew.filter.all': 'Tutti',
         'header.eyebrow': 'Archivio ufficiale',
         'header.tagline': 'Dossier investigativi, cronache e lore del multiverso',
         'register.cases': 'fascicoli',
@@ -3754,6 +3756,7 @@
         'whatsnew.type.faction': 'Faction',
         'whatsnew.type.post': 'Post',
         'whatsnew.type.term': 'Glossary',
+        'whatsnew.filter.all': 'All',
         'header.eyebrow': 'Official archive',
         'header.tagline': 'Investigative dossiers, chronicles and multiverse lore',
         'register.cases': 'files',
@@ -4007,7 +4010,9 @@
 
     // --- NOVITA: le ultime aggiunte del vault, ognuna cliccabile ---
     let whatsNewOpen = false;
+    let whatsNewFilter = 'all';
     const WHATSNEW_SEEN_KEY = 'sdb_whatsnew_seen';
+    const WHATSNEW_TYPES = ['character', 'npc', 'faction', 'post', 'term'];
 
     function whatsNewEntries() {
       const rows = [];
@@ -4040,10 +4045,33 @@
       dot.classList.toggle('hidden', !(typeof SDB_DRIFT_COUNT === 'number' && SDB_DRIFT_COUNT > 0));
     }
 
+    function renderWhatsNewFilters(rows) {
+      const box = document.getElementById('whatsnew-filters');
+      if (!box) return;
+      const counts = { all: rows.length };
+      rows.forEach(r => { counts[r.kind] = (counts[r.kind] || 0) + 1; });
+      const defs = [{ id: 'all', label: t('whatsnew.filter.all') }]
+        .concat(WHATSNEW_TYPES.map(k => ({ id: k, label: t('whatsnew.type.' + k) })));
+      box.innerHTML = defs.map(d => {
+        const on = whatsNewFilter === d.id;
+        const cls = on
+          ? 'bg-gold text-canvas font-semibold border-gold'
+          : 'bg-surface text-slate-400 hover:text-white hover:border-border-active border-border';
+        return '<button type="button" data-wfilter="' + d.id + '" aria-pressed="' + on + '" class="px-3 py-1 rounded-full border text-xs whitespace-nowrap transition-colors ' + cls + '">'
+          + esc(d.label) + ' <span class="opacity-70">(' + (counts[d.id] || 0) + ')</span></button>';
+      }).join('');
+      box.querySelectorAll('[data-wfilter]').forEach(btn => btn.addEventListener('click', () => {
+        whatsNewFilter = btn.getAttribute('data-wfilter');
+        renderWhatsNew();
+      }));
+    }
+
     function renderWhatsNew() {
       const body = document.getElementById('whatsnew-body');
       if (!body) return;
-      const rows = whatsNewEntries();
+      const all = whatsNewEntries();
+      renderWhatsNewFilters(all);
+      const rows = whatsNewFilter === 'all' ? all : all.filter(r => r.kind === whatsNewFilter);
       document.getElementById('whatsnew-title').textContent = t('whatsnew.title');
       document.getElementById('whatsnew-sub').textContent = t('whatsnew.sub');
       if (!rows.length) {
@@ -4064,6 +4092,7 @@
     }
 
     function openWhatsNew() {
+      whatsNewFilter = 'all';
       renderWhatsNew();
       const drawer = document.getElementById('whatsnew-drawer');
       if (!drawer) return;
