@@ -586,7 +586,7 @@
           <h2 id="whatsnew-title" class="font-serif text-xl font-semibold text-white truncate">Novità</h2>
           <p id="whatsnew-sub" class="text-[11px] text-muted mt-0.5"></p>
         </div>
-        <button onclick="closeWhatsNew()" class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-gold hover:bg-surface-raised border border-border/70 hover:border-gold/50 transition-colors flex-shrink-0">
+        <button id="whatsnew-close" onclick="closeWhatsNew()" class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-gold hover:bg-surface-raised border border-border/70 hover:border-gold/50 transition-colors flex-shrink-0">
           <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
           <span data-i18n="ui.back">Indietro</span>
         </button>
@@ -1467,7 +1467,7 @@
     "type": "Annuncio Ufficiale",
     "date": "2026-11-29",
     "desc_en": "Silver Palace Official Launch Special Preview | Livestream Announcement",
-    "desc_it": "Silver Palace Official Launch Special Preview | Livestream Announcement",
+    "desc_it": "",
     "changed_at": "2026-11-29",
     "cover_img": "_multimedia/Art Per Eventi/Official Launch Special Preview.webp",
     "thumb": "_thumbs/Art Per Eventi/Official Launch Special Preview.jpg",
@@ -1480,7 +1480,7 @@
     "type": "Extra Multimediali",
     "date": "2026-11-22",
     "desc_en": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1",
-    "desc_it": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1",
+    "desc_it": "",
     "changed_at": "2026-11-22",
     "cover_img": "",
     "thumb": "",
@@ -1828,7 +1828,7 @@
   {
     "name": "MISS",
     "alias": "Maid Institute Society and Services",
-    "desc_it": "Maid Institute Society and Services",
+    "desc_it": "",
     "desc_en": "Maid Institute Society and Services",
     "banner": "",
     "thumb": "",
@@ -1888,7 +1888,7 @@
   {
     "name": "UMI",
     "alias": "United Mining Industry",
-    "desc_it": "United Mining Industry",
+    "desc_it": "",
     "desc_en": "United Mining Industry",
     "banner": "",
     "thumb": "",
@@ -3722,7 +3722,7 @@
 ];
 
     // Auto-sync with SPVault DB Version
-    const SDB_VERSION = "spvault_sync_ab2209cf56e4";
+    const SDB_VERSION = "spvault_sync_ffdb90ad7f7c";
     const SDB_DRIFT_COUNT = 0;
     const cases = DEFAULT_CASES;
     const dispatches = DEFAULT_DISPATCHES;
@@ -3953,6 +3953,7 @@
     let routeSilent = false;
     let drawerOpen = false;
     let lastFocused = null;
+    let lastWhatsNewFocus = null;
 
     function setHash(hash) {
       if (location.hash === hash) return;
@@ -3979,6 +3980,15 @@
         return;
       }
       closeLightbox({ silent: true });
+      if (parts[0] === 'novita') {
+        if (tagDrawerOpen) closeTagDrawer({ silent: true });
+        if (drawerOpen) closeCharacterDrawer(true);
+        routeSilent = true;
+        openWhatsNew({ fromHistory: true });
+        routeSilent = false;
+        return;
+      }
+      if (whatsNewOpen) closeWhatsNew({ silent: true });
       if (parts[0] === 'tag' && parts[1]) {
         routeSilent = true;
         openTagDrawer(parts[1], { fromHistory: true });
@@ -4055,6 +4065,19 @@
         if (tagDrawerOpen) { closeTagDrawer(); return; }
         if (drawerOpen) closeCharacterDrawer();
       });
+
+      // Il pannello Novita' e' modale: Tab non deve uscire verso la pagina sotto.
+      document.addEventListener('keydown', (e) => {
+        if (!whatsNewOpen || e.key !== 'Tab') return;
+        const box = document.getElementById('whatsnew-drawer');
+        if (!box) return;
+        const items = [...box.querySelectorAll('button, [href], input, select, textarea, [tabindex]:not([tabindex="-1"])')]
+          .filter(el => !el.disabled && el.offsetParent !== null);
+        if (!items.length) return;
+        const first = items[0], last = items[items.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      });
     });
 
     window.addEventListener('popstate', route);
@@ -4110,6 +4133,7 @@
     let whatsNewUnread = {};
     const WHATSNEW_SEEN_KEY = 'sdb_whatsnew_seen_ids';
     const WHATSNEW_TYPES = ['character', 'npc', 'faction', 'post', 'term', 'multimedia'];
+    const WHATSNEW_ORDER = WHATSNEW_TYPES;
 
     function whatsNewEntries() {
       const rows = [];
@@ -4120,7 +4144,10 @@
       dispatches.forEach(d => put('post', d.title, d.type || '', d.changed_at, () => focusInView('timeline', 'post-' + d.id)));
       lexicon.forEach(l => put('term', l.term, categoryLabel(l.category), l.changed_at, () => focusInView('lexicon', 'lex-' + slugifyClient(l.term))));
       (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => put('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), m.changed_at, () => openMultimediaCard(m.id)));
-      return rows.sort((a, b) => b.date.localeCompare(a.date));
+      const rank = k => WHATSNEW_ORDER.indexOf(k);
+      return rows.sort((a, b) => b.date.localeCompare(a.date)
+        || rank(a.kind) - rank(b.kind)
+        || a.name.localeCompare(b.name));
     }
 
     // Una voce e' "vista" per identita' (tipo + nome + data): cosi' anche
@@ -4157,6 +4184,13 @@
       const dot = document.getElementById('status-dot');
       if (!dot) return;
       dot.classList.toggle('hidden', !(typeof SDB_DRIFT_COUNT === 'number' && SDB_DRIFT_COUNT > 0));
+    }
+
+    // "1 dicembre 2026": la data sta sull'intestazione del gruppo, non su ogni riga
+    function whatsNewDay(iso) {
+      const d = new Date(iso + 'T00:00:00');
+      if (isNaN(d.getTime())) return iso;
+      return d.toLocaleDateString(currentLocale === 'it' ? 'it-IT' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
     }
 
     function renderWhatsNewFilters(rows) {
@@ -4196,20 +4230,29 @@
         body.innerHTML = '<p class="text-sm text-muted">' + esc(t('whatsnew.empty')) + '</p>';
         return;
       }
-      body.innerHTML = rows.map((r, i) =>
-        '<button type="button" data-whatsnew="' + i + '" class="w-full text-left px-3 py-2 rounded-lg bg-surface-raised border border-border hover:border-gold/60 transition-colors flex items-start justify-between gap-3">'
-        + '<span class="min-w-0"><span class="block text-[10px] uppercase tracking-wider text-muted font-semibold">' + esc(t('whatsnew.type.' + r.kind)) + '</span>'
-        + '<span class="block text-sm text-white font-medium truncate">' + esc(r.name) + '</span>'
-        + (r.sub ? '<span class="block text-[11px] text-muted truncate">' + esc(r.sub) + '</span>' : '')
-        + '</span><span class="text-[11px] text-slate-500 whitespace-nowrap">' + esc(formatDate(r.date)) + '</span></button>').join('');
+      let lastDay = '';
+      body.innerHTML = rows.map((r, i) => {
+        const head = r.date === lastDay ? ''
+          : '<p class="pt-3 first:pt-0 pb-1 text-[10px] uppercase tracking-[0.14em] text-gold/80 font-semibold">' + esc(whatsNewDay(r.date)) + '</p>';
+        lastDay = r.date;
+        return head + '<button type="button" data-whatsnew="' + i + '" class="w-full text-left px-3 py-2 rounded-lg bg-surface-raised border border-border hover:border-gold/60 transition-colors flex items-start justify-between gap-3">'
+          + '<span class="min-w-0"><span class="block text-[10px] uppercase tracking-wider text-muted font-semibold">' + esc(t('whatsnew.type.' + r.kind)) + '</span>'
+          + '<span class="block text-sm text-white font-medium truncate">' + esc(r.name) + '</span>'
+          + (r.sub ? '<span class="block text-[11px] text-muted truncate">' + esc(r.sub) + '</span>' : '')
+          + '</span></button>';
+      }).join('');
       body.querySelectorAll('[data-whatsnew]').forEach(btn => btn.addEventListener('click', () => {
         const row = rows[Number(btn.getAttribute('data-whatsnew'))];
-        closeWhatsNew();
-        if (row) row.act();
+        closeWhatsNew({ silent: true });
+        if (!row) return;
+        const dest = { character: 'personaggi', npc: 'personaggi', faction: 'fazioni', post: 'timeline', term: 'lessico', multimedia: 'multimedia' }[row.kind];
+        if (dest) history.replaceState(null, '', '#/' + dest);
+        row.act();
       }));
     }
 
-    function openWhatsNew() {
+    function openWhatsNew(opts) {
+      const fromHistory = !!(opts && opts.fromHistory);
       whatsNewFilter = 'all';
       // fotografia delle non viste: il tasto si azzera, le chip dicono dove guardare
       whatsNewUnread = {};
@@ -4218,19 +4261,34 @@
       renderWhatsNew();
       const drawer = document.getElementById('whatsnew-drawer');
       if (!drawer) return;
+      if (!whatsNewOpen) lastWhatsNewFocus = document.activeElement;
       drawer.classList.remove('opacity-0', 'pointer-events-none');
       document.body.style.overflow = 'hidden';
       whatsNewOpen = true;
       markWhatsNewSeen();
       refreshWhatsNewBadge();
+      const closeBtn = document.getElementById('whatsnew-close');
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+      if (!fromHistory && !routeSilent && location.hash !== '#/novita') history.pushState({ whatsNew: true }, '', '#/novita');
     }
 
-    function closeWhatsNew() {
+    function closeWhatsNew(opts) {
       const drawer = document.getElementById('whatsnew-drawer');
       if (!drawer) return;
+      const wasOpen = whatsNewOpen;
+      const silent = !!(opts && opts.silent);
       drawer.classList.add('opacity-0', 'pointer-events-none');
       whatsNewOpen = false;
       if (!drawerOpen && !tagDrawerOpen) document.body.style.overflow = '';
+      if (lastWhatsNewFocus && typeof lastWhatsNewFocus.focus === 'function') lastWhatsNewFocus.focus({ preventScroll: true });
+      lastWhatsNewFocus = null;
+      if (silent || !wasOpen) return;
+      const state = history.state || {};
+      if (state.whatsNew && location.hash === '#/novita') { history.back(); return; }
+      if (location.hash.indexOf('#/novita') === 0) {
+        history.replaceState(null, '', '#/personaggi');
+        route();
+      }
     }
 
     function openMultimediaCard(id) {
