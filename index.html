@@ -3761,6 +3761,7 @@
         'whatsnew.type.term': 'Glossario',
         'whatsnew.type.multimedia': 'Asset',
         'whatsnew.filter.all': 'Tutti',
+        'whatsnew.unread': 'non viste',
         'header.eyebrow': 'Archivio ufficiale',
         'header.tagline': 'Dossier investigativi, cronache e lore del multiverso',
         'register.cases': 'fascicoli',
@@ -3849,6 +3850,7 @@
         'whatsnew.type.term': 'Glossary',
         'whatsnew.type.multimedia': 'Asset',
         'whatsnew.filter.all': 'All',
+        'whatsnew.unread': 'unread',
         'header.eyebrow': 'Official archive',
         'header.tagline': 'Investigative dossiers, chronicles and multiverse lore',
         'register.cases': 'files',
@@ -4104,6 +4106,8 @@
     // --- NOVITA: le ultime aggiunte del vault, ognuna cliccabile ---
     let whatsNewOpen = false;
     let whatsNewFilter = 'all';
+    // quante voci erano non viste quando il pannello e' stato aperto, per tipo
+    let whatsNewUnread = {};
     const WHATSNEW_SEEN_KEY = 'sdb_whatsnew_seen_ids';
     const WHATSNEW_TYPES = ['character', 'npc', 'faction', 'post', 'term', 'multimedia'];
 
@@ -4167,8 +4171,12 @@
         const cls = on
           ? 'bg-gold text-canvas font-semibold border-gold'
           : 'bg-surface text-slate-400 hover:text-white hover:border-border-active border-border';
+        const fresh = whatsNewUnread[d.id] || 0;
+        const pill = fresh > 0
+          ? ' <span class="ml-1 inline-flex items-center justify-center min-w-[16px] h-[16px] px-1 rounded-full text-[10px] font-bold ' + (on ? 'bg-canvas text-gold' : 'bg-gold text-canvas') + '" title="' + fresh + ' ' + esc(t('whatsnew.unread')) + '">' + (fresh > 99 ? '99+' : fresh) + '</span>'
+          : '';
         return '<button type="button" data-wfilter="' + d.id + '" aria-pressed="' + on + '" class="px-3 py-1 rounded-full border text-xs whitespace-nowrap transition-colors ' + cls + '">'
-          + esc(d.label) + ' <span class="opacity-70">(' + (counts[d.id] || 0) + ')</span></button>';
+          + esc(d.label) + ' <span class="opacity-70">(' + (counts[d.id] || 0) + ')</span>' + pill + '</button>';
       }).join('');
       box.querySelectorAll('[data-wfilter]').forEach(btn => btn.addEventListener('click', () => {
         whatsNewFilter = btn.getAttribute('data-wfilter');
@@ -4203,6 +4211,10 @@
 
     function openWhatsNew() {
       whatsNewFilter = 'all';
+      // fotografia delle non viste: il tasto si azzera, le chip dicono dove guardare
+      whatsNewUnread = {};
+      unreadWhatsNew().forEach(r => { whatsNewUnread[r.kind] = (whatsNewUnread[r.kind] || 0) + 1; });
+      whatsNewUnread.all = Object.keys(whatsNewUnread).reduce((n, k) => n + whatsNewUnread[k], 0);
       renderWhatsNew();
       const drawer = document.getElementById('whatsnew-drawer');
       if (!drawer) return;
