@@ -929,6 +929,30 @@ if (fs.existsSync(trailersDir)) {
   });
 }
 
+// 6b. data degli asset: prima il post che li annuncia, poi il file nel vault.
+// Un asset senza data non comparirebbe tra le Novita.
+const ytIdOf = url => (String(url || '').match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{6,})/) || [])[1] || '';
+const postDateByCover = new Map();
+const postDateByYt = new Map();
+dispatches.forEach(d => {
+  const when = d.changed_at || d.date || '';
+  if (!when) return;
+  if (d.cover_img) postDateByCover.set(d.cover_img, when);
+  const id = ytIdOf(d.link);
+  if (id) postDateByYt.set(id, when);
+});
+multimedia.forEach(m => {
+  if (m.changed_at) return;
+  const yt = m.youtube_id || (String(m.src).match(/\/vi\/([A-Za-z0-9_-]{6,})\//) || [])[1] || '';
+  m.changed_at = postDateByCover.get(m.src) || (yt ? (postDateByYt.get(yt) || '') : '');
+  if (!m.changed_at) {
+    const vaultPath = path.join(mmSrc, ...m.src.replace(/^_multimedia\//, '').split('/'));
+    if (fs.existsSync(vaultPath)) m.changed_at = changedAt(vaultPath);
+  }
+});
+const mmUndated = multimedia.filter(m => !m.changed_at).length;
+if (mmUndated) log(`Novita: ${mmUndated} asset senza data propria, usata la data HEAD del vault.`);
+
 // 7. drift strutturale
 // 'Note Recenti' e 'Tag' sono indici generati dagli script del vault, non contenuto
 const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave']);
@@ -1009,7 +1033,7 @@ try {
 } catch (_) {}
 // Ultima risorsa: nessun record senza data (una voce senza data sparisce dalle Novita).
 let headFallbacks = 0;
-[cases, npcs, allFactions, dispatches, lexicon].forEach(list => {
+[cases, npcs, allFactions, dispatches, lexicon, multimedia].forEach(list => {
   list.forEach(r => {
     if (r.changed_at) return;
     r.changed_at = vaultHeadDate();
