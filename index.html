@@ -484,9 +484,10 @@
         <div id="d-sec-hidden" data-drawer-section="hidden" role="tabpanel" class="hidden space-y-4">
           <div class="p-4 rounded-xl bg-surface-raised border border-gold/40 space-y-3">
             <div class="flex items-center justify-between border-b border-border pb-2">
-              <span id="drawer-hidden-title" class="font-serif font-semibold text-gold text-base sm:text-lg">Dossier Segreto</span>
+              <span id="drawer-hidden-title" class="font-serif font-semibold text-gold text-base sm:text-lg"></span>
               <span class="px-2 py-0.5 rounded bg-canvas border border-border text-xs text-muted">Silver Palace Confidential</span>
             </div>
+            <p id="drawer-hidden-lang" class="hidden text-[11px] uppercase tracking-wider text-muted font-semibold"></p>
 
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -3616,6 +3617,8 @@
         'link.faction': 'Fazione',
         'bilingual.original.it': 'Testo originale in italiano (non tradotto)',
         'bilingual.original.en': 'Testo originale in inglese (non tradotto)',
+        'hidden.title.fallback': 'Dossier Segreto',
+        'hidden.empty': 'Nessun estratto delle Pagine Nascoste disponibile al momento.',
         'view.npcs.search': 'Cerca nome, bio, tag e legami',
         'search.characters.aria': 'Cerca nome, fazione, titolo, lore e note',
         'search.npcs.aria': 'Cerca nome, bio, tag e legami degli NPC',
@@ -3688,6 +3691,8 @@
         'link.faction': 'Faction',
         'bilingual.original.it': 'Original text in Italian (not translated)',
         'bilingual.original.en': 'Original text in English (not translated)',
+        'hidden.title.fallback': 'Secret Dossier',
+        'hidden.empty': 'No Hidden Pages lore excerpt currently available.',
         'view.npcs.search': 'Search name, bio, tags and links',
         'search.characters.aria': 'Search name, faction, title, lore and notes',
         'search.npcs.aria': 'Search NPC name, bio, tags and links',
@@ -3829,12 +3834,7 @@
         renderCreatorNotes(activeChar);
         document.getElementById('drawer-title').innerText = currentLocale === 'it' ? activeChar.title_it : activeChar.title_en;
         document.getElementById('drawer-quote').innerText = currentLocale === 'it' ? activeChar.quote_it : activeChar.quote_en;
-        const hiddenTitleEl = document.getElementById('drawer-hidden-title');
-        if (hiddenTitleEl) {
-          hiddenTitleEl.innerText = currentLocale === 'it'
-            ? (activeChar.hidden_title_it || activeChar.hidden_title_en || 'Dossier Segreto')
-            : (activeChar.hidden_title_en || 'Secret Dossier');
-        }
+        renderHiddenSection(activeChar);
       }
     }
 
@@ -4279,6 +4279,21 @@
 
     // La nota del vault puo' esistere in una sola lingua: il fallback lo dichiara,
     // invece di far passare l'italiano per inglese (o viceversa).
+    // Tab Segrete: titolo e prosa possono esistere in una lingua sola, e il fallback
+    // lo dichiara come altrove invece di far passare l'italiano per inglese.
+    function renderHiddenSection(c) {
+      const title = bilingualText(c.hidden_title_it || '', c.hidden_title_en || '');
+      const story = bilingualText(c.hidden_story_it || '', c.hidden_story_en || '');
+      const text = story.text || t('hidden.empty');
+      document.getElementById('drawer-hidden-title').innerText = title.text || t('hidden.title.fallback');
+      document.getElementById('drawer-hidden-story-it').innerText = text;
+      document.getElementById('drawer-hidden-story-en').innerText = text;
+      const langEl = document.getElementById('drawer-hidden-lang');
+      const label = title.label || story.label;
+      langEl.classList.toggle('hidden', !label);
+      langEl.innerText = label;
+    }
+
     function renderCreatorNotes(c) {
       const notes = bilingualText(c.creator_notes_it || '', c.creator_notes_en || '');
       const labelEl = document.getElementById('drawer-creator-notes-lang');
@@ -4357,9 +4372,7 @@
         </div>
       `).join('');
 
-      document.getElementById('drawer-hidden-title').innerText = currentLocale === 'it' ? (c.hidden_title_it || c.hidden_title_en || 'Dossier Segreto') : (c.hidden_title_en || 'Secret Dossier');
-      document.getElementById('drawer-hidden-story-it').innerText = c.hidden_story_it || "Nessun estratto delle Pagine Nascoste disponibile al momento.";
-      document.getElementById('drawer-hidden-story-en').innerText = c.hidden_story_en || "No Hidden Pages lore excerpt currently available.";
+      renderHiddenSection(c);
 
       const extraLinkEl = document.getElementById('drawer-hidden-extra-link');
       const linksHtml = [];
