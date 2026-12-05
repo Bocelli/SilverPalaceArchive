@@ -191,7 +191,7 @@
       document.getElementById('count-drift').textContent = list.length;
       document.getElementById('sync-version').textContent = (SYNC_META && SYNC_META.version) || '';
       document.getElementById('generated').textContent = SYNC_META && SYNC_META.generated_at
-        ? 'Ultimo sync: ' + new Date(SYNC_META.generated_at).toLocaleString('it-IT')
+        ? 'Dati aggiornati al ' + new Date(SYNC_META.generated_at).toLocaleString('it-IT')
         : '';
     }
 
