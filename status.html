@@ -132,11 +132,12 @@
     </section>
 
     <p id="generated" class="text-[11px] text-slate-600 text-center"></p>
+    <p id="last-run" class="text-[11px] text-slate-600 text-center"></p>
   </main>
 
   <script>
     window.VAULT_DRIFT = /*DRIFT_START*/[]/*DRIFT_END*/;
-    const SYNC_META = /*META_START*/{"version":"spvault_sync_ab2209cf56e4","generated_at":"2026-12-05T12:02:00.918Z","counts":{"cases":20,"npcs":2,"dispatches":23,"factions":11,"lexicon":15,"multimedia":90},"drift_count":0,"recent":[{"kind":"character","name":"Morgane","date":"2026-12-01","hash":"#/personaggi/case_morgane"},{"kind":"character","name":"Tinsley","date":"2026-12-01","hash":"#/personaggi/case_tinsley"},{"kind":"multimedia","name":"Morgane Acquaintance Intel","date":"2026-12-01","hash":"#/multimedia"},{"kind":"multimedia","name":"Tinsley Acquaintance Intel","date":"2026-12-01","hash":"#/multimedia"},{"kind":"character","name":"Detective","date":"2026-11-29","hash":"#/personaggi/case_detective"},{"kind":"character","name":"Skink","date":"2026-11-29","hash":"#/personaggi/case_skink"},{"kind":"character","name":"Susan","date":"2026-11-29","hash":"#/personaggi/case_susan"},{"kind":"post","name":"The Opening of a Fairy Tale Lore Trailer","date":"2026-11-29","hash":"#/timeline"},{"kind":"post","name":"Official Launch Special Preview","date":"2026-11-29","hash":"#/timeline"},{"kind":"multimedia","name":"Official Launch Special Preview","date":"2026-11-29","hash":"#/multimedia"},{"kind":"multimedia","name":"Skink Acquaintance Intel","date":"2026-11-29","hash":"#/multimedia"},{"kind":"multimedia","name":"Susan Acquaintance Intel","date":"2026-11-29","hash":"#/multimedia"}]}/*META_END*/;
+    const SYNC_META = /*META_START*/{"version":"spvault_sync_ffdb90ad7f7c","generated_at":"2026-12-05T12:19:26.460Z","counts":{"cases":20,"npcs":2,"dispatches":23,"factions":11,"lexicon":15,"multimedia":90},"drift_count":0,"recent":[{"kind":"character","name":"Morgane","date":"2026-12-01","hash":"#/personaggi/case_morgane"},{"kind":"character","name":"Tinsley","date":"2026-12-01","hash":"#/personaggi/case_tinsley"},{"kind":"multimedia","name":"Morgane Acquaintance Intel","date":"2026-12-01","hash":"#/multimedia"},{"kind":"multimedia","name":"Tinsley Acquaintance Intel","date":"2026-12-01","hash":"#/multimedia"},{"kind":"character","name":"Detective","date":"2026-11-29","hash":"#/personaggi/case_detective"},{"kind":"character","name":"Skink","date":"2026-11-29","hash":"#/personaggi/case_skink"},{"kind":"character","name":"Susan","date":"2026-11-29","hash":"#/personaggi/case_susan"},{"kind":"post","name":"The Opening of a Fairy Tale Lore Trailer","date":"2026-11-29","hash":"#/timeline"},{"kind":"post","name":"Official Launch Special Preview","date":"2026-11-29","hash":"#/timeline"},{"kind":"multimedia","name":"Official Launch Special Preview","date":"2026-11-29","hash":"#/multimedia"},{"kind":"multimedia","name":"Skink Acquaintance Intel","date":"2026-11-29","hash":"#/multimedia"},{"kind":"multimedia","name":"Susan Acquaintance Intel","date":"2026-11-29","hash":"#/multimedia"}]}/*META_END*/;
 
     const TYPE_LABELS = {
       'file-non-mappato': 'File non mappato',
@@ -193,6 +194,31 @@
       document.getElementById('generated').textContent = SYNC_META && SYNC_META.generated_at
         ? 'Dati aggiornati al ' + new Date(SYNC_META.generated_at).toLocaleString('it-IT')
         : '';
+    }
+
+    // "Dati aggiornati al" cambia solo quando cambia il contenuto: se il cron si ferma
+    // il sito non lo direbbe. Qui si legge l'ultimo run del workflow (API pubblica GitHub),
+    // con fallback esplicito se l'API non risponde.
+    async function renderLastRun() {
+      const el = document.getElementById('last-run');
+      if (!el) return;
+      el.textContent = 'Ultimo run del sync: verifica in corso…';
+      const api = 'https://api.github.com/repos/Bocelli/SilverPalaceArchive/actions/workflows/sync.yml/runs?per_page=1';
+      try {
+        const res = await fetch(api, { headers: { Accept: 'application/vnd.github+json' } });
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        const data = await res.json();
+        const run = (data.workflow_runs || [])[0];
+        if (!run) throw new Error('nessun run');
+        const when = new Date(run.run_started_at || run.created_at).toLocaleString('it-IT');
+        const esito = run.status !== 'completed' ? 'in corso'
+          : run.conclusion === 'success' ? 'riuscito'
+          : run.conclusion === 'cancelled' ? 'annullato' : 'fallito';
+        el.innerHTML = 'Ultimo run del sync: ' + esc(when) + ' · ' + esc(esito)
+          + (run.html_url ? ' · <a class="underline decoration-dotted hover:text-gold" href="' + esc(run.html_url) + '" target="_blank" rel="noopener">dettagli</a>' : '');
+      } catch (e) {
+        el.textContent = 'Ultimo run del sync: non disponibile ora (' + (e && e.message ? e.message : 'errore') + ').';
+      }
     }
 
     function renderFilters() {
@@ -306,6 +332,7 @@ Cosa serve: aggiungi la UI mancante (tab, campo o sezione) senza rompere il desi
 
     function init() {
       renderSummary();
+      renderLastRun();
       renderRecent();
       renderFilters();
       renderList();
