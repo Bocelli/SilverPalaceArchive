@@ -563,7 +563,7 @@ factionFolders.forEach(fDirName => {
   const raw = fs.readFileSync(path.join(fPath, mainFile), 'utf8');
   const p = splitBilingual(raw);
   const en = p.en;
-  const it = p.it || p.en;
+  const it = p.it;
   // le cartelle senza contenuto hanno un index.md segnaposto: meglio vuoto che quella frase
   const PLACEHOLDER = /nessuna nota presente in questa sezione|no notes? (?:present )?in this section/i;
   const prose = s => PLACEHOLDER.test(s) ? '' : s;
@@ -648,7 +648,7 @@ if (fs.existsSync(dizDir)) {
       term: f.replace('.md', ''),
       category: 'Terminologia & Concetti',
       def_it: p.it || p.en,
-      def_en: p.en,
+      def_en: p.it ? p.en : '',
       date: gitIsoDate(path.join(dizDir, f)),
       changed_at: changedAt(path.join(dizDir, f)),
       source_file: 'Dizionario/' + f
@@ -671,7 +671,7 @@ if (fs.existsSync(mapsFootnotes)) {
       category: 'Mappe & Ambientazione',
       changed_at: changedAt(path.join(mapsFootnotes, f)),
       def_it: p.it || p.en,
-      def_en: p.en,
+      def_en: p.it ? p.en : '',
       image: img,
       thumb: img ? thumbPath(img) : '',
       source_file: 'Mappe/Footnotes/' + f
@@ -696,7 +696,7 @@ if (fs.existsSync(distrettiDir)) {
     // come per ogni altra nota: due lingue separate e sezioni di servizio (Tags, data) fuori
     const p = splitBilingual(raw);
     const it = p.it || p.en;
-    const en = p.en || p.it;
+    const en = p.it ? p.en : '';
     lexicon.push({
       term: path.basename(full, '.md'),
       category: 'Distretti & Aree Notabili',
@@ -761,7 +761,7 @@ if (fs.existsSync(concettiDir)) {
       term: term,
       category: 'Concetti Chiave',
       def_it: it || '',
-      def_en: p.en || '',
+      def_en: p.it ? (p.en || '') : '',
       tags: tags,
       date: gitIsoDate(full),
       changed_at: changedAt(full),
@@ -825,7 +825,7 @@ function parsePost(fullPath, folder) {
     type: categoryFor(folder),
     date: frontmatterDate(raw) || gitIsoDate(fullPath),
     desc_en: p.en,
-    desc_it: p.it || p.en,
+    desc_it: p.it,
     changed_at: changedAt(fullPath),
     cover_img: img,
     thumb: img ? thumbPath(img) : '',

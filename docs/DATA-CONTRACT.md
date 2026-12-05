@@ -119,3 +119,14 @@ Casa Reale & Nobiltà, `cragedgers`/`middensea` → Crag Edgers, `ozschoolofmeta
 
 Aggiungere una fazione = aggiungere una riga a `FACTION_TAGS` in `sync_spvault.js`
 (altrimenti il tag finisce in drift).
+
+## Lingue: quale campo e' l'originale
+
+Il vault non dichiara la lingua di una nota. La regola e' per collezione:
+
+- **schede personaggio, post, fazioni**: l'inglese e' l'originale, `Traduzione` produce l'italiano;
+- **note** (NPC & Menzionati, Dizionario, Mappe, Distretti, Concetti Chiave): il testo senza `Traduzione` e' italiano.
+
+Un campo non viene mai copiato nell'altra lingua per riempire un vuoto: se manca la
+traduzione resta vuoto e la UI mostra il testo originale con l'etichetta della lingua
+(`bilingualText`). Copiare `desc_it = p.it || p.en` faceva passare l'inglese per italiano.

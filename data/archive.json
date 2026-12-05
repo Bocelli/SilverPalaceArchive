@@ -1,6 +1,6 @@
 {
-  "version": "spvault_sync_ab2209cf56e4",
-  "generated_at": "2026-12-05T12:02:00.918Z",
+  "version": "spvault_sync_ffdb90ad7f7c",
+  "generated_at": "2026-12-05T12:19:26.460Z",
   "drift_count": 0,
   "counts": {
     "cases": 20,
@@ -888,7 +888,7 @@
       "type": "Annuncio Ufficiale",
       "date": "2026-11-29",
       "desc_en": "Silver Palace Official Launch Special Preview | Livestream Announcement",
-      "desc_it": "Silver Palace Official Launch Special Preview | Livestream Announcement",
+      "desc_it": "",
       "changed_at": "2026-11-29",
       "cover_img": "_multimedia/Art Per Eventi/Official Launch Special Preview.webp",
       "thumb": "_thumbs/Art Per Eventi/Official Launch Special Preview.jpg",
@@ -901,7 +901,7 @@
       "type": "Extra Multimediali",
       "date": "2026-11-22",
       "desc_en": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1",
-      "desc_it": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1",
+      "desc_it": "",
       "changed_at": "2026-11-22",
       "cover_img": "",
       "thumb": "",
@@ -1248,7 +1248,7 @@
     {
       "name": "MISS",
       "alias": "Maid Institute Society and Services",
-      "desc_it": "Maid Institute Society and Services",
+      "desc_it": "",
       "desc_en": "Maid Institute Society and Services",
       "banner": "",
       "thumb": "",
@@ -1308,7 +1308,7 @@
     {
       "name": "UMI",
       "alias": "United Mining Industry",
-      "desc_it": "United Mining Industry",
+      "desc_it": "",
       "desc_en": "United Mining Industry",
       "banner": "",
       "thumb": "",
