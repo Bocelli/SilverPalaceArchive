@@ -117,3 +117,4 @@ curl -s "https://bocelli.github.io/SilverPalaceArchive/?cb=$(date +%s)" | grep -
 | 2026-12-05 | `e0e4117` | `sync_spvault.js`, `data/*.json`, `docs/DATA-CONTRACT.md` | Il sync copiava l'inglese in `desc_it`/`def_it`: ora i campi restano vuoti e la UI etichetta la lingua dell'originale |
 | 2026-12-05 | `dd74ebf` | `index.html` (gruppi per giorno, routine `#/novita`, focus trap) | 161 voci in un elenco piatto: ora intestazioni di giorno, asset in fondo a parità di data, back che chiude il pannello |
 | 2026-12-05 | `dbe5202` | `status.html` (`renderLastRun`) | La pagina di stato non distingueva 'sync mai girato' da 'contenuto invariato': ora mostra l'ultimo run del workflow |
+| 2026-12-05 | `2be8562` | `index.html` (`article.is-new`, `markSeenKey`, `fadeCardGlow`, chip live) | Il contatore non diceva dove guardare: ora la scheda non aperta ha un alone discreto che si spegne all'apertura, senza azzerare tutto dal pannello |
