@@ -666,8 +666,11 @@ if (fs.existsSync(npcDir)) {
     const raw = fs.readFileSync(full, 'utf8');
     const p = splitBilingual(raw);
     const name = path.basename(f, '.md');
-    const bioIt = p.it || p.en;
-    const bioEn = p.en || '';
+    // nota bilingue solo se il file ha davvero il blocco Traduzione: senza,
+    // il testo e' monolingua e non va copiato anche nell'altro campo (EN finto)
+    const hasTranslation = !!p.it;
+    const bioIt = hasTranslation ? p.it : p.en;
+    const bioEn = hasTranslation ? p.en : '';
     const tags = noteTags(raw);
     if (!bioIt) {
       drift('nota-vuota', `${name}: nota senza prosa`, `content/NPC & Menzionati/${f}`,

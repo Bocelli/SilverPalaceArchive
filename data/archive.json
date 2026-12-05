@@ -1,6 +1,6 @@
 {
-  "version": "spvault_sync_0e367a7cbe67",
-  "generated_at": "2026-12-05T11:28:34.422Z",
+  "version": "spvault_sync_92ad7d8cf401",
+  "generated_at": "2026-12-05T11:32:42.367Z",
   "counts": {
     "cases": 20,
     "npcs": 2,
@@ -793,7 +793,7 @@
       "id": "npc_erwing",
       "name": "Erwing",
       "bio_it": "Studioso della Royal Academy, padre di Firtho.",
-      "bio_en": "Studioso della Royal Academy, padre di Firtho.",
+      "bio_en": "",
       "tags": [
         "firtho",
         "royalacademy"
@@ -813,7 +813,7 @@
       "id": "npc_queen-feliana",
       "name": "Queen Feliana",
       "bio_it": "Regina di Silvernia, cugina di Cynthia",
-      "bio_en": "Regina di Silvernia, cugina di Cynthia",
+      "bio_en": "",
       "tags": [
         "silvernia",
         "queen",

@@ -1971,7 +1971,7 @@
     "id": "npc_erwing",
     "name": "Erwing",
     "bio_it": "Studioso della Royal Academy, padre di Firtho.",
-    "bio_en": "Studioso della Royal Academy, padre di Firtho.",
+    "bio_en": "",
     "tags": [
       "firtho",
       "royalacademy"
@@ -1991,7 +1991,7 @@
     "id": "npc_queen-feliana",
     "name": "Queen Feliana",
     "bio_it": "Regina di Silvernia, cugina di Cynthia",
-    "bio_en": "Regina di Silvernia, cugina di Cynthia",
+    "bio_en": "",
     "tags": [
       "silvernia",
       "queen",
@@ -3535,7 +3535,7 @@
 ];
 
     // Auto-sync with SPVault DB Version
-    const SDB_VERSION = "spvault_sync_0e367a7cbe67";
+    const SDB_VERSION = "spvault_sync_92ad7d8cf401";
     const cases = DEFAULT_CASES;
     const dispatches = DEFAULT_DISPATCHES;
     const factions = DEFAULT_FACTIONS;
@@ -4081,7 +4081,10 @@
       }
 
       grid.innerHTML = filtered.map(n => {
-        const bio = currentLocale === 'it' ? (n.bio_it || n.bio_en) : (n.bio_en || n.bio_it);
+        const bio = bilingualText(n.bio_it || '', n.bio_en || '');
+        const bioLabel = bio.label
+          ? '<p class="text-[11px] uppercase tracking-wider text-muted font-semibold">' + esc(bio.label) + '</p>'
+          : '';
         const faction = npcFaction(n);
         const chips = (n.links || []).map(l => {
           const title = t(l.kind === 'character' ? 'link.character' : 'link.faction');
@@ -4105,7 +4108,8 @@
           + '<h3 class="font-serif font-semibold text-lg text-white">' + esc(n.name) + '</h3>'
           + '<span class="text-[11px] text-muted">' + esc(faction ? 'NPC · ' + faction : 'NPC') + '</span>'
           + '</div>'
-          + '<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line">' + esc(bio) + '</p>'
+          + bioLabel
+          + '<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line">' + esc(bio.text) + '</p>'
           + chipsRow
           + looseRow
           + '</article>';

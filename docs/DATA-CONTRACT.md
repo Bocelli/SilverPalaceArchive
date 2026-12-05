@@ -84,7 +84,8 @@ Le fazioni senza cartella nel vault ma presenti nei tag dei personaggi esistono 
 popola da `type`).
 
 ### npcs[]
-`id` (`npc_<slug>`), `name`, `bio_it`, `bio_en` (può essere vuota: la UI usa l'IT), `tags[]`,
+`id` (`npc_<slug>`), `name`, `bio_it`, `bio_en` (vuota quando la nota non ha il blocco `Traduzione`:
+la prosa monolingua resta in `bio_it` e la UI la mostra con l'etichetta della lingua), `tags[]`,
 `links[]` = `{ kind: 'character'|'faction', label }` ricavati dai tag (`#firtho` → personaggio,
 `#queen`/`#royaltyandaristocracy` → Casa Reale & Nobiltà). Un tag non censito resta in `tags[]`
 ma non diventa un legame. Nota con soli tag/metadati → `drift` `nota-vuota`, nessuna voce.
