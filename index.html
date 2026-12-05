@@ -3795,6 +3795,7 @@
         'register.assets': 'asset',
         'view.characters.search': 'Cerca',
         'roster.faction': 'Fazione',
+        'roster.new': 'novità, scheda non ancora aperta',
         'roster.tab.characters': 'Personaggi',
         'roster.tab.npcs': 'NPC & Menzionati',
         'roster.legami': 'Legami',
@@ -3884,6 +3885,7 @@
         'register.assets': 'assets',
         'view.characters.search': 'Search',
         'roster.faction': 'Faction',
+        'roster.new': 'new, case file not opened yet',
         'roster.tab.characters': 'Characters',
         'roster.tab.npcs': 'NPCs & Mentioned',
         'roster.legami': 'Links',
@@ -4204,6 +4206,7 @@
     // la scheda appena aperta perde l'alone con una dissolvenza, non con uno scatto
     function fadeCardGlow(el) {
       if (!el || !el.classList.contains('is-new')) return;
+      if (el.dataset.baseLabel) el.setAttribute('aria-label', el.dataset.baseLabel);
       el.classList.add('is-seen');
       setTimeout(() => el.classList.remove('is-new', 'is-seen'), 450);
     }
@@ -4444,7 +4447,8 @@
         const isNew = !seenNow.has('character|' + c.name + '|' + c.changed_at);
         return `
           <article data-open-char="${esc(c.id)}" role="button" tabindex="0"
-            aria-label="${esc(c.name)} — ${esc(title)}"
+            data-base-label="${esc(c.name)} — ${esc(title)}"
+            aria-label="${esc(c.name)} — ${esc(title)}${isNew ? ', ' + esc(t('roster.new')) : ''}"
             onclick="openCharacterDrawer('${esc(c.id)}')"
             class="group cursor-pointer rounded-xl bg-surface border border-border card-hover-glow hover:border-gold/60 hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5${isNew ? ' is-new' : ''}">
             <div class="media-frame aspect-[1/2] w-full rounded-lg overflow-hidden relative shadow-inner">
