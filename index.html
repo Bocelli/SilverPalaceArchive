@@ -1550,7 +1550,7 @@
     "date": "2026-11-17",
     "desc_en": "",
     "desc_it": "",
-    "changed_at": "",
+    "changed_at": "2026-11-17",
     "cover_img": "_multimedia/Art Per Festività/April Fool Alf.jpg",
     "thumb": "_thumbs/Art Per Festività/April Fool Alf.jpg",
     "link": "",
@@ -1565,7 +1565,7 @@
     "date": "2026-11-17",
     "desc_en": "A Night When Magic Lingers Her skirt swirls into a ring of magic, her heartbeat murmuring an incantation. \"Detective, do you think my new dress suits me?\" Spurning the illusory ball, the witch for the night takes matters into her own hands, finding a new purpose for a pumpkin. \"This one's me.\" A little round face. \"And the biggest one is the Detective.\" The most extraordinary eyes. Her pointed hat sits at a jaunty angle, and her knack for mischief quietly takes root. \"Even if you hand over your sweets, don't think you can get rid of me that easily.\"",
     "desc_it": "Una notte in cui aleggia la magia. La sua gonna vortica formando un cerchio incantato, mentre il battito del suo cuore mormora un incantesimo. \"Detective, pensi che questo nuovo vestito mi stia bene?\" Ignorando il ballo illusorio, la strega per una notte prende in mano la situazione, trovando un nuovo scopo per una zucca. \"Questa sono io.\" Un visino tondo. \"E quella più grande è il Detective.\" Occhi straordinari. Il cappello a punta è inclinato con aria sbarazzina, e la sua propensione per i dispetti inizia a farsi strada. \"Anche se mi dai i tuoi dolciumi, non credere di poterti liberare di me così facilmente.\"",
-    "changed_at": "",
+    "changed_at": "2026-11-17",
     "cover_img": "_multimedia/Art Per Festività/Halloween 2026.jpg",
     "thumb": "_thumbs/Art Per Festività/Halloween 2026.jpg",
     "link": "",
@@ -1906,7 +1906,8 @@
     "tags": [
       "houseluna"
     ],
-    "derived": true
+    "derived": true,
+    "changed_at": "2026-11-17"
   },
   {
     "name": "Ivory Tower",
@@ -1918,7 +1919,8 @@
     "tags": [
       "ivorytower"
     ],
-    "derived": true
+    "derived": true,
+    "changed_at": "2026-11-17"
   }
 ];
 
@@ -1953,22 +1955,22 @@
   {
     "term": "High Peers & Spinotrode",
     "category": "Mappe & Ambientazione",
+    "changed_at": "2026-11-17",
     "def_it": "High Peers. Il gioiello più prezioso di Silvernia: un luogo splendente, tranquillo e prospero. A dominare il distretto si ergono le Spinotrode — particolari reattori dalla sommità conica che trasformano il Silverium in energia elettrica. Esse costituiscono la spina dorsale dell'infrastruttura elettrica della città e sono le artefici delle sue meraviglie moderne. È qui che gli abitanti si dedicano a festeggiamenti e piaceri lussuosi, chiudendo deliberatamente un occhio sulla presenza di non umani che si celano tra loro. High Peers non è priva di ombre, ma il giorno in cui le sue torri dorate crolleranno non è ancora giunto... per ora.",
     "def_en": "Footnotes // High Peers & Spinotrode\n\nHigh Peers. The gleaming, tranquil, and prosperous crowning jewel of Silvernia. Dominating the district stand the Spinotrodes—a type of cone-tipped reactor that convert Silverium into electricity. They are the spinal column of the city's electrical infrastructure and the architects of its modern marvels. This is the place where residents host celebrations and indulge in luxuries while turning a blind eye to the non-humans disguised among them. High Peers is not without its shadows, but the day when the gilded towers fall hasn't arrived... yet.",
     "image": "_multimedia/Art Per Mappe/High Peers e Spinotrodes.jpg",
     "thumb": "_thumbs/Art Per Mappe/High Peers e Spinotrodes.jpg",
-    "source_file": "Mappe/Footnotes/High Peers & Spinotrode.md",
-    "changed_at": ""
+    "source_file": "Mappe/Footnotes/High Peers & Spinotrode.md"
   },
   {
     "term": "The Incynerator Abyss",
     "category": "Mappe & Ambientazione",
+    "changed_at": "2026-11-17",
     "def_it": "L'abisso dell'inceneritore\nLe strutture sotterranee dell'inceneritore, situato in periferia, sono collegate alla rete fognaria dell'impianto di fusione. Anni di abbandono hanno ridotto ogni cosa sull'orlo del crollo. Fanghi metallici scorrono in cicli infiniti di raffreddamento e riaccensione. Da qualche parte, lontano da sguardi indiscreti, un fiume silenzioso erompe con furia bruciante, rispecchiando la verità che viene a galla. \"Questa è la notte... in cui tutto finisce.\"",
     "def_en": "Footnotes // The Incinerator's Abyss\n\nThe underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
     "image": "_multimedia/Art Per Mappe/Incinerator Abyss.jpg",
     "thumb": "_thumbs/Art Per Mappe/Incinerator Abyss.jpg",
-    "source_file": "Mappe/Footnotes/The Incynerator Abyss.md",
-    "changed_at": ""
+    "source_file": "Mappe/Footnotes/The Incynerator Abyss.md"
   },
   {
     "term": "Shadow's End",
@@ -3629,7 +3631,7 @@
 ];
 
     // Auto-sync with SPVault DB Version
-    const SDB_VERSION = "spvault_sync_51c07bd374ce";
+    const SDB_VERSION = "spvault_sync_e1b3e4a89c1c";
     const SDB_DRIFT_COUNT = 0;
     const cases = DEFAULT_CASES;
     const dispatches = DEFAULT_DISPATCHES;
@@ -4012,7 +4014,7 @@
       const put = (kind, name, subText, date, act) => { if (date) rows.push({ kind, name, sub: subText, date, act }); };
       cases.forEach(c => put('character', c.name, titleOf(c), c.changed_at, () => openCharacterDrawer(c.id)));
       npcs.forEach(n => put('npc', n.name, (n.tags || []).slice(0, 3).map(x => '#' + x).join(' '), n.changed_at, () => openLinkedNpc(n.id)));
-      factions.filter(f => !f.derived).forEach(f => put('faction', f.name, f.alias || '', f.changed_at, () => openLinkedFaction(slugifyClient(f.name))));
+      factions.forEach(f => put('faction', f.name, f.alias || '', f.changed_at, () => openLinkedFaction(slugifyClient(f.name))));
       dispatches.forEach(d => put('post', d.title, d.type || '', d.changed_at, () => focusInView('timeline', 'post-' + d.id)));
       lexicon.forEach(l => put('term', l.term, categoryLabel(l.category), l.changed_at, () => focusInView('lexicon', 'lex-' + slugifyClient(l.term))));
       return rows.sort((a, b) => b.date.localeCompare(a.date));
@@ -4041,7 +4043,7 @@
     function renderWhatsNew() {
       const body = document.getElementById('whatsnew-body');
       if (!body) return;
-      const rows = whatsNewEntries().slice(0, 40);
+      const rows = whatsNewEntries();
       document.getElementById('whatsnew-title').textContent = t('whatsnew.title');
       document.getElementById('whatsnew-sub').textContent = t('whatsnew.sub');
       if (!rows.length) {

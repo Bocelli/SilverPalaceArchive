@@ -90,7 +90,7 @@ function commitDates() {
   if (COMMIT_DATES) return COMMIT_DATES;
   COMMIT_DATES = new Map();
   try {
-    const out = execSync(`git -C "${VAULT_REPO}" log --format=%cs --name-only --no-renames`, {
+    const out = execSync(`git -C "${VAULT_REPO}" -c core.quotePath=false log --format=%cs --name-only --no-renames`, {
       encoding: 'utf8', maxBuffer: 128 * 1024 * 1024
     });
     let date = '';
@@ -106,7 +106,16 @@ function commitDates() {
 
 function changedAt(absPath) {
   const relPath = path.relative(VAULT_REPO, absPath).split(path.sep).join('/');
-  return commitDates().get(relPath) || '';
+  return commitDates().get(relPath) || gitIsoDate(absPath) || '';
+}
+
+// Ultima risorsa: data dell'ultimo commit del vault. Nessun contenuto deve restare senza data.
+let VAULT_HEAD = null;
+function vaultHeadDate() {
+  if (VAULT_HEAD !== null) return VAULT_HEAD;
+  try { VAULT_HEAD = execSync(`git -C "${VAULT_REPO}" log -1 --format=%cs`, { encoding: 'utf8' }).trim(); }
+  catch (_) { VAULT_HEAD = ''; }
+  return VAULT_HEAD;
 }
 
 function gitIsoDate(absPath) {
@@ -600,6 +609,15 @@ pushDerived('Fableborn', 'Popolo delle Favole', 'Fazione citata negli atti dei p
 pushDerived('Ivory Tower', 'La Torre d’Avorio', 'Accademia e circolo di studiosi di Silvernia.', 'Academy and scholars circle of Silvernia.', ['ivorytower']);
 pushDerived('Oz School of Metallurgy', 'Accademia di Metallurgia', 'Accademia di metallurgia citata negli atti di Tinsley e Cordelia.', 'Academy of Metallurgy referenced in Tinsley and Cordelia records.', ['ozschoolofmetallurgy']);
 
+// le fazioni derivate non hanno cartella nel vault: la data e' quella dei personaggi che le citano
+derived.forEach(f => {
+  if (f.changed_at) return;
+  const dates = cases
+    .filter(c => (c.tags || []).some(tag => (f.tags || []).includes(String(tag).toLowerCase())))
+    .map(c => c.changed_at).filter(Boolean).sort();
+  f.changed_at = dates.pop() || '';
+});
+
 const allFactions = factions.concat(derived);
 const knownFactionNames = new Set(allFactions.map(f => f.name.toLowerCase()));
 cases.forEach(c => {
@@ -651,6 +669,7 @@ if (fs.existsSync(mapsFootnotes)) {
     lexicon.push({
       term: f.replace('.md', ''),
       category: 'Mappe & Ambientazione',
+      changed_at: changedAt(path.join(mapsFootnotes, f)),
       def_it: p.it || p.en,
       def_en: p.en,
       image: img,
@@ -988,6 +1007,17 @@ try {
   const prev = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'archive.json'), 'utf8'));
   if (prev.version === version && prev.generated_at) generatedAt = prev.generated_at;
 } catch (_) {}
+// Ultima risorsa: nessun record senza data (una voce senza data sparisce dalle Novita).
+let headFallbacks = 0;
+[cases, npcs, allFactions, dispatches, lexicon].forEach(list => {
+  list.forEach(r => {
+    if (r.changed_at) return;
+    r.changed_at = vaultHeadDate();
+    if (r.changed_at) headFallbacks++;
+  });
+});
+if (headFallbacks) log(`Novita: ${headFallbacks} record senza data propria, usata la data HEAD del vault.`);
+
 // Novita: le ultime aggiunte del vault, con il link esatto a ogni contenuto.
 const recent = [
   ...cases.map(c => ({ kind: 'character', name: c.name, date: c.changed_at, hash: `#/personaggi/${c.id}` })),
