@@ -240,8 +240,8 @@
         <!-- Lingua e stato: utility del sito, non dati dell'archivio -->
         <div class="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
           <div class="flex items-center bg-surface border border-border rounded-lg p-0.5">
-            <button id="lang-it" onclick="setLanguage('it')" aria-pressed="true" class="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold bg-surface-raised text-white transition-colors">IT</button>
-            <button id="lang-en" onclick="setLanguage('en')" aria-pressed="false" class="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold text-slate-400 hover:text-white transition-colors">EN</button>
+            <button id="lang-it" onclick="setLanguage('it')" aria-pressed="true" class="px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold bg-surface-raised text-white transition-colors">IT</button>
+            <button id="lang-en" onclick="setLanguage('en')" aria-pressed="false" class="px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold text-slate-400 hover:text-white transition-colors">EN</button>
           </div>
           <button id="whatsnew-btn" type="button" onclick="openWhatsNew()" aria-label="Novità"
              class="relative flex items-center justify-center gap-1.5 p-3 sm:pl-2 sm:pr-8 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
@@ -427,7 +427,7 @@
       <!-- Drawer Top Bar -->
       <div class="flex-shrink-0 px-4 sm:px-6 py-3 border-b border-border bg-canvas/90 backdrop-blur-md flex items-center justify-between sticky top-0 z-20">
         <div class="flex items-center gap-2.5 min-w-0">
-          <button onclick="closeCharacterDrawer()" class="p-1.5 -ml-1 sm:hidden rounded-lg text-slate-400 hover:text-gold hover:bg-surface-raised border border-transparent hover:border-border transition-colors flex items-center justify-center group flex-shrink-0" title="Torna indietro" aria-label="Torna indietro">
+          <button onclick="closeCharacterDrawer()" class="p-1.5 -ml-1 sm:hidden rounded-lg text-slate-400 hover:text-gold hover:bg-surface-raised border border-transparent hover:border-border transition-colors flex items-center justify-center group flex-shrink-0" data-i18n-aria="ui.back">
             <svg class="w-4 h-4 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
             </svg>
@@ -654,7 +654,7 @@
         <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
         <span data-i18n="lightbox.download">Scarica File Originale</span>
       </a>
-      <a id="lightbox-open-btn" href="#" target="_blank" class="pointer-events-auto px-4 py-2 rounded-lg bg-surface/90 backdrop-blur-md border border-border text-xs text-slate-200 hover:text-white hover:border-gold/60 transition-colors flex items-center gap-2 shadow-lg">
+      <a id="lightbox-open-btn" href="#" target="_blank" data-i18n-aria="lightbox.open" class="pointer-events-auto px-4 py-2 rounded-lg bg-surface/90 backdrop-blur-md border border-border text-xs text-slate-200 hover:text-white hover:border-gold/60 transition-colors flex items-center gap-2 shadow-lg">
         <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
         <span class="hidden sm:inline" data-i18n="lightbox.open">Apri in nuova scheda</span>
       </a>
@@ -3975,11 +3975,12 @@
       document.title = t('doc.title');
       document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
       document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+      document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
       const on = 'bg-surface-raised text-white shadow-sm';
       const off = 'text-slate-400 hover:text-white';
       const itBtn = document.getElementById('lang-it');
       const enBtn = document.getElementById('lang-en');
-      const langClass = (code) => `px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold ${currentLocale === code ? on : off} transition-colors`;
+      const langClass = (code) => `px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold ${currentLocale === code ? on : off} transition-colors`;
       if (itBtn) { itBtn.className = langClass('it'); itBtn.setAttribute('aria-pressed', String(currentLocale === 'it')); }
       if (enBtn) { enBtn.className = langClass('en'); enBtn.setAttribute('aria-pressed', String(currentLocale === 'en')); }
       syncDrawerLanguage();
@@ -5118,7 +5119,7 @@
         const isVideo = (d.type || '').includes('Trailer') || (d.type || '').includes('Video') || (d.link && d.link.includes('youtube'));
         const cover = d.thumb || d.cover_img;
         const sourceCta = d.link
-          ? `<a href="${esc(d.link)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md border border-border/80 bg-surface-raised hover:border-gold/60 text-slate-300 hover:text-gold flex items-center gap-1.5 font-medium transition-colors"><span>${isVideo ? (currentLocale === 'it' ? 'Guarda Video' : 'Watch Video') : (currentLocale === 'it' ? 'Fonte Ufficiale' : 'Official Source')}</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>`
+          ? `<a href="${esc(d.link)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md border border-border/80 bg-surface-raised hover:border-gold/60 text-slate-300 hover:text-gold flex items-center gap-1.5 font-medium transition-colors whitespace-nowrap"><span>${isVideo ? (currentLocale === 'it' ? 'Guarda Video' : 'Watch Video') : (currentLocale === 'it' ? 'Fonte Ufficiale' : 'Official Source')}</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>`
           : `<span class="px-2.5 py-1 rounded-md border border-border/40 text-slate-500 font-medium">${currentLocale === 'it' ? 'Solo archivio' : 'Archive only'}</span>`;
 
         return `${heading}
