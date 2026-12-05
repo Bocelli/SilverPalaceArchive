@@ -3614,6 +3614,8 @@
         'tag.empty': 'Nessun contenuto porta questo tag.',
         'link.character': 'Personaggio',
         'link.faction': 'Fazione',
+        'bilingual.original.it': 'Testo originale in italiano (non tradotto)',
+        'bilingual.original.en': 'Testo originale in inglese (non tradotto)',
         'view.npcs.search': 'Cerca nome, bio, tag e legami',
         'search.characters.aria': 'Cerca nome, fazione, titolo, lore e note',
         'search.npcs.aria': 'Cerca nome, bio, tag e legami degli NPC',
@@ -3684,6 +3686,8 @@
         'tag.empty': 'No content carries this tag.',
         'link.character': 'Character',
         'link.faction': 'Faction',
+        'bilingual.original.it': 'Original text in Italian (not translated)',
+        'bilingual.original.en': 'Original text in English (not translated)',
         'view.npcs.search': 'Search name, bio, tags and links',
         'search.characters.aria': 'Search name, faction, title, lore and notes',
         'search.npcs.aria': 'Search NPC name, bio, tags and links',
@@ -4269,14 +4273,8 @@
     function bilingualText(it, en) {
       const lang = currentLocale === 'it' ? (it ? 'it' : 'en') : (en ? 'en' : 'it');
       const text = (lang === 'en' ? en : it) || '';
-      const names = { it: { it: 'italiano', en: 'Italian' }, en: { it: 'inglese', en: 'English' } }[lang];
       const foreign = !!text && lang !== currentLocale;
-      return {
-        text,
-        label: foreign
-          ? (currentLocale === 'it' ? 'Testo originale in ' + names.it + ' (non tradotto)' : 'Original text in ' + names.en + ' (not translated)')
-          : ''
-      };
+      return { text, label: foreign ? t('bilingual.original.' + lang) : '' };
     }
 
     // La nota del vault puo' esistere in una sola lingua: il fallback lo dichiara,
