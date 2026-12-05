@@ -244,10 +244,10 @@
             <button id="lang-en" onclick="setLanguage('en')" aria-pressed="false" class="px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold text-slate-400 hover:text-white transition-colors">EN</button>
           </div>
           <button id="whatsnew-btn" type="button" onclick="openWhatsNew()" aria-label="Novità"
-             class="relative flex items-center justify-center gap-1.5 p-3 sm:px-2 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
+             class="relative flex items-center justify-center gap-1.5 p-3 sm:pl-2 sm:pr-8 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
             <span class="hidden sm:inline" data-i18n="nav.whatsnew">Novità</span>
-            <span id="whatsnew-count" class="hidden absolute -top-1 -right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-gold text-canvas text-[10px] font-bold leading-[18px] text-center shadow">0</span>
+            <span id="whatsnew-count" class="hidden absolute -top-1 -right-1 sm:top-0 sm:right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-gold text-canvas text-[10px] font-bold leading-[18px] text-center shadow">0</span>
           </button>
           <a href="status.html" aria-label="Stato archivio e drift del vault" title="Stato archivio e drift del vault"
              class="relative flex items-center justify-center gap-1.5 p-3 sm:px-2 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
@@ -489,14 +489,14 @@
         
         <!-- TAB 1: BIO & BILINGUAL LORE -->
         <div id="d-sec-bio" data-drawer-section="bio" role="tabpanel" class="space-y-4">
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="grid grid-cols-1 gap-4">
             <!-- Italian Translation -->
             <div id="drawer-bio-it-wrap" class="p-5 rounded-xl bg-surface-raised border border-border/80 space-y-2.5">
               <div class="flex items-center justify-between text-xs text-gold font-semibold border-b border-border pb-2">
                 <span data-i18n="drawer.bio.it">🇮🇹 Traduzione Italiana</span>
                 <span class="text-xs text-slate-400 font-normal">Archivio Traduzioni IT</span>
               </div>
-              <p id="drawer-bio-it" class="text-sm text-slate-200 leading-relaxed font-sans whitespace-pre-line">...</p>
+              <p id="drawer-bio-it" class="text-sm text-slate-200 leading-relaxed font-sans whitespace-pre-line max-w-[70ch]">...</p>
             </div>
 
             <!-- English Lore -->
@@ -505,7 +505,7 @@
                 <span data-i18n="drawer.bio.en">🇬🇧 Testo Ufficiale Inglese</span>
                 <span class="text-xs text-slate-400 font-normal">Elementa Games</span>
               </div>
-              <p id="drawer-bio-en" class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line">...</p>
+              <p id="drawer-bio-en" class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line max-w-[70ch]">...</p>
             </div>
           </div>
 
@@ -3784,6 +3784,7 @@
         'whatsnew.unread.one': 'non letta',
         'whatsnew.unread.many': 'non lette',
         'whatsnew.allread': 'tutto letto',
+        'a11y.openimage': 'Apri immagine',
         'whatsnew.empty': 'Nessuna aggiunta registrata.',
         'whatsnew.type.character': 'Personaggio',
         'whatsnew.type.npc': 'NPC',
@@ -3845,8 +3846,8 @@
         'drawer.tab.short.gallery': 'Galleria',
         'drawer.tab.short.media': 'Trailer',
         'drawer.tab.short.notes': 'Note',
-        'drawer.bio.it': '\u{1F1EE}\u{1F1F9} Traduzione Italiana',
-        'drawer.bio.en': '\u{1F1EC}\u{1F1E7} Testo Ufficiale Inglese',
+        'drawer.bio.it': 'Traduzione Italiana',
+        'drawer.bio.en': 'Testo Ufficiale Inglese',
         'drawer.tags': 'Tag Lore:',
         'drawer.gallery.hint': "Clicca su un'immagine per aprirla a schermo intero ad alta risoluzione.",
         'ui.back': 'Indietro',
@@ -3877,6 +3878,7 @@
         'whatsnew.unread.one': 'unread',
         'whatsnew.unread.many': 'unread',
         'whatsnew.allread': 'all read',
+        'a11y.openimage': 'Open image',
         'whatsnew.empty': 'No additions recorded yet.',
         'whatsnew.type.character': 'Character',
         'whatsnew.type.npc': 'NPC',
@@ -3938,8 +3940,8 @@
         'drawer.tab.short.gallery': 'Gallery',
         'drawer.tab.short.media': 'Trailer',
         'drawer.tab.short.notes': 'Notes',
-        'drawer.bio.it': '\u{1F1EE}\u{1F1F9} Italian Translation',
-        'drawer.bio.en': '\u{1F1EC}\u{1F1E7} Official English Text',
+        'drawer.bio.it': 'Italian Translation',
+        'drawer.bio.en': 'Official English Text',
         'drawer.tags': 'Lore Tags:',
         'drawer.gallery.hint': 'Click an image to open it full screen at full resolution.',
         'ui.back': 'Back',
@@ -4149,6 +4151,16 @@
       if (!card) return;
       e.preventDefault();
       openCharacterDrawer(card.getAttribute('data-open-char'));
+    });
+
+    // Le card costruite con un div (asset, copertine) rispondono a Invio e Spazio
+    // come un vero bottone; quelle con data-open-char hanno gia' il loro gestore.
+    document.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const el = e.target instanceof Element ? e.target.closest('[role="button"][tabindex="0"]') : null;
+      if (!el || el.matches('button, a, [data-open-char]')) return;
+      e.preventDefault();
+      el.click();
     });
 
     // Focus trap nel drawer: il Tab non deve uscire dal dialog aperto.
@@ -4867,7 +4879,7 @@
       document.getElementById('drawer-gallery-grid').innerHTML = galleryItems.map(item => `
         <div class="space-y-1.5">
           <p class="text-xs text-slate-300 font-medium">${esc(item.label)}</p>
-          <div class="aspect-[3/4] rounded-xl overflow-hidden border border-border bg-canvas cursor-pointer group relative shadow-md" onclick="openLightbox('${esc(item.src)}')">
+          <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="aspect-[3/4] rounded-xl overflow-hidden border border-border bg-canvas cursor-pointer group relative shadow-md" onclick="openLightbox('${esc(item.src)}')">
             <img src="${esc(item.src)}" alt="${esc(item.label)}" class="w-full h-full object-cover transition-opacity" loading="lazy" decoding="async">
             <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity text-xs text-white gap-1 font-medium">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -5119,7 +5131,7 @@
               ${sourceCta}
             </div>
             ${cover ? `
-              <div class="media-frame rounded-xl overflow-hidden border border-border aspect-[16/9] sm:aspect-[21/9] cursor-pointer group relative shadow-md" onclick="openLightbox('${esc(d.cover_img)}')">
+              <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="media-frame rounded-xl overflow-hidden border border-border aspect-[16/9] sm:aspect-[21/9] cursor-pointer group relative shadow-md" onclick="openLightbox('${esc(d.cover_img)}')">
                 <img src="${esc(cover)}" alt="${esc(d.title)}" loading="lazy" decoding="async" class="w-full h-full object-cover transition-opacity">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-70 group-hover:opacity-40 transition-opacity"></div>
               </div>` : ''}
@@ -5145,12 +5157,16 @@
         const hasBanner = !!f.banner;
         const about = bilingualText(f.desc_it || f.desc || '', f.desc_en || '');
         const members = cases.filter(c => c.faction && c.faction.toLowerCase().trim() === f.name.toLowerCase().trim());
+        // Quando manca la descrizione il fallback inglese a volte e' solo l'alias: niente doppioni.
+        const aboutText = (about.text || '').trim();
+        const repeats = aboutText !== '' && [f.name, f.alias].some(x => x && aboutText.toLowerCase() === String(x).trim().toLowerCase());
+        const showAbout = aboutText !== '' && !repeats;
 
         return `
           <div id="faction-${esc(slugifyClient(f.name))}" class="p-6 rounded-xl bg-surface border border-border hover:border-border-active transition-colors flex flex-col space-y-4">
             <div class="space-y-4">
               ${hasBanner ? `
-                <div class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[21/9] cursor-pointer group relative shadow-inner" onclick="openLightbox('${esc(f.banner)}')">
+                <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[21/9] cursor-pointer group relative shadow-inner" onclick="openLightbox('${esc(f.banner)}')">
                   <img src="${esc(f.banner)}" alt="${esc(f.name)}" class="w-full h-full object-cover transition-opacity" loading="lazy">
                   <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-70 group-hover:opacity-40 transition-opacity"></div>
                   <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-xs text-slate-300 border border-border flex items-center gap-1">
@@ -5171,8 +5187,8 @@
                 </button>
               </div>
 
-              ${about.label ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold pt-1">${esc(about.label)}</p>` : ''}
-              <p class="text-sm text-slate-300 leading-relaxed font-sans pt-1 whitespace-pre-line">${esc(about.text)}</p>
+              ${showAbout && about.label ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold pt-1">${esc(about.label)}</p>` : ''}
+              ${showAbout ? `<p class="text-sm text-slate-300 leading-relaxed font-sans pt-1 whitespace-pre-line">${esc(about.text)}</p>` : ''}
             </div>
 
             <div class="space-y-2 pt-2">
@@ -5552,7 +5568,7 @@
         const isVideo = it.type === 'video';
 
         return `
-          <div id="media-${esc(it.id)}" onclick="openMultimediaItem('${esc(it.id)}')" class="group cursor-pointer rounded-xl bg-surface border border-border hover:border-gold/60 card-hover-glow hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5">
+          <div id="media-${esc(it.id)}" role="button" tabindex="0" onclick="openMultimediaItem('${esc(it.id)}')" class="group cursor-pointer rounded-xl bg-surface border border-border hover:border-gold/60 card-hover-glow hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5">
             
             <!-- Media Frame -->
             <div class="${aspectClass} w-full rounded-lg overflow-hidden bg-canvas relative shadow-inner">
@@ -5636,6 +5652,7 @@
       if (!lb) return;
 
       lbImg.src = it.src;
+      lbImg.alt = it.title || '';
       lbImg.classList.remove('hidden');
       lbVid.classList.add('hidden');
       lbVid.innerHTML = '';
