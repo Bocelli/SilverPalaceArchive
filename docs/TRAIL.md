@@ -114,3 +114,6 @@ curl -s "https://bocelli.github.io/SilverPalaceArchive/?cb=$(date +%s)" | grep -
 | 2026-12-05 | `09bf76b` | `sync_spvault.js` (`recent` con multimedia), `status.html` (testo sezione, etichetta Asset) | Le ultime aggiunte dello status promettevano le voci di Novità senza gli asset: ora li includono e il testo corrisponde |
 | 2026-12-05 | `11e745e` | `index.html` (`whatsnew-count`, `unreadWhatsNew`, `markWhatsNewSeen`, visto per id) | Il pallino non diceva quante novità ci fossero: ora è un contatore (99+ oltre 99) che si azzera all'apertura |
 | 2026-12-05 | `ec2361c` | `index.html` (`whatsNewUnread`, pill sulle chip, `whatsnew.unread`) | Le chip mostravano solo il totale: ora dicono anche quante voci di quel tipo erano non viste all'apertura |
+| 2026-12-05 | `e0e4117` | `sync_spvault.js`, `data/*.json`, `docs/DATA-CONTRACT.md` | Il sync copiava l'inglese in `desc_it`/`def_it`: ora i campi restano vuoti e la UI etichetta la lingua dell'originale |
+| 2026-12-05 | `dd74ebf` | `index.html` (gruppi per giorno, routine `#/novita`, focus trap) | 161 voci in un elenco piatto: ora intestazioni di giorno, asset in fondo a parità di data, back che chiude il pannello |
+| 2026-12-05 | `dbe5202` | `status.html` (`renderLastRun`) | La pagina di stato non distingueva 'sync mai girato' da 'contenuto invariato': ora mostra l'ultimo run del workflow |
