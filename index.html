@@ -219,7 +219,7 @@
              class="relative flex items-center gap-1.5 px-1 sm:px-2 py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
             <span class="hidden sm:inline" data-i18n="nav.whatsnew">Novità</span>
-            <span id="whatsnew-dot" class="hidden absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-gold"></span>
+            <span id="whatsnew-count" class="hidden absolute -top-1.5 -right-2 min-w-[18px] h-[18px] px-1 rounded-full bg-gold text-canvas text-[10px] font-bold leading-[18px] text-center shadow">0</span>
           </button>
           <a href="status.html" aria-label="Stato archivio e drift del vault" title="Stato archivio e drift del vault"
              class="relative flex items-center gap-1.5 px-1 sm:px-2 py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
@@ -4016,6 +4016,7 @@
       renderLexicon();
       renderMultimedia();
       if (whatsNewOpen) renderWhatsNew();
+      refreshWhatsNewBadge();
       if (activeChar) {
         renderCreatorNotes(activeChar);
         document.getElementById('drawer-title').innerText = titleOf(activeChar);
@@ -4039,7 +4040,7 @@
       applyChrome();
       renderHeaderRegister();
       route();
-      refreshWhatsNewDot();
+      refreshWhatsNewBadge();
       refreshStatusDot();
 
       // Esc chiude un livello per volta: prima il lightbox, poi il sommario tag, poi la scheda.
@@ -4103,7 +4104,7 @@
     // --- NOVITA: le ultime aggiunte del vault, ognuna cliccabile ---
     let whatsNewOpen = false;
     let whatsNewFilter = 'all';
-    const WHATSNEW_SEEN_KEY = 'sdb_whatsnew_seen';
+    const WHATSNEW_SEEN_KEY = 'sdb_whatsnew_seen_ids';
     const WHATSNEW_TYPES = ['character', 'npc', 'faction', 'post', 'term', 'multimedia'];
 
     function whatsNewEntries() {
@@ -4118,18 +4119,34 @@
       return rows.sort((a, b) => b.date.localeCompare(a.date));
     }
 
-    function latestWhatsNew() {
-      const rows = whatsNewEntries();
-      return rows.length ? rows[0].date : '';
+    // Una voce e' "vista" per identita' (tipo + nome + data): cosi' anche
+    // un'aggiunta con la stessa data delle altre risulta nuova.
+    function whatsNewKey(r) {
+      return r.kind + '|' + r.name + '|' + r.date;
     }
 
-    function refreshWhatsNewDot() {
-      const dot = document.getElementById('whatsnew-dot');
-      if (!dot) return;
-      let seen = '';
-      try { seen = localStorage.getItem(WHATSNEW_SEEN_KEY) || ''; } catch (_) {}
-      const latest = latestWhatsNew();
-      dot.classList.toggle('hidden', !latest || latest <= seen);
+    function seenWhatsNew() {
+      try { return new Set(JSON.parse(localStorage.getItem(WHATSNEW_SEEN_KEY) || '[]')); }
+      catch (_) { return new Set(); }
+    }
+
+    function unreadWhatsNew() {
+      const seen = seenWhatsNew();
+      return whatsNewEntries().filter(r => !seen.has(whatsNewKey(r)));
+    }
+
+    function markWhatsNewSeen() {
+      try { localStorage.setItem(WHATSNEW_SEEN_KEY, JSON.stringify(whatsNewEntries().map(whatsNewKey))); } catch (_) {}
+    }
+
+    function refreshWhatsNewBadge() {
+      const badge = document.getElementById('whatsnew-count');
+      if (!badge) return;
+      const n = unreadWhatsNew().length;
+      badge.textContent = n > 99 ? '99+' : String(n);
+      badge.classList.toggle('hidden', n === 0);
+      const btn = document.getElementById('whatsnew-btn');
+      if (btn) btn.setAttribute('aria-label', n ? t('nav.whatsnew') + ' (' + n + ')' : t('nav.whatsnew'));
     }
 
     function refreshStatusDot() {
@@ -4192,8 +4209,8 @@
       drawer.classList.remove('opacity-0', 'pointer-events-none');
       document.body.style.overflow = 'hidden';
       whatsNewOpen = true;
-      try { localStorage.setItem(WHATSNEW_SEEN_KEY, latestWhatsNew()); } catch (_) {}
-      refreshWhatsNewDot();
+      markWhatsNewSeen();
+      refreshWhatsNewBadge();
     }
 
     function closeWhatsNew() {
