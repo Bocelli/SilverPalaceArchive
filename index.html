@@ -609,13 +609,14 @@
           <p class="text-[10px] uppercase tracking-wider text-muted" data-i18n="whatsnew.eyebrow">Ultime aggiunte dal vault</p>
           <h2 id="whatsnew-title" class="font-serif text-xl font-semibold text-white truncate">Novità</h2>
           <p id="whatsnew-sub" class="text-[11px] text-muted mt-0.5"></p>
+          <button id="whatsnew-markall" type="button" onclick="markAllWhatsNewSeen()" class="hidden mt-1.5 text-[11px] font-medium text-gold hover:text-white underline underline-offset-2 transition-colors" data-i18n="whatsnew.markall">Segna tutto come letto</button>
         </div>
         <button id="whatsnew-close" onclick="closeWhatsNew()" class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-gold hover:bg-surface-raised border border-border/70 hover:border-gold/50 transition-colors flex-shrink-0">
           <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
           <span data-i18n="ui.back">Indietro</span>
         </button>
       </div>
-      <div id="whatsnew-filters" class="flex-shrink-0 flex items-center gap-2 overflow-x-auto no-scrollbar px-4 sm:px-6 py-3 border-b border-border text-xs"></div>
+      <div id="whatsnew-filters" class="flex-shrink-0 flex flex-wrap items-center gap-2 px-4 sm:px-6 py-3 border-b border-border text-xs"></div>
       <div id="whatsnew-body" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-2"></div>
     </div>
   </div>
@@ -3786,6 +3787,7 @@
         'whatsnew.type.multimedia': 'Asset',
         'whatsnew.filter.all': 'Tutti',
         'whatsnew.unread': 'non viste',
+        'whatsnew.markall': 'Segna tutto come letto',
         'header.eyebrow': 'Archivio ufficiale',
         'header.tagline': 'Dossier investigativi, cronache e lore del multiverso',
         'register.cases': 'fascicoli',
@@ -3876,6 +3878,7 @@
         'whatsnew.type.multimedia': 'Asset',
         'whatsnew.filter.all': 'All',
         'whatsnew.unread': 'unread',
+        'whatsnew.markall': 'Mark all as read',
         'header.eyebrow': 'Official archive',
         'header.tagline': 'Investigative dossiers, chronicles and multiverse lore',
         'register.cases': 'files',
@@ -4211,12 +4214,28 @@
       setTimeout(() => el.classList.remove('is-new', 'is-seen'), 450);
     }
 
+    // "Segna tutto come letto": svuota il counter e toglie l'alone alle schede.
+    function markAllWhatsNewSeen() {
+      const rows = whatsNewEntries();
+      if (!rows.length) return;
+      const seen = seenWhatsNew();
+      rows.forEach(r => seen.add(whatsNewKey(r)));
+      try { localStorage.setItem(WHATSNEW_SEEN_KEY, JSON.stringify([...seen])); } catch (_) {}
+      document.querySelectorAll('#roster-grid article.is-new').forEach(el => fadeCardGlow(el));
+      refreshWhatsNewBadge();
+      if (whatsNewOpen) renderWhatsNew();
+      const closeBtn = document.getElementById('whatsnew-close');
+      if (closeBtn) closeBtn.focus({ preventScroll: true });
+    }
+
     function refreshWhatsNewBadge() {
       const badge = document.getElementById('whatsnew-count');
       if (!badge) return;
       const n = unreadWhatsNew().length;
       badge.textContent = n > 99 ? '99+' : String(n);
       badge.classList.toggle('hidden', n === 0);
+      const markAll = document.getElementById('whatsnew-markall');
+      if (markAll) markAll.classList.toggle('hidden', n === 0);
       const btn = document.getElementById('whatsnew-btn');
       if (btn) btn.setAttribute('aria-label', n ? t('nav.whatsnew') + ' (' + n + ')' : t('nav.whatsnew'));
     }
