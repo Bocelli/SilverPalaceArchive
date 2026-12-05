@@ -351,6 +351,26 @@ charFolders.forEach(name => {
   const hiddenRaw = hiddenFile ? fs.readFileSync(path.join(cDir, hiddenFile), 'utf8') : '';
   const drip = splitBilingual(dripRaw);
   const hidden = hiddenRaw ? splitBilingual(hiddenRaw) : { en: '', it: '' };
+  // "Note Aggiuntive": appunti liberi del vault, non prosa della bio. La voce "Appunti"
+  // del fascicolo mostra questo campo: senza estrarlo la sezione finiva solo nel drift.
+  const notesIn = raw => {
+    const lines = raw.split('\n');
+    const i = lines.findIndex(l => /^######\s*note aggiuntive\s*$/i.test(l.trim()));
+    if (i < 0) return '';
+    const out = [];
+    for (let j = i + 1; j < lines.length && !/^######\s/.test(lines[j]); j++) out.push(lines[j]);
+    return cleanObsidianProse(out.join('\n')).trim();
+  };
+  const bilingualSegments = raw => {
+    const m = raw.match(/(?:^|\n)(?:#{1,6}\s*)?Traduzion[ie](?:\s+Italian[ae])?\s*(?:\n|$)/i);
+    return m ? { en: raw.slice(0, m.index), it: raw.slice(m.index + m[0].length) } : { en: raw, it: '' };
+  };
+  const charNotes = { it: '', en: '' };
+  files.filter(f => f.endsWith('.md')).forEach(f => {
+    const seg = bilingualSegments(fs.readFileSync(path.join(cDir, f), 'utf8'));
+    if (!charNotes.en) charNotes.en = notesIn(seg.en);
+    if (seg.it && !charNotes.it) charNotes.it = notesIn(seg.it);
+  });
 
   const enLines = drip.en.split('\n').map(l => l.trim()).filter(Boolean);
   const itLines = drip.it.split('\n').map(l => l.trim()).filter(Boolean);
@@ -466,7 +486,8 @@ charFolders.forEach(name => {
     hidden_bio_it: cleanBio(hidden.it, hiddenTitleIt, name),
     hidden_bio_en: cleanBio(hidden.en, hiddenTitleEn, name),
     hidden_story_it: cleanBio(hidden.it, hiddenTitleIt, name),
-    hidden_story_en: cleanBio(hidden.en, hiddenTitleEn, name),
+    creator_notes_it: charNotes.it,
+    creator_notes_en: charNotes.en,
     drip_img: dripImg,
     profile_img: profileImg,
     thumb: thumbPath(profileImg || dripImg),
@@ -853,7 +874,7 @@ ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()
   if (!knownRoots.has(r)) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });
 
-const knownSections = new Set(['traduzione', 'traduzioni', 'immagini', 'immagine', 'tags', 'tag', 'post', 'video', 'media', 'fonti', 'link', 'data di creazione']);
+const knownSections = new Set(['traduzione', 'traduzioni', 'immagini', 'immagine', 'tags', 'tag', 'post', 'video', 'media', 'fonti', 'link', 'data di creazione', 'note aggiuntive']);
 // "Immagini e Link", "Immagini & Link", "Immagini/Link": ogni parte deve essere nota.
 // L'estrazione asset non dipende dal titolo (va per nome file), qui conta solo il rumore nel drift.
 function isKnownSection(heading) {

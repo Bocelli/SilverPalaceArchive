@@ -1,14 +1,6 @@
 {
-  "version": "spvault_sync_3c74f1b98e9d",
-  "generated_at": "2026-12-02T02:35:21.815Z",
-  "count": 1,
-  "items": [
-    {
-      "type": "sezione-non-mappata",
-      "title": "Sezione \"Note Aggiuntive\" in Tinsley/Tinsley Acquaintance Intel.md",
-      "location": "vault/content/Personaggi/Tinsley/Tinsley Acquaintance Intel.md",
-      "why": "Questa sezione del vault non ha una UI dedicata: va aggiunta una tab o mappata.",
-      "preview": "Note Aggiuntive"
-    }
-  ]
+  "version": "spvault_sync_cd0ebaba1dbb",
+  "generated_at": "2026-12-05T11:02:48.647Z",
+  "count": 0,
+  "items": []
 }
