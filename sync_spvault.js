@@ -1048,7 +1048,8 @@ const recent = [
   ...npcs.map(n => ({ kind: 'npc', name: n.name, date: n.changed_at, hash: '#/personaggi/npc' })),
   ...allFactions.filter(f => !f.derived).map(f => ({ kind: 'faction', name: f.name, date: f.changed_at, hash: '#/fazioni' })),
   ...dispatches.map(d => ({ kind: 'post', name: d.title, date: d.changed_at, hash: '#/timeline' })),
-  ...lexicon.map(l => ({ kind: 'term', name: l.term, date: l.changed_at, hash: '#/lessico' }))
+  ...lexicon.map(l => ({ kind: 'term', name: l.term, date: l.changed_at, hash: '#/lessico' })),
+  ...multimedia.map(m => ({ kind: 'multimedia', name: m.title, date: m.changed_at, hash: '#/multimedia' }))
 ].filter(r => r.date).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
 const archive = { version, generated_at: generatedAt, drift_count: DRIFT.length, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, multimedia };
 fs.writeFileSync(path.join(DATA_DIR, 'archive.json'), JSON.stringify(archive, null, 2), 'utf8');
