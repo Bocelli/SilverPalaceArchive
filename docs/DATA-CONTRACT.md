@@ -61,7 +61,7 @@ il drift detector lo accetta come equivalente di `###### Immagini`.
 | `hidden_title_*`, `hidden_bio_*` | string | se `has_hidden` | |
 | `profile_img`, `drip_img`, `hidden_imgs[]`, `intel_imgs[]`, `official_art` | path | no | relativi alla root del sito; `intel_imgs[]` = art delle pagine Acquaintance Intel |
 | `thumb`, `thumb_hidden`, `thumb_official` | path | no | generati in `_thumbs/` |
-| `creator_notes_it` / `creator_notes_en` | string | no | da `###### Note Aggiuntive` nei `.md` della cartella (voce **Appunti** del fascicolo); la lingua dipende dallo spezzone in cui compare la sezione |
+| `creator_notes_it` / `creator_notes_en` | string | no | da `###### Note Aggiuntive` nei `.md` della cartella (voce **Appunti** del fascicolo); la lingua dipende dallo spezzone in cui compare la sezione. Se la lingua dell'interfaccia manca, la UI mostra l'originale con l'etichetta della lingua («Testo originale in inglese»), non lo spaccia per traduzione |
 | `trailer_url`, `x_url` | url | no | |
 | `date` | `YYYY-MM-DD` | no | dal commit del file |
 | `tags[]` | string | sì | |

@@ -544,6 +544,7 @@
               </div>
             </div>
 
+            <p id="drawer-creator-notes-lang" class="hidden text-[11px] uppercase tracking-wider text-muted font-semibold"></p>
             <p id="drawer-creator-notes" class="text-sm text-slate-200 leading-relaxed font-sans italic border-l-2 border-gold pl-3">
               ...
             </p>
@@ -3821,6 +3822,7 @@
       renderLexicon();
       renderMultimedia();
       if (activeChar) {
+        renderCreatorNotes(activeChar);
         document.getElementById('drawer-title').innerText = currentLocale === 'it' ? activeChar.title_it : activeChar.title_en;
         document.getElementById('drawer-quote').innerText = currentLocale === 'it' ? activeChar.quote_it : activeChar.quote_en;
         const hiddenTitleEl = document.getElementById('drawer-hidden-title');
@@ -4262,6 +4264,28 @@
     // Il drawer chiude con un ritardo di 320ms per l'animazione: se nel frattempo
     // se ne apre un altro, il timer va annullato o richiude quello appena aperto.
     let drawerCloseTimer = null;
+    // La nota del vault puo' esistere in una sola lingua: il fallback lo dichiara,
+    // invece di far passare l'italiano per inglese (o viceversa).
+    function renderCreatorNotes(c) {
+      const notesIt = c.creator_notes_it || '';
+      const notesEn = c.creator_notes_en || '';
+      const notesLang = currentLocale === 'it' ? (notesIt ? 'it' : 'en') : (notesEn ? 'en' : 'it');
+      const notes = notesLang === 'en' ? notesEn : notesIt;
+      const labelEl = document.getElementById('drawer-creator-notes-lang');
+      const foreign = !!notes && notesLang !== currentLocale;
+      if (labelEl) {
+        const langName = { it: { it: 'italiano', en: 'Italian' }, en: { it: 'inglese', en: 'English' } }[notesLang];
+        labelEl.classList.toggle('hidden', !foreign);
+        labelEl.innerText = foreign
+          ? (currentLocale === 'it' ? 'Testo originale in ' + langName.it + ' (non tradotto)' : 'Original text in ' + langName.en + ' (not translated)')
+          : '';
+      }
+      document.getElementById('drawer-creator-notes').innerText = notes
+        || (currentLocale === 'it'
+          ? "Nessun appunto personale registrato nel vault per questo fascicolo. Puoi discutere le teorie e i misteri sul server Discord di CatalystOnline."
+          : "No personal notes recorded in the vault for this file yet.");
+    }
+
     function _openCharacterDrawer(id) {
       const c = cases.find(item => item.id === id);
       if (!c) return;
@@ -4281,13 +4305,7 @@
 
       document.getElementById('drawer-bio-it').innerText = c.bio_it;
       document.getElementById('drawer-bio-en').innerText = c.bio_en;
-      const creatorNotes = currentLocale === 'it'
-        ? (c.creator_notes_it || c.creator_notes_en)
-        : (c.creator_notes_en || c.creator_notes_it);
-      document.getElementById('drawer-creator-notes').innerText = creatorNotes
-        || (currentLocale === 'it'
-          ? "Nessun appunto personale registrato nel vault per questo fascicolo. Puoi discutere le teorie e i misteri sul server Discord di CatalystOnline."
-          : "No personal notes recorded in the vault for this file yet.");
+      renderCreatorNotes(c);
       document.getElementById('drawer-media-title').innerText = (c.trailer_title || "Trailer Ufficiale").replace('//', '—');
       
       const ytId = extractYouTubeId(c.trailer_url || "ZcDBkBs7J6g");
