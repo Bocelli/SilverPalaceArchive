@@ -3805,8 +3805,8 @@
       renderMultimedia();
       if (activeChar) {
         renderCreatorNotes(activeChar);
-        document.getElementById('drawer-title').innerText = currentLocale === 'it' ? activeChar.title_it : activeChar.title_en;
-        document.getElementById('drawer-quote').innerText = currentLocale === 'it' ? activeChar.quote_it : activeChar.quote_en;
+        document.getElementById('drawer-title').innerText = titleOf(activeChar);
+        setDrawerQuote(document.getElementById('drawer-quote'), activeChar.quote_it, activeChar.quote_en);
         renderHiddenSection(activeChar);
       }
     }
@@ -3970,7 +3970,7 @@
       }
 
       grid.innerHTML = filtered.map(c => {
-        const title = currentLocale === 'it' ? c.title_it : c.title_en;
+        const title = titleOf(c);
         const src = c.thumb || c.profile_img || c.drip_img;
         return `
           <article data-open-char="${esc(c.id)}" role="button" tabindex="0"
@@ -4254,6 +4254,17 @@
       return { text, lang: text ? lang : '', label: foreign ? t('bilingual.original.' + lang) : '' };
     }
 
+    // Il titolo è un nome: se manca la lingua corrente si usa l'altra, mai una riga vuota.
+    const titleOf = (c) => (c ? (currentLocale === 'it' ? (c.title_it || c.title_en) : (c.title_en || c.title_it)) : '') || '';
+
+    // La citazione invece non si traduce a vista: se manca in questa lingua resta nascosta.
+    function setDrawerQuote(el, it, en) {
+      if (!el) return;
+      const text = (currentLocale === 'it' ? it : en) || '';
+      el.innerText = text;
+      el.classList.toggle('hidden', !String(text).trim());
+    }
+
     // La nota del vault puo' esistere in una sola lingua: il fallback lo dichiara,
     // invece di far passare l'italiano per inglese (o viceversa).
     // Tab Segrete: titolo e prosa possono esistere in una lingua sola, e il fallback
@@ -4290,8 +4301,8 @@
       if (breadcrumbEl) breadcrumbEl.innerText = c.name;
 
       document.getElementById('drawer-name').innerText = c.name;
-      document.getElementById('drawer-title').innerText = currentLocale === 'it' ? c.title_it : c.title_en;
-      document.getElementById('drawer-quote').innerText = currentLocale === 'it' ? c.quote_it : c.quote_en;
+      document.getElementById('drawer-title').innerText = titleOf(c);
+      setDrawerQuote(document.getElementById('drawer-quote'), c.quote_it, c.quote_en);
       document.getElementById('drawer-portrait').src = c.drip_img || c.profile_img;
       document.getElementById('drawer-faction-badge').innerText = c.faction;
       const drawerFactionEl = document.getElementById('drawer-faction'); if (drawerFactionEl) drawerFactionEl.innerText = c.faction;
@@ -4567,7 +4578,10 @@
           : '';
         month = monthKey;
 
-        const desc = currentLocale === 'it' ? (d.desc_it || d.desc_en) : (d.desc_en || d.desc_it);
+        const desc = bilingualText(d.desc_it || '', d.desc_en || '');
+        const descLabel = desc.label
+          ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold">${esc(desc.label)}</p>`
+          : '';
         const isVideo = (d.type || '').includes('Trailer') || (d.type || '').includes('Video') || (d.link && d.link.includes('youtube'));
         const cover = d.thumb || d.cover_img;
         const sourceCta = d.link
@@ -4590,7 +4604,8 @@
               </div>` : ''}
             <div class="space-y-1.5">
               <h3 class="font-serif font-semibold text-xl sm:text-2xl text-white tracking-tight">${esc(d.title)}</h3>
-              <p class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line">${esc(desc)}</p>
+              ${descLabel}
+              ${desc.text ? `<p class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line">${esc(desc.text)}</p>` : ''}
             </div>
             ${d.tags && d.tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${d.tags.map(tag => `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
           </div>`;
@@ -4722,7 +4737,7 @@
       if (!total) parts.push('<p class="text-sm text-muted">' + esc(t('tag.empty')) + '</p>');
 
       parts.push(tagSection(t('tag.section.cases'), entry.cases.map(c =>
-        tagRow(c.name, currentLocale === 'it' ? c.title_it : c.title_en, "openLinkedCharacter('" + esc(c.id) + "')"))));
+        tagRow(c.name, titleOf(c), "openLinkedCharacter('" + esc(c.id) + "')"))));
       parts.push(tagSection(t('tag.section.npcs'), entry.npcs.map(n =>
         tagRow(n.name, (n.links || []).map(l => l.label).join(' · '), "openLinkedNpc('" + esc(n.id) + "')"))));
       parts.push(tagSection(t('tag.section.factions'), entry.factions.map(f =>
@@ -4838,7 +4853,10 @@
       const items = [...lexicon].sort((a, b) =>
         catOrder.indexOf(a.category) - catOrder.indexOf(b.category) || String(a.term).localeCompare(String(b.term)));
       container.innerHTML = items.map(l => {
-        const def = (currentLocale === 'it' ? (l.def_it || l.def_en || l.def) : (l.def_en || l.def_it || l.def)) || '';
+        const def = bilingualText(l.def_it || '', l.def_en || '');
+        const defLabel = def.label
+          ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold">${esc(def.label)}</p>`
+          : '';
         // una nota di soli tag non ha prosa: la card resta e mostra i tag
         const tags = Array.isArray(l.tags) ? l.tags : [];
 
@@ -4857,7 +4875,8 @@
               ` : ''}
               <span class="text-xs font-medium text-muted inline-block">${esc(categoryLabel(l.category))}</span>
               <h4 class="font-serif font-semibold text-lg text-white pt-0.5">${esc(l.term)}</h4>
-              ${def ? `<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line font-sans">${def}</p>` : ''}
+              ${defLabel}
+              ${def.text ? `<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line font-sans">${esc(def.text)}</p>` : ''}
               ${tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${tags.map(tag => `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
             </div>
           </div>
