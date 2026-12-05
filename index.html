@@ -4264,23 +4264,31 @@
     // Il drawer chiude con un ritardo di 320ms per l'animazione: se nel frattempo
     // se ne apre un altro, il timer va annullato o richiude quello appena aperto.
     let drawerCloseTimer = null;
+    // Testo bilingue con la lingua dichiarata: se il vault ha una sola versione,
+    // l'etichetta dice in che lingua si sta leggendo (note e descrizioni fazioni).
+    function bilingualText(it, en) {
+      const lang = currentLocale === 'it' ? (it ? 'it' : 'en') : (en ? 'en' : 'it');
+      const text = (lang === 'en' ? en : it) || '';
+      const names = { it: { it: 'italiano', en: 'Italian' }, en: { it: 'inglese', en: 'English' } }[lang];
+      const foreign = !!text && lang !== currentLocale;
+      return {
+        text,
+        label: foreign
+          ? (currentLocale === 'it' ? 'Testo originale in ' + names.it + ' (non tradotto)' : 'Original text in ' + names.en + ' (not translated)')
+          : ''
+      };
+    }
+
     // La nota del vault puo' esistere in una sola lingua: il fallback lo dichiara,
     // invece di far passare l'italiano per inglese (o viceversa).
     function renderCreatorNotes(c) {
-      const notesIt = c.creator_notes_it || '';
-      const notesEn = c.creator_notes_en || '';
-      const notesLang = currentLocale === 'it' ? (notesIt ? 'it' : 'en') : (notesEn ? 'en' : 'it');
-      const notes = notesLang === 'en' ? notesEn : notesIt;
+      const notes = bilingualText(c.creator_notes_it || '', c.creator_notes_en || '');
       const labelEl = document.getElementById('drawer-creator-notes-lang');
-      const foreign = !!notes && notesLang !== currentLocale;
       if (labelEl) {
-        const langName = { it: { it: 'italiano', en: 'Italian' }, en: { it: 'inglese', en: 'English' } }[notesLang];
-        labelEl.classList.toggle('hidden', !foreign);
-        labelEl.innerText = foreign
-          ? (currentLocale === 'it' ? 'Testo originale in ' + langName.it + ' (non tradotto)' : 'Original text in ' + langName.en + ' (not translated)')
-          : '';
+        labelEl.classList.toggle('hidden', !notes.label);
+        labelEl.innerText = notes.label;
       }
-      document.getElementById('drawer-creator-notes').innerText = notes
+      document.getElementById('drawer-creator-notes').innerText = notes.text
         || (currentLocale === 'it'
           ? "Nessun appunto personale registrato nel vault per questo fascicolo. Puoi discutere le teorie e i misteri sul server Discord di CatalystOnline."
           : "No personal notes recorded in the vault for this file yet.");
@@ -4616,6 +4624,7 @@
       });
       container.innerHTML = factionCards.filter(factionHasText).map(f => {
         const hasBanner = !!f.banner;
+        const about = bilingualText(f.desc_it || f.desc || '', f.desc_en || '');
         const members = cases.filter(c => c.faction && c.faction.toLowerCase().trim() === f.name.toLowerCase().trim());
 
         return `
@@ -4643,7 +4652,8 @@
                 </button>
               </div>
 
-              <p class="text-sm text-slate-300 leading-relaxed font-sans pt-1 whitespace-pre-line">${esc(currentLocale === 'it' ? (f.desc_it || f.desc || f.desc_en) : (f.desc_en || f.desc_it || f.desc))}</p>
+              ${about.label ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold pt-1">${esc(about.label)}</p>` : ''}
+              <p class="text-sm text-slate-300 leading-relaxed font-sans pt-1 whitespace-pre-line">${esc(about.text)}</p>
             </div>
 
             <div class="space-y-2 pt-2">

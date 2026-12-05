@@ -68,6 +68,8 @@ il drift detector lo accetta come equivalente di `###### Immagini`.
 
 ### factions[]
 `name`, `alias`, `desc_it`, `desc_en`, `banner`, `tags`.
+Come le note del fascicolo, la descrizione si mostra nella lingua disponibile: se manca quella dell'interfaccia,
+la card dichiara la lingua originale invece di far passare l'italiano per inglese.
 Con `desc_it` e `desc_en` entrambe vuote la fazione non compare (tab Fazioni, registro in testa, sezione Fazioni del sommario tag):
 non serve nasconderla a mano, riappare al primo sync che riempie la prosa.
 Le fazioni senza cartella nel vault ma presenti nei tag dei personaggi esistono solo come
