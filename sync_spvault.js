@@ -106,6 +106,9 @@ function rel(p) {
 // ---------------------------------------------------------------- markdown
 
 const TRAILING_SECTION = /(?:^|\n)(?:#{1,6}\s*)?(?:Post|Video|Immagin[ie].*|Media.*|Font[ie].*|Tag[s]?.*|Link[s]?.*|\*?Data di creazione:?.*)\s*(?:\n|$)/i;
+// Il confine fra la parte inglese e quella italiana del vault: definito una volta sola,
+// lo usano sia la prosa (splitBilingual) sia l'estrazione delle note.
+const TRADUZIONE_SPLIT = /(?:^|\n)(?:#{1,6}\s*)?Traduzion[ie](?:\s+Italian[ae])?\s*(?:\n|$)/i;
 
 function cleanObsidianProse(text) {
   if (!text) return '';
@@ -126,21 +129,25 @@ function cleanObsidianProse(text) {
   return t;
 }
 
+// Spezzoni grezzi en/it: prosa non ancora pulita, sezioni finali comprese.
+function bilingualSegments(raw) {
+  if (!raw) return { en: '', it: '' };
+  const split = raw.match(TRADUZIONE_SPLIT);
+  return split
+    ? { en: raw.slice(0, split.index), it: raw.slice(split.index + split[0].length) }
+    : { en: raw, it: '' };
+}
+
 function splitBilingual(raw) {
   if (!raw) return { en: '', it: '' };
-  const split = raw.match(/(?:^|\n)(?:#{1,6}\s*)?Traduzion[ie](?:\s+Italian[ae])?\s*(?:\n|$)/i);
-  let en = raw;
-  let it = '';
-  if (split) {
-    en = raw.slice(0, split.index);
-    const after = raw.slice(split.index + split[0].length);
-    const cut = after.match(TRAILING_SECTION);
-    it = cut ? after.slice(0, cut.index) : after;
-  } else {
-    const cut = en.match(TRAILING_SECTION);
-    if (cut) en = en.slice(0, cut.index);
-  }
-  return { en: cleanObsidianProse(en), it: cleanObsidianProse(it) };
+  const seg = bilingualSegments(raw);
+  // Tag, Link, Data di creazione chiudono la prosa: il taglio non riguarda le note
+  const tail = seg.it || seg.en;
+  const cut = tail.match(TRAILING_SECTION);
+  const prose = cut ? tail.slice(0, cut.index) : tail;
+  return seg.it
+    ? { en: cleanObsidianProse(seg.en), it: cleanObsidianProse(prose) }
+    : { en: cleanObsidianProse(prose), it: '' };
 }
 
 function extractQuote(text) {
@@ -360,10 +367,6 @@ charFolders.forEach(name => {
     const out = [];
     for (let j = i + 1; j < lines.length && !/^######\s/.test(lines[j]); j++) out.push(lines[j]);
     return cleanObsidianProse(out.join('\n')).trim();
-  };
-  const bilingualSegments = raw => {
-    const m = raw.match(/(?:^|\n)(?:#{1,6}\s*)?Traduzion[ie](?:\s+Italian[ae])?\s*(?:\n|$)/i);
-    return m ? { en: raw.slice(0, m.index), it: raw.slice(m.index + m[0].length) } : { en: raw, it: '' };
   };
   const charNotes = { it: '', en: '' };
   files.filter(f => f.endsWith('.md')).forEach(f => {
