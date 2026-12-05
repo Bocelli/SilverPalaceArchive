@@ -487,20 +487,11 @@
               <span id="drawer-hidden-title" class="font-serif font-semibold text-gold text-base sm:text-lg"></span>
               <span class="px-2 py-0.5 rounded bg-canvas border border-border text-xs text-muted">Silver Palace Confidential</span>
             </div>
-            <p id="drawer-hidden-lang" class="hidden text-[11px] uppercase tracking-wider text-muted font-semibold"></p>
 
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <!-- IT -->
-              <div id="drawer-hidden-it" class="p-3.5 rounded-lg bg-canvas/80 border border-border space-y-1.5">
-                <span class="text-xs font-medium text-slate-400">Traduzione Italiana (Catalyst)</span>
-                <p id="drawer-hidden-story-it" class="text-sm text-slate-200 leading-relaxed font-sans whitespace-pre-line"></p>
-              </div>
-              <!-- EN -->
-              <div id="drawer-hidden-en" class="p-3.5 rounded-lg bg-canvas/40 border border-border space-y-1.5">
-                <span class="text-xs font-medium text-muted">Testo Originale Elementa (EN)</span>
-                <p id="drawer-hidden-story-en" class="text-sm text-slate-400 leading-relaxed font-sans whitespace-pre-line"></p>
-              </div>
+            <div class="p-3.5 rounded-lg bg-canvas/80 border border-border space-y-1.5">
+              <span id="drawer-hidden-source" class="text-xs font-medium text-slate-400"></span>
+              <p id="drawer-hidden-story" class="text-sm text-slate-200 leading-relaxed font-sans whitespace-pre-line"></p>
             </div>
 
           </div>
@@ -3619,6 +3610,8 @@
         'bilingual.original.en': 'Testo originale in inglese (non tradotto)',
         'hidden.title.fallback': 'Dossier Segreto',
         'hidden.empty': 'Nessun estratto delle Pagine Nascoste disponibile al momento.',
+        'hidden.source.it': 'Traduzione Italiana (Catalyst)',
+        'hidden.source.en': 'Testo Originale Elementa (EN)',
         'view.npcs.search': 'Cerca nome, bio, tag e legami',
         'search.characters.aria': 'Cerca nome, fazione, titolo, lore e note',
         'search.npcs.aria': 'Cerca nome, bio, tag e legami degli NPC',
@@ -3693,6 +3686,8 @@
         'bilingual.original.en': 'Original text in English (not translated)',
         'hidden.title.fallback': 'Secret Dossier',
         'hidden.empty': 'No Hidden Pages lore excerpt currently available.',
+        'hidden.source.it': 'Italian Translation (Catalyst)',
+        'hidden.source.en': 'Elementa Original Text (EN)',
         'view.npcs.search': 'Search name, bio, tags and links',
         'search.characters.aria': 'Search name, faction, title, lore and notes',
         'search.npcs.aria': 'Search NPC name, bio, tags and links',
@@ -3741,8 +3736,6 @@
       };
       show('drawer-bio-it-wrap', currentLocale === 'it');
       show('drawer-bio-en-wrap', currentLocale === 'en');
-      show('drawer-hidden-it', currentLocale === 'it');
-      show('drawer-hidden-en', currentLocale === 'en');
     }
 
     function applyChrome() {
@@ -4274,7 +4267,7 @@
       const lang = currentLocale === 'it' ? (it ? 'it' : 'en') : (en ? 'en' : 'it');
       const text = (lang === 'en' ? en : it) || '';
       const foreign = !!text && lang !== currentLocale;
-      return { text, label: foreign ? t('bilingual.original.' + lang) : '' };
+      return { text, lang: text ? lang : '', label: foreign ? t('bilingual.original.' + lang) : '' };
     }
 
     // La nota del vault puo' esistere in una sola lingua: il fallback lo dichiara,
@@ -4284,14 +4277,10 @@
     function renderHiddenSection(c) {
       const title = bilingualText(c.hidden_title_it || '', c.hidden_title_en || '');
       const story = bilingualText(c.hidden_story_it || '', c.hidden_story_en || '');
-      const text = story.text || t('hidden.empty');
       document.getElementById('drawer-hidden-title').innerText = title.text || t('hidden.title.fallback');
-      document.getElementById('drawer-hidden-story-it').innerText = text;
-      document.getElementById('drawer-hidden-story-en').innerText = text;
-      const langEl = document.getElementById('drawer-hidden-lang');
-      const label = title.label || story.label;
-      langEl.classList.toggle('hidden', !label);
-      langEl.innerText = label;
+      document.getElementById('drawer-hidden-story').innerText = story.text || t('hidden.empty');
+      // l'intestazione dice da dove viene il testo che si legge, cosi' non lo contraddice
+      document.getElementById('drawer-hidden-source').innerText = story.lang ? t('hidden.source.' + story.lang) : '';
     }
 
     function renderCreatorNotes(c) {
