@@ -241,7 +241,7 @@
           </a>
 
           <!-- Registro: le cifre vere dell'archivio, in linea sotto il nome -->
-          <div id="header-register" class="grid grid-cols-2 gap-x-4 gap-y-1 mt-2 sm:flex sm:flex-wrap sm:items-baseline sm:gap-x-5" aria-label="Registro dell'archivio"></div>
+          <div id="header-register" class="grid grid-cols-1 min-[360px]:grid-cols-2 gap-x-4 gap-y-1 mt-2 sm:flex sm:flex-wrap sm:items-baseline sm:gap-x-5" aria-label="Registro dell'archivio"></div>
         </div>
 
         <!-- Lingua e stato: utility del sito, non dati dell'archivio -->
@@ -4449,7 +4449,7 @@
         [assets, 'register.assets']
       ];
       el.innerHTML = cells.map(([n, key]) => `
-        <div class="flex items-baseline gap-1.5">
+        <div class="flex flex-wrap items-baseline gap-x-1.5">
           <span class="font-mono tabular-nums text-sm text-white leading-none">${n}</span>
           <span class="text-xs text-muted">${esc(t(key))}</span>
         </div>`).join('');
