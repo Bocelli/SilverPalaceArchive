@@ -1,6 +1,84 @@
 {
-  "version": "spvault_sync_ffdb90ad7f7c",
-  "generated_at": "2026-12-05T12:19:26.460Z",
-  "count": 0,
-  "items": []
+  "version": "spvault_sync_ab397f42759e",
+  "generated_at": "2026-12-09T21:03:01.905Z",
+  "count": 11,
+  "items": [
+    {
+      "type": "fazione-da-classificare",
+      "title": "Bentham: nessun tag di fazione riconosciuto",
+      "location": "content/Personaggi/Bentham/Betham Drip Marketing.md",
+      "why": "Tag presenti: bentham, secretary, quartznet. Aggiungi il tag canonico o una riga in FACTION_TAGS.",
+      "preview": "Bentham (Secretary) \n—— The Quartz Net —— --\n\"Silvernia's future hinges on many... 'controlled variables'. Perhaps you are one of them, Detective.\" -- \n\nA kind "
+    },
+    {
+      "type": "fazione-da-classificare",
+      "title": "Bentham: fazione \"Indipendente\" senza scheda",
+      "location": "content/Personaggi/Bentham",
+      "why": "La fazione compare nel roster ma non tra le fazioni censite (o derivate).",
+      "preview": "bentham, secretary, quartznet"
+    },
+    {
+      "type": "immagine-mancante",
+      "title": "Annuncio Live 1.0: copertina non trovata",
+      "location": "vault/content/Post Ufficiali/Eventi/Annunci/Annuncio Live 1.0.md",
+      "why": "Embed `![[…]]` presente ma il file non esiste in nessuna cartella indicizzata.",
+      "preview": "Annuncio Live 1.0.webp"
+    },
+    {
+      "type": "immagine-mancante",
+      "title": "Secret Trailer: copertina non trovata",
+      "location": "vault/content/Post Ufficiali/Trailers/Lore/Secret Trailer.md",
+      "why": "Embed `![[…]]` presente ma il file non esiste in nessuna cartella indicizzata.",
+      "preview": "Secret Trailer-3.webp"
+    },
+    {
+      "type": "categoria-post-nuova",
+      "title": "Nuova categoria di post: New Version",
+      "location": "content/Post Ufficiali/New Version",
+      "why": "La cartella non è in POST_CATEGORY: il post usa il nome cartella \"New Version\" come tipo e il filtro Timeline non lo conosce.",
+      "preview": "New Version"
+    },
+    {
+      "type": "cartella-vault",
+      "title": "Nuova cartella nel vault: Motives",
+      "location": "content/Motives",
+      "why": "Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.",
+      "preview": ""
+    },
+    {
+      "type": "sezione-non-mappata",
+      "title": "Sezione \"Note Extra\" in Red Rose/Red Rose Acquaintance Intel.md",
+      "location": "vault/content/Personaggi/Red Rose/Red Rose Acquaintance Intel.md",
+      "why": "Questa sezione del vault non ha una UI dedicata: va aggiunta una tab o mappata.",
+      "preview": "Note Extra"
+    },
+    {
+      "type": "categoria-asset-nuova",
+      "title": "Nuova categoria di asset: Concetti",
+      "location": "_multimedia/Concetti",
+      "why": "La cartella non è indicizzata in extractMultimedia: le immagini non compaiono in archivio.",
+      "preview": ""
+    },
+    {
+      "type": "categoria-asset-nuova",
+      "title": "Nuova categoria di asset: Trailers",
+      "location": "_multimedia/Trailers",
+      "why": "La cartella non è indicizzata in extractMultimedia: le immagini non compaiono in archivio.",
+      "preview": ""
+    },
+    {
+      "type": "categoria-asset-nuova",
+      "title": "Nuova categoria di asset: Personaggi/Concept Design",
+      "location": "_multimedia/Personaggi/Concept Design",
+      "why": "Sottocartella non indicizzata: le immagini non compaiono in archivio.",
+      "preview": ""
+    },
+    {
+      "type": "categoria-asset-nuova",
+      "title": "Nuova categoria di asset: Personaggi/Outfit Art",
+      "location": "_multimedia/Personaggi/Outfit Art",
+      "why": "Sottocartella non indicizzata: le immagini non compaiono in archivio.",
+      "preview": ""
+    }
+  ]
 }

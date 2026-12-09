@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (109 file in 13 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (150 file in 19 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -55,6 +55,27 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
   </div>
 </details>
 <details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Art Per Eventi/Release Countdown</span><span class="sp-media-count">4 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/art-per-eventi/release-countdown/10-days.jpg" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/release-countdown/10-days.jpg" alt="10 Days.jpg" loading="lazy" /></div>
+      <div class="sp-media-name" title="10 Days.jpg">10 Days.jpg</div>
+    </a>
+    <a href="/_multimedia/art-per-eventi/release-countdown/5-days.jpg" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/release-countdown/5-days.jpg" alt="5 Days.jpg" loading="lazy" /></div>
+      <div class="sp-media-name" title="5 Days.jpg">5 Days.jpg</div>
+    </a>
+    <a href="/_multimedia/art-per-eventi/release-countdown/7-days.jpg" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/release-countdown/7-days.jpg" alt="7 Days.jpg" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Days.jpg">7 Days.jpg</div>
+    </a>
+    <a href="/_multimedia/art-per-eventi/release-countdown/annuncio-live-1.0.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/release-countdown/annuncio-live-1.0.webp" alt="Annuncio Live 1.0.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Annuncio Live 1.0.webp">Annuncio Live 1.0.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
   <summary><span class="sp-media-folder-name">Art Per Fazioni</span><span class="sp-media-count">2 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/art-per-fazioni/river-constabulary-art.jpg" class="sp-media-card" data-no-popover="true">
@@ -103,19 +124,67 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Art Per Mappe</span><span class="sp-media-count">8 file</span></summary>
+  <summary><span class="sp-media-folder-name">Art Per Mappe</span><span class="sp-media-count">22 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/art-per-mappe/gourmet-market.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/gourmet-market.webp" alt="Gourmet Market.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Gourmet Market.webp">Gourmet Market.webp</div>
     </a>
+    <a href="/_multimedia/art-per-mappe/gravelkin-live-1.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/gravelkin-live-1.webp" alt="Gravelkin Live 1.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Gravelkin Live 1.webp">Gravelkin Live 1.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/gravelkin-live-2.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/gravelkin-live-2.webp" alt="Gravelkin Live 2.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Gravelkin Live 2.webp">Gravelkin Live 2.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/gravelkin-live-3.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/gravelkin-live-3.webp" alt="Gravelkin Live 3.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Gravelkin Live 3.webp">Gravelkin Live 3.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/gravelkin-live-4.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/gravelkin-live-4.webp" alt="Gravelkin Live 4.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Gravelkin Live 4.webp">Gravelkin Live 4.webp</div>
+    </a>
     <a href="/_multimedia/art-per-mappe/high-peers-e-spinotrodes.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/high-peers-e-spinotrodes.jpg" alt="High Peers e Spinotrodes.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="High Peers e Spinotrodes.jpg">High Peers e Spinotrodes.jpg</div>
     </a>
+    <a href="/_multimedia/art-per-mappe/high-peers-live-1.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/high-peers-live-1.webp" alt="High Peers Live 1.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="High Peers Live 1.webp">High Peers Live 1.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/high-peers-live-2.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/high-peers-live-2.webp" alt="High Peers Live 2.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="High Peers Live 2.webp">High Peers Live 2.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/high-peers-live-3.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/high-peers-live-3.webp" alt="High Peers Live 3.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="High Peers Live 3.webp">High Peers Live 3.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/high-peers-live-5.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/high-peers-live-5.webp" alt="High Peers Live 5.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="High Peers Live 5.webp">High Peers Live 5.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/high-peers-live-7.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/high-peers-live-7.webp" alt="High Peers live 7.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="High Peers live 7.webp">High Peers live 7.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/high-peers-live-8.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/high-peers-live-8.webp" alt="High Peers live 8.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="High Peers live 8.webp">High Peers live 8.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/high-peers-live-9.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/high-peers-live-9.webp" alt="High Peers live 9.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="High Peers live 9.webp">High Peers live 9.webp</div>
+    </a>
     <a href="/_multimedia/art-per-mappe/incinerator-abyss.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/incinerator-abyss.jpg" alt="Incinerator Abyss.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Incinerator Abyss.jpg">Incinerator Abyss.jpg</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/ispirazione-silvernia.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/ispirazione-silvernia.webp" alt="Ispirazione Silvernia.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Ispirazione Silvernia.webp">Ispirazione Silvernia.webp</div>
     </a>
     <a href="/_multimedia/art-per-mappe/silvernia-map-1.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/silvernia-map-1.webp" alt="Silvernia Map 1.webp" loading="lazy" /></div>
@@ -137,11 +206,65 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/toroid-spine-traid-fair.webp" alt="Toroid Spine Traid Fair.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Toroid Spine Traid Fair.webp">Toroid Spine Traid Fair.webp</div>
     </a>
+    <a href="/_multimedia/art-per-mappe/verdant-vale-live-1.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/verdant-vale-live-1.webp" alt="Verdant Vale Live 1.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Verdant Vale Live 1.webp">Verdant Vale Live 1.webp</div>
+    </a>
+    <a href="/_multimedia/art-per-mappe/verdant-vale-live-2.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/verdant-vale-live-2.webp" alt="Verdant Vale Live 2.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Verdant Vale Live 2.webp">Verdant Vale Live 2.webp</div>
+    </a>
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Personaggi/Acquaintance Intel</span><span class="sp-media-count">6 file</span></summary>
+  <summary><span class="sp-media-folder-name">Concetti/Collective Nightmares</span><span class="sp-media-count">3 file</span></summary>
   <div class="sp-media-grid">
+    <a href="/_multimedia/concetti/collective-nightmares/nightmare-1.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/nightmare-1.webp" alt="Nightmare 1.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Nightmare 1.webp">Nightmare 1.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/nightmare-2.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/nightmare-2.webp" alt="Nightmare 2.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Nightmare 2.webp">Nightmare 2.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/nightmare-3.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/nightmare-3.webp" alt="Nightmare 3.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Nightmare 3.webp">Nightmare 3.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Concetti/Mind palace</span><span class="sp-media-count">4 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/concetti/mind-palace/mind-palace-1.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/mind-palace/mind-palace-1.webp" alt="Mind Palace 1.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Mind Palace 1.webp">Mind Palace 1.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/mind-palace/mind-palace-2.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/mind-palace/mind-palace-2.webp" alt="Mind Palace 2.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Mind Palace 2.webp">Mind Palace 2.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/mind-palace/mind-palace-live-1.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/mind-palace/mind-palace-live-1.webp" alt="Mind Palace live 1.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Mind Palace live 1.webp">Mind Palace live 1.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/mind-palace/mind-palace-live-2.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/mind-palace/mind-palace-live-2.webp" alt="Mind Palace live 2.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Mind Palace live 2.webp">Mind Palace live 2.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/Acquaintance Intel</span><span class="sp-media-count">9 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/acquaintance-intel/bunsen-acquaintance-intel.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/acquaintance-intel/bunsen-acquaintance-intel.webp" alt="Bunsen Acquaintance Intel.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Bunsen Acquaintance Intel.webp">Bunsen Acquaintance Intel.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/acquaintance-intel/cinderella-acquaintance-intel.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/acquaintance-intel/cinderella-acquaintance-intel.webp" alt="Cinderella Acquaintance Intel.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Cinderella Acquaintance Intel.webp">Cinderella Acquaintance Intel.webp</div>
+    </a>
     <a href="/_multimedia/personaggi/acquaintance-intel/cordelia-acquaintance-intel.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/acquaintance-intel/cordelia-acquaintance-intel.webp" alt="Cordelia Acquaintance Intel.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Cordelia Acquaintance Intel.webp">Cordelia Acquaintance Intel.webp</div>
@@ -153,6 +276,10 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
     <a href="/_multimedia/personaggi/acquaintance-intel/morgane-acquaintance-intel.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/acquaintance-intel/morgane-acquaintance-intel.webp" alt="Morgane Acquaintance Intel.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Morgane Acquaintance Intel.webp">Morgane Acquaintance Intel.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/acquaintance-intel/red-rose-acquaintance-intel.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/acquaintance-intel/red-rose-acquaintance-intel.webp" alt="Red Rose Acquaintance Intel.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Red Rose Acquaintance Intel.webp">Red Rose Acquaintance Intel.webp</div>
     </a>
     <a href="/_multimedia/personaggi/acquaintance-intel/skink-acquaintance-intel.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/acquaintance-intel/skink-acquaintance-intel.webp" alt="Skink Acquaintance Intel.webp" loading="lazy" /></div>
@@ -169,7 +296,28 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Personaggi/Drip Marketing</span><span class="sp-media-count">21 file</span></summary>
+  <summary><span class="sp-media-folder-name">Personaggi/Concept Design</span><span class="sp-media-count">4 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/concept-design/detective-concept-design-1.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/concept-design/detective-concept-design-1.webp" alt="Detective Concept Design 1.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Detective Concept Design 1.webp">Detective Concept Design 1.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/concept-design/detective-concept-design-2.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/concept-design/detective-concept-design-2.webp" alt="Detective Concept Design 2.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Detective Concept Design 2.webp">Detective Concept Design 2.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/concept-design/detective-concept-design-3.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/concept-design/detective-concept-design-3.webp" alt="Detective Concept Design 3.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Detective Concept Design 3.webp">Detective Concept Design 3.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/concept-design/detective-concept-design.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/concept-design/detective-concept-design.webp" alt="Detective Concept Design.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Detective Concept Design.webp">Detective Concept Design.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/Drip Marketing</span><span class="sp-media-count">23 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/personaggi/drip-marketing/alf-drip-marketing.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/drip-marketing/alf-drip-marketing.jpg" alt="Alf Drip Marketing.jpg" loading="lazy" /></div>
@@ -182,6 +330,10 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
     <a href="/_multimedia/personaggi/drip-marketing/bentham-drip-marketing.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/drip-marketing/bentham-drip-marketing.jpg" alt="Bentham Drip Marketing.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Bentham Drip Marketing.jpg">Bentham Drip Marketing.jpg</div>
+    </a>
+    <a href="/_multimedia/personaggi/drip-marketing/bunsen-drip-marketing.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/drip-marketing/bunsen-drip-marketing.webp" alt="Bunsen Drip Marketing.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Bunsen Drip Marketing.webp">Bunsen Drip Marketing.webp</div>
     </a>
     <a href="/_multimedia/personaggi/drip-marketing/captain-kaboom-drip-marketing.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/drip-marketing/captain-kaboom-drip-marketing.jpg" alt="Captain Kaboom Drip Marketing.jpg" loading="lazy" /></div>
@@ -239,6 +391,10 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/drip-marketing/morgane-drip-marketing.webp" alt="Morgane Drip Marketing.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Morgane Drip Marketing.webp">Morgane Drip Marketing.webp</div>
     </a>
+    <a href="/_multimedia/personaggi/drip-marketing/red-rose-drip-marketing.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/drip-marketing/red-rose-drip-marketing.webp" alt="Red Rose Drip Marketing.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Red Rose Drip Marketing.webp">Red Rose Drip Marketing.webp</div>
+    </a>
     <a href="/_multimedia/personaggi/drip-marketing/rex-drip-marketing.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/drip-marketing/rex-drip-marketing.jpg" alt="Rex Drip Marketing.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Rex Drip Marketing.jpg">Rex Drip Marketing.jpg</div>
@@ -292,7 +448,16 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Personaggi/Profile Art</span><span class="sp-media-count">21 file</span></summary>
+  <summary><span class="sp-media-folder-name">Personaggi/Outfit Art</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/outfit-art/ashley-night-of-enchantment.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/outfit-art/ashley-night-of-enchantment.webp" alt="Ashley Night of Enchantment.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Ashley Night of Enchantment.webp">Ashley Night of Enchantment.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/Profile Art</span><span class="sp-media-count">22 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/personaggi/profile-art/alf-profile-art.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/profile-art/alf-profile-art.jpg" alt="Alf Profile Art.jpg" loading="lazy" /></div>
@@ -305,6 +470,10 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
     <a href="/_multimedia/personaggi/profile-art/bentham-profile-art.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/profile-art/bentham-profile-art.jpg" alt="Bentham Profile Art.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Bentham Profile Art.jpg">Bentham Profile Art.jpg</div>
+    </a>
+    <a href="/_multimedia/personaggi/profile-art/bunsen-profile-art.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/profile-art/bunsen-profile-art.webp" alt="Bunsen Profile Art.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Bunsen Profile Art.webp">Bunsen Profile Art.webp</div>
     </a>
     <a href="/_multimedia/personaggi/profile-art/captain-kaboom-profile-art.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/profile-art/captain-kaboom-profile-art.jpg" alt="Captain Kaboom Profile Art.jpg" loading="lazy" /></div>
@@ -466,6 +635,31 @@ Raccolta organizzata dei file multimediali presenti nel database (109 file in 13
     <a href="/_multimedia/personaggi/transparent-art/tinsley.png" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/transparent-art/tinsley.png" alt="Tinsley.png" loading="lazy" /></div>
       <div class="sp-media-name" title="Tinsley.png">Tinsley.png</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Trailers</span><span class="sp-media-count">5 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/trailers/secret-trailer-1.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/trailers/secret-trailer-1.webp" alt="Secret Trailer-1.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Trailer-1.webp">Secret Trailer-1.webp</div>
+    </a>
+    <a href="/_multimedia/trailers/secret-trailer-2.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/trailers/secret-trailer-2.webp" alt="Secret Trailer-2.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Trailer-2.webp">Secret Trailer-2.webp</div>
+    </a>
+    <a href="/_multimedia/trailers/secret-trailer-3.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/trailers/secret-trailer-3.webp" alt="Secret Trailer-3.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Trailer-3.webp">Secret Trailer-3.webp</div>
+    </a>
+    <a href="/_multimedia/trailers/secret-trailer-4.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/trailers/secret-trailer-4.webp" alt="Secret Trailer-4.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Trailer-4.webp">Secret Trailer-4.webp</div>
+    </a>
+    <a href="/_multimedia/trailers/secret-trailer-5.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/trailers/secret-trailer-5.webp" alt="Secret Trailer-5.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Trailer-5.webp">Secret Trailer-5.webp</div>
     </a>
   </div>
 </details>
