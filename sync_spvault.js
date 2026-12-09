@@ -324,7 +324,8 @@ const POST_CATEGORY = {
   'Drip Marketing': 'Drip Marketing',
   'Extra Multimediali': 'Extra Multimediali',
   'Character Trailer': 'Character Trailer',
-  'Lore': 'Lore Trailer'
+  'Lore': 'Lore Trailer',
+  'New Version': 'Trailer Ufficiale'
 };
 
 const FOLDER_LABELS = {
@@ -656,57 +657,60 @@ if (fs.existsSync(dizDir)) {
   });
 }
 
-const mapsFootnotes = path.join(repoContent, 'Mappe/Footnotes');
-if (fs.existsSync(mapsFootnotes)) {
-  ls(mapsFootnotes).filter(f => f.endsWith('.md')).forEach(f => {
-    const raw = fs.readFileSync(path.join(mapsFootnotes, f), 'utf8');
-    const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
-    const img = imgMatch ? '_multimedia/Art Per Mappe/' + imgMatch[1] : '';
-    if (img && !fs.existsSync(path.join(SITE_DIR, img))) {
-      drift('immagine-mancante', `Mappa ${f.replace('.md', '')}: art assente`, `content/Mappe/Footnotes/${f}`, 'Embed `![[…]]` presente ma il file non è in `_Multimedia/Art Per Mappe`.', imgMatch ? imgMatch[1] : '');
-    }
-    const p = splitBilingual(raw);
-    lexicon.push({
-      term: f.replace('.md', ''),
-      category: 'Mappe & Ambientazione',
-      changed_at: changedAt(path.join(mapsFootnotes, f)),
-      def_it: p.it || p.en,
-      def_en: p.it ? p.en : '',
-      image: img,
-      thumb: img ? thumbPath(img) : '',
-      source_file: 'Mappe/Footnotes/' + f
-    });
-  });
-}
-
-const distrettiDir = path.join(repoContent, 'Mappe/Distretti ed Aree Menzionate');
-function districtFiles(dir) {
+// Mappe: il vault annida le mappe per citta' (Mappe/<Citta>/...). Un walk
+// ricorsivo regge gli spostamenti: prima i percorsi fissi facevano sparire le voci.
+const mapsRoot = path.join(repoContent, 'Mappe');
+function mapFiles(dir) {
   const out = [];
   ls(dir, { withFileTypes: true }).forEach(e => {
     const full = path.join(dir, e.name);
-    if (e.isDirectory()) out.push(...districtFiles(full));
+    if (e.isDirectory()) out.push(...mapFiles(full));
     else if (e.name.endsWith('.md')) out.push(full);
   });
   return out;
 }
-if (fs.existsSync(distrettiDir)) {
-  // il vault nuovo raccoglie i distretti in sottocartelle (Middensea, Silvernia)
-  districtFiles(distrettiDir).forEach(full => {
+if (fs.existsSync(mapsRoot)) {
+  mapFiles(mapsRoot).forEach(full => {
+    const base = path.basename(full, '.md');
+    const folder = path.basename(path.dirname(full));
+    // nota di design sulla citta', non una voce del lessico
+    if (/^ispirazione$/i.test(base)) return;
     const raw = fs.readFileSync(full, 'utf8');
-    // come per ogni altra nota: due lingue separate e sezioni di servizio (Tags, data) fuori
     const p = splitBilingual(raw);
+    const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
+    const img = imgMatch ? '_multimedia/Art Per Mappe/' + imgMatch[1] : '';
+    const imgOk = !!img && fs.existsSync(path.join(SITE_DIR, img));
+    if (img && !imgOk) {
+      drift('immagine-mancante', `Mappa ${base}: art assente`, 'content/Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/'), 'Embed `![[…]]` presente ma il file non e\' in `_multimedia/Art Per Mappe`.', imgMatch ? imgMatch[1] : '');
+    }
     const it = p.it || p.en;
     const en = p.it ? p.en : '';
+    if (/^footnotes$/i.test(base)) {
+      // "Footnotes // High Peers & Spinotrode": la prima riga e' il nome della voce
+      const titleLine = (raw.match(/^\s*Footnotes\s*\/\/\s*(.+)$/mi) || [])[1];
+      lexicon.push({
+        term: (titleLine || folder).trim(),
+        category: 'Mappe & Ambientazione',
+        def_it: it,
+        def_en: en,
+        image: imgOk ? img : '',
+        thumb: imgOk ? thumbPath(img) : '',
+        changed_at: changedAt(full),
+        source_file: 'Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
+      });
+      return;
+    }
     lexicon.push({
-      term: path.basename(full, '.md'),
+      term: /^index$/i.test(base) ? folder : base,
       category: 'Distretti & Aree Notabili',
       def_it: it || 'Distretto censito negli atti ufficiali del database.',
       def_en: en || 'District registered in official database records.',
       changed_at: changedAt(full),
-      source_file: path.relative(repoContent, full).replace(/\\/g, '/')
+      source_file: 'Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
     });
   });
 }
+
 
 // 4b. NPC & Menzionati: note brevi su personaggi secondari (card compatta, senza art)
 const npcs = [];
@@ -770,6 +774,37 @@ if (fs.existsSync(concettiDir)) {
   });
 }
 
+// 4d. Motives: una nota "mistero" per personaggio (testo + eventuale video)
+const motivesDir = path.join(repoContent, 'Motives');
+if (fs.existsSync(motivesDir)) {
+  ls(motivesDir).filter(f => f.endsWith('.md') && !/^index\.md$/i.test(f)).forEach(f => {
+    const full = path.join(motivesDir, f);
+    const raw = fs.readFileSync(full, 'utf8');
+    const p = splitBilingual(raw);
+    const term = path.basename(f, '.md');
+    const it = p.it || p.en;
+    const tags = noteTags(raw);
+    if (!it && tags.length === 0) {
+      drift('nota-vuota', `${term}: nota senza prosa`, `content/Motives/${f}`,
+        "La nota non ha ne' prosa ne' tag: niente da mostrare.", '');
+      return;
+    }
+    const links = raw.match(/https?:\/\/[^\s)"'>]+/g) || [];
+    const yt = links.find(l => l.includes('youtube.com') || l.includes('youtu.be')) || '';
+    lexicon.push({
+      term: term,
+      category: 'Misteri',
+      def_it: it || '',
+      def_en: p.it ? (p.en || '') : '',
+      tags: tags,
+      link: yt,
+      date: gitIsoDate(full),
+      changed_at: changedAt(full),
+      source_file: 'Motives/' + f
+    });
+  });
+}
+
 // le mappe del glossario hanno gia' la loro date: niente seconda passata git
 lexicon.forEach(l => { if (!l.changed_at) l.changed_at = l.date || ''; });
 
@@ -787,6 +822,22 @@ function categoryFor(folder) {
   return folder;
 }
 
+/** Copertina per nome in tutta _multimedia: le sottocartelle cambiano
+ *  (Release Countdown, Trailers, Concetti...) e l'immagine non deve sparire. */
+function findAsset(fileName) {
+  const root = path.join(SITE_DIR, '_multimedia');
+  const wanted = fileName.toLowerCase();
+  const hits = [];
+  (function walk(dir) {
+    ls(dir, { withFileTypes: true }).forEach(e => {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) walk(full);
+      else if (e.name.toLowerCase() === wanted) hits.push(path.relative(SITE_DIR, full).replace(/\\/g, '/'));
+    });
+  })(root);
+  return hits[0] || '';
+}
+
 function parsePost(fullPath, folder) {
   const fileName = path.basename(fullPath, '.md');
   const raw = fs.readFileSync(fullPath, 'utf8');
@@ -796,14 +847,7 @@ function parsePost(fullPath, folder) {
   const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
   if (imgMatch) {
     const imgName = imgMatch[1];
-    const candidates = [
-      '_multimedia/Art Per Eventi/' + imgName,
-      '_multimedia/Art Per Festività/' + imgName,
-      '_multimedia/Personaggi/Official Art/' + imgName,
-      '_multimedia/Web Event/Mystery Unveiled/' + imgName,
-      '_multimedia/Art Per Fazioni/' + imgName
-    ];
-    img = candidates.find(c => fs.existsSync(path.join(SITE_DIR, c))) || '';
+    img = findAsset(imgName);
     if (!img) {
       drift('immagine-mancante', `${fileName}: copertina non trovata`, rel(fullPath), 'Embed `![[…]]` presente ma il file non esiste in nessuna cartella indicizzata.', imgName);
     }
@@ -865,6 +909,7 @@ const KNOWN_MM_DIRS = new Set([
   'Art Per Eventi', 'Art Per Festività', 'Art Per Fazioni', 'Art Per Mappe',
   'Personaggi/Drip Marketing', 'Personaggi/Profile Art', 'Personaggi/Hidden Pages',
   'Personaggi/Official Art', 'Personaggi/Acquaintance Intel', 'Personaggi/Transparent Art',
+  'Personaggi/Concept Design', 'Personaggi/Outfit Art', 'Concetti', 'Trailers',
   'Web Event/Mystery Unveiled', 'Personaggi', 'Web Event'
 ]);
 
@@ -903,6 +948,12 @@ scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Hidden Pages'), 'person
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Official Art'), 'personaggi_official', 'Official Art Personaggi', 'Official Character Art');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Acquaintance Intel'), 'personaggi_intel', 'Acquaintance Intel', 'Acquaintance Intel');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Web Event/Mystery Unveiled'), 'webevent', 'Web Event (Mystery Unveiled)', 'Web Event (Mystery Unveiled)');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti'), 'concetti', 'Concetti', 'Concepts');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti/Collective Nightmares'), 'concetti', 'Concetti', 'Concepts');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti/Mind palace'), 'concetti', 'Concetti', 'Concepts');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Trailers'), 'trailers', 'Trailer', 'Trailers');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Concept Design'), 'personaggi_concept', 'Concept Design', 'Concept Design');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Outfit Art'), 'personaggi_outfit', 'Outfit Art', 'Outfit Art');
 
 // trailer come asset video
 const trailersDir = path.join(repoContent, 'Post Ufficiali/Trailers/Presentazione Gioco');
@@ -955,7 +1006,7 @@ if (mmUndated) log(`Novita: ${mmUndated} asset senza data propria, usata la data
 
 // 7. drift strutturale
 // 'Note Recenti' e 'Tag' sono indici generati dagli script del vault, non contenuto
-const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave']);
+const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives']);
 ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()).forEach(r => {
   if (!knownRoots.has(r)) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });

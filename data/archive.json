@@ -1,14 +1,14 @@
 {
-  "version": "spvault_sync_ab397f42759e",
-  "generated_at": "2026-12-09T21:03:01.905Z",
-  "drift_count": 11,
+  "version": "spvault_sync_a457ef22624c",
+  "generated_at": "2026-12-09T23:33:50.175Z",
+  "drift_count": 3,
   "counts": {
     "cases": 21,
     "npcs": 2,
     "dispatches": 24,
     "factions": 11,
-    "lexicon": 7,
-    "multimedia": 110
+    "lexicon": 42,
+    "multimedia": 127
   },
   "cases": [
     {
@@ -903,8 +903,8 @@
       "desc_en": "Nella Live 1.0 era nascosto un sito web segreto con un indovinello da risolvere, prendendo riferimento da \"The Gold Bug\" di Edgar Allan Poe.\n\nhttps://silverpalace.elementagames.com/special/achallengefromthegoldbug/\n\nLa traduzione del codice è: the golden age of detectives is about to begin stay tuned",
       "desc_it": "",
       "changed_at": "2026-12-09",
-      "cover_img": "",
-      "thumb": "",
+      "cover_img": "_multimedia/Trailers/Secret Trailer-3.webp",
+      "thumb": "_thumbs/Trailers/Secret Trailer-3.jpg",
       "link": "https://www.youtube.com/watch?v=AqvVUfi-YPs",
       "tags": [
         "edgarallanpoe",
@@ -916,7 +916,7 @@
     {
       "id": "disp_17",
       "title": "Version 1.0 Trailer - Burned to Cinders",
-      "type": "New Version",
+      "type": "Trailer Ufficiale",
       "date": "2026-12-09",
       "desc_en": "The city is a furnace, its fires fed by desire. Silver flows above the vaulted heavens; beneath the ashes, flames lie hidden. And the long night is hollow unto itself. Who shall be transformed? Who shall endure, undying? Find the answer, Detective, ere all is consumed by fire.",
       "desc_it": "La città è una fornace, i suoi fuochi alimentati dal desiderio. L'argento scorre sopra le volte del cielo; sotto la cenere si nascondono le fiamme. E la lunga notte è vuota in se stessa. Chi sarà trasformato? Chi resisterà, immortale? Trova la risposta, detective, prima che tutto venga consumato dal fuoco.",
@@ -937,8 +937,8 @@
       "desc_en": "",
       "desc_it": "",
       "changed_at": "2026-12-09",
-      "cover_img": "",
-      "thumb": "",
+      "cover_img": "_multimedia/Art Per Eventi/Release Countdown/Annuncio Live 1.0.webp",
+      "thumb": "_thumbs/Art Per Eventi/Release Countdown/Annuncio Live 1.0.jpg",
       "link": "",
       "tags": []
     },
@@ -1427,6 +1427,122 @@
       "source_file": "Dizionario/Metallurgy.md"
     },
     {
+      "term": "The Incinerator's Abyss",
+      "category": "Mappe & Ambientazione",
+      "def_it": "L'abisso dell'inceneritore\nLe strutture sotterranee dell'inceneritore, situato in periferia, sono collegate alla rete fognaria dell'impianto di fusione. Anni di abbandono hanno ridotto ogni cosa sull'orlo del crollo. Fanghi metallici scorrono in cicli infiniti di raffreddamento e riaccensione. Da qualche parte, lontano da sguardi indiscreti, un fiume silenzioso erompe con furia bruciante, rispecchiando la verità che viene a galla. \"Questa è la notte... in cui tutto finisce.\"",
+      "def_en": "Footnotes // The Incinerator's Abyss\n\nThe underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
+      "image": "_multimedia/Art Per Mappe/Incinerator Abyss.jpg",
+      "thumb": "_thumbs/Art Per Mappe/Incinerator Abyss.jpg",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Incynerator Abyss/Footnotes.md"
+    },
+    {
+      "term": "Shadow's End",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto censito negli atti ufficiali del database.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Middensea/Shadow's End.md"
+    },
+    {
+      "term": "Gravelkin",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto a valle lungo il fiume che scorre verso il nord di\nche viene ancora usato come mezzo di trasporto da molti.\n\nRispetto ad High Peers, Gravelkin si trova più a valle rispetto alle fabbriche, che la inquinano in misura notevole.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/index.md"
+    },
+    {
+      "term": "High Peers & Spinotrode",
+      "category": "Mappe & Ambientazione",
+      "def_it": "High Peers. Il gioiello più prezioso di Silvernia: un luogo splendente, tranquillo e prospero. A dominare il distretto si ergono le Spinotrode — particolari reattori dalla sommità conica che trasformano il Silverium in energia elettrica. Esse costituiscono la spina dorsale dell'infrastruttura elettrica della città e sono le artefici delle sue meraviglie moderne. È qui che gli abitanti si dedicano a festeggiamenti e piaceri lussuosi, chiudendo deliberatamente un occhio sulla presenza di non umani che si celano tra loro. High Peers non è priva di ombre, ma il giorno in cui le sue torri dorate crolleranno non è ancora giunto... per ora.",
+      "def_en": "Footnotes // High Peers & Spinotrode\n\nHigh Peers. The gleaming, tranquil, and prosperous crowning jewel of Silvernia. Dominating the district stand the Spinotrodes—a type of cone-tipped reactor that convert Silverium into electricity. They are the spinal column of the city's electrical infrastructure and the architects of its modern marvels. This is the place where residents host celebrations and indulge in luxuries while turning a blind eye to the non-humans disguised among them. High Peers is not without its shadows, but the day when the gilded towers fall hasn't arrived... yet.",
+      "image": "_multimedia/Art Per Mappe/High Peers e Spinotrodes.jpg",
+      "thumb": "_thumbs/Art Per Mappe/High Peers e Spinotrodes.jpg",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Footnotes.md"
+    },
+    {
+      "term": "Gourmet Market",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "BENVENUTI AL GOURMET MARKET\n\nDalle sfrigolanti prelibatezze di strada alle più raffinate delizie culinarie, ogni visitatore può scoprire un sapore che vale la pena assaporare.",
+      "def_en": "WELCOME TO THE GOURMET MARKET\n\nFrom sizzling street-side treats to the finest culinary delights, every visitor can discover a flavour worth savouring.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Gourmet Market.md"
+    },
+    {
+      "term": "Memoir Bar",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto censito negli atti ufficiali del database.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Memoir Bar.md"
+    },
+    {
+      "term": "Midsummer Night's Ballroom",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto censito negli atti ufficiali del database.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Midsummer Night's Ballroom.md"
+    },
+    {
+      "term": "Pinchgate Cemetery",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto censito negli atti ufficiali del database.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Pinchgate Cemetery.md"
+    },
+    {
+      "term": "Sparrow Post",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto censito negli atti ufficiali del database.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Sparrow Post.md"
+    },
+    {
+      "term": "The Corner Clinic",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto censito negli atti ufficiali del database.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/The Corner Clinic.md"
+    },
+    {
+      "term": "Toroid Spine Traid Fair",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "FIERA COMMERCIALE DEL TOROID SPINE\n\nCuriosi di scoprire le ultime novità nella tecnologia dei Reactor? Non perdetevi questa spettacolare vetrina dell'innovazione.",
+      "def_en": "TOROID SPINE TRADE FAIR\n\nCurious about the latest in Reactor technology? Don't miss this spectacular showcase of innovation.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair.md"
+    },
+    {
+      "term": "High Peers",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto dell'arte e della Nobiltà di\nè la facciata della prosperità di Silvernia, con condizioni di vita sicure e positive.\nI residenti sono appassionati di  e tendono ad essere educati, si vestono in modo adeguato e vivono nel comfort.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/index.md"
+    },
+    {
+      "term": "Verdant Vale",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Situato a Nord di\nUna volta era un tranquillo lembo di campagna, oggi però è deserto",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Verdant Vale/index.md"
+    },
+    {
+      "term": "Silvernia",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Informazioni\n\nTHE CITY'S SILVER LIFEBLOOD\nSilvernia is a living, breathing metropolis; Silverium flows through the veins of the city and its people.\n\nMaggiorparte delle infrastrutture di Silvernia vengono fatte grazie al Silverium.",
+      "def_en": "District registered in official database records.",
+      "changed_at": "2026-12-09",
+      "source_file": "Mappe/Silvernia/Silvernia.md"
+    },
+    {
       "term": "Art Nouveau",
       "category": "Concetti Chiave",
       "def_it": "Movimento Artistico, architettonico e di design nato tra fine 1800 e inizio 1900, celebre per le linee sinuose e l'ispirazione alla natura.\nIn Italia prende il nome di stile Liberty o  Floreale",
@@ -1475,6 +1591,290 @@
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Concetti Chiave/Silverium.md"
+    },
+    {
+      "term": "The Adolescence Mystery",
+      "category": "Misteri",
+      "def_it": "Abiti pieni di balze, unghie dipinte in un tripudio di colori. Di giorno, l'adolescente sfoggia la propria spigolosità con sconsiderato abbandono, posando uno sguardo altezzoso su tutto ciò che la circonda a scuola, come se il mondo intero le stesse sotto i piedi.\nCala la notte e la piccola ribelle, indomita, stringe a sé una bambola silenziosa nel vuoto della sua stanza. Mamma e papà non sono in casa. E allora? Coniglietti, orsacchiotti e rose le fanno compagnia nel silenzio.\nNon ha paura. Non si sente sola. E domani, al risveglio, terrà la testa alta e continuerà la sua sfida aperta contro il mondo.",
+      "def_en": "Frilly dresses, nails painted in a riot of colours. By day, the adolescent girl flaunts her sharp edges with reckless abandon, casting a haughty gaze upon everything in the school, as though the whole world lies beneath her. Night falls, and the lawless little rebel clutches a silent doll in the emptiness of her room. Mummy and Daddy aren't home. So what? Little bunnies, teddy bears, and roses gather around her in the stillness. She isn't afraid. She isn't lonely. And when she wakes tomorrow, she'll hold her head high and continue her defiant war against the world.",
+      "tags": [
+        "cordelia"
+      ],
+      "link": "https://www.youtube.com/watch?v=RkB5i6PvwJ4",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Adolescence Mystery.md"
+    },
+    {
+      "term": "The Bloodbath Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero del bagno di sangue\n\nIl colore degli abiti indossati dai membri di House Flora Casata Flora è dettato rigorosamente dalla gerarchia. I bambini vestono di bianco, le fanciulle di rosa, mentre l'età adulta è contrassegnata da un rosso vivace. Eppure, esiste un segreto noto solo alla cerchia più ristretta: oltre al prestigioso rosso si cela un livello nascosto, quello del nero. Il nero rappresenta i loro peccati: è il colore del sangue ormai secco e sbiadito. Red Rose ha atteso e si è preparata per quel giorno per tutta la vita.",
+      "def_en": "The colour of the dresses worn by members of House Flora is strictly dictated by hierarchy. Children wear white, young maidens wear pink, and adulthood is marked in vibrant red. Yet there remains a secret known only to its innermost circles: beyond the esteemed red there lies a hidden echelon, that of black. Black represents their sins—the colour of dried, faded blood. Red Rose has waited and prepared for that day her entire life.",
+      "tags": [
+        "redrose",
+        "houseflora"
+      ],
+      "link": "https://www.youtube.com/watch?v=w66RUZvAPgM",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Bloodbath Mystery.md"
+    },
+    {
+      "term": "The Burning Stone Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero della pietra ardente\nIl peso di vivere una menzogna, il senso di colpa per essere sopravvissuti, il rimorso per un passo falso... Un cuore bruciato dall'odio si trasforma in pietra silenziosa. Impugna arma e spada, monta in sella a un destriero esausto e immergi il tuo corpo immortale nella lava dal calore rovente. Semi di conoscenza giacciono sopiti all'interno della pietra; dopo un incendio, l'erba torna a germogliare. Lascia che si apra un'ulteriore crepa, e la luce vi filtrerà attraverso.",
+      "def_en": "The strain of living a lie, the guilt of surviving, the remorse of one false step... A heart seared by hatred turns to silent stone. Take up gun and sword, mount a broken-down steed, and plunge your undying body into the lava of searing heat. Seeds of knowledge sleep within the stone; spring grass returns after wildfire. Let one more crack open, and light spills through.",
+      "tags": [
+        "cinderella"
+      ],
+      "link": "https://www.youtube.com/watch?v=CvIycOsxBM8",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Burning Stone Mystery.md"
+    },
+    {
+      "term": "The Chivalry Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero della cavalleria\n\nLa cavalleria, celebrata nei poemi epici, è ormai sbiadita; la reputazione dei cavalieri, d’altro canto, non si è ancora ripresa dopo l’incidente del dirigibile.\nProteggere i deboli: è forse un torto verso qualcuno? Servire la nobiltà: che ne è, allora, del popolo? La cavaliera dalle orecchie di coniglio affronta i pericoli che le si parano davanti, gestisce le crisi alla sua portata e non compie mai nulla che vada contro la propria coscienza.\n\nUn cuore puro... si rivela essere, a sorpresa, una forma di forza. La giovane donna che detiene il potere ha sentenziato: che sia lei a farsi portavoce degli ideali cavallereschi, finché non torneremo a credere, ancora una volta, nelle virtù dell’onestà, della gentilezza e del coraggio.",
+      "def_en": "The chivalry sung of in epics has grown faint, and the Knights' reputation has yet to recover since the airship incident. To protect the weak—does that do injustice to anyone? To serve the nobility—what then of the people? The knight with rabbit ears handles the dangers within her sight, confronts the crises within her reach, and does nothing that goes against her conscience. A guileless heart... turns out to be a strength as well. The young woman in a position of power said: let her become the representative of chivalric ideals, until we once again believe in the virtues of honesty, kindness, and courage.",
+      "tags": [
+        "gratia",
+        "airshipincident"
+      ],
+      "link": "https://www.youtube.com/watch?v=aR_OE6R1_gA",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Chivalry Mystery.md"
+    },
+    {
+      "term": "The Clever Tricks Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero dei trucchi ingegnosi\n\nLe faccende domestiche? Una ventata di fresca fragranza! I fiori di carta profumati sono molto più facili da curare di quelli veri. Le scartoffie? Tutto in perfetto ordine! Tieni a portata di mano l'essenziale per la settimana e riponi il resto in un armadio. Il tè del pomeriggio? Ogni giorno una novità! Fatti amica la pasticcera del quartiere: sarai la prima a poter assaggiare, gratuitamente, le sue ultime creazioni. Una brava domestica ottiene di più in meno tempo. E se ancora non dovesse bastare, il sorriso di Feys è il tocco finale.",
+      "def_en": "Housekeeping? A breath of fresh fragrance! Scented paper flowers are far easier to tend than real ones. Paperwork? All in perfect order! Keep this week's essentials to hand and tuck the rest away in a cupboard. Afternoon tea? Something new every day! Befriend the local confectioner and be first to sample their latest creations, free of charge. A good maid achieves more in less time. And if that still isn't quite enough, Feys's smile provides the finishing touch.",
+      "tags": [
+        "feys"
+      ],
+      "link": "https://www.youtube.com/watch?v=Ef-XmdduWok",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Clever Tricks Mystery.md"
+    },
+    {
+      "term": "The Curiosity Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero della curiosità\n\nPerché dopo la pioggia appare l’arcobaleno? Perché il cielo è azzurro? Perché il focolare scoppietta?\nI gattini circondano la fanciulla e miagolano. Hanno fame, oppure considerano Alf una creatura della loro stessa specie?\nIl sole splende e la fanciulla è indaffarata. La luce solare illumina ogni sorta di novità che lei desidera scoprire e imparare insieme al suo maestro.",
+      "def_en": "Why is there a rainbow after rain? Why is the sky blue? Why does the hearth roar? The kittens surround the maid and mew. Are they hungry, or are they treating Alf as their own kind? The sun is shining, and the maid is busy. The sun shines upon all sorts of novelties that the maid wants to experience and learn with her master.",
+      "tags": [
+        "alf"
+      ],
+      "link": "https://www.youtube.com/watch?v=_jgw-zHYyTw",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Curiosity Mystery.md"
+    },
+    {
+      "term": "The Daydream Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero del sogno a occhi aperti\n\nCynthia fece un sogno che riguardava sua cugina. Il Duca le disse che si trattava di un magnifico sogno di potere. La Contessa le disse che era un incantevole sogno legato ai vincoli di parentela. Un servitore stava accanto a sua cugina, stringendole il braccio. Un mantello la avvolgeva, attorcigliandosi attorno al suo collo.\n\nNel sogno, Cynthia radunò una legione di giocattoli e invocò cavalieri — incapaci anche solo di concepire il tradimento — affinché salvassero sua cugina... Poi si svegliò. Si scoprì che sua cugina era, in realtà, la porta d'accesso per tornare alla realtà.",
+      "def_en": "Cynthia had a dream about her cousin. The Duke told her it was a beautiful dream of power. The Countess told her it was a lovely dream of kinship. A servant stood beside her cousin, gripping her arm. A cape draped over her, coiling around her neck. In the dream, Cynthia rallied the toy legion and called upon knights who would never think of betrayal to save her cousin... She then awoke. It turned out her cousin was the very gateway back to reality.",
+      "tags": [
+        "queen",
+        "cynthia"
+      ],
+      "link": "https://www.youtube.com/watch?v=ooik-NFEYRY",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Daydream Mystery.md"
+    },
+    {
+      "term": "The Doppelganger Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero del sosia\n\nI fratelli detective formano una squadra perfetta. Basta uno sguardo o un gesto perché si scambino informazioni: marinare la scuola, lanciarsi in avventure, giocare a fare gli investigatori.\n\nUn tempo credevano che il legame di fiducia che li univa potesse durare per sempre, finché non è arrivato il giorno in cui lo specchio è diventato l'unico modo per vedere il volto dell'altro. Sui due lati del vetro, il riflesso e la sua fonte diventano, l'uno per l'altro, assistente, investigatore, causa ed effetto.",
+      "def_en": "The Detective siblings make a perfect team. A glance or a gesture is enough for them to exchange information—skipping class, going on adventures, playing detective games together. They once believed that their blood-bound trust could last forever, until the day came when the mirror became the only way to see the other's face. On either side of the glass, the reflection and its source each become the other's assistant, detective, cause, and effect.",
+      "tags": [
+        "detective",
+        "doppelganger"
+      ],
+      "link": "https://www.youtube.com/watch?v=X613mQHuQaA",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Doppelganger Mystery.md"
+    },
+    {
+      "term": "The Duplicity Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero della doppiezza\n\nUn bravo barista stringe amicizie, o è sulla buona strada per farlo.\nUn cocktail speciale, con i suoi 30 millilitri di alcol, è capace di sciogliere in fretta qualsiasi lingua; poi, non resta che stare a sentire: che si tratti di un miscuglio di verità e sciocchezze, o di un groviglio di inganni e onestà.\nIl barista non è un esperto nel distinguere le une dagli altri, ma conosce qualcuno che lo è. L'enigma è già sotto gli occhi, e Argos attende chi sarà in grado di risolverlo.",
+      "def_en": "A good bartender is either making friends, or on his way to making them. A special with 30 millilitres of alcohol can quickly loosen any tongue, then it's just a matter of listening afterwards, may it be a potpourri of truths and nonsense, or a jumble of deceit and honesty. The bartender is no expert at telling them apart, but he knows someone who is. The puzzle is already in sight, and Argos is waiting for the one who can solve it.",
+      "tags": [
+        "argos"
+      ],
+      "link": "https://www.youtube.com/watch?v=mmvOmNaBZAc",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Duplicity Mystery.md"
+    },
+    {
+      "term": "The Final Journey Mystery",
+      "category": "Misteri",
+      "def_it": "Il Mistero dell'ultimo viaggio\n\nEsprimi un desiderio. Desidera che le stelle non posino più il loro sguardo sulla terra con dolore.\nEsprimi un desiderio. Desidera che la lunga notte non inchiodi più gli eroi, uno dopo l’altro, alle loro lapidi.\nEsprimi un desiderio. Desidera che il fiume azzurro scorra all’indietro, che quei bambini continuino a credere in speranze, tanto vicine da poter essere afferrate quanto lontane, oltre ogni loro portata.\n\nTutto questo è il tuo compito.\nMa lo hai portato a termine?",
+      "def_en": "Make a wish. Wish that the stars no longer gaze upon the earth in sorrow. Make a wish. Wish that the long night no longer nails heroes, one by one, to their gravestones. Make a wish. Wish that the blue river flows backwards, that those children still believe in hopes both close at hand and far beyond their reach. All this is your charge. But have you fulfilled it?",
+      "tags": [
+        "bunsen"
+      ],
+      "link": "https://www.youtube.com/watch?v=8LuWP3_1xC4",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Final Journey Mystery.md"
+    },
+    {
+      "term": "The Flashbulb Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero del flash\nFotografa le prove.\nFotografa la scena del crimine. Fotografa le figure al centro della storia e le ombre sensazionali che proiettano. Le solite strade, l’ordinario e l’inaspettato, e tutti noi qui riuniti. E, naturalmente, fotografa la tua stessa espressione. Appare più felice di quanto avresti mai immaginato. Documenta tutto ciò che è reale. Usa le fotografie per opporti all’inesorabile scorrere del tempo. Quando il passato sarà svanito, portato via dal vento, il lampo del flash rimarrà: un faro di ricordi che brilla attraverso la distanza.",
+      "def_en": "Photograph the evidence.\nPhotograph the crime scene. Photograph the figures at the centre of the story, and the sensational shadows they cast. The same old streets, the ordinary and the unexpected, and all of us who are gathered here together. And, of course, photograph your own expression. It looks happier than you ever imagined. Document all that is real. Use photographs to stand against the relentless tide of time. When the past has drifted away on the wind, the camera's flash will remain—a lighthouse of memories, shining across the distance.",
+      "tags": [
+        "grimm"
+      ],
+      "link": "https://www.youtube.com/watch?v=d9UavBwEqYw",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Flashbulb Mystery.md"
+    },
+    {
+      "term": "The Formalism Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero del formalismo\n\nRapporti investigativi, verbali di interrogatorio, appunti sui casi. Un lavoro logorante e senza fine, al confronto del quale sradicare la criminalità dalle strade sembra quasi una passeggiata. Rendiconti finanziari, resoconti mensili, valutazioni per i bonus: un ciclo incessante, sostenuto da regole inflessibili e procedure puramente formali. Ma chi diavolo ha inventato tutto questo? È un enigma fatto di burocrazia che metterebbe in difficoltà persino l'ispettore più navigato.",
+      "def_en": "Investigation reports, interrogation logs, case notes. An endless drudgery that makes stamping out crime in the streets look easy by comparison. Financial statements, monthly reports, bonus evaluations produced in a ceaseless cycle, upheld by steadfast rules and superficial processes. Honestly, who on earth came up with it all? It's a riddle of red tape that could stump even the most seasoned of inspectors.",
+      "tags": [
+        "lorin"
+      ],
+      "link": "https://www.youtube.com/watch?v=qk5pR5im4cU",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Formalism Mystery.md"
+    },
+    {
+      "term": "The Heart Rate Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero del battito cardiaco\n\nRapido. Lento. Un battito mancato, o uno che martella con sempre maggiore intensità.\nUn battito accelerato era segno di pericolo; uno troppo lento, presagio di morte.\n\nLa ragazza, da sempre perseguitata dalla Morte in persona, aveva imparato fin dall'infanzia a scandire la propria esistenza al ritmo del suo battito cardiaco.\nEppure, dopo il ritorno di una certa persona, il suo cuore sembrava accelerare ogni volta che le era accanto. Ma perché? Dopotutto, il suo cuore non era nemmeno reale.",
+      "def_en": "Rapid. Slow. Skipping a beat, or pounding ever harder. A fast heartbeat signaled danger; too slow, and it meant death. The girl, long haunted by the Grim Reaper, had learned to live by the rhythm of her pulse since childhood. Yet after a certain someone returned, her heart seemed to quicken somehow in their presence. But why? After all, her heart wasn't even real.",
+      "tags": [
+        "firtho"
+      ],
+      "link": "https://www.youtube.com/watch?v=8jLgmoY1Z_A",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Heart Rate Mystery.md"
+    },
+    {
+      "term": "The Ivory Tower Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero della Ivory Tower\n\nGucia non si era mai interessata alle dinamiche di potere o alle sottili battaglie che si consumano negli ambienti di lavoro, né era mai riuscita a padroneggiare l'arte della retorica tipica del mondo degli affari. No, gli interessi di Gucia risiedevano altrove: nella vita non umana.\nUna forma di vita che non aveva bisogno né di denaro né di amici. Decise di raccogliere ulteriori informazioni, di documentare altri fenomeni di questo tipo, finché un giorno non Cfosse riuscita a comprendere la sofferenza umana attraverso ciò che umano non era.",
+      "def_en": "Gucia had never cared for office politics or the subtle battles of the workplace, nor could she master the silver tongues of businesspeople. No, Gucia's interests lay elsewhere: in non-human life. Life that needed neither money nor friends. She decided to collect more information, document more such phenomena, until the day she could come to understand human suffering through what was not human.",
+      "tags": [
+        "gucia",
+        "ivorytower"
+      ],
+      "link": "https://www.youtube.com/watch?v=poJFBBF8rnY&pp=0gcJCcgHAYcqIYzv",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Ivory Tower Mystery.md"
+    },
+    {
+      "term": "The Love and Death Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero dell'amore e della morte\n\nIl corvo parla: come sempre, devi affrontare la morte da solo. La tomba canta: non c'è ritorno. Dona tutto ciò che hai al presente. Lapidi senza nome, sepolcri vuoti, attendono chi torna troppo tardi: che luogo è mai questo? La strega nei boschi predice: la luce del giorno ucciderà la notte; quando accadrà? E l'amore è un egoista Trismegisto, fatto di ragione e di anima: chi può distinguerle?",
+      "def_en": "The raven speaks: as ever, you must face death alone. The grave sings: there is no return. Give everything you have to the present. Nameless headstones, empty tombs, await those who return too late—where is this place? The witch in the woods foretells: daylight shall slay the night—when will it be? And love is a selfish Trismegistus, of reason and of soul—who can tell them apart?",
+      "tags": [
+        "raven",
+        "morgane"
+      ],
+      "link": "https://www.youtube.com/watch?v=LCe_aloqHbM",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Love and Death Mystery.md"
+    },
+    {
+      "term": "The Office Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero dell'ufficio.\n\nDopo essere uscita vittoriosa dalla spietata arena della Acronimo UMI, Bentham ha finalmente ottenuto un ufficio tutto suo. Solo lì può lasciar cadere, almeno per un po', la maschera che indossa: quella di un membro impeccabile dell'élite aziendale. Cosa sceglierà oggi? Una tazza di caffè macinato al momento? Un po' di musica pop? O magari un meritato riposo? Con il carico di lavoro che deve gestire, non ha né il tempo né le energie per preoccuparsi se la sua postura sia abbastanza «da signora» oppure no. Perciò, se hai finito di fare rapporto, esci pure e lasciala godersi la sua pausa.",
+      "def_en": "Having emerged victorious from the ruthless arena of Acronimo UMI, Bentham finally secured her own private office. Only there could she temporarily drop her mask, that of a flawless corporate elite. What will it be today: a cup of hand-ground coffee? A little pop music? Or perhaps a well-needed nap? With a workload like hers, there's no time nor energy to fret over whether her posture is ladylike enough, or not. So if you've finished reporting, get out and let her take her break",
+      "tags": [
+        "bentham",
+        "umi",
+        "arena"
+      ],
+      "link": "https://www.youtube.com/watch?v=b8KzcX_peqs",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Office Mystery.md"
+    },
+    {
+      "term": "The Ordinance Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero dell'ordinamento\n\nIl primo obiettivo: estirpare la corruzione tra le fila delle forze dell'ordine. Le regole scritte sui manuali si deformano sempre al contatto con la realtà, e persino l'istinto più acuto non riesce sempre a distinguere un bugiardo da una persona onesta.\n\nGli agenti inattivi sono semplicemente pigri, o nascondono qualcosa di più sinistro? Cosa hanno portato via con sé coloro che se ne sono andati? Correnti complesse erodono i confini dell'ordine, proprio come la pioggia sfuma i contorni di una città. Eppure, la sua determinazione resta incrollabile. All'interno dello spazio ancora sotto il suo controllo, preserverà quell'ordine che non deve essere infranto.",
+      "def_en": "The first order: root out the corrupt within the force. The rules written in textbooks always warp when they meet the real world, and even the sharpest instincts cannot always distinguish a liar from an honest man. Are idle constables merely lazy, or hiding something more sinister? What did those who left take with them? Complex currents erode the edges of order, like rain blurring the outline of a city. Yet his resolve remains unshaken. Within the space still under his control, he will preserve the order that must not be broken.",
+      "tags": [
+        "corruzione",
+        "rex"
+      ],
+      "link": "https://www.youtube.com/watch?v=w_ozRoQ4tDQ",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Ordinance Mystery.md"
+    },
+    {
+      "term": "The Scaled Sojourner Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero del viandante dalle scaglie\n\nDopo lunghi anni di fuga e esilio, il nobile che un tempo era stato, aveva cessato di esistere. Non restava che un mostro, rivestito di scaglie nuove, che emergeva a fatica dall'ombra della morte. Vergogna o gloria: che tutto svanisca come un miraggio, perduto tra le sabbie. Il capriccioso destino lo aveva condotto fin qui. E qui, dunque, egli sarebbe tornato a indossare abiti sontuosi, per ordire la sua prossima mossa.",
+      "def_en": "After long years of flight and exile, the noble he once was had perished. All that remained was a monster clad in fresh scales, stumbling free of death's shadow. Shame or glory, let it all linger like a mirage, lost in the sands. The little ball of fate had rolled his way and brought him here. Here, then, he would dress himself in finery once more and plot his next strike.",
+      "tags": [
+        "skink"
+      ],
+      "link": "https://youtu.be/m3u_pNMr9-I?si=qNFodiCneawVDPe9",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Scaled Sojourner Mystery.md"
+    },
+    {
+      "term": "The Silent Rain Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero della pioggia silenziosa\n\nGocce di pioggia, una brezza, il rintocco che annuncia l'arrivo di un autobus... Silvernia era inondata di suoni. Non cessavano mai, non si attenuavano mai. Solo lei si era abituata al silenzio. Tra una consegna e l'altra, Susan si ritrovò bloccata all'angolo di una strada da un improvviso acquazzone. Quel picchiettio incessante le richiamò alla mente il fruscio dei remi che fendono l'acqua... No. Non di nuovo. Non doveva pensarci più. Abbassò lo sguardo, tenendo il mondo a distanza grazie al silenzio.",
+      "def_en": "Raindrops, a breeze, the chime announcing a bus's arrival... Silvernia was awash with sound. It never ceased, never softened. She alone had grown accustomed to silence. Between deliveries, Susan found herself stranded on a street corner by a sudden downpour. The relentless patter brought to mind the splash of oars cutting through a waterway... No. Not again. She mustn't think of it again. She lowered her eyes, holding the world at bay with silence.",
+      "tags": [
+        "silvernia",
+        "susan"
+      ],
+      "link": "https://www.youtube.com/watch?v=dq6IOKZw6nE",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Silent Rain Mystery.md"
+    },
+    {
+      "term": "The Unrecognised Gear Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero dell'ingranaggio sconosciuto\n\nI progetti diventavano sempre più complessi, le richieste sempre più rigorose. Ogni rotazione doveva essere precisa, ogni ingranaggio incastrarsi alla perfezione, senza il minimo margine di scarto. Doveva essere un genio; nulla di meno avrebbe potuto soddisfare aspettative così elevate. Una folata di vento scompigliò le cime degli alberi, spalancò la finestra e si riversò oltre la parete, verso il vasto disordine che si celava dall'altra parte. Il cuore le accelerò il battito. «Se un ingranaggio dovesse finire fuori posto, dove potrebbe andare a finire?»",
+      "def_en": "The blueprints grew ever more intricate, the demands ever more exacting. Every turn precise, every cog meshing without a hair's breadth to spare. She had to be a genius. Nothing less would fulfil those great expectations. A gust of wind tousled the treetops, pushed the window open, and swept over the wall into the vast disorder beyond. Her heart quickened. \"If a cog strayed out of line, where might it end up?\"",
+      "tags": [
+        "tinsley"
+      ],
+      "link": "https://www.youtube.com/watch?v=r7Ek-isivuk",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Unrecognised Gear Mystery.md"
+    },
+    {
+      "term": "The Would-Be Adult Mystery",
+      "category": "Misteri",
+      "def_it": "Il mistero di chi vorrebbe essere un bambino\n\nCapitan Kaboom è feroce come una tigre e veloce come un passero; è così leggera da poter scalare qualsiasi altezza e abbastanza coraggiosa da tuffarsi in un fiume per trarre in salvo un piccolo Kaboom che sta annegando. Ogni membro del Team Kaboom lo sa bene. Eppure, di tanto in tanto, il Capitano si chiede come sarebbe vivere un’infanzia come quella di tutti gli altri bambini: dondolarsi al parco, scivolare giù dalla torre a forma di giraffa, infilarsi in un tubo di scarico per giocare a nascondino... Basterebbe anche solo una serata. Ma, non appena termina quel raro momento di riposo, lei torna subito a essere la capace e affidabile Capitan Kaboom.",
+      "def_en": "Captain Kaboom is fierce as a tiger and swift as a sparrow, light enough to scale any height, and brave enough to dive into a river and pull a drowning little Kaboom to safety. Every member of the Kaboom Team knows it. Every so often, though, the Captain wonders what it might feel like to have a childhood like any other kid's: swinging in the park, sliding down the giraffe tower, squeezing into a drainpipe for a game of hide-and-seek... Just one evening would do. When the rare moment of rest is over, she snaps straight back into being the capable, dependable Captain Kaboom.",
+      "tags": [
+        "captainkaboom",
+        "teamkaboom"
+      ],
+      "link": "https://www.youtube.com/watch?v=aPdFyArmMUE",
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Motives/The Would-Be Adult Mystery.md"
     }
   ],
   "multimedia": [
@@ -3351,6 +3751,299 @@
     },
     {
       "id": "mm_106",
+      "title": "Nightmare 1",
+      "category": "concetti",
+      "category_label_it": "Concetti",
+      "category_label_en": "Concepts",
+      "type": "image",
+      "src": "_multimedia/Concetti/Collective Nightmares/Nightmare 1.webp",
+      "thumb": "_thumbs/Concetti/Collective Nightmares/Nightmare 1.jpg",
+      "format": "WEBP",
+      "tags": [
+        "concetti",
+        "nightmare"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_107",
+      "title": "Nightmare 2",
+      "category": "concetti",
+      "category_label_it": "Concetti",
+      "category_label_en": "Concepts",
+      "type": "image",
+      "src": "_multimedia/Concetti/Collective Nightmares/Nightmare 2.webp",
+      "thumb": "_thumbs/Concetti/Collective Nightmares/Nightmare 2.jpg",
+      "format": "WEBP",
+      "tags": [
+        "concetti",
+        "nightmare"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_108",
+      "title": "Nightmare 3",
+      "category": "concetti",
+      "category_label_it": "Concetti",
+      "category_label_en": "Concepts",
+      "type": "image",
+      "src": "_multimedia/Concetti/Collective Nightmares/Nightmare 3.webp",
+      "thumb": "_thumbs/Concetti/Collective Nightmares/Nightmare 3.jpg",
+      "format": "WEBP",
+      "tags": [
+        "concetti",
+        "nightmare"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_109",
+      "title": "Mind Palace 1",
+      "category": "concetti",
+      "category_label_it": "Concetti",
+      "category_label_en": "Concepts",
+      "type": "image",
+      "src": "_multimedia/Concetti/Mind palace/Mind Palace 1.webp",
+      "thumb": "_thumbs/Concetti/Mind palace/Mind Palace 1.jpg",
+      "format": "WEBP",
+      "tags": [
+        "concetti",
+        "mind",
+        "palace"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_110",
+      "title": "Mind Palace 2",
+      "category": "concetti",
+      "category_label_it": "Concetti",
+      "category_label_en": "Concepts",
+      "type": "image",
+      "src": "_multimedia/Concetti/Mind palace/Mind Palace 2.webp",
+      "thumb": "_thumbs/Concetti/Mind palace/Mind Palace 2.jpg",
+      "format": "WEBP",
+      "tags": [
+        "concetti",
+        "mind",
+        "palace"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_111",
+      "title": "Mind Palace live 1",
+      "category": "concetti",
+      "category_label_it": "Concetti",
+      "category_label_en": "Concepts",
+      "type": "image",
+      "src": "_multimedia/Concetti/Mind palace/Mind Palace live 1.webp",
+      "thumb": "_thumbs/Concetti/Mind palace/Mind Palace live 1.jpg",
+      "format": "WEBP",
+      "tags": [
+        "concetti",
+        "mind",
+        "palace",
+        "live"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_112",
+      "title": "Mind Palace live 2",
+      "category": "concetti",
+      "category_label_it": "Concetti",
+      "category_label_en": "Concepts",
+      "type": "image",
+      "src": "_multimedia/Concetti/Mind palace/Mind Palace live 2.webp",
+      "thumb": "_thumbs/Concetti/Mind palace/Mind Palace live 2.jpg",
+      "format": "WEBP",
+      "tags": [
+        "concetti",
+        "mind",
+        "palace",
+        "live"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_113",
+      "title": "Secret Trailer-1",
+      "category": "trailers",
+      "category_label_it": "Trailer",
+      "category_label_en": "Trailers",
+      "type": "image",
+      "src": "_multimedia/Trailers/Secret Trailer-1.webp",
+      "thumb": "_thumbs/Trailers/Secret Trailer-1.jpg",
+      "format": "WEBP",
+      "tags": [
+        "trailers",
+        "secret",
+        "trailer"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_114",
+      "title": "Secret Trailer-2",
+      "category": "trailers",
+      "category_label_it": "Trailer",
+      "category_label_en": "Trailers",
+      "type": "image",
+      "src": "_multimedia/Trailers/Secret Trailer-2.webp",
+      "thumb": "_thumbs/Trailers/Secret Trailer-2.jpg",
+      "format": "WEBP",
+      "tags": [
+        "trailers",
+        "secret",
+        "trailer"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_115",
+      "title": "Secret Trailer-3",
+      "category": "trailers",
+      "category_label_it": "Trailer",
+      "category_label_en": "Trailers",
+      "type": "image",
+      "src": "_multimedia/Trailers/Secret Trailer-3.webp",
+      "thumb": "_thumbs/Trailers/Secret Trailer-3.jpg",
+      "format": "WEBP",
+      "tags": [
+        "trailers",
+        "secret",
+        "trailer"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_116",
+      "title": "Secret Trailer-4",
+      "category": "trailers",
+      "category_label_it": "Trailer",
+      "category_label_en": "Trailers",
+      "type": "image",
+      "src": "_multimedia/Trailers/Secret Trailer-4.webp",
+      "thumb": "_thumbs/Trailers/Secret Trailer-4.jpg",
+      "format": "WEBP",
+      "tags": [
+        "trailers",
+        "secret",
+        "trailer"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_117",
+      "title": "Secret Trailer-5",
+      "category": "trailers",
+      "category_label_it": "Trailer",
+      "category_label_en": "Trailers",
+      "type": "image",
+      "src": "_multimedia/Trailers/Secret Trailer-5.webp",
+      "thumb": "_thumbs/Trailers/Secret Trailer-5.jpg",
+      "format": "WEBP",
+      "tags": [
+        "trailers",
+        "secret",
+        "trailer"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_118",
+      "title": "Detective Concept Design 1",
+      "category": "personaggi_concept",
+      "category_label_it": "Concept Design",
+      "category_label_en": "Concept Design",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Concept Design/Detective Concept Design 1.webp",
+      "thumb": "_thumbs/Personaggi/Concept Design/Detective Concept Design 1.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_concept",
+        "detective",
+        "concept",
+        "design"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_119",
+      "title": "Detective Concept Design 2",
+      "category": "personaggi_concept",
+      "category_label_it": "Concept Design",
+      "category_label_en": "Concept Design",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Concept Design/Detective Concept Design 2.webp",
+      "thumb": "_thumbs/Personaggi/Concept Design/Detective Concept Design 2.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_concept",
+        "detective",
+        "concept",
+        "design"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_120",
+      "title": "Detective Concept Design 3",
+      "category": "personaggi_concept",
+      "category_label_it": "Concept Design",
+      "category_label_en": "Concept Design",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Concept Design/Detective Concept Design 3.webp",
+      "thumb": "_thumbs/Personaggi/Concept Design/Detective Concept Design 3.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_concept",
+        "detective",
+        "concept",
+        "design"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_121",
+      "title": "Detective Concept Design",
+      "category": "personaggi_concept",
+      "category_label_it": "Concept Design",
+      "category_label_en": "Concept Design",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Concept Design/Detective Concept Design.webp",
+      "thumb": "_thumbs/Personaggi/Concept Design/Detective Concept Design.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_concept",
+        "detective",
+        "concept",
+        "design"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_122",
+      "title": "Ashley Night of Enchantment",
+      "category": "personaggi_outfit",
+      "category_label_it": "Outfit Art",
+      "category_label_en": "Outfit Art",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Outfit Art/Ashley Night of Enchantment.webp",
+      "thumb": "_thumbs/Personaggi/Outfit Art/Ashley Night of Enchantment.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_outfit",
+        "ashley",
+        "night",
+        "enchantment"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_123",
       "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -3369,7 +4062,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_107",
+      "id": "mm_124",
       "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -3388,7 +4081,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_108",
+      "id": "mm_125",
       "title": "Monotype Beta Test Trailer",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -3407,7 +4100,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_109",
+      "id": "mm_126",
       "title": "The Golden Age of Detectives",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -3426,7 +4119,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_110",
+      "id": "mm_127",
       "title": "gamescom 2026 Special Trailer - The Price of Truth",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
