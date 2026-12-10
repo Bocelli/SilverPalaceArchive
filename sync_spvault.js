@@ -7,7 +7,8 @@
  *  - il push è manuale: questo script al massimo committa in locale;
  *  - tutto ciò che il sito non sa mostrare finisce in data/drift.json.
  *
- * Uso: node sync_spvault.js [--no-commit] [--no-pull] [--no-thumbs]
+ * Uso: node sync_spvault.js [--no-commit] [--no-pull] [--no-thumbs] [--allow-drop]
+ *  --allow-drop: prosegui anche se il sync perde voci rispetto all'ultima pubblicazione.
  */
 const fs = require('fs');
 const path = require('path');
@@ -38,6 +39,15 @@ function log(msg) {
 function fail(msg) {
   log(`ERRORE: ${msg}`);
   log('=== INTERROTTO: nessun file è stato scritto ===');
+  // Notifica di errore: un sync lanciato dalla pianificazione non ha nessuno
+  // davanti al terminale, e senza questo il fallimento resta invisibile.
+  const notifier = path.join(SITE_DIR, 'notify.ps1');
+  if (fs.existsSync(notifier)) {
+    const line = String(msg).split('\n')[0].replace(/"/g, "'").slice(0, 180);
+    try {
+      execSync(`powershell -NoProfile -ExecutionPolicy Bypass -File "${notifier}" -Title "Silverium DB: sync interrotto" -Message "${line}"`, { encoding: 'utf8' });
+    } catch (_) {}
+  }
   process.exit(1);
 }
 
@@ -1103,6 +1113,35 @@ const recent = [
   ...multimedia.map(m => ({ kind: 'multimedia', name: m.title, date: m.changed_at, hash: '#/multimedia' }))
 ].filter(r => r.date).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
 const archive = { version, generated_at: generatedAt, drift_count: DRIFT.length, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, multimedia };
+
+// 8b. fermo macchina se il sync perde voci. Un percorso sbagliato o un file
+// letto male svuota una categoria in silenzio: exit 0, zero drift, push verde,
+// e il sito perde contenuto che nel vault c'e' ancora. Confronto con l'ultima
+// pubblicazione per nome, non solo per totale: 5 aggiunte e 6 perse danno lo
+// stesso conteggio.
+const ALLOW_DROP = ARGV.includes('--allow-drop');
+const PREV_KEY = { cases: 'id', npcs: 'id', dispatches: 'id', factions: 'name', lexicon: 'term', multimedia: 'src' };
+let prevArchive = null;
+try {
+  prevArchive = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'archive.json'), 'utf8'));
+} catch (e) {
+  if (e && e.code !== 'ENOENT') fail('data/archive.json illeggibile (' + e.message.split('\n')[0] + '): non so con cosa confrontare il sync.');
+}
+if (prevArchive) {
+  const lost = [];
+  for (const k of Object.keys(PREV_KEY)) {
+    if (!Array.isArray(prevArchive[k])) continue;
+    const now = new Set((archive[k] || []).map(r => r[PREV_KEY[k]]));
+    const gone = prevArchive[k].map(r => r[PREV_KEY[k]]).filter(x => x && !now.has(x));
+    if (gone.length) lost.push(k + ': -' + gone.length + ' (' + gone.slice(0, 6).join(', ') + (gone.length > 6 ? ', ...' : '') + ')');
+  }
+  if (lost.length) {
+    const msg = "il sync perde voci che c'erano nell'ultima pubblicazione:\n  " + lost.join('\n  ');
+    if (ALLOW_DROP) log('ATTENZIONE: ' + msg + '\n  --allow-drop attivo: continuo.');
+    else fail(msg + '\n  Se le cancellazioni nel vault sono volute, rilancia con --allow-drop.');
+  }
+}
+
 fs.writeFileSync(path.join(DATA_DIR, 'archive.json'), JSON.stringify(archive, null, 2), 'utf8');
 fs.writeFileSync(path.join(DATA_DIR, 'drift.json'), JSON.stringify({ version, generated_at: archive.generated_at, count: DRIFT.length, items: DRIFT }, null, 2), 'utf8');
 log(`data/archive.json + data/drift.json scritti (${DRIFT.length} voci di drift).`);
