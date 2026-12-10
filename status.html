@@ -63,6 +63,14 @@
 
   <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 space-y-8">
 
+    <section id="vault-behind" class="hidden rounded-xl border border-amber-500/40 bg-amber-500/10 p-4 flex items-start gap-3">
+      <svg class="w-5 h-5 shrink-0 text-amber-400 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01M5 19h14a2 2 0 001.73-3L13.7 4a2 2 0 00-3.46 0L3.27 16A2 2 0 005 19z"/></svg>
+      <div class="min-w-0">
+        <p class="font-serif text-sm font-bold text-amber-200">Il vault è più avanti del sito</p>
+        <p id="vault-behind-msg" class="text-xs text-amber-100/80 mt-0.5 leading-relaxed"></p>
+      </div>
+    </section>
+
     <section id="summary" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
       <div class="p-4 rounded-xl bg-surface border border-border">
         <span class="text-[10px] uppercase tracking-wider text-muted font-semibold">Personaggi</span>
@@ -244,6 +252,42 @@
       }
     }
 
+    // Il sito può restare indietro anche quando l'ultimo run è verde: un run
+    // partito prima di un commit del vault, o un cron fermo, non lo dice la riga
+    // qui sopra. Confronto l'ultimo commit del vault che tocca content/ con
+    // l'inizio dell'ultimo sync riuscito. I commit fuori da content/ (README,
+    // .obsidian, configurazione) non cambiano il contenuto del sito: niente avviso.
+    async function renderVaultBehind() {
+      const box = document.getElementById('vault-behind');
+      const msg = document.getElementById('vault-behind-msg');
+      if (!box || !msg) return;
+      const opts = { headers: { Accept: 'application/vnd.github+json' } };
+      try {
+        const [runsRes, vaultRes] = await Promise.all([
+          fetch('https://api.github.com/repos/Bocelli/SilverPalaceArchive/actions/workflows/sync.yml/runs?per_page=10', opts),
+          fetch('https://api.github.com/repos/Bocelli/SPVault/commits?path=content&per_page=1', opts)
+        ]);
+        if (!runsRes.ok || !vaultRes.ok) return;
+        const runs = ((await runsRes.json()).workflow_runs || [])
+          .filter(r => r.status === 'completed' && r.conclusion === 'success');
+        const commits = await vaultRes.json();
+        const last = Array.isArray(commits) ? commits[0] : null;
+        if (!runs.length || !last || !last.commit) return;
+        const syncedAt = new Date(runs[0].run_started_at || runs[0].created_at);
+        const contentAt = new Date(last.commit.committer.date);
+        if (!(contentAt > syncedAt)) return;
+        const title = (last.commit.message || '').split('\n')[0];
+        const url = 'https://github.com/Bocelli/SilverPalaceArchive/actions/workflows/sync.yml';
+        msg.innerHTML = 'Ultimo contenuto nel vault: ' + esc(contentAt.toLocaleString('it-IT'))
+          + (title ? ' — ' + esc(title) : '')
+          + '. Ultimo sync riuscito: ' + esc(syncedAt.toLocaleString('it-IT'))
+          + '. <a class="underline decoration-dotted hover:text-gold" href="' + esc(url) + '" target="_blank" rel="noopener">Rilancia il sync</a>.';
+        box.classList.remove('hidden');
+      } catch (e) {
+        // API non disponibile: nessun avviso inventato, la riga dell'ultimo run dice già che non risponde
+      }
+    }
+
     function renderFilters() {
       const box = document.getElementById('type-filters');
       const list = items();
@@ -356,6 +400,7 @@ Cosa serve: aggiungi la UI mancante (tab, campo o sezione) senza rompere il desi
     function init() {
       renderSummary();
       renderLastRun();
+      renderVaultBehind();
       renderRecent();
       renderFilters();
       renderList();
