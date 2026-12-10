@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_a457ef22624c",
-  "generated_at": "2026-12-09T23:33:50.175Z",
-  "count": 3,
+  "version": "spvault_sync_75c4a6c799f4",
+  "generated_at": "2026-12-10T00:18:57.360Z",
+  "count": 1,
   "items": [
     {
       "type": "fazione-da-classificare",
@@ -9,20 +9,6 @@
       "location": "content/Personaggi/Bentham/Betham Drip Marketing.md",
       "why": "Tag presenti: bentham, secretary, quartznet. Aggiungi il tag canonico o una riga in FACTION_TAGS.",
       "preview": "Bentham (Secretary) \n—— The Quartz Net —— --\n\"Silvernia's future hinges on many... 'controlled variables'. Perhaps you are one of them, Detective.\" -- \n\nA kind "
-    },
-    {
-      "type": "fazione-da-classificare",
-      "title": "Bentham: fazione \"Indipendente\" senza scheda",
-      "location": "content/Personaggi/Bentham",
-      "why": "La fazione compare nel roster ma non tra le fazioni censite (o derivate).",
-      "preview": "bentham, secretary, quartznet"
-    },
-    {
-      "type": "sezione-non-mappata",
-      "title": "Sezione \"Note Extra\" in Red Rose/Red Rose Acquaintance Intel.md",
-      "location": "vault/content/Personaggi/Red Rose/Red Rose Acquaintance Intel.md",
-      "why": "Questa sezione del vault non ha una UI dedicata: va aggiunta una tab o mappata.",
-      "preview": "Note Extra"
     }
   ]
 }

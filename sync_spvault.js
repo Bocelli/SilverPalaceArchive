@@ -408,7 +408,7 @@ charFolders.forEach(name => {
   // del fascicolo mostra questo campo: senza estrarlo la sezione finiva solo nel drift.
   const notesIn = raw => {
     const lines = raw.split('\n');
-    const i = lines.findIndex(l => /^######\s*note aggiuntive\s*$/i.test(l.trim()));
+    const i = lines.findIndex(l => /^######\s*(?:note aggiuntive|note extra)\s*$/i.test(l.trim()));
     if (i < 0) return '';
     const out = [];
     for (let j = i + 1; j < lines.length && !/^######\s/.test(lines[j]); j++) out.push(lines[j]);
@@ -632,6 +632,9 @@ derived.forEach(f => {
 const allFactions = factions.concat(derived);
 const knownFactionNames = new Set(allFactions.map(f => f.name.toLowerCase()));
 cases.forEach(c => {
+  // "Indipendente" è il valore di default quando nessun tag di fazione è riconosciuto:
+  // quel caso ha già la sua voce di drift, e non è una fazione che deve avere una scheda.
+  if (c.faction === 'Indipendente') return;
   if (!knownFactionNames.has(c.faction.toLowerCase())) {
     drift('fazione-da-classificare', `${c.name}: fazione "${c.faction}" senza scheda`, `content/Personaggi/${c.name}`, 'La fazione compare nel roster ma non tra le fazioni censite (o derivate).', c.tags.join(', '));
   }
@@ -1021,7 +1024,7 @@ ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()
   if (!knownRoots.has(r)) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });
 
-const knownSections = new Set(['traduzione', 'traduzioni', 'immagini', 'immagine', 'tags', 'tag', 'post', 'video', 'media', 'fonti', 'link', 'data di creazione', 'note aggiuntive']);
+const knownSections = new Set(['traduzione', 'traduzioni', 'immagini', 'immagine', 'tags', 'tag', 'post', 'video', 'media', 'fonti', 'link', 'data di creazione', 'note aggiuntive', 'note extra']);
 // "Immagini e Link", "Immagini & Link", "Immagini/Link": ogni parte deve essere nota.
 // L'estrazione asset non dipende dal titolo (va per nome file), qui conta solo il rumore nel drift.
 function isKnownSection(heading) {

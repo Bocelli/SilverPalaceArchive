@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_a457ef22624c",
-  "generated_at": "2026-12-09T23:33:50.175Z",
-  "drift_count": 3,
+  "version": "spvault_sync_75c4a6c799f4",
+  "generated_at": "2026-12-10T00:18:57.360Z",
+  "drift_count": 1,
   "counts": {
     "cases": 21,
     "npcs": 2,
@@ -663,7 +663,7 @@
       "hidden_title_en": "",
       "hidden_story_it": "",
       "hidden_story_en": "",
-      "creator_notes_it": "",
+      "creator_notes_it": "Odia House Luna",
       "creator_notes_en": "",
       "drip_img": "_multimedia/Personaggi/Drip Marketing/Red Rose Drip Marketing.webp",
       "profile_img": "_multimedia/Personaggi/Profile Art/Red Rose Profile Art.jpg",
