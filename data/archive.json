@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_75c4a6c799f4",
-  "generated_at": "2026-12-10T00:18:57.360Z",
-  "drift_count": 1,
+  "version": "spvault_sync_c67a68cbb1a5",
+  "generated_at": "2026-12-10T00:22:37.035Z",
+  "drift_count": 0,
   "counts": {
     "cases": 21,
     "npcs": 2,
@@ -91,7 +91,7 @@
     {
       "id": "case_bentham",
       "name": "Bentham",
-      "faction": "Indipendente",
+      "faction": "UMI",
       "role": "Segretaria",
       "title_it": "Bentham (Segretaria)",
       "title_en": "Bentham (Secretary)",
@@ -119,11 +119,12 @@
       "trailer_url": "",
       "x_url": "",
       "x_post_url": "",
-      "changed_at": "2026-11-23",
+      "changed_at": "2026-12-10",
       "tags": [
         "bentham",
         "secretary",
-        "quartznet"
+        "quartznet",
+        "umi"
       ]
     },
     {

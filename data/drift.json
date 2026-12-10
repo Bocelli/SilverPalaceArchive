@@ -1,14 +1,6 @@
 {
-  "version": "spvault_sync_75c4a6c799f4",
-  "generated_at": "2026-12-10T00:18:57.360Z",
-  "count": 1,
-  "items": [
-    {
-      "type": "fazione-da-classificare",
-      "title": "Bentham: nessun tag di fazione riconosciuto",
-      "location": "content/Personaggi/Bentham/Betham Drip Marketing.md",
-      "why": "Tag presenti: bentham, secretary, quartznet. Aggiungi il tag canonico o una riga in FACTION_TAGS.",
-      "preview": "Bentham (Secretary) \n—— The Quartz Net —— --\n\"Silvernia's future hinges on many... 'controlled variables'. Perhaps you are one of them, Detective.\" -- \n\nA kind "
-    }
-  ]
+  "version": "spvault_sync_c67a68cbb1a5",
+  "generated_at": "2026-12-10T00:22:37.035Z",
+  "count": 0,
+  "items": []
 }
