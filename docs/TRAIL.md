@@ -79,6 +79,7 @@ Due `<script>`: config Tailwind e app (quella lunga). Nell'app, in ordine:
 node sync_spvault.js --no-pull --no-commit --no-thumbs   # rigenera e validata i dati
 node --check <estratto dell'ultimo <script> di index.html> # sintassi app
 curl -s "https://bocelli.github.io/SilverPalaceArchive/?cb=$(date +%s)" | grep -c roster-tab-npcs
+node tools/notify_telegram.js --status success --dry-run  # messaggio Telegram senza inviarlo
 ```
 
 ## 7. Registro

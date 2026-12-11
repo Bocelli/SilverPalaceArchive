@@ -1,0 +1,187 @@
+#!/usr/bin/env node
+// Notifica Telegram per il workflow di sync (.github/workflows/sync.yml).
+//
+//   node tools/notify_telegram.js --status success   # il run ha pubblicato qualcosa
+//   node tools/notify_telegram.js --status failure   # un passo del run e' fallito
+//   aggiungi --dry-run per stampare il messaggio senza inviarlo
+//
+// Secrets del repository: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
+// Best effort: senza secrets, o se Telegram non risponde, esce 0 e lascia un warning
+// nel run. La notifica non deve mai far fallire il sync.
+'use strict';
+
+const { execFileSync } = require('child_process');
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = path.resolve(__dirname, '..');
+const ITEMS_LIMIT = 12;
+
+// id e etichetta di ogni elenco di data/archive.json
+const LISTS = [
+  ['cases', 'Personaggi'],
+  ['npcs', 'NPC'],
+  ['factions', 'Fazioni'],
+  ['lexicon', 'Glossario'],
+  ['dispatches', 'Post'],
+  ['multimedia', 'Asset'],
+];
+
+function arg(name, fallback) {
+  const i = process.argv.indexOf('--' + name);
+  if (i !== -1 && process.argv[i + 1] && !process.argv[i + 1].startsWith('--')) return process.argv[i + 1];
+  const inline = process.argv.find((a) => a.startsWith('--' + name + '='));
+  return inline ? inline.slice(name.length + 3) : fallback;
+}
+
+const STATUS = arg('status', 'success');
+const DRY = process.argv.includes('--dry-run');
+
+function warn(text) {
+  console.warn(text);
+  if (process.env.GITHUB_ACTIONS === 'true') console.log('::warning::' + text);
+}
+
+function idOf(item) {
+  return item.id || item.name || item.term || '';
+}
+
+function titleOf(item) {
+  return item.name || item.title || item.term || idOf(item);
+}
+
+function readJson(file) {
+  try {
+    return JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
+// archivio com'era prima del commit di questo run: serve per l'elenco delle novita'
+function previousArchive() {
+  try {
+    const out = execFileSync('git', ['show', 'HEAD~1:data/archive.json'], {
+      cwd: ROOT,
+      encoding: 'utf8',
+      maxBuffer: 64 * 1024 * 1024,
+      stdio: ['ignore', 'pipe', 'ignore'],
+    });
+    return JSON.parse(out);
+  } catch {
+    return null;
+  }
+}
+
+function headShort() {
+  try {
+    return execFileSync('git', ['rev-parse', '--short', 'HEAD'], { cwd: ROOT, encoding: 'utf8' }).trim();
+  } catch {
+    return '';
+  }
+}
+
+function findings(current, previous) {
+  const out = [];
+  for (const [key, label] of LISTS) {
+    const before = new Set((previous && previous[key] ? previous[key] : []).map(idOf));
+    const added = (current[key] || []).filter((item) => !before.has(idOf(item)));
+    if (added.length) out.push({ label, names: added.map(titleOf) });
+  }
+  return out;
+}
+
+function utcNow() {
+  return new Date().toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
+}
+
+function runUrl() {
+  const server = process.env.GITHUB_SERVER_URL || 'https://github.com';
+  const repo = process.env.GITHUB_REPOSITORY || '';
+  const id = process.env.GITHUB_RUN_ID || '';
+  return repo && id ? `${server}/${repo}/actions/runs/${id}` : `${server}/${repo}`;
+}
+
+function successMessage() {
+  const current = readJson(path.join(ROOT, 'data', 'archive.json'));
+  if (!current) return 'Silverium Database: il sync ha pubblicato un aggiornamento.\n\n' + runUrl();
+
+  const c = current.counts || {};
+  const lines = ['Nuove voci sul sito — ' + utcNow(), ''];
+
+  const added = findings(current, previousArchive());
+  if (!added.length) {
+    lines.push('Contenuto invariato: il run ha solo rifatto commit e push.');
+  } else {
+    let left = ITEMS_LIMIT;
+    for (const group of added) {
+      const shown = group.names.slice(0, left);
+      left -= shown.length;
+      const more = group.names.length - shown.length;
+      lines.push(`${group.label}: ${group.names.length}` + (shown.length ? ' — ' + shown.join(', ') + (more > 0 ? ` (+${more})` : '') : ''));
+      if (left <= 0) break;
+    }
+  }
+
+  lines.push('');
+  lines.push(
+    `Totale: ${c.cases ?? '?'} personaggi, ${c.npcs ?? '?'} NPC, ${c.factions ?? '?'} fazioni, ` +
+      `${c.lexicon ?? '?'} termini, ${c.dispatches ?? '?'} post, ${c.multimedia ?? '?'} asset. Drift ${current.drift_count ?? '?'}.`
+  );
+  const sha = headShort();
+  if (sha) lines.push('Commit ' + sha);
+  lines.push('https://bocelli.github.io/SilverPalaceArchive/');
+  return lines.join('\n');
+}
+
+function failureMessage() {
+  return [
+    'Sync SPVault fallito — ' + utcNow(),
+    '',
+    'Il sito non e stato aggiornato: guarda il log del run.',
+    runUrl(),
+  ].join('\n');
+}
+
+async function main() {
+  const text = STATUS === 'failure' ? failureMessage() : successMessage();
+
+  if (DRY) {
+    console.log('--- messaggio (dry-run) ---\n' + text + '\n---------------------------');
+    return;
+  }
+
+  const token = process.env.TELEGRAM_BOT_TOKEN || '';
+  const chat = process.env.TELEGRAM_CHAT_ID || '';
+  if (!token || !chat) {
+    warn('Telegram non configurato: mancano TELEGRAM_BOT_TOKEN e/o TELEGRAM_CHAT_ID nei secrets del repository.');
+    return;
+  }
+
+  let res;
+  try {
+    res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
+      method: 'POST',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ chat_id: chat, text, disable_web_page_preview: true }),
+    });
+  } catch (err) {
+    warn('Telegram non raggiungibile: ' + (err && err.message ? err.message : err));
+    return;
+  }
+
+  let body = null;
+  try {
+    body = await res.json();
+  } catch {
+    body = null;
+  }
+  if (!res.ok || !body || body.ok !== true) {
+    const why = body && body.description ? body.description : 'HTTP ' + res.status;
+    warn('Telegram ha rifiutato il messaggio: ' + why);
+    return;
+  }
+  console.log('Telegram: messaggio inviato (' + STATUS + ').');
+}
+
+main();
