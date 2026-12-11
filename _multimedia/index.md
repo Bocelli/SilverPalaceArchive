@@ -2,11 +2,11 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (150 file in 19 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (153 file in 20 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Art Per Eventi</span><span class="sp-media-count">11 file</span></summary>
+  <summary><span class="sp-media-folder-name">Art Per Eventi</span><span class="sp-media-count">12 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/art-per-eventi/20-milioni-pre-reg.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/20-milioni-pre-reg.jpg" alt="20 Milioni Pre REG.jpg" loading="lazy" /></div>
@@ -48,6 +48,10 @@ Raccolta organizzata dei file multimediali presenti nel database (150 file in 19
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/official-launch-special-preview.webp" alt="Official Launch Special Preview.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Official Launch Special Preview.webp">Official Launch Special Preview.webp</div>
     </a>
+    <a href="/_multimedia/art-per-eventi/pre-download.jpg" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/pre-download.jpg" alt="Pre Download.jpg" loading="lazy" /></div>
+      <div class="sp-media-name" title="Pre Download.jpg">Pre Download.jpg</div>
+    </a>
     <a href="/_multimedia/art-per-eventi/thailand-gameshow-2026.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/thailand-gameshow-2026.jpg" alt="Thailand Gameshow 2026.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Thailand Gameshow 2026.jpg">Thailand Gameshow 2026.jpg</div>
@@ -55,11 +59,15 @@ Raccolta organizzata dei file multimediali presenti nel database (150 file in 19
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Art Per Eventi/Release Countdown</span><span class="sp-media-count">4 file</span></summary>
+  <summary><span class="sp-media-folder-name">Art Per Eventi/Release Countdown</span><span class="sp-media-count">5 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/art-per-eventi/release-countdown/10-days.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/release-countdown/10-days.jpg" alt="10 Days.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="10 Days.jpg">10 Days.jpg</div>
+    </a>
+    <a href="/_multimedia/art-per-eventi/release-countdown/3-days.jpg" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/release-countdown/3-days.jpg" alt="3 Days.jpg" loading="lazy" /></div>
+      <div class="sp-media-name" title="3 Days.jpg">3 Days.jpg</div>
     </a>
     <a href="/_multimedia/art-per-eventi/release-countdown/5-days.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-eventi/release-countdown/5-days.jpg" alt="5 Days.jpg" loading="lazy" /></div>
@@ -213,6 +221,15 @@ Raccolta organizzata dei file multimediali presenti nel database (150 file in 19
     <a href="/_multimedia/art-per-mappe/verdant-vale-live-2.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/art-per-mappe/verdant-vale-live-2.webp" alt="Verdant Vale Live 2.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Verdant Vale Live 2.webp">Verdant Vale Live 2.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Battlepass</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/battlepass/truthfinder's-warrant-1.0.jpg" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/battlepass/truthfinder's-warrant-1.0.jpg" alt="Truthfinder&#x27;s Warrant 1.0.jpg" loading="lazy" /></div>
+      <div class="sp-media-name" title="Truthfinder&#x27;s Warrant 1.0.jpg">Truthfinder&#x27;s Warrant 1.0.jpg</div>
     </a>
   </div>
 </details>

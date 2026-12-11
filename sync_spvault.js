@@ -331,6 +331,7 @@ const POST_CATEGORY = {
   'Festivita': 'Evento Festività',
   'Post Social': 'Post Social / X',
   'Stickers': 'Extra Multimediali',
+  'Skins': 'Extra Multimediali',
   'Drip Marketing': 'Drip Marketing',
   'Extra Multimediali': 'Extra Multimediali',
   'Character Trailer': 'Character Trailer',
@@ -923,7 +924,7 @@ const KNOWN_MM_DIRS = new Set([
   'Personaggi/Drip Marketing', 'Personaggi/Profile Art', 'Personaggi/Hidden Pages',
   'Personaggi/Official Art', 'Personaggi/Acquaintance Intel', 'Personaggi/Transparent Art',
   'Personaggi/Concept Design', 'Personaggi/Outfit Art', 'Concetti', 'Trailers',
-  'Web Event/Mystery Unveiled', 'Personaggi', 'Web Event'
+  'Web Event/Mystery Unveiled', 'Personaggi', 'Web Event', 'Battlepass'
 ]);
 
 function scanMediaDir(dir, category, labelIt, labelEn) {
@@ -952,6 +953,8 @@ function scanMediaDir(dir, category, labelIt, labelEn) {
 }
 
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Eventi'), 'eventi', 'Art Eventi', 'Event Art');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Eventi/Release Countdown'), 'eventi', 'Art Eventi', 'Event Art');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Battlepass'), 'battlepass', 'Battlepass', 'Battle Pass');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Festività'), 'festivita', 'Festività', 'Holiday Art');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Fazioni'), 'fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Mappe'), 'fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps');

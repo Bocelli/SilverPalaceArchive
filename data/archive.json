@@ -1,14 +1,14 @@
 {
-  "version": "spvault_sync_c67a68cbb1a5",
-  "generated_at": "2026-12-10T00:22:37.035Z",
+  "version": "spvault_sync_c838efa9da0c",
+  "generated_at": "2026-12-11T10:05:23.860Z",
   "drift_count": 0,
   "counts": {
     "cases": 21,
     "npcs": 2,
-    "dispatches": 24,
+    "dispatches": 26,
     "factions": 11,
     "lexicon": 42,
-    "multimedia": 127
+    "multimedia": 135
   },
   "cases": [
     {
@@ -897,13 +897,28 @@
   ],
   "dispatches": [
     {
-      "id": "disp_15",
+      "id": "disp_12",
+      "title": "Silverium Pegasus Nightstride Demo",
+      "type": "Extra Multimediali",
+      "date": "2026-12-11",
+      "desc_en": "Inspired by the Argent Strand swirling across the night sky, this Silverium Pegasus marries beauty with utility: starlight flows through its body, yet it passes through the darkness all but unseen. A silent shadow in the dead of night, a messenger galloping towards the dawn.",
+      "desc_it": "Ispirato alla Scia d'Argento che serpeggia nel cielo notturno, questo Pegaso di Silverium coniuga bellezza e utilità: la luce delle stelle scorre attraverso il suo corpo, eppure egli attraversa l'oscurità restando quasi invisibile. Un'ombra silenziosa nel cuore della notte, un messaggero che galoppa verso l'alba.",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=-we0_Pa-39o",
+      "tags": [
+        "pegasus"
+      ]
+    },
+    {
+      "id": "disp_16",
       "title": "Secret Trailer",
       "type": "Lore Trailer",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "desc_en": "Nella Live 1.0 era nascosto un sito web segreto con un indovinello da risolvere, prendendo riferimento da \"The Gold Bug\" di Edgar Allan Poe.\n\nhttps://silverpalace.elementagames.com/special/achallengefromthegoldbug/\n\nLa traduzione del codice è: the golden age of detectives is about to begin stay tuned",
       "desc_it": "",
-      "changed_at": "2026-12-09",
+      "changed_at": "2026-12-11",
       "cover_img": "_multimedia/Trailers/Secret Trailer-3.webp",
       "thumb": "_thumbs/Trailers/Secret Trailer-3.jpg",
       "link": "https://www.youtube.com/watch?v=AqvVUfi-YPs",
@@ -911,23 +926,188 @@
         "edgarallanpoe",
         "thegoldbug",
         "detective",
-        "fables"
+        "fables",
+        "trailer"
       ]
     },
     {
       "id": "disp_17",
+      "title": "The Opening of a Fairy Tale Lore Trailer",
+      "type": "Lore Trailer",
+      "date": "2026-12-11",
+      "desc_en": "The printed word, like ivy, creeps across the withered pages. A blackbird alights upon the window lattice, whispering the ending, ever unchanged. Until, at last, those very words find their way into your song. In the fathomless depths of night, only silver and blood murmur to one another: \"The fable shall, in time, be fulfilled.\"",
+      "desc_it": "La parola stampata, come l'edera, striscia sulle pagine ingiallite. Un merlo si posa sull'intelaiatura della finestra e sussurra il finale, che resta immutato. Finché, infine, quelle stesse parole non trovano la via per entrare nel tuo canto. Nell'abisso insondabile della notte, solo l'argento e il sangue si sussurrano a vicenda: \"La favola, col tempo, si compirà\".",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=0f81JRlfDEg",
+      "tags": [
+        "cinderella",
+        "sleepingbeauty",
+        "peterpan",
+        "thehappyprince",
+        "snowwhite",
+        "beautyandthebeast",
+        "littleredridinghood",
+        "thelittlemermaid",
+        "raven",
+        "detective",
+        "loop",
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_18",
       "title": "Version 1.0 Trailer - Burned to Cinders",
       "type": "Trailer Ufficiale",
-      "date": "2026-12-09",
+      "date": "2026-12-11",
       "desc_en": "The city is a furnace, its fires fed by desire. Silver flows above the vaulted heavens; beneath the ashes, flames lie hidden. And the long night is hollow unto itself. Who shall be transformed? Who shall endure, undying? Find the answer, Detective, ere all is consumed by fire.",
       "desc_it": "La città è una fornace, i suoi fuochi alimentati dal desiderio. L'argento scorre sopra le volte del cielo; sotto la cenere si nascondono le fiamme. E la lunga notte è vuota in se stessa. Chi sarà trasformato? Chi resisterà, immortale? Trova la risposta, detective, prima che tutto venga consumato dal fuoco.",
-      "changed_at": "2026-12-09",
+      "changed_at": "2026-12-11",
       "cover_img": "",
       "thumb": "",
       "link": "https://www.youtube.com/watch?v=Io-wGafft84",
       "tags": [
         "silver",
-        "detective"
+        "detective",
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_19",
+      "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
+      "type": "Trailer Ufficiale",
+      "date": "2026-12-11",
+      "desc_en": "The curtain rises on a pageant of human nature laid bare. Some mask their sins upon the dance floor, while others reconstruct truth from ruin and bone. An unseen author has inscribed fate's first stroke. When the final act dissolves into silence, the crowd disperses, twilight descends, and the ravens fly homeward once more. Tell me, Detective, what answer do you hope to find?",
+      "desc_it": "Si alza il sipario su uno spettacolo in cui la natura umana viene messa a nudo.\nC’è chi cela i propri peccati sulla pista da ballo, e chi invece ricostruisce la verità partendo da rovine e ossa.\n\nUn autore invisibile ha tracciato il primo segno del destino. Quando l’atto finale svanisce nel silenzio, la folla si disperde, cala il crepuscolo e i corvi tornano, ancora una volta, verso casa. Dimmi, detective: quale risposta speri di trovare?",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=ofTnT5Bk1_Y",
+      "tags": [
+        "redrose",
+        "detective",
+        "eternalsummer",
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_20",
+      "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
+      "type": "Trailer Ufficiale",
+      "date": "2026-12-11",
+      "desc_en": "When gravity turns, so too does the tide of offence and defence. Human relations are like Silverium, ever flowing, ever changing... Yesterday's foe may well be today's friend. And, naturally, today's friend may become tomorrow's foe.",
+      "desc_it": "Quando la gravità muta, muta anche la dinamica tra attacco e difesa.\nLe relazioni umane sono come il Silverium: in costante flusso, in continuo mutamento...\nIl nemico di ieri potrebbe benissimo essere l'amico di oggi.\nE, naturalmente, l'amico di oggi potrebbe diventare il nemico di domani.",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=5kn2PqGuhY4",
+      "tags": [
+        "silverium",
+        "detective",
+        "redrose",
+        "bentham",
+        "reactor",
+        "stats",
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_21",
+      "title": "Monotype Beta Test Trailer",
+      "type": "Trailer Ufficiale",
+      "date": "2026-12-11",
+      "desc_en": "Ashen words upon the wall, in misfortune's wake lies revelation. \"Tis some visitor tapping at your chamber door.\" Only this and nothing more.",
+      "desc_it": "Parole color cenere sulla parete; sulla scia della sventura giunge una rivelazione.\n«È un visitatore che bussa alla porta della tua stanza.»\nSolo questo, e nulla più.",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=H_mgS0oQQM0",
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_22",
+      "title": "TGA 2026 Special Trailer - Through the Flames",
+      "type": "Trailer Ufficiale",
+      "date": "2026-12-11",
+      "desc_en": "If you are fated to die unheard, if the price be naught but your very self. Then with what face shall you go forth? Burn, then. From this long and dreadful waking— Walk into the fire, into the dream, into the very end of night. Reset the board, nevermore.",
+      "desc_it": "Se il tuo destino è morire senza che nessuno ti ascolti, se il prezzo da pagare è nientemeno che te stesso... allora, con quale volto ti presenterai? Brucia, dunque. Da questo lungo e terribile risveglio, inoltrati nel fuoco, nel sogno, fin nel profondo della notte. Azzera la scacchiera, per non tornare mai più.",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=ccTIbxJbzlE",
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_23",
+      "title": "The Golden Age of Detectives",
+      "type": "Trailer Ufficiale",
+      "date": "2026-12-11",
+      "desc_en": "In the third year of Queen Feliana’s reign, the detective returns. Silvernia straddles the crossroads of splendor and decay, where reality blurs with fables. Through diplomacy, deduction, instinct, and steel—trace the origin of that fatal shot. Your choice will carve not just your destiny... but the fate of many.",
+      "desc_it": "Nel terzo anno del regno della regina Feliana, il detective fa ritorno. Silvernia si trova al crocevia tra splendore e decadenza, un luogo in cui la realtà si confonde con la favola. Affidandoti alla diplomazia, alla deduzione, all'istinto e all'acciaio, risali all'origine di quel colpo fatale. Le tue scelte non determineranno soltanto il tuo destino... ma anche quello di molti altri.",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=ELC4r7fbKEQ",
+      "tags": [
+        "feliana",
+        "queen",
+        "detective",
+        "fables",
+        "fate",
+        "author",
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_24",
+      "title": "gamescom 2026 Special Trailer - The Price of Truth",
+      "type": "Trailer Ufficiale",
+      "date": "2026-12-11",
+      "desc_en": "Emotion is but greed given a name, an obsession we cannot escape. Wealth, fame, or perhaps a relentless pursuit of truth and the regrets that haunt us... Are you ready to place your soul upon the scales, and pay the price for the answer buried within?",
+      "desc_it": "L'emozione non è altro che avidità a cui è stato dato un nome, un'ossessione da cui non possiamo sfuggire. Ricchezza, fama, o magari l'incessante ricerca della verità, insieme ai rimpianti che ci perseguitano... Sei pronto a porre la tua anima sulla bilancia e a pagare il prezzo per la risposta che vi giace sepolta?",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=hDHFxsh02aE",
+      "tags": [
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_25",
+      "title": "Cynthia Trailer Link",
+      "type": "Character Trailer",
+      "date": "2026-12-11",
+      "desc_en": "A doll's house fashioned from a hundred measures of gold; its young scion has yet to understand that power takes the form of a tightening noose. A hundred keys grant passage to infinite spectacle and privilege. With her head held high and her hands on her hips, she leads a steadfast company of loyal knights. A game within a mirror, a dream within a cage. The Goldbud journeys forth unto the moonlit court.",
+      "desc_it": "Una casa delle bambole forgiata con cento misure d’oro; la sua giovane erede deve ancora comprendere che il potere assume le sembianze di un cappio che si stringe. Cento chiavi aprono il varco verso uno spettacolo e un privilegio infiniti. A testa alta e con le mani sui fianchi, ella guida una schiera incrollabile di cavalieri fedeli. Un gioco dentro uno specchio, un sogno dentro una gabbia. Il Germoglio d’Oro muove verso la corte baciata dal chiarore lunare.",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=ZcDBkBs7J6g",
+      "tags": [
+        "cynthia",
+        "trailer"
+      ]
+    },
+    {
+      "id": "disp_26",
+      "title": "Gratia Trailer Descrizione e Link",
+      "type": "Character Trailer",
+      "date": "2026-12-11",
+      "desc_en": "What manner of knight deserves to be praised? The bunny knight's ears drooped, as she racked her brains for an answer. Guided by a sage, she ventured forth tentatively, searching step by step. Until... a piercing shriek rang out above the city, and a storm descended without warning. With no time to ponder, she spurred her steed skywards and charged forth, sword in hand. Once again, through her actions and by following her heart, Gratia had found her answer.",
+      "desc_it": "Che sorta di cavaliere merita di essere lodato? Le orecchie della cavaliere-coniglio si abbassarono, mentre si scervellava alla ricerca di una risposta. Guidata da un saggio, si avventurò con cautela, procedendo passo dopo passo. Finché... un grido lacerante risuonò sopra la città e, senza alcun preavviso, si scatenò una tempesta. Senza tempo per riflettere, spronò il suo destriero verso il cielo e si lanciò in avanti, spada in pugno. Ancora una volta, attraverso le sue azioni e seguendo il proprio cuore, Gratia aveva trovato la risposta.",
+      "changed_at": "2026-12-11",
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://www.youtube.com/watch?v=HdbINn5ciIs",
+      "tags": [
+        "gratia",
+        "trailer"
       ]
     },
     {
@@ -944,31 +1124,6 @@
       "tags": []
     },
     {
-      "id": "disp_16",
-      "title": "The Opening of a Fairy Tale Lore Trailer",
-      "type": "Lore Trailer",
-      "date": "2026-11-29",
-      "desc_en": "The printed word, like ivy, creeps across the withered pages. A blackbird alights upon the window lattice, whispering the ending, ever unchanged. Until, at last, those very words find their way into your song. In the fathomless depths of night, only silver and blood murmur to one another: \"The fable shall, in time, be fulfilled.\"",
-      "desc_it": "La parola stampata, come l'edera, striscia sulle pagine ingiallite. Un merlo si posa sull'intelaiatura della finestra e sussurra il finale, che resta immutato. Finché, infine, quelle stesse parole non trovano la via per entrare nel tuo canto. Nell'abisso insondabile della notte, solo l'argento e il sangue si sussurrano a vicenda: \"La favola, col tempo, si compirà\".",
-      "changed_at": "2026-11-29",
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://www.youtube.com/watch?v=0f81JRlfDEg",
-      "tags": [
-        "cinderella",
-        "sleepingbeauty",
-        "peterpan",
-        "thehappyprince",
-        "snowwhite",
-        "beautyandthebeast",
-        "littleredridinghood",
-        "thelittlemermaid",
-        "raven",
-        "detective",
-        "loop"
-      ]
-    },
-    {
       "id": "disp_7",
       "title": "Official Launch Special Preview",
       "type": "Annuncio Ufficiale",
@@ -982,7 +1137,7 @@
       "tags": []
     },
     {
-      "id": "disp_12",
+      "id": "disp_13",
       "title": "Sticker Collection",
       "type": "Extra Multimediali",
       "date": "2026-11-22",
@@ -1038,7 +1193,7 @@
       ]
     },
     {
-      "id": "disp_13",
+      "id": "disp_14",
       "title": "April Fools 2026",
       "type": "Evento Festività",
       "date": "2026-11-17",
@@ -1053,7 +1208,7 @@
       ]
     },
     {
-      "id": "disp_14",
+      "id": "disp_15",
       "title": "Halloween 2026",
       "type": "Evento Festività",
       "date": "2026-11-17",
@@ -1068,43 +1223,6 @@
       ]
     },
     {
-      "id": "disp_18",
-      "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
-      "type": "Trailer Ufficiale",
-      "date": "2026-11-17",
-      "desc_en": "The curtain rises on a pageant of human nature laid bare. Some mask their sins upon the dance floor, while others reconstruct truth from ruin and bone. An unseen author has inscribed fate's first stroke. When the final act dissolves into silence, the crowd disperses, twilight descends, and the ravens fly homeward once more. Tell me, Detective, what answer do you hope to find?",
-      "desc_it": "Si alza il sipario su uno spettacolo in cui la natura umana viene messa a nudo.\nC’è chi cela i propri peccati sulla pista da ballo, e chi invece ricostruisce la verità partendo da rovine e ossa.\n\nUn autore invisibile ha tracciato il primo segno del destino. Quando l’atto finale svanisce nel silenzio, la folla si disperde, cala il crepuscolo e i corvi tornano, ancora una volta, verso casa. Dimmi, detective: quale risposta speri di trovare?",
-      "changed_at": "2026-11-17",
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://www.youtube.com/watch?v=ofTnT5Bk1_Y",
-      "tags": [
-        "redrose",
-        "detective",
-        "eternalsummer"
-      ]
-    },
-    {
-      "id": "disp_19",
-      "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
-      "type": "Trailer Ufficiale",
-      "date": "2026-11-17",
-      "desc_en": "When gravity turns, so too does the tide of offence and defence. Human relations are like Silverium, ever flowing, ever changing... Yesterday's foe may well be today's friend. And, naturally, today's friend may become tomorrow's foe.",
-      "desc_it": "Quando la gravità muta, muta anche la dinamica tra attacco e difesa.\nLe relazioni umane sono come il Silverium: in costante flusso, in continuo mutamento...\nIl nemico di ieri potrebbe benissimo essere l'amico di oggi.\nE, naturalmente, l'amico di oggi potrebbe diventare il nemico di domani.",
-      "changed_at": "2026-11-17",
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://www.youtube.com/watch?v=5kn2PqGuhY4",
-      "tags": [
-        "silverium",
-        "detective",
-        "redrose",
-        "bentham",
-        "reactor",
-        "stats"
-      ]
-    },
-    {
       "id": "disp_2",
       "title": "4 Milioni PRE REG",
       "type": "Annuncio Ufficiale",
@@ -1116,82 +1234,6 @@
       "thumb": "_thumbs/Art Per Eventi/4 Milioni PRE REG.jpg",
       "link": "",
       "tags": []
-    },
-    {
-      "id": "disp_20",
-      "title": "Monotype Beta Test Trailer",
-      "type": "Trailer Ufficiale",
-      "date": "2026-11-17",
-      "desc_en": "Ashen words upon the wall, in misfortune's wake lies revelation. \"Tis some visitor tapping at your chamber door.\" Only this and nothing more.",
-      "desc_it": "Parole color cenere sulla parete; sulla scia della sventura giunge una rivelazione.\n«È un visitatore che bussa alla porta della tua stanza.»\nSolo questo, e nulla più.",
-      "changed_at": "2026-11-17",
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://www.youtube.com/watch?v=H_mgS0oQQM0",
-      "tags": []
-    },
-    {
-      "id": "disp_21",
-      "title": "The Golden Age of Detectives",
-      "type": "Trailer Ufficiale",
-      "date": "2026-11-17",
-      "desc_en": "In the third year of Queen Feliana’s reign, the detective returns. Silvernia straddles the crossroads of splendor and decay, where reality blurs with fables. Through diplomacy, deduction, instinct, and steel—trace the origin of that fatal shot. Your choice will carve not just your destiny... but the fate of many.",
-      "desc_it": "Nel terzo anno del regno della regina Feliana, il detective fa ritorno. Silvernia si trova al crocevia tra splendore e decadenza, un luogo in cui la realtà si confonde con la favola. Affidandoti alla diplomazia, alla deduzione, all'istinto e all'acciaio, risali all'origine di quel colpo fatale. Le tue scelte non determineranno soltanto il tuo destino... ma anche quello di molti altri.",
-      "changed_at": "2026-11-17",
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://www.youtube.com/watch?v=ELC4r7fbKEQ",
-      "tags": [
-        "feliana",
-        "queen",
-        "detective",
-        "fables",
-        "fate",
-        "author"
-      ]
-    },
-    {
-      "id": "disp_22",
-      "title": "gamescom 2026 Special Trailer - The Price of Truth",
-      "type": "Trailer Ufficiale",
-      "date": "2026-11-17",
-      "desc_en": "Emotion is but greed given a name, an obsession we cannot escape. Wealth, fame, or perhaps a relentless pursuit of truth and the regrets that haunt us... Are you ready to place your soul upon the scales, and pay the price for the answer buried within?",
-      "desc_it": "L'emozione non è altro che avidità a cui è stato dato un nome, un'ossessione da cui non possiamo sfuggire. Ricchezza, fama, o magari l'incessante ricerca della verità, insieme ai rimpianti che ci perseguitano... Sei pronto a porre la tua anima sulla bilancia e a pagare il prezzo per la risposta che vi giace sepolta?",
-      "changed_at": "2026-11-17",
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://www.youtube.com/watch?v=hDHFxsh02aE",
-      "tags": []
-    },
-    {
-      "id": "disp_23",
-      "title": "Cynthia Trailer Link",
-      "type": "Character Trailer",
-      "date": "2026-11-17",
-      "desc_en": "A doll's house fashioned from a hundred measures of gold; its young scion has yet to understand that power takes the form of a tightening noose. A hundred keys grant passage to infinite spectacle and privilege. With her head held high and her hands on her hips, she leads a steadfast company of loyal knights. A game within a mirror, a dream within a cage. The Goldbud journeys forth unto the moonlit court.",
-      "desc_it": "Una casa delle bambole forgiata con cento misure d’oro; la sua giovane erede deve ancora comprendere che il potere assume le sembianze di un cappio che si stringe. Cento chiavi aprono il varco verso uno spettacolo e un privilegio infiniti. A testa alta e con le mani sui fianchi, ella guida una schiera incrollabile di cavalieri fedeli. Un gioco dentro uno specchio, un sogno dentro una gabbia. Il Germoglio d’Oro muove verso la corte baciata dal chiarore lunare.",
-      "changed_at": "2026-11-17",
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://www.youtube.com/watch?v=ZcDBkBs7J6g",
-      "tags": [
-        "cynthia"
-      ]
-    },
-    {
-      "id": "disp_24",
-      "title": "Gratia Trailer Descrizione e Link",
-      "type": "Character Trailer",
-      "date": "2026-11-17",
-      "desc_en": "What manner of knight deserves to be praised? The bunny knight's ears drooped, as she racked her brains for an answer. Guided by a sage, she ventured forth tentatively, searching step by step. Until... a piercing shriek rang out above the city, and a storm descended without warning. With no time to ponder, she spurred her steed skywards and charged forth, sword in hand. Once again, through her actions and by following her heart, Gratia had found her answer.",
-      "desc_it": "Che sorta di cavaliere merita di essere lodato? Le orecchie della cavaliere-coniglio si abbassarono, mentre si scervellava alla ricerca di una risposta. Guidata da un saggio, si avventurò con cautela, procedendo passo dopo passo. Finché... un grido lacerante risuonò sopra la città e, senza alcun preavviso, si scatenò una tempesta. Senza tempo per riflettere, spronò il suo destriero verso il cielo e si lanciò in avanti, spada in pugno. Ancora una volta, attraverso le sue azioni e seguendo il proprio cuore, Gratia aveva trovato la risposta.",
-      "changed_at": "2026-11-17",
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://www.youtube.com/watch?v=HdbINn5ciIs",
-      "tags": [
-        "gratia"
-      ]
     },
     {
       "id": "disp_4",
@@ -2063,6 +2105,23 @@
     },
     {
       "id": "mm_11",
+      "title": "Pre Download",
+      "category": "eventi",
+      "category_label_it": "Art Eventi",
+      "category_label_en": "Event Art",
+      "type": "image",
+      "src": "_multimedia/Art Per Eventi/Pre Download.jpg",
+      "thumb": "_thumbs/Art Per Eventi/Pre Download.jpg",
+      "format": "JPG",
+      "tags": [
+        "eventi",
+        "pre",
+        "download"
+      ],
+      "changed_at": "2026-12-11"
+    },
+    {
+      "id": "mm_12",
       "title": "Thailand Gameshow 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -2080,7 +2139,107 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_12",
+      "id": "mm_13",
+      "title": "10 Days",
+      "category": "eventi",
+      "category_label_it": "Art Eventi",
+      "category_label_en": "Event Art",
+      "type": "image",
+      "src": "_multimedia/Art Per Eventi/Release Countdown/10 Days.jpg",
+      "thumb": "_thumbs/Art Per Eventi/Release Countdown/10 Days.jpg",
+      "format": "JPG",
+      "tags": [
+        "eventi",
+        "days"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_14",
+      "title": "3 Days",
+      "category": "eventi",
+      "category_label_it": "Art Eventi",
+      "category_label_en": "Event Art",
+      "type": "image",
+      "src": "_multimedia/Art Per Eventi/Release Countdown/3 Days.jpg",
+      "thumb": "_thumbs/Art Per Eventi/Release Countdown/3 Days.jpg",
+      "format": "JPG",
+      "tags": [
+        "eventi",
+        "days"
+      ],
+      "changed_at": "2026-12-11"
+    },
+    {
+      "id": "mm_15",
+      "title": "5 Days",
+      "category": "eventi",
+      "category_label_it": "Art Eventi",
+      "category_label_en": "Event Art",
+      "type": "image",
+      "src": "_multimedia/Art Per Eventi/Release Countdown/5 Days.jpg",
+      "thumb": "_thumbs/Art Per Eventi/Release Countdown/5 Days.jpg",
+      "format": "JPG",
+      "tags": [
+        "eventi",
+        "days"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_16",
+      "title": "7 Days",
+      "category": "eventi",
+      "category_label_it": "Art Eventi",
+      "category_label_en": "Event Art",
+      "type": "image",
+      "src": "_multimedia/Art Per Eventi/Release Countdown/7 Days.jpg",
+      "thumb": "_thumbs/Art Per Eventi/Release Countdown/7 Days.jpg",
+      "format": "JPG",
+      "tags": [
+        "eventi",
+        "days"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_17",
+      "title": "Annuncio Live 1.0",
+      "category": "eventi",
+      "category_label_it": "Art Eventi",
+      "category_label_en": "Event Art",
+      "type": "image",
+      "src": "_multimedia/Art Per Eventi/Release Countdown/Annuncio Live 1.0.webp",
+      "thumb": "_thumbs/Art Per Eventi/Release Countdown/Annuncio Live 1.0.jpg",
+      "format": "WEBP",
+      "tags": [
+        "eventi",
+        "annuncio",
+        "live",
+        "1.0"
+      ],
+      "changed_at": "2026-12-09"
+    },
+    {
+      "id": "mm_18",
+      "title": "Truthfinder's Warrant 1.0",
+      "category": "battlepass",
+      "category_label_it": "Battlepass",
+      "category_label_en": "Battle Pass",
+      "type": "image",
+      "src": "_multimedia/Battlepass/Truthfinder's Warrant 1.0.jpg",
+      "thumb": "_thumbs/Battlepass/Truthfinder's Warrant 1.0.jpg",
+      "format": "JPG",
+      "tags": [
+        "battlepass",
+        "truthfinder's",
+        "warrant",
+        "1.0"
+      ],
+      "changed_at": "2026-12-11"
+    },
+    {
+      "id": "mm_19",
       "title": "April Fool Alf",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -2098,7 +2257,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_13",
+      "id": "mm_20",
       "title": "Halloween 2026",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -2115,7 +2274,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_14",
+      "id": "mm_21",
       "title": "River Constabulary Art",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2133,7 +2292,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_15",
+      "id": "mm_22",
       "title": "Stats Faction Art",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2151,7 +2310,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_16",
+      "id": "mm_23",
       "title": "Gourmet Market",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2168,7 +2327,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_17",
+      "id": "mm_24",
       "title": "Gravelkin Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2185,7 +2344,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_18",
+      "id": "mm_25",
       "title": "Gravelkin Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2202,7 +2361,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_19",
+      "id": "mm_26",
       "title": "Gravelkin Live 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2219,7 +2378,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_20",
+      "id": "mm_27",
       "title": "Gravelkin Live 4",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2236,7 +2395,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_21",
+      "id": "mm_28",
       "title": "High Peers Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2254,7 +2413,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_22",
+      "id": "mm_29",
       "title": "High Peers Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2272,7 +2431,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_23",
+      "id": "mm_30",
       "title": "High Peers Live 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2290,7 +2449,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_24",
+      "id": "mm_31",
       "title": "High Peers Live 5",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2308,7 +2467,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_25",
+      "id": "mm_32",
       "title": "High Peers e Spinotrodes",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2326,7 +2485,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_26",
+      "id": "mm_33",
       "title": "High Peers live 7",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2344,7 +2503,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_27",
+      "id": "mm_34",
       "title": "High Peers live 8",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2362,7 +2521,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_28",
+      "id": "mm_35",
       "title": "High Peers live 9",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2380,7 +2539,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_29",
+      "id": "mm_36",
       "title": "Incinerator Abyss",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2397,7 +2556,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_30",
+      "id": "mm_37",
       "title": "Ispirazione Silvernia",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2414,7 +2573,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_31",
+      "id": "mm_38",
       "title": "Silvernia Map 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2431,7 +2590,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_32",
+      "id": "mm_39",
       "title": "Silvernia Map 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2448,7 +2607,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_33",
+      "id": "mm_40",
       "title": "Silvernia Map 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2465,7 +2624,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_34",
+      "id": "mm_41",
       "title": "Silvernia Map 4",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2482,7 +2641,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_35",
+      "id": "mm_42",
       "title": "Toroid Spine Traid Fair",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2501,7 +2660,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_36",
+      "id": "mm_43",
       "title": "Verdant Vale Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2519,7 +2678,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_37",
+      "id": "mm_44",
       "title": "Verdant Vale Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2537,7 +2696,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_38",
+      "id": "mm_45",
       "title": "Alf Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2555,7 +2714,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_39",
+      "id": "mm_46",
       "title": "Argos Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2573,7 +2732,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_40",
+      "id": "mm_47",
       "title": "Bentham Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2591,7 +2750,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_41",
+      "id": "mm_48",
       "title": "Bunsen Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2609,7 +2768,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_42",
+      "id": "mm_49",
       "title": "Captain Kaboom Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2628,7 +2787,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_43",
+      "id": "mm_50",
       "title": "Cinderella Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2646,7 +2805,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_44",
+      "id": "mm_51",
       "title": "Cordelia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2664,7 +2823,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_45",
+      "id": "mm_52",
       "title": "Cynthia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2682,7 +2841,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_46",
+      "id": "mm_53",
       "title": "Detective F Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2700,7 +2859,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_47",
+      "id": "mm_54",
       "title": "Detective M Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2718,7 +2877,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_48",
+      "id": "mm_55",
       "title": "Detective Primo Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2737,7 +2896,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_49",
+      "id": "mm_56",
       "title": "Feys Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2755,7 +2914,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_50",
+      "id": "mm_57",
       "title": "Firtho Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2773,7 +2932,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_51",
+      "id": "mm_58",
       "title": "Gratia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2791,7 +2950,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_52",
+      "id": "mm_59",
       "title": "Grimm Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2809,7 +2968,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_53",
+      "id": "mm_60",
       "title": "Gucia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2827,7 +2986,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_54",
+      "id": "mm_61",
       "title": "Lorin Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2845,7 +3004,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_55",
+      "id": "mm_62",
       "title": "Morgane Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2863,7 +3022,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_56",
+      "id": "mm_63",
       "title": "Red Rose Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2882,7 +3041,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_57",
+      "id": "mm_64",
       "title": "Rex Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2900,7 +3059,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_58",
+      "id": "mm_65",
       "title": "Sking Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2918,7 +3077,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_59",
+      "id": "mm_66",
       "title": "Susan Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2936,7 +3095,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_60",
+      "id": "mm_67",
       "title": "Tinsley Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -2954,7 +3113,7 @@
       "changed_at": "2026-11-18"
     },
     {
-      "id": "mm_61",
+      "id": "mm_68",
       "title": "Alf Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -2972,7 +3131,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_62",
+      "id": "mm_69",
       "title": "Argos Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -2990,7 +3149,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_63",
+      "id": "mm_70",
       "title": "Bentham Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3008,7 +3167,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_64",
+      "id": "mm_71",
       "title": "Bunsen Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3026,7 +3185,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_65",
+      "id": "mm_72",
       "title": "Captain Kaboom Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3045,7 +3204,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_66",
+      "id": "mm_73",
       "title": "Cinderella Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3063,7 +3222,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_67",
+      "id": "mm_74",
       "title": "Cordelia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3081,7 +3240,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_68",
+      "id": "mm_75",
       "title": "Cynthia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3099,7 +3258,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_69",
+      "id": "mm_76",
       "title": "Detective F Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3117,7 +3276,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_70",
+      "id": "mm_77",
       "title": "Detective M Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3135,7 +3294,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_71",
+      "id": "mm_78",
       "title": "Feys Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3153,7 +3312,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_72",
+      "id": "mm_79",
       "title": "Firtho Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3171,7 +3330,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_73",
+      "id": "mm_80",
       "title": "Gratia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3189,7 +3348,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_74",
+      "id": "mm_81",
       "title": "Grimm Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3207,7 +3366,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_75",
+      "id": "mm_82",
       "title": "Gucia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3225,7 +3384,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_76",
+      "id": "mm_83",
       "title": "Lorin Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3243,7 +3402,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_77",
+      "id": "mm_84",
       "title": "Morgane Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3261,7 +3420,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_78",
+      "id": "mm_85",
       "title": "Red Rose Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3280,7 +3439,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_79",
+      "id": "mm_86",
       "title": "Rex Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3298,7 +3457,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_80",
+      "id": "mm_87",
       "title": "Skink Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3316,7 +3475,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_81",
+      "id": "mm_88",
       "title": "Susan Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3334,7 +3493,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_82",
+      "id": "mm_89",
       "title": "Tinsley Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -3352,7 +3511,7 @@
       "changed_at": "2026-11-18"
     },
     {
-      "id": "mm_83",
+      "id": "mm_90",
       "title": "Alf Hidden pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -3370,7 +3529,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_84",
+      "id": "mm_91",
       "title": "Cynthia Hidden Pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -3388,7 +3547,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_85",
+      "id": "mm_92",
       "title": "Detective Hidden Pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -3406,7 +3565,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_86",
+      "id": "mm_93",
       "title": "Detective Hidden page 2",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -3424,7 +3583,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_87",
+      "id": "mm_94",
       "title": "Cynthia Sky Art",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -3442,7 +3601,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_88",
+      "id": "mm_95",
       "title": "Gratia Moonlight Post",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -3460,7 +3619,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_89",
+      "id": "mm_96",
       "title": "Bunsen Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3478,7 +3637,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_90",
+      "id": "mm_97",
       "title": "Cinderella Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3496,7 +3655,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_91",
+      "id": "mm_98",
       "title": "Cordelia Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3514,7 +3673,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_92",
+      "id": "mm_99",
       "title": "Feys Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3532,7 +3691,7 @@
       "changed_at": "2026-11-24"
     },
     {
-      "id": "mm_93",
+      "id": "mm_100",
       "title": "Morgane Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3550,7 +3709,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_94",
+      "id": "mm_101",
       "title": "Red Rose Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3569,7 +3728,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_95",
+      "id": "mm_102",
       "title": "Skink Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3587,7 +3746,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_96",
+      "id": "mm_103",
       "title": "Susan Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3605,7 +3764,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_97",
+      "id": "mm_104",
       "title": "Tinsley Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3623,7 +3782,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_98",
+      "id": "mm_105",
       "title": "benthamcard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3639,7 +3798,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_99",
+      "id": "mm_106",
       "title": "cinderellacard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3655,7 +3814,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_100",
+      "id": "mm_107",
       "title": "firthocard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3671,7 +3830,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_101",
+      "id": "mm_108",
       "title": "gratiacard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3687,7 +3846,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_102",
+      "id": "mm_109",
       "title": "lorincard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3703,7 +3862,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_103",
+      "id": "mm_110",
       "title": "redcard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3719,7 +3878,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_104",
+      "id": "mm_111",
       "title": "redrosecard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3735,7 +3894,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_105",
+      "id": "mm_112",
       "title": "webeventbackground",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3751,7 +3910,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_106",
+      "id": "mm_113",
       "title": "Nightmare 1",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3767,7 +3926,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_107",
+      "id": "mm_114",
       "title": "Nightmare 2",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3783,7 +3942,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_108",
+      "id": "mm_115",
       "title": "Nightmare 3",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3799,7 +3958,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_109",
+      "id": "mm_116",
       "title": "Mind Palace 1",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3816,7 +3975,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_110",
+      "id": "mm_117",
       "title": "Mind Palace 2",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3833,7 +3992,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_111",
+      "id": "mm_118",
       "title": "Mind Palace live 1",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3851,7 +4010,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_112",
+      "id": "mm_119",
       "title": "Mind Palace live 2",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3869,7 +4028,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_113",
+      "id": "mm_120",
       "title": "Secret Trailer-1",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -3886,7 +4045,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_114",
+      "id": "mm_121",
       "title": "Secret Trailer-2",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -3903,7 +4062,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_115",
+      "id": "mm_122",
       "title": "Secret Trailer-3",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -3917,10 +4076,10 @@
         "secret",
         "trailer"
       ],
-      "changed_at": "2026-12-09"
+      "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_116",
+      "id": "mm_123",
       "title": "Secret Trailer-4",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -3937,7 +4096,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_117",
+      "id": "mm_124",
       "title": "Secret Trailer-5",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -3954,7 +4113,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_118",
+      "id": "mm_125",
       "title": "Detective Concept Design 1",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3972,7 +4131,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_119",
+      "id": "mm_126",
       "title": "Detective Concept Design 2",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3990,7 +4149,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_120",
+      "id": "mm_127",
       "title": "Detective Concept Design 3",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -4008,7 +4167,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_121",
+      "id": "mm_128",
       "title": "Detective Concept Design",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -4026,7 +4185,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_122",
+      "id": "mm_129",
       "title": "Ashley Night of Enchantment",
       "category": "personaggi_outfit",
       "category_label_it": "Outfit Art",
@@ -4044,7 +4203,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_123",
+      "id": "mm_130",
       "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4060,10 +4219,10 @@
         "video",
         "ufficiale"
       ],
-      "changed_at": "2026-11-17"
+      "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_124",
+      "id": "mm_131",
       "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4079,10 +4238,10 @@
         "video",
         "ufficiale"
       ],
-      "changed_at": "2026-11-17"
+      "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_125",
+      "id": "mm_132",
       "title": "Monotype Beta Test Trailer",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4098,10 +4257,29 @@
         "video",
         "ufficiale"
       ],
-      "changed_at": "2026-11-17"
+      "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_126",
+      "id": "mm_133",
+      "title": "TGA 2026 Special Trailer - Through the Flames",
+      "category": "trailers",
+      "category_label_it": "Trailer & Video",
+      "category_label_en": "Official Trailers",
+      "type": "video",
+      "youtube_id": "ccTIbxJbzlE",
+      "video_url": "https://www.youtube.com/watch?v=ccTIbxJbzlE",
+      "src": "https://img.youtube.com/vi/ccTIbxJbzlE/maxresdefault.jpg",
+      "thumb": "https://img.youtube.com/vi/ccTIbxJbzlE/hqdefault.jpg",
+      "format": "YouTube HD",
+      "tags": [
+        "trailer",
+        "video",
+        "ufficiale"
+      ],
+      "changed_at": "2026-12-11"
+    },
+    {
+      "id": "mm_134",
       "title": "The Golden Age of Detectives",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4117,10 +4295,10 @@
         "video",
         "ufficiale"
       ],
-      "changed_at": "2026-11-17"
+      "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_127",
+      "id": "mm_135",
       "title": "gamescom 2026 Special Trailer - The Price of Truth",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4136,7 +4314,7 @@
         "video",
         "ufficiale"
       ],
-      "changed_at": "2026-11-17"
+      "changed_at": "2026-12-11"
     }
   ]
 }
