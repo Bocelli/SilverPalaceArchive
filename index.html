@@ -5001,6 +5001,22 @@
     // Ogni stringa che arriva dal vault passa da qui prima di finire in HTML.
     const esc = (v) => String(v ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
 
+    // Un URL dentro la prosa va a capo e si puo aprire: senza questo, su telefono
+    // esce dal riquadro della card e il testo a destra sparisce.
+    function linkify(text) {
+      const s = String(text ?? '');
+      const re = /https?:\/\/[^\s<>"']+/g;
+      let out = '';
+      let last = 0;
+      let m;
+      while ((m = re.exec(s))) {
+        out += esc(s.slice(last, m.index));
+        out += `<a href="${esc(m[0])}" target="_blank" rel="noopener" class="text-gold hover:underline break-all">${esc(m[0])}</a>`;
+        last = m.index + m[0].length;
+      }
+      return out + esc(s.slice(last));
+    }
+
     // --- I18N ---
     const I18N = {
       it: {
@@ -6389,7 +6405,7 @@
             <div class="space-y-1.5">
               <h3 class="font-serif font-semibold text-xl sm:text-2xl text-white tracking-tight">${esc(d.title)}</h3>
               ${descLabel}
-              ${desc.text ? `<p class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line">${esc(desc.text)}</p>` : ''}
+              ${desc.text ? `<p class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line [overflow-wrap:anywhere]">${linkify(desc.text)}</p>` : ''}
             </div>
             ${d.tags && d.tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${d.tags.map(tag => `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
           </div>`;
