@@ -1,49 +1,6 @@
 {
-  "version": "spvault_sync_aecdb5ffced7",
-  "generated_at": "2026-12-12T16:09:03.279Z",
-  "count": 6,
-  "items": [
-    {
-      "type": "categoria-post-nuova",
-      "title": "Nuova categoria di post: Calendario",
-      "location": "content/Post Ufficiali/Calendario",
-      "why": "La cartella non è in POST_CATEGORY: il post usa il nome cartella \"Calendario\" come tipo e il filtro Timeline non lo conosce.",
-      "preview": "Calendario"
-    },
-    {
-      "type": "categoria-post-nuova",
-      "title": "Nuova categoria di post: Game Guides",
-      "location": "content/Post Ufficiali/Game Guides",
-      "why": "La cartella non è in POST_CATEGORY: il post usa il nome cartella \"Game Guides\" come tipo e il filtro Timeline non lo conosce.",
-      "preview": "Game Guides"
-    },
-    {
-      "type": "categoria-post-nuova",
-      "title": "Nuova categoria di post: Game Guides",
-      "location": "content/Post Ufficiali/Game Guides",
-      "why": "La cartella non è in POST_CATEGORY: il post usa il nome cartella \"Game Guides\" come tipo e il filtro Timeline non lo conosce.",
-      "preview": "Game Guides"
-    },
-    {
-      "type": "sezione-non-mappata",
-      "title": "Sezione \"Screenshots\" in Cinderella/Cinderella DEMO.md",
-      "location": "../spvault_repo/content/Personaggi/Cinderella/Cinderella DEMO.md",
-      "why": "Questa sezione del vault non ha una UI dedicata: va aggiunta una tab o mappata.",
-      "preview": "Screenshots"
-    },
-    {
-      "type": "sezione-non-mappata",
-      "title": "Sezione \"Screenshots\" in Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes.md",
-      "location": "../spvault_repo/content/Personaggi/Cinderella/Cinderella Trailer A Fairy Tale Buried Beneath the Ashes.md",
-      "why": "Questa sezione del vault non ha una UI dedicata: va aggiunta una tab o mappata.",
-      "preview": "Screenshots"
-    },
-    {
-      "type": "categoria-asset-nuova",
-      "title": "Nuova categoria di asset: Calendario Eventi",
-      "location": "_multimedia/Calendario Eventi",
-      "why": "La cartella non è indicizzata in extractMultimedia: le immagini non compaiono in archivio.",
-      "preview": ""
-    }
-  ]
+  "version": "spvault_sync_2a07e10dde09",
+  "generated_at": "2026-12-12T16:11:16.499Z",
+  "count": 0,
+  "items": []
 }

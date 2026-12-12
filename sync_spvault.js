@@ -336,7 +336,9 @@ const POST_CATEGORY = {
   'Extra Multimediali': 'Extra Multimediali',
   'Character Trailer': 'Character Trailer',
   'Lore': 'Lore Trailer',
-  'New Version': 'Trailer Ufficiale'
+  'New Version': 'Trailer Ufficiale',
+  'Calendario': 'Calendario Eventi',
+  'Game Guides': 'Game Guide'
 };
 
 const FOLDER_LABELS = {
@@ -924,6 +926,7 @@ const KNOWN_MM_DIRS = new Set([
   'Personaggi/Drip Marketing', 'Personaggi/Profile Art', 'Personaggi/Hidden Pages',
   'Personaggi/Official Art', 'Personaggi/Acquaintance Intel', 'Personaggi/Transparent Art',
   'Personaggi/Concept Design', 'Personaggi/Outfit Art', 'Concetti', 'Trailers',
+  'Calendario Eventi',
   'Web Event/Mystery Unveiled', 'Personaggi', 'Web Event', 'Battlepass'
 ]);
 
@@ -968,6 +971,10 @@ scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti'), 'concetti', 'Concetti'
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti/Collective Nightmares'), 'concetti', 'Concetti', 'Concepts');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti/Mind palace'), 'concetti', 'Concetti', 'Concepts');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Trailers'), 'trailers', 'Trailer', 'Trailers');
+// i trailer hanno una sottocartella per video (Secret Trailer, Cinderella...)
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Trailers/Cinderella'), 'trailers', 'Trailer', 'Trailers');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Trailers/Secret Trailer'), 'trailers', 'Trailer', 'Trailers');
+scanMediaDir(path.join(SITE_DIR, '_multimedia/Calendario Eventi'), 'eventi', 'Calendario Eventi', 'Patch Calendar');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Concept Design'), 'personaggi_concept', 'Concept Design', 'Concept Design');
 scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Outfit Art'), 'personaggi_outfit', 'Outfit Art', 'Outfit Art');
 
@@ -1027,7 +1034,7 @@ ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()
   if (!knownRoots.has(r)) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });
 
-const knownSections = new Set(['traduzione', 'traduzioni', 'immagini', 'immagine', 'tags', 'tag', 'post', 'video', 'media', 'fonti', 'link', 'data di creazione', 'note aggiuntive', 'note extra']);
+const knownSections = new Set(['traduzione', 'traduzioni', 'immagini', 'immagine', 'tags', 'tag', 'post', 'video', 'media', 'fonti', 'link', 'data di creazione', 'note aggiuntive', 'note extra', 'screenshots']);
 // "Immagini e Link", "Immagini & Link", "Immagini/Link": ogni parte deve essere nota.
 // L'estrazione asset non dipende dal titolo (va per nome file), qui conta solo il rumore nel drift.
 function isKnownSection(heading) {
