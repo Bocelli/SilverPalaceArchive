@@ -5447,6 +5447,8 @@
       renderLexicon();
       renderMultimedia();
       renderGuides();
+      // I titoli cambiano lingua: l'indice di ricerca va rifatto al primo uso.
+      globalSearchIndex = null;
       if (whatsNewOpen) renderWhatsNew();
       refreshWhatsNewBadge();
       if (activeChar) {
