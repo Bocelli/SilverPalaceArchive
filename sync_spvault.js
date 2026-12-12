@@ -424,6 +424,36 @@ charFolders.forEach(name => {
     if (seg.it && !charNotes.it) charNotes.it = notesIn(seg.it);
   });
 
+  // Pagine "hero" del personaggio (DEMO, trailer, Night of Enchantment): ognuna ha
+  // prosa propria e un video. Diventano i filmati extra della tab Media.
+  const extraVideos = [];
+  const nameRx = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  files.filter(f => f.endsWith('.md') && f !== dripFile && f !== hiddenFile && f.toLowerCase() !== 'index.md').forEach(f => {
+    const raw = fs.readFileSync(path.join(cDir, f), 'utf8');
+    const linkMatch = raw.match(/https?:\/\/[^\s)"'>]*youtu[^\s)"'>]*/);
+    const ytId = linkMatch ? ((linkMatch[0].match(/[?&]v=([A-Za-z0-9_-]{11})/) || [])[1] || '') : '';
+    if (!ytId) return;
+    const seg = splitBilingual(raw);
+    // la prima riga, se corta e senza punteggiatura finale, e' il titolo della pagina
+    const takeTitle = (text) => {
+      const lines = text.split('\n').map(l => l.trim()).filter(Boolean);
+      const first = lines[0] || '';
+      const isTitle = !!first && first.length <= 70 && !/[.!?,;:]$/.test(first);
+      return { title: isTitle ? first : '', body: isTitle ? lines.slice(1).join('\n\n') : text };
+    };
+    const en = takeTitle(seg.en);
+    const it = takeTitle(seg.it);
+    const fallback = path.basename(f, '.md').replace(new RegExp('^' + nameRx + '\\s+', 'i'), '').trim() || path.basename(f, '.md');
+    extraVideos.push({
+      title_en: en.title || fallback,
+      title_it: it.title || en.title || fallback,
+      youtube_id: ytId,
+      url: linkMatch[0],
+      text_en: en.body.trim(),
+      text_it: it.body.trim()
+    });
+  });
+
   const enLines = drip.en.split('\n').map(l => l.trim()).filter(Boolean);
   const itLines = drip.it.split('\n').map(l => l.trim()).filter(Boolean);
   const rawTitleEn = enLines[0] || name;
@@ -550,6 +580,7 @@ charFolders.forEach(name => {
     intel_imgs: intelImgs,
     official_art: officialArt,
     trailer_url: ytLink,
+    extra_videos: extraVideos,
     x_url: xLink,
     x_post_url: xLink,
     // ultimo commit del vault sui file del personaggio (drip + pagine nascoste)

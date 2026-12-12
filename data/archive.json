@@ -1,6 +1,6 @@
 {
-  "version": "spvault_sync_2a07e10dde09",
-  "generated_at": "2026-12-12T16:11:16.499Z",
+  "version": "spvault_sync_89b4b5a10454",
+  "generated_at": "2026-12-12T16:20:55.441Z",
   "drift_count": 0,
   "counts": {
     "cases": 21,
@@ -8,8 +8,7 @@
     "dispatches": 29,
     "factions": 11,
     "lexicon": 42,
-    "multimedia": 173,
-    "guides": 3
+    "multimedia": 173
   },
   "cases": [
     {
@@ -43,6 +42,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-18",
@@ -81,6 +81,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -118,6 +119,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-10",
@@ -159,6 +161,7 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-09",
@@ -198,6 +201,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -241,6 +245,32 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [
+        {
+          "title_en": "Night of Enchantment",
+          "title_it": "Notte d'incanto",
+          "youtube_id": "wI83Kexa6UU",
+          "url": "https://www.youtube.com/watch?v=wI83Kexa6UU",
+          "text_en": "This place is full of wonderful memories for me. Just like Cinderella's magical night at the ball\n\nAm I truly worthy to don it, if I merely happened to survive those bygone days and receive your favour? Let me quietly lock this moment within my heart, keeping it secret from fate. I shall treat it as a stroke of enchantment, belonging to me, belonging to this night.",
+          "text_it": "Questo luogo è colmo di ricordi meravigliosi per me. Proprio come la magica serata di Cenerentola al ballo.\n\nSono davvero degna di indossarlo, io che sono semplicemente sopravvissuta a quei giorni lontani e ho ricevuto il tuo favore? Lascia che io custodisca silenziosamente questo momento nel mio cuore, celandolo al destino. Lo considererò un tocco d'incanto, che appartiene a me, che appartiene a questa notte."
+        },
+        {
+          "title_en": "DEMO",
+          "title_it": "DEMO",
+          "youtube_id": "Is9TcB-yKTA",
+          "url": "https://www.youtube.com/watch?v=Is9TcB-yKTA",
+          "text_en": "Truth and lies, kindness and deceit... I will be fooled by them no longer. For our reunion... I want us to face reality together.",
+          "text_it": "Verità e menzogne, gentilezza e inganno... non mi lascerò più ingannare da tutto ciò. Per il nostro ricongiungimento... voglio che affrontiamo insieme la realtà."
+        },
+        {
+          "title_en": "A Fairy Tale Buried Beneath the Ashes",
+          "title_it": "Una fiaba sepolta sotto le ceneri",
+          "youtube_id": "Pc28JZs8caY",
+          "url": "https://www.youtube.com/watch?v=Pc28JZs8caY&t=20s",
+          "text_en": "Arriving in a carriage forged from iron and fire, a farcical masquerade unfolds. The answer lies buried beneath the ashes, where none would seek it, and none would believe it. And so, the girl told a fairy tale: Welcome to your life— There's no turning back.",
+          "text_it": "Giungendo su una carrozza forgiata nel ferro e nel fuoco, ha inizio una farsa mascherata. La risposta giace sepolta sotto le ceneri, là dove nessuno la cercherebbe e nessuno le crederebbe.\n\nE così, la ragazza raccontò una fiaba:\n\nBenvenuto nella tua vita—\n\nNon si può più tornare indietro."
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-09",
@@ -280,6 +310,7 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-19",
@@ -320,6 +351,7 @@
       "intel_imgs": [],
       "official_art": "_multimedia/Personaggi/Official Art/Cynthia Sky Art.jpg",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -363,6 +395,7 @@
       "intel_imgs": [],
       "official_art": "_multimedia/Personaggi/Official Art/Detective Field Manual 2.webp",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-29",
@@ -405,6 +438,7 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-21",
@@ -443,6 +477,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -482,6 +517,7 @@
       "intel_imgs": [],
       "official_art": "_multimedia/Personaggi/Official Art/Gratia Moonlight Post.jpg",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -520,6 +556,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -558,6 +595,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -597,6 +635,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -637,6 +676,7 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-21",
@@ -680,6 +720,7 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-09",
@@ -718,6 +759,7 @@
       "intel_imgs": [],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-17",
@@ -758,6 +800,7 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-23",
@@ -799,6 +842,7 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-19",
@@ -839,6 +883,7 @@
       ],
       "official_art": "",
       "trailer_url": "",
+      "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-11-18",
@@ -5115,29 +5160,6 @@
         "ufficiale"
       ],
       "changed_at": "2026-12-11"
-    }
-  ],
-  "guides": [
-    {
-      "id": "caratteristiche-personaggi",
-      "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
-      "tappa": 1,
-      "published_at": "2026-12-12",
-      "youtube_id": "khvqXj-OpKU"
-    },
-    {
-      "id": "struttura-dei-team",
-      "title": "Guide a Silver Palace: Struttura dei Team",
-      "tappa": 2,
-      "published_at": "2026-12-12",
-      "youtube_id": "Q7FWuDDGkEE"
-    },
-    {
-      "id": "guardiamo-i-nuovi-trailer-e-demo-di-cinderella-silver-palace",
-      "title": "Guardiamo i nuovi Trailer e Demo di CINDERELLA - Silver Palace",
-      "tappa": 3,
-      "published_at": "2026-12-12",
-      "youtube_id": "80Jd9Msf-Hk"
     }
   ]
 }
