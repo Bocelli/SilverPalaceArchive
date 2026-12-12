@@ -69,6 +69,7 @@ che li annuncia (copertina o video YouTube), altrimenti dal commit del file imma
 | `thumb`, `thumb_hidden`, `thumb_official` | path | no | generati in `_thumbs/` |
 | `creator_notes_it` / `creator_notes_en` | string | no | da `###### Note Aggiuntive` nei `.md` della cartella (voce **Appunti** del fascicolo); la lingua dipende dallo spezzone in cui compare la sezione. Se la lingua dell'interfaccia manca, la UI mostra l'originale con l'etichetta della lingua («Testo originale in inglese»), non lo spaccia per traduzione |
 | `trailer_url`, `x_url` | url | no | |
+| `extra_videos[]` | array | no | `{title_it, title_en, youtube_id, url, text_it, text_en}`. Un elemento per ogni altro `.md` della cartella del personaggio che contiene un link YouTube (pagine DEMO, trailer dedicati): la tab Media li elenca sotto al lettore e mostra la prosa della pagina scelta, con la lingua dichiarata |
 | `date` | `YYYY-MM-DD` | no | dal commit del file |
 | `tags[]` | string | sì | |
 
