@@ -37,19 +37,32 @@ function decodeEntities(s) {
     .replace(/&amp;/g, '&');
 }
 
+function fetchText(url) {
+  return new Promise((resolve, reject) => {
+    https.get(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SilveriumDB/1.0)' } }, (res) => {
+      if (res.statusCode !== 200) { reject(new Error('HTTP ' + res.statusCode)); res.resume(); return; }
+      let body = '';
+      res.setEncoding('utf8');
+      res.on('data', (c) => { body += c; });
+      res.on('end', () => resolve(body));
+    }).on('error', reject);
+  });
+}
+
 function loadFeed(src) {
-  if (/^https?:\/\//i.test(src)) {
-    return new Promise((resolve, reject) => {
-      https.get(src, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SilveriumDB/1.0)' } }, (res) => {
-        if (res.statusCode !== 200) { reject(new Error('HTTP ' + res.statusCode)); res.resume(); return; }
-        let body = '';
-        res.setEncoding('utf8');
-        res.on('data', (c) => { body += c; });
-        res.on('end', () => resolve(body));
-      }).on('error', reject);
-    });
-  }
+  if (/^https?:\/\//i.test(src)) return fetchText(src);
   return Promise.resolve(fs.readFileSync(src, 'utf8'));
+}
+
+// Una live resta una live anche da registrata. Il feed non lo dice, la pagina del
+// video sì: "isLiveContent":true. Se la pagina non risponde, guardo i segnali nel testo.
+async function isLive(v) {
+  try {
+    const page = await fetchText('https://www.youtube.com/watch?v=' + v.id);
+    return /"isLiveContent":true/.test(page);
+  } catch (err) {
+    return /\b(live|livestream|watch\s*party|stream)\b/i.test(v.title) || /restream/i.test(v.desc);
+  }
 }
 
 function parseFeed(xml) {
@@ -140,13 +153,17 @@ async function main() {
   let maxTappa = guides.reduce((n, g) => Math.max(n, Number(g.tappa) || 0), 0);
   const added = [];
 
-  videos.forEach((v) => {
+  for (const v of videos) {
     const known = byVideo.get(v.id);
     if (known) {
       // Titolo e data seguono YouTube; riassunto e tag restano quelli scritti a mano.
       known.title = v.title;
       if (v.date) known.published_at = v.date;
-      return;
+      continue;
+    }
+    if (await isLive(v)) {
+      log('salto la live: ' + v.title);
+      continue;
     }
     const entry = {
       id: uniqueId(slugify(v.title), guides),
@@ -163,7 +180,7 @@ async function main() {
     byVideo.set(v.id, entry);
     added.push(entry);
     log('nuova tappa ' + entry.tappa + ': ' + entry.title);
-  });
+  }
 
   if (!added.length) log('nessuna novita dalle guide.');
 
