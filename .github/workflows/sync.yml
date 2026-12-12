@@ -54,6 +54,10 @@ jobs:
           SPVLT_VAULT: ${{ github.workspace }}/vault
         run: node sync_spvault.js --no-pull --no-commit
 
+      # guide video di CatalystOnline: feed pubblico, filtro #silverpalace
+      - name: Sync guide YouTube
+        run: node tools/sync_guides.js
+
       - name: Commit e push su main e gh-pages
         id: push
         env:

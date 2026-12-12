@@ -1,0 +1,185 @@
+#!/usr/bin/env node
+// Porta nel sito le guide video di CatalystOnline.
+// Sorgente: feed pubblico del canale. Filtro: #silverpalace nella descrizione
+// oppure "Silver Palace" nel titolo. Si ferma se la rete non risponde: il sync
+// del vault deve restare verde.
+//
+// Uso: node tools/sync_guides.js [--dry-run] [--feed <url o file>]
+
+const fs = require('fs');
+const path = require('path');
+const https = require('https');
+
+const ROOT = path.resolve(__dirname, '..');
+const GUIDES_JSON = path.join(ROOT, 'data', 'guides.json');
+const INDEX_HTML = path.join(ROOT, 'index.html');
+const CHANNEL_ID = 'UC9GX7hm2MrDLsRh3l8VSXtA';
+const FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL_ID;
+const START = '/*GUIDES_START*/';
+const END = '/*GUIDES_END*/';
+
+const args = process.argv.slice(2);
+const DRY = args.includes('--dry-run');
+const feedFlag = args.indexOf('--feed');
+const SOURCE = feedFlag !== -1 ? args[feedFlag + 1] : FEED;
+
+const log = (msg) => console.log('[guide] ' + msg);
+
+function decodeEntities(s) {
+  return String(s == null ? '' : s)
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(parseInt(d, 10)))
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&apos;/g, "'")
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&');
+}
+
+function loadFeed(src) {
+  if (/^https?:\/\//i.test(src)) {
+    return new Promise((resolve, reject) => {
+      https.get(src, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SilveriumDB/1.0)' } }, (res) => {
+        if (res.statusCode !== 200) { reject(new Error('HTTP ' + res.statusCode)); res.resume(); return; }
+        let body = '';
+        res.setEncoding('utf8');
+        res.on('data', (c) => { body += c; });
+        res.on('end', () => resolve(body));
+      }).on('error', reject);
+    });
+  }
+  return Promise.resolve(fs.readFileSync(src, 'utf8'));
+}
+
+function parseFeed(xml) {
+  const out = [];
+  const re = /<entry>([\s\S]*?)<\/entry>/g;
+  let m;
+  while ((m = re.exec(xml))) {
+    const e = m[1];
+    const pick = (tag) => {
+      const r = e.match(new RegExp('<' + tag + '>([\\s\\S]*?)</' + tag + '>'));
+      return r ? r[1] : '';
+    };
+    const videoId = pick('yt:videoId').trim() || pick('id').replace(/^yt:video:/, '').trim();
+    const title = decodeEntities(pick('title')).trim();
+    const published = pick('published').trim();
+    const desc = decodeEntities(pick('media:description'));
+    const name = e.match(/<name>([\s\S]*?)<\/name>/);
+    if (!videoId || !title) continue;
+    out.push({
+      id: videoId,
+      title,
+      date: (published.match(/^\d{4}-\d{2}-\d{2}/) || [''])[0],
+      desc,
+      author: decodeEntities(name ? name[1] : '').trim() || 'CatalystOnline'
+    });
+  }
+  return out;
+}
+
+// Il titolo non basta: Catalyst mette il tag del gioco nella descrizione.
+// Il titolo da solo prende anche i recap multi-gioco ("Silver Palace / WUWA / HSR"),
+// che non hanno #silverpalace: restano fuori.
+function isSilverPalace(v) {
+  return /#silver\s*palace\b/i.test(v.desc);
+}
+
+function tagsFrom(desc) {
+  const found = (desc.match(/#[\p{L}\p{N}_-]+/gu) || [])
+    .map((x) => x.slice(1).toLowerCase())
+    .filter((x) => !/^silverpalace/.test(x));
+  return [...new Set(found)].slice(0, 3);
+}
+
+function slugify(text) {
+  return String(text || '').toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 60) || 'guida';
+}
+
+function uniqueId(base, list) {
+  const taken = new Set(list.map((g) => g.id));
+  if (!taken.has(base)) return base;
+  let n = 2;
+  while (taken.has(base + '-' + n)) n++;
+  return base + '-' + n;
+}
+
+function writeBlock(list) {
+  let html = fs.readFileSync(INDEX_HTML, 'utf8');
+  const s = html.indexOf(START);
+  const e = html.indexOf(END);
+  if (s === -1 || e === -1 || e < s) {
+    throw new Error('marker ' + START + ' / ' + END + ' non trovati in index.html');
+  }
+  const json = JSON.stringify(list, null, 2).split('\n')
+    .map((line, i) => (i === 0 ? line : '    ' + line)).join('\n');
+  const body = '\n    const GUIDES = ' + json + ';\n    ';
+  html = html.slice(0, s + START.length) + body + html.slice(e);
+  fs.writeFileSync(INDEX_HTML, html, 'utf8');
+}
+
+async function main() {
+  const guides = JSON.parse(fs.readFileSync(GUIDES_JSON, 'utf8'));
+  let xml;
+  try {
+    xml = await loadFeed(SOURCE);
+  } catch (err) {
+    log('feed non raggiungibile (' + err.message + '): guide invariate, esco senza errore.');
+    return;
+  }
+
+  const videos = parseFeed(xml).filter(isSilverPalace);
+  log(videos.length + ' video Silver Palace nel feed, ' + guides.length + ' gia in archivio.');
+
+  const byVideo = new Map(guides.map((g) => [g.youtube_id, g]));
+  let maxTappa = guides.reduce((n, g) => Math.max(n, Number(g.tappa) || 0), 0);
+  const added = [];
+
+  videos.forEach((v) => {
+    const known = byVideo.get(v.id);
+    if (known) {
+      // Titolo e data seguono YouTube; riassunto e tag restano quelli scritti a mano.
+      known.title = v.title;
+      if (v.date) known.published_at = v.date;
+      return;
+    }
+    const entry = {
+      id: uniqueId(slugify(v.title), guides),
+      tappa: ++maxTappa,
+      title: v.title,
+      youtube_id: v.id,
+      author: v.author,
+      published_at: v.date,
+      tags: tagsFrom(v.desc),
+      summary_it: '',
+      summary_en: ''
+    };
+    guides.push(entry);
+    byVideo.set(v.id, entry);
+    added.push(entry);
+    log('nuova tappa ' + entry.tappa + ': ' + entry.title);
+  });
+
+  if (!added.length) log('nessuna novita dalle guide.');
+
+  guides.sort((a, b) => (Number(a.tappa) || 0) - (Number(b.tappa) || 0));
+
+  if (DRY) {
+    log('dry-run: non scrivo niente.');
+    return;
+  }
+
+  fs.writeFileSync(GUIDES_JSON, JSON.stringify(guides, null, 2) + '\n', 'utf8');
+  writeBlock(guides);
+  log('data/guides.json e blocco GUIDES in index.html aggiornati.');
+}
+
+main().catch((err) => {
+  console.error('[guide] errore: ' + err.message);
+  process.exit(1);
+});

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "caratteristiche-personaggi",
+    "tappa": 1,
+    "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
+    "youtube_id": "khvqXj-OpKU",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-12",
+    "tags": [
+      "personaggi",
+      "guida"
+    ],
+    "summary_it": "Come leggere statistiche e caratteristiche di un personaggio prima di scegliere chi portare in squadra.",
+    "summary_en": "How to read a character’s stats and traits before choosing who joins the team."
+  },
+  {
+    "id": "struttura-dei-team",
+    "tappa": 2,
+    "title": "Guide a Silver Palace: Struttura dei Team",
+    "youtube_id": "Q7FWuDDGkEE",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-12",
+    "tags": [
+      "team",
+      "guida"
+    ],
+    "summary_it": "Ruoli, sinergie e ordine dei turni: come dare una struttura a una squadra che funziona.",
+    "summary_en": "Roles, synergies and turn order: how to give a team a structure that works."
+  }
+]
