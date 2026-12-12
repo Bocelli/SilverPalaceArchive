@@ -8,7 +8,8 @@
     "dispatches": 29,
     "factions": 11,
     "lexicon": 42,
-    "multimedia": 173
+    "multimedia": 173,
+    "guides": 3
   },
   "cases": [
     {
@@ -5114,6 +5115,29 @@
         "ufficiale"
       ],
       "changed_at": "2026-12-11"
+    }
+  ],
+  "guides": [
+    {
+      "id": "caratteristiche-personaggi",
+      "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
+      "tappa": 1,
+      "published_at": "2026-12-12",
+      "youtube_id": "khvqXj-OpKU"
+    },
+    {
+      "id": "struttura-dei-team",
+      "title": "Guide a Silver Palace: Struttura dei Team",
+      "tappa": 2,
+      "published_at": "2026-12-12",
+      "youtube_id": "Q7FWuDDGkEE"
+    },
+    {
+      "id": "guardiamo-i-nuovi-trailer-e-demo-di-cinderella-silver-palace",
+      "title": "Guardiamo i nuovi Trailer e Demo di CINDERELLA - Silver Palace",
+      "tappa": 3,
+      "published_at": "2026-12-12",
+      "youtube_id": "80Jd9Msf-Hk"
     }
   ]
 }
