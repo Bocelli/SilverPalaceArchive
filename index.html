@@ -250,6 +250,11 @@
             <button id="lang-it" onclick="setLanguage('it')" aria-pressed="true" class="px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold bg-surface-raised text-white transition-colors">IT</button>
             <button id="lang-en" onclick="setLanguage('en')" aria-pressed="false" class="px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold text-slate-400 hover:text-white transition-colors">EN</button>
           </div>
+          <button id="search-btn" type="button" onclick="openSearch()" aria-label="Cerca" data-i18n-aria="search.title"
+             class="relative flex items-center justify-center gap-1.5 p-3 sm:px-2 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            <span class="hidden sm:inline" data-i18n="nav.search">Cerca</span>
+          </button>
           <button id="whatsnew-btn" type="button" onclick="openWhatsNew()" aria-label="Novità"
              class="relative flex items-center justify-center gap-1.5 p-3 sm:pl-2 sm:pr-8 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
@@ -644,6 +649,27 @@
       </div>
       <div id="whatsnew-filters" class="flex-shrink-0 flex flex-wrap items-center gap-2 px-4 sm:px-6 py-3 border-b border-border text-xs"></div>
       <div id="whatsnew-body" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-2"></div>
+    </div>
+  </div>
+
+  <!-- ================= RICERCA GLOBALE ================= -->
+  <div id="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title" class="fixed inset-0 z-[75] hidden bg-black/80 backdrop-blur-sm sm:p-6" onclick="if (event.target === this) closeSearch()">
+    <div class="mx-auto w-full max-w-2xl h-full sm:h-auto sm:mt-14 bg-surface border border-border sm:rounded-2xl shadow-2xl flex flex-col overflow-hidden sm:max-h-[76vh]">
+      <div class="flex-shrink-0 border-b border-border bg-canvas/90 px-4 py-3">
+        <div class="flex items-center justify-between gap-3">
+          <h2 id="search-title" class="font-serif text-sm font-semibold text-white" data-i18n="search.title">Cerca nell’archivio</h2>
+          <button type="button" onclick="closeSearch()" aria-label="Chiudi ricerca" data-i18n-aria="search.close" class="p-1.5 rounded-lg text-slate-400 hover:text-gold hover:bg-surface-raised border border-transparent hover:border-border transition-colors">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div class="relative mt-2">
+          <svg class="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <input id="search-input" type="search" oninput="runSearch()" onkeydown="handleSearchKey(event)" autocomplete="off"
+            placeholder="Cerca personaggi, post, termini, asset, guide…" data-i18n-ph="search.placeholder"
+            class="w-full pl-9 pr-3 py-2 rounded-lg bg-canvas border border-border text-sm text-white placeholder-slate-500 outline-none focus:border-gold/60">
+        </div>
+      </div>
+      <div id="search-results" class="flex-1 overflow-y-auto p-3 sm:p-4 space-y-4 text-sm"></div>
     </div>
   </div>
 
@@ -5096,6 +5122,15 @@
         'whatsnew.type.term': 'Glossario',
         'whatsnew.type.multimedia': 'Asset',
         'whatsnew.filter.all': 'Tutti',
+        'whatsnew.type.guide': 'Guida',
+        'nav.search': 'Cerca',
+        'search.title': 'Cerca nell’archivio',
+        'search.placeholder': 'Cerca personaggi, post, termini, asset, guide…',
+        'search.hint': 'Scrivi un nome, un termine o un tag.',
+        'search.empty': 'Nessun risultato.',
+        'search.close': 'Chiudi ricerca',
+        'post.copy': 'Copia link',
+        'post.copied': 'Link copiato',
         'whatsnew.markall': 'Segna tutto come letto',
         'header.eyebrow': 'Archivio ufficiale',
         'header.tagline': 'Dossier investigativi, cronache e lore del multiverso',
@@ -5201,6 +5236,15 @@
         'whatsnew.type.term': 'Glossary',
         'whatsnew.type.multimedia': 'Asset',
         'whatsnew.filter.all': 'All',
+        'whatsnew.type.guide': 'Guide',
+        'nav.search': 'Search',
+        'search.title': 'Search the archive',
+        'search.placeholder': 'Search characters, posts, terms, assets, guides…',
+        'search.hint': 'Type a name, a term or a tag.',
+        'search.empty': 'No results.',
+        'search.close': 'Close search',
+        'post.copy': 'Copy link',
+        'post.copied': 'Link copied',
         'whatsnew.markall': 'Mark all as read',
         'header.eyebrow': 'Official archive',
         'header.tagline': 'Investigative dossiers, chronicles and multiverse lore',
@@ -5383,7 +5427,8 @@
       } else {
         closeCharacterDrawer(true);
       }
-      // #/guida/<id>: scorre alla tappa indicata, come per le schede personaggio.
+      // #/timeline/<id> e #/guida/<id>: scorrono alla voce indicata.
+      if (view === 'timeline' && parts[1]) focusPost(parts[1]);
       if (view === 'guide' && parts[1]) focusGuideStep(parts[1]);
       routeSilent = false;
     }
@@ -5439,6 +5484,7 @@
       // Chiudere tutti insieme faceva perdere la scheda sotto la foto e lasciava una voce di storico.
       document.addEventListener('keydown', (e) => {
         if (e.key !== 'Escape') return;
+        if (searchOpen) { closeSearch(); return; }
         const lb = document.getElementById('lightbox');
         if (lb && !lb.classList.contains('hidden')) { closeLightbox(); return; }
         if (whatsNewOpen) { closeWhatsNew(); return; }
@@ -5524,7 +5570,7 @@
     let whatsNewFilter = 'all';
     let whatsNewScroll = 0;
     const WHATSNEW_SEEN_KEY = 'sdb_whatsnew_seen_ids';
-    const WHATSNEW_TYPES = ['character', 'npc', 'faction', 'post', 'term', 'multimedia'];
+    const WHATSNEW_TYPES = ['character', 'npc', 'faction', 'post', 'term', 'guide', 'multimedia'];
     const WHATSNEW_ORDER = WHATSNEW_TYPES;
 
     function whatsNewEntries() {
@@ -5535,6 +5581,7 @@
       factions.forEach(f => put('faction', f.name, f.alias || '', f.changed_at, () => openLinkedFaction(slugifyClient(f.name))));
       dispatches.forEach(d => put('post', d.title, d.type || '', d.changed_at, () => focusInView('timeline', 'post-' + d.id)));
       lexicon.forEach(l => put('term', l.term, categoryLabel(l.category), l.changed_at, () => focusInView('lexicon', 'lex-' + slugifyClient(l.term))));
+      (typeof GUIDES !== 'undefined' ? GUIDES : []).forEach(g => put('guide', g.title, g.author || '', g.published_at, () => openGuideCard(g.id)));
       (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => put('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), m.changed_at, () => openMultimediaCard(m.id)));
       const rank = k => WHATSNEW_ORDER.indexOf(k);
       return rows.sort((a, b) => b.date.localeCompare(a.date)
@@ -5687,7 +5734,7 @@
         closeWhatsNew({ silent: true });
         if (!row) return;
         markSeenKey(row.kind, row.name, row.date);
-        const dest = { character: 'personaggi', npc: 'personaggi', faction: 'fazioni', post: 'timeline', term: 'lessico', multimedia: 'multimedia' }[row.kind];
+        const dest = { character: 'personaggi', npc: 'personaggi', faction: 'fazioni', post: 'timeline', term: 'lessico', guide: 'guida', multimedia: 'multimedia' }[row.kind];
         if (dest) history.replaceState(null, '', '#/' + dest);
         row.act();
       }));
@@ -5754,6 +5801,160 @@
       el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
       setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
+    }
+
+    function openGuideCard(id) {
+      const g = (typeof GUIDES !== 'undefined' ? GUIDES : []).find(x => String(x.id) === String(id));
+      if (g) markSeenKey('guide', g.title, g.published_at);
+      routeSilent = true;
+      setView('guide');
+      routeSilent = false;
+      history.replaceState(null, '', '#/guida/' + encodeURIComponent(id));
+      focusGuideStep(id);
+    }
+
+    // Un post si puo' linkare: #/timeline/<id>. Il filtro si azzera se lo nasconde.
+    function focusPost(id) {
+      const sel = document.getElementById('timeline-type-filter');
+      if (sel) { sel.value = 'ALL'; renderTimeline(); }
+      const el = document.getElementById('post-' + id);
+      if (!el) return;
+      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
+      setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
+    }
+
+    function openPost(id) {
+      routeSilent = true;
+      setView('timeline');
+      routeSilent = false;
+      history.replaceState(null, '', '#/timeline/' + encodeURIComponent(id));
+      focusPost(id);
+    }
+
+    function fallbackCopy(text, done) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (_) {}
+      ta.remove();
+    }
+
+    function copyPostLink(id, btn) {
+      const url = location.origin + location.pathname + '#/timeline/' + encodeURIComponent(id);
+      const label = btn ? btn.querySelector('[data-copy-label]') : null;
+      const old = label ? label.textContent : '';
+      const done = () => {
+        if (!btn) return;
+        if (label) label.textContent = t('post.copied');
+        btn.classList.add('text-gold', 'border-gold/60');
+        setTimeout(() => {
+          if (label) label.textContent = old;
+          btn.classList.remove('text-gold', 'border-gold/60');
+        }, 1600);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(done).catch(() => fallbackCopy(url, done));
+      } else {
+        fallbackCopy(url, done);
+      }
+    }
+
+    // --- RICERCA GLOBALE ---
+    // Un indice solo, costruito al primo uso: i dati sono gia' tutti nella pagina.
+    let globalSearchIndex = null;
+    let searchHits = [];
+    let searchOpen = false;
+    let searchReturnFocus = null;
+
+    function buildSearchIndex() {
+      const index = [];
+      const add = (kind, name, sub, extra, act) => {
+        const text = normalizeSearch([name, sub, extra].filter(Boolean).join(' '));
+        if (text) index.push({ kind, name, sub, text, act });
+      };
+      cases.forEach(c => add('character', c.name, titleOf(c), [c.faction, (c.tags || []).join(' '), c.bio_it || '', c.bio_en || ''].join(' '), () => openCharacterDrawer(c.id)));
+      npcs.forEach(n => add('npc', n.name, (n.tags || []).slice(0, 3).map(x => '#' + x).join(' '), [n.bio_it || '', n.bio_en || ''].join(' '), () => openLinkedNpc(n.id)));
+      factions.filter(factionHasText).forEach(f => add('faction', f.name, f.alias || '', [f.desc_it || '', f.desc_en || ''].join(' '), () => openLinkedFaction(slugifyClient(f.name))));
+      lexicon.forEach(l => add('term', l.term, categoryLabel(l.category), [l.def_it || '', l.def_en || ''].join(' '), () => focusInView('lexicon', 'lex-' + slugifyClient(l.term))));
+      dispatches.forEach(d => add('post', d.title, d.type || '', [(d.tags || []).join(' '), d.desc_it || '', d.desc_en || ''].join(' '), () => openPost(d.id)));
+      (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => add('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), (m.tags || []).join(' '), () => openMultimediaCard(m.id)));
+      (typeof GUIDES !== 'undefined' ? GUIDES : []).forEach(g => add('guide', g.title, g.author || '', [(g.tags || []).join(' '), g.summary_it || '', g.summary_en || ''].join(' '), () => openGuideCard(g.id)));
+      return index;
+    }
+
+    function openSearch() {
+      const panel = document.getElementById('search-panel');
+      if (!panel || searchOpen) return;
+      searchReturnFocus = document.activeElement;
+      panel.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+      searchOpen = true;
+      const input = document.getElementById('search-input');
+      if (input) { input.value = ''; input.focus({ preventScroll: true }); }
+      runSearch();
+    }
+
+    function closeSearch() {
+      const panel = document.getElementById('search-panel');
+      if (!panel || !searchOpen) return;
+      panel.classList.add('hidden');
+      searchOpen = false;
+      if (!drawerOpen && !tagDrawerOpen && !whatsNewOpen) document.body.style.overflow = '';
+      if (searchReturnFocus && typeof searchReturnFocus.focus === 'function') searchReturnFocus.focus({ preventScroll: true });
+      searchReturnFocus = null;
+    }
+
+    function handleSearchKey(e) {
+      if (e.key === 'Enter' && searchHits.length) {
+        e.preventDefault();
+        const hit = searchHits[0];
+        closeSearch();
+        hit.act();
+      }
+    }
+
+    function runSearch() {
+      const box = document.getElementById('search-results');
+      const input = document.getElementById('search-input');
+      if (!box || !input) return;
+      const q = normalizeSearch(input.value.trim());
+      if (!q) {
+        searchHits = [];
+        box.innerHTML = '<p class="px-1.5 py-6 text-center text-xs text-muted">' + esc(t('search.hint')) + '</p>';
+        return;
+      }
+      if (!globalSearchIndex) globalSearchIndex = buildSearchIndex();
+      const found = globalSearchIndex.filter(x => x.text.includes(q));
+      if (!found.length) {
+        searchHits = [];
+        box.innerHTML = '<p class="px-1.5 py-6 text-center text-xs text-muted">' + esc(t('search.empty')) + '</p>';
+        return;
+      }
+      const order = ['character', 'npc', 'faction', 'term', 'post', 'guide', 'multimedia'];
+      const shown = [];
+      order.forEach(kind => found.filter(h => h.kind === kind).slice(0, 6).forEach(h => shown.push(h)));
+      searchHits = shown;
+      box.innerHTML = order.map(kind => {
+        const group = shown.filter(h => h.kind === kind);
+        if (!group.length) return '';
+        return '<div><p class="px-1.5 pb-1 text-[10px] uppercase tracking-[0.12em] text-gold/80 font-semibold">' + esc(t('whatsnew.type.' + kind)) + '</p><div class="space-y-1">'
+          + group.map(h => {
+            const i = shown.indexOf(h);
+            return '<button type="button" data-hit="' + i + '" class="w-full text-left px-3 py-2 rounded-lg bg-surface-raised border border-border hover:border-gold/60 transition-colors"><span class="block text-sm text-white font-medium truncate">' + esc(h.name) + '</span>'
+              + (h.sub ? '<span class="block text-[11px] text-muted truncate">' + esc(h.sub) + '</span>' : '') + '</button>';
+          }).join('') + '</div></div>';
+      }).join('');
+      box.querySelectorAll('[data-hit]').forEach(btn => btn.addEventListener('click', () => {
+        const hit = searchHits[Number(btn.getAttribute('data-hit'))];
+        if (!hit) return;
+        closeSearch();
+        hit.act();
+      }));
     }
 
     // --- REGISTRO DEL PRIMO SCHERMO ---
@@ -6472,7 +6673,14 @@
                 <span class="px-2.5 py-0.5 rounded-md border font-semibold ${badgeStyle(d.type)}">${esc(d.type)}</span>
                 ${d.date ? `<span class="font-medium text-slate-400 font-sans whitespace-nowrap">${esc(formatDate(d.date))}</span>` : ''}
               </div>
-              ${sourceCta}
+              <div class="flex items-center gap-2 flex-wrap justify-end">
+                <button type="button" onclick="copyPostLink('${esc(d.id)}', this)" aria-label="${esc(t('post.copy'))}" title="${esc(t('post.copy'))}"
+                  class="px-2 py-1 rounded-md border border-border/80 bg-surface-raised hover:border-gold/60 text-slate-400 hover:text-gold flex items-center gap-1.5 font-medium transition-colors whitespace-nowrap">
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
+                  <span data-copy-label class="hidden sm:inline">${esc(t('post.copy'))}</span>
+                </button>
+                ${sourceCta}
+              </div>
             </div>
             ${cover ? `
               <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="media-frame rounded-xl overflow-hidden border border-border aspect-[16/9] sm:aspect-[21/9] cursor-pointer group relative shadow-md" onclick="openLightbox('${esc(d.cover_img)}')">
