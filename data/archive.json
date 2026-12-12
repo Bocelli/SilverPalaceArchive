@@ -8,7 +8,8 @@
     "dispatches": 26,
     "factions": 11,
     "lexicon": 42,
-    "multimedia": 135
+    "multimedia": 135,
+    "guides": 2
   },
   "cases": [
     {
@@ -4315,6 +4316,22 @@
         "ufficiale"
       ],
       "changed_at": "2026-12-11"
+    }
+  ],
+  "guides": [
+    {
+      "id": "caratteristiche-personaggi",
+      "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
+      "tappa": 1,
+      "published_at": "2026-12-12",
+      "youtube_id": "khvqXj-OpKU"
+    },
+    {
+      "id": "struttura-dei-team",
+      "title": "Guide a Silver Palace: Struttura dei Team",
+      "tappa": 2,
+      "published_at": "2026-12-12",
+      "youtube_id": "Q7FWuDDGkEE"
     }
   ]
 }

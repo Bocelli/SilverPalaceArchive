@@ -194,6 +194,75 @@ async function main() {
   fs.writeFileSync(GUIDES_JSON, JSON.stringify(guides, null, 2) + '\n', 'utf8');
   writeBlock(guides);
   log('data/guides.json e blocco GUIDES in index.html aggiornati.');
+
+  // Un video rimosso o privato lascia poster e play rotti. Rete giu' o errore
+  // strano non contano come video morto: si segnala solo cio' che YouTube nega.
+  const dead = [];
+  for (const g of guides) {
+    const why = await linkProblem(g);
+    if (!why) continue;
+    dead.push({ id: g.id, title: g.title, youtube_id: g.youtube_id, why });
+    log('video non raggiungibile: ' + g.title + ' (' + why + ')');
+    if (process.env.GITHUB_ACTIONS === 'true') console.log('::warning::Guida non raggiungibile: ' + g.title + ' (' + why + ')');
+  }
+
+  const last = guides.length ? guides[guides.length - 1] : null;
+  const status = {
+    count: guides.length,
+    last_tappa: last ? last.tappa : 0,
+    last_title: last ? last.title : '',
+    last_published_at: last ? last.published_at : '',
+    dead
+  };
+  writeIfChanged(path.join(ROOT, 'data', 'guides-status.json'), JSON.stringify(status, null, 2) + '\n');
+  writeStatusBlock(status);
+  writeArchive(guides);
+}
+
+// Scrive solo se il contenuto cambia: un controllo senza novita' non fa commit.
+function writeIfChanged(file, text) {
+  try {
+    if (fs.readFileSync(file, 'utf8') === text) return;
+  } catch (_) {}
+  fs.writeFileSync(file, text, 'utf8');
+}
+
+function writeStatusBlock(status) {
+  const file = path.join(ROOT, 'status.html');
+  let html;
+  try { html = fs.readFileSync(file, 'utf8'); } catch (_) { return; }
+  const open = '/*GUIDE_STATUS_START*/';
+  const close = '/*GUIDE_STATUS_END*/';
+  const s = html.indexOf(open);
+  const e = html.indexOf(close);
+  if (s === -1 || e === -1 || e < s) { log('marker GUIDE_STATUS non trovati in status.html'); return; }
+  writeIfChanged(file, html.slice(0, s + open.length) + JSON.stringify(status) + html.slice(e));
+}
+
+// Le stesse voci finiscono in archive.json: la notifica Telegram le vede da li'.
+function writeArchive(guides) {
+  const file = path.join(ROOT, 'data', 'archive.json');
+  let archive;
+  try {
+    archive = JSON.parse(fs.readFileSync(file, 'utf8'));
+  } catch (err) {
+    log('archive.json non leggibile: ' + err.message);
+    return;
+  }
+  archive.guides = guides.map((g) => ({ id: g.id, title: g.title, tappa: g.tappa, published_at: g.published_at, youtube_id: g.youtube_id }));
+  archive.counts = archive.counts || {};
+  archive.counts.guides = guides.length;
+  writeIfChanged(file, JSON.stringify(archive, null, 2));
+}
+
+async function linkProblem(g) {
+  try {
+    const page = await fetchText('https://www.youtube.com/watch?v=' + g.youtube_id);
+    return /"playabilityStatus":\{"status":"(ERROR|UNPLAYABLE)"/.test(page) ? 'non disponibile' : '';
+  } catch (err) {
+    const msg = String(err && err.message ? err.message : '');
+    return /HTTP (404|410)/.test(msg) ? 'video rimosso' : '';
+  }
 }
 
 main().catch((err) => {

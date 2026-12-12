@@ -25,6 +25,7 @@ const LISTS = [
   ['lexicon', 'Glossario'],
   ['dispatches', 'Post'],
   ['multimedia', 'Asset'],
+  ['guides', 'Guide'],
 ];
 
 function arg(name, fallback) {
@@ -126,7 +127,7 @@ function successMessage() {
   lines.push('');
   lines.push(
     `Totale: ${c.cases ?? '?'} personaggi, ${c.npcs ?? '?'} NPC, ${c.factions ?? '?'} fazioni, ` +
-      `${c.lexicon ?? '?'} termini, ${c.dispatches ?? '?'} post, ${c.multimedia ?? '?'} asset. Drift ${current.drift_count ?? '?'}.`
+      `${c.lexicon ?? '?'} termini, ${c.dispatches ?? '?'} post, ${c.multimedia ?? '?'} asset, ${c.guides ?? '?'} guide. Drift ${current.drift_count ?? '?'}.`
   );
   const sha = headShort();
   if (sha) lines.push('Commit ' + sha);
