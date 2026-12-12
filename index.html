@@ -275,7 +275,7 @@
           Fazioni
         </button>        <button onclick="setView('lexicon')" id="nav-lexicon" data-i18n="nav.lexicon" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">
           Glossario Lore
-        </button>        <button onclick="setView('multimedia')" id="nav-multimedia" data-i18n="nav.multimedia" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">
+        </button>        <button onclick="setView('guide')" id="nav-guide" data-i18n="nav.guide" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">Guide</button>        <button onclick="setView('multimedia')" id="nav-multimedia" data-i18n="nav.multimedia" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">
           Multimedia
         </button>
       </nav>
@@ -379,6 +379,22 @@
       </div>
     </section>
 
+
+    <!-- ================= VIEW: GUIDE VIDEO (LE PISTE DI CATALYST) ================= -->
+    <section id="view-guide" class="hidden space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-4 border-b border-border max-w-3xl mx-auto w-full">
+        <div>
+          <h2 class="font-serif text-2xl font-semibold text-white" data-i18n="view.guide.title">Le Piste di Catalyst</h2>
+          <p class="text-xs text-muted mt-1" data-i18n="view.guide.subtitle">Video guide, tappa dopo tappa: come leggere i personaggi e come costruire una squadra.</p>
+        </div>
+        <span id="guide-count" class="self-start px-3 py-1.5 rounded-lg bg-surface border border-border text-xs text-gold font-mono whitespace-nowrap">2 tappe</span>
+      </div>
+
+      <div class="relative max-w-3xl mx-auto w-full">
+        <span aria-hidden="true" class="absolute left-[17px] top-10 bottom-10 border-l border-dashed border-gold/30"></span>
+        <ol id="guide-trail" class="relative w-full space-y-3"></ol>
+      </div>
+    </section>
 
     <!-- ================= MULTIMEDIA ARCHIVE VIEW ================= -->
     <section id="view-multimedia" class="hidden space-y-6">
@@ -670,6 +686,34 @@
 
   <!-- ================= APPLICATION SCRIPT ================= -->
   <script>
+    // --- GUIDE VIDEO (contenuto esterno: non arriva dal vault) ---
+    // Tappe nell'ordine in cui vanno seguite. Un video nuovo = una voce qui.
+    // Restano fuori dal blocco che sync_spvault.js rigenera ogni volta.
+    const GUIDES = [
+      {
+        id: 'caratteristiche-personaggi',
+        tappa: 1,
+        title: 'Guide a Silver Palace: Caratteristiche dei Personaggi',
+        youtube_id: 'khvqXj-OpKU',
+        author: 'CatalystOnline',
+        published_at: '2026-12-12',
+        tags: ['personaggi', 'guida'],
+        summary_it: 'Come leggere statistiche e caratteristiche di un personaggio prima di scegliere chi portare in squadra.',
+        summary_en: 'How to read a character\u2019s stats and traits before choosing who joins the team.'
+      },
+      {
+        id: 'struttura-dei-team',
+        tappa: 2,
+        title: 'Guide a Silver Palace: Struttura dei Team',
+        youtube_id: 'Q7FWuDDGkEE',
+        author: 'CatalystOnline',
+        published_at: '2026-12-12',
+        tags: ['team', 'guida'],
+        summary_it: 'Ruoli, sinergie e ordine dei turni: come dare una struttura a una squadra che funziona.',
+        summary_en: 'Roles, synergies and turn order: how to give a team a structure that works.'
+      }
+    ];
+
     const DEFAULT_CASES = [
   {
     "id": "case_alf",
@@ -5025,6 +5069,7 @@
         'nav.timeline': 'Timeline & Notizie',
         'nav.factions': 'Fazioni',
         'nav.lexicon': 'Glossario Lore',
+        'nav.guide': 'Guide',
         'nav.multimedia': 'Multimedia',
         'nav.status': 'Stato',
         'nav.whatsnew': 'Novità',
@@ -5088,6 +5133,16 @@
         'view.factions.subtitle': "Organizzazioni, casate nobiliari e forze dell'ordine del mondo di gioco.",
         'view.lexicon.title': 'Glossario Lore',
         'view.lexicon.subtitle': 'Termini chiave, tecnologie a vapore e concetti filosofici di Silver Palace.',
+        'view.guide.title': 'Le Piste di Catalyst',
+        'view.guide.subtitle': 'Video guide, tappa dopo tappa: come leggere i personaggi e come costruire una squadra.',
+        'guide.step': 'Tappa',
+        'guide.step.one': 'tappa',
+        'guide.steps': 'tappe',
+        'guide.video': 'Video guida',
+        'guide.play': 'Riproduci',
+        'guide.watch': 'Guarda su YouTube',
+        'guide.end': 'Fine pista — nuove tappe a ogni video di Catalyst.',
+        'guide.empty': 'Nessuna guida pubblicata per ora.',
         'lexicon.watch': 'Guarda il video su YouTube',
         'drawer.breadcrumb': 'Archivio',
         'drawer.role': 'Ruolo / Vocazione:',
@@ -5120,6 +5175,7 @@
         'nav.timeline': 'Timeline & News',
         'nav.factions': 'Factions',
         'nav.lexicon': 'Lore Lexicon',
+        'nav.guide': 'Guides',
         'nav.multimedia': 'Multimedia',
         'nav.status': 'Status',
         'nav.whatsnew': 'What’s new',
@@ -5183,6 +5239,16 @@
         'view.factions.subtitle': 'Organizations, noble houses and law enforcement of the game world.',
         'view.lexicon.title': 'Lore Lexicon',
         'view.lexicon.subtitle': 'Key terms, steam technology and philosophical concepts of Silver Palace.',
+        'view.guide.title': "Catalyst's Trails",
+        'view.guide.subtitle': 'Video guides, step by step: how to read the characters and how to build a team.',
+        'guide.step': 'Step',
+        'guide.step.one': 'step',
+        'guide.steps': 'steps',
+        'guide.video': 'Video guide',
+        'guide.play': 'Play',
+        'guide.watch': 'Watch on YouTube',
+        'guide.end': 'End of the trail — a new step comes with every Catalyst video.',
+        'guide.empty': 'No guides published yet.',
         'lexicon.watch': 'Watch the video on YouTube',
         'drawer.breadcrumb': 'Archive',
         'drawer.role': 'Role / Vocation:',
@@ -5248,8 +5314,8 @@
     }
 
     // --- ROUTER (deep link: #/personaggi/case_alf) ---
-    const VIEW_SLUG = { characters: 'personaggi', timeline: 'timeline', factions: 'fazioni', lexicon: 'lessico', multimedia: 'multimedia' };
-    const SLUG_VIEW = { personaggi: 'characters', timeline: 'timeline', fazioni: 'factions', lessico: 'lexicon', multimedia: 'multimedia' };
+    const VIEW_SLUG = { characters: 'personaggi', timeline: 'timeline', factions: 'fazioni', lexicon: 'lessico', guide: 'guida', multimedia: 'multimedia' };
+    const SLUG_VIEW = { personaggi: 'characters', timeline: 'timeline', fazioni: 'factions', lessico: 'lexicon', guida: 'guide', multimedia: 'multimedia' };
     let routeSilent = false;
     let drawerOpen = false;
     let lastFocused = null;
@@ -5311,6 +5377,8 @@
       } else {
         closeCharacterDrawer(true);
       }
+      // #/guida/<id>: scorre alla tappa indicata, come per le schede personaggio.
+      if (view === 'guide' && parts[1]) focusGuideStep(parts[1]);
       routeSilent = false;
     }
 
@@ -5327,6 +5395,7 @@
       renderFactions();
       renderLexicon();
       renderMultimedia();
+      renderGuides();
       if (whatsNewOpen) renderWhatsNew();
       refreshWhatsNewBadge();
       if (activeChar) {
@@ -5349,6 +5418,7 @@
       renderFactions();
       renderLexicon();
       renderMultimedia();
+      renderGuides();
       applyChrome();
       renderHeaderRegister();
       route();
@@ -5702,7 +5772,7 @@
 
     // --- VIEW SWITCHING ---
     function setView(view) {
-      const views = ['characters', 'timeline', 'factions', 'lexicon', 'multimedia'];
+      const views = ['characters', 'timeline', 'factions', 'lexicon', 'guide', 'multimedia'];
       if (!views.includes(view)) view = 'characters';
       closeTagDrawer({ silent: true });
       closeCharacterDrawer(true);
@@ -5725,6 +5795,7 @@
         }
       });
       if (view === 'multimedia') renderMultimedia();
+      if (view === 'guide') renderGuides();
       if (!routeSilent) {
         setHash('#/' + VIEW_SLUG[view]);
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -6898,6 +6969,90 @@
 
       populateMultimediaFilters();
       renderMultimediaGrid();
+    }
+
+    // --- GUIDE VIDEO: la pista, una tappa per video ---
+    function renderGuides() {
+      const trail = document.getElementById('guide-trail');
+      if (!trail) return;
+      const list = (typeof GUIDES !== 'undefined' ? GUIDES : []).slice().sort((a, b) => a.tappa - b.tappa);
+      const countEl = document.getElementById('guide-count');
+      if (countEl) countEl.innerText = list.length + ' ' + (list.length === 1 ? t('guide.step.one') : t('guide.steps'));
+
+      if (!list.length) {
+        trail.innerHTML = `<li class="py-12 text-center text-sm text-slate-400">${esc(t('guide.empty'))}</li>`;
+        return;
+      }
+
+      trail.innerHTML = list.map((g, i) => {
+        const num = String(g.tappa || i + 1).padStart(2, '0');
+        const summary = currentLocale === 'it' ? (g.summary_it || '') : (g.summary_en || g.summary_it || '');
+        const date = formatDate(g.published_at);
+        const yt = esc(g.youtube_id);
+        return `
+          <li id="guide-${esc(g.id)}" class="relative pl-12 sm:pl-14 scroll-mt-56 rounded-xl transition-shadow">
+            <span aria-hidden="true" class="absolute left-0 top-1 w-9 h-9 rounded-full border border-gold/50 bg-surface text-gold font-mono text-xs flex items-center justify-center">${esc(num)}</span>
+
+            <article class="rounded-xl bg-surface border border-border hover:border-gold/60 card-hover-glow transition-[transform,box-shadow,border-color] duration-200 p-3 sm:p-4 space-y-3">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="px-2 py-0.5 rounded bg-surface-raised border border-border text-[10px] sm:text-xs font-mono uppercase tracking-wider text-gold">${esc(t('guide.step'))} ${esc(num)} · ${esc(t('guide.video'))}</span>
+                ${date ? `<span class="text-xs text-muted">${esc(date)}</span>` : ''}
+              </div>
+
+              <h3 class="font-serif text-lg sm:text-xl font-semibold text-white leading-snug">${esc(g.title)}</h3>
+
+              <div id="guide-player-${esc(g.id)}" class="aspect-video rounded-lg overflow-hidden border border-border bg-canvas relative">
+                <button type="button" onclick="playGuide('${esc(g.id)}')" class="group absolute inset-0 w-full h-full" aria-label="${esc(t('guide.play'))}: ${esc(g.title)}">
+                  <img src="https://i.ytimg.com/vi/${yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${yt}/hqdefault.jpg'" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity">
+                  <span class="absolute inset-0 flex items-center justify-center">
+                    <span class="w-14 h-14 rounded-full bg-canvas/90 border border-border text-white flex items-center justify-center group-hover:border-gold group-hover:text-gold transition-colors">
+                      <svg class="w-6 h-6 fill-current translate-x-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                    </span>
+                  </span>
+                </button>
+              </div>
+
+              ${summary ? `<p class="text-sm text-slate-300 leading-relaxed">${esc(summary)}</p>` : ''}
+
+              <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
+                <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted">
+                  <span>${esc(g.author || '')}</span>
+                  ${(g.tags || []).map(tg => `<span class="px-2 py-0.5 rounded bg-surface-raised border border-border">#${esc(tg)}</span>`).join('')}
+                </div>
+                <a href="https://www.youtube.com/watch?v=${yt}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">
+                  ${esc(t('guide.watch'))}
+                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+              </div>
+            </article>
+          </li>`;
+      }).join('') + `
+        <li class="relative pl-12 sm:pl-14 pt-1">
+          <span aria-hidden="true" class="absolute left-[13px] top-1 text-gold text-xs">◆</span>
+          <p class="text-xs text-muted">${esc(t('guide.end'))}</p>
+        </li>`;
+    }
+
+    function playGuide(id) {
+      const g = (typeof GUIDES !== 'undefined' ? GUIDES : []).find(x => x.id === id);
+      const box = document.getElementById('guide-player-' + id);
+      if (!g || !box) return;
+      box.innerHTML = `
+        <iframe class="absolute inset-0 w-full h-full border-0"
+          src="https://www.youtube-nocookie.com/embed/${esc(g.youtube_id)}?autoplay=1&rel=0"
+          title="${esc(g.title)}"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen></iframe>`;
+    }
+
+    function focusGuideStep(id) {
+      const el = document.getElementById('guide-' + id);
+      if (!el) return;
+      // 'start' + scroll-mt-56: l'intestazione sticky non copre la tappa aperta.
+      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
+      setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
     }
 
     function openMultimediaItem(id) {
