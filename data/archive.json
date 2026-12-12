@@ -1,15 +1,14 @@
 {
-  "version": "spvault_sync_c838efa9da0c",
-  "generated_at": "2026-12-11T10:05:23.860Z",
-  "drift_count": 0,
+  "version": "spvault_sync_aecdb5ffced7",
+  "generated_at": "2026-12-12T16:09:03.279Z",
+  "drift_count": 6,
   "counts": {
     "cases": 21,
     "npcs": 2,
-    "dispatches": 26,
+    "dispatches": 29,
     "factions": 11,
     "lexicon": 42,
-    "multimedia": 135,
-    "guides": 3
+    "multimedia": 137
   },
   "cases": [
     {
@@ -353,7 +352,7 @@
       "profile_img": "_multimedia/Personaggi/Profile Art/Detective F Profile Art.jpg",
       "thumb": "_thumbs/Personaggi/Profile Art/Detective F Profile Art.jpg",
       "thumb_hidden": "_thumbs/Personaggi/Hidden Pages/Detective Hidden Pages.jpg",
-      "thumb_official": "",
+      "thumb_official": "_thumbs/Personaggi/Official Art/Detective Field Manual 2.jpg",
       "hidden_img": "_multimedia/Personaggi/Hidden Pages/Detective Hidden Pages.jpg",
       "hidden_imgs": [
         "_multimedia/Personaggi/Hidden Pages/Detective Hidden Pages.jpg",
@@ -361,7 +360,7 @@
       ],
       "intel_img": "",
       "intel_imgs": [],
-      "official_art": "",
+      "official_art": "_multimedia/Personaggi/Official Art/Detective Field Manual 2.webp",
       "trailer_url": "",
       "x_url": "",
       "x_post_url": "",
@@ -898,7 +897,50 @@
   ],
   "dispatches": [
     {
-      "id": "disp_12",
+      "id": "disp_1",
+      "title": "Patch 1.0",
+      "type": "Calendario",
+      "date": "2026-12-12",
+      "desc_en": "",
+      "desc_it": "",
+      "changed_at": "2026-12-12",
+      "cover_img": "_multimedia/Calendario Eventi/Patch 1.0.webp",
+      "thumb": "_thumbs/Calendario Eventi/Patch 1.0.jpg",
+      "link": "",
+      "tags": []
+    },
+    {
+      "id": "disp_17",
+      "title": "Detective Field Manual 2",
+      "type": "Game Guides",
+      "date": "2026-12-12",
+      "desc_en": "Detective's Field Manual II The investigation continues, bringing new challenges to your judgement in the heat of battle and your ability to work alongside your partners. Read your enemies' attacks, choose the right response and make the most of each partner's strengths. Adapt to the changing tide of battle and seize every opportunity to gain the upper hand.",
+      "desc_it": "",
+      "changed_at": "2026-12-12",
+      "cover_img": "_multimedia/Personaggi/Official Art/Detective Field Manual 2.webp",
+      "thumb": "_thumbs/Personaggi/Official Art/Detective Field Manual 2.jpg",
+      "link": "https://silverpalace.elementagames.com/en-us/newsDetail?id=236",
+      "tags": [
+        "gameguides"
+      ]
+    },
+    {
+      "id": "disp_18",
+      "title": "Detective Field Manual",
+      "type": "Game Guides",
+      "date": "2026-12-12",
+      "desc_en": "Danger is never far away when pursuing the truth. Learn to recognise enemy weaknesses, master your own combat style, know when to switch between offence and defence, and coordinate closely with your partner. Proper preparation before an encounter is key to facing the challenges of any investigation with confidence.",
+      "desc_it": "",
+      "changed_at": "2026-12-12",
+      "cover_img": "_multimedia/Personaggi/Official Art/Detective Field Manual.webp",
+      "thumb": "_thumbs/Personaggi/Official Art/Detective Field Manual.jpg",
+      "link": "https://silverpalace.elementagames.com/en-us/newsDetail?id=220",
+      "tags": [
+        "gameguides"
+      ]
+    },
+    {
+      "id": "disp_13",
       "title": "Silverium Pegasus Nightstride Demo",
       "type": "Extra Multimediali",
       "date": "2026-12-11",
@@ -913,15 +955,15 @@
       ]
     },
     {
-      "id": "disp_16",
+      "id": "disp_19",
       "title": "Secret Trailer",
       "type": "Lore Trailer",
       "date": "2026-12-11",
       "desc_en": "Nella Live 1.0 era nascosto un sito web segreto con un indovinello da risolvere, prendendo riferimento da \"The Gold Bug\" di Edgar Allan Poe.\n\nhttps://silverpalace.elementagames.com/special/achallengefromthegoldbug/\n\nLa traduzione del codice è: the golden age of detectives is about to begin stay tuned",
       "desc_it": "",
       "changed_at": "2026-12-11",
-      "cover_img": "_multimedia/Trailers/Secret Trailer-3.webp",
-      "thumb": "_thumbs/Trailers/Secret Trailer-3.jpg",
+      "cover_img": "_multimedia/Trailers/Secret Trailer/Secret Trailer-3.webp",
+      "thumb": "_thumbs/Trailers/Secret Trailer/Secret Trailer-3.jpg",
       "link": "https://www.youtube.com/watch?v=AqvVUfi-YPs",
       "tags": [
         "edgarallanpoe",
@@ -932,7 +974,7 @@
       ]
     },
     {
-      "id": "disp_17",
+      "id": "disp_20",
       "title": "The Opening of a Fairy Tale Lore Trailer",
       "type": "Lore Trailer",
       "date": "2026-12-11",
@@ -958,7 +1000,7 @@
       ]
     },
     {
-      "id": "disp_18",
+      "id": "disp_21",
       "title": "Version 1.0 Trailer - Burned to Cinders",
       "type": "Trailer Ufficiale",
       "date": "2026-12-11",
@@ -975,7 +1017,7 @@
       ]
     },
     {
-      "id": "disp_19",
+      "id": "disp_22",
       "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
       "type": "Trailer Ufficiale",
       "date": "2026-12-11",
@@ -993,7 +1035,7 @@
       ]
     },
     {
-      "id": "disp_20",
+      "id": "disp_23",
       "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
       "type": "Trailer Ufficiale",
       "date": "2026-12-11",
@@ -1014,7 +1056,7 @@
       ]
     },
     {
-      "id": "disp_21",
+      "id": "disp_24",
       "title": "Monotype Beta Test Trailer",
       "type": "Trailer Ufficiale",
       "date": "2026-12-11",
@@ -1029,7 +1071,7 @@
       ]
     },
     {
-      "id": "disp_22",
+      "id": "disp_25",
       "title": "TGA 2026 Special Trailer - Through the Flames",
       "type": "Trailer Ufficiale",
       "date": "2026-12-11",
@@ -1044,7 +1086,7 @@
       ]
     },
     {
-      "id": "disp_23",
+      "id": "disp_26",
       "title": "The Golden Age of Detectives",
       "type": "Trailer Ufficiale",
       "date": "2026-12-11",
@@ -1065,7 +1107,7 @@
       ]
     },
     {
-      "id": "disp_24",
+      "id": "disp_27",
       "title": "gamescom 2026 Special Trailer - The Price of Truth",
       "type": "Trailer Ufficiale",
       "date": "2026-12-11",
@@ -1080,7 +1122,7 @@
       ]
     },
     {
-      "id": "disp_25",
+      "id": "disp_28",
       "title": "Cynthia Trailer Link",
       "type": "Character Trailer",
       "date": "2026-12-11",
@@ -1096,7 +1138,7 @@
       ]
     },
     {
-      "id": "disp_26",
+      "id": "disp_29",
       "title": "Gratia Trailer Descrizione e Link",
       "type": "Character Trailer",
       "date": "2026-12-11",
@@ -1112,7 +1154,7 @@
       ]
     },
     {
-      "id": "disp_3",
+      "id": "disp_4",
       "title": "Annuncio Live 1.0",
       "type": "Annuncio Ufficiale",
       "date": "2026-12-09",
@@ -1125,7 +1167,7 @@
       "tags": []
     },
     {
-      "id": "disp_7",
+      "id": "disp_8",
       "title": "Official Launch Special Preview",
       "type": "Annuncio Ufficiale",
       "date": "2026-11-29",
@@ -1138,7 +1180,7 @@
       "tags": []
     },
     {
-      "id": "disp_13",
+      "id": "disp_14",
       "title": "Sticker Collection",
       "type": "Extra Multimediali",
       "date": "2026-11-22",
@@ -1151,22 +1193,20 @@
       "tags": []
     },
     {
-      "id": "disp_1",
-      "title": "20 Milioni Pre Reg ART",
-      "type": "Annuncio Ufficiale",
+      "id": "disp_10",
+      "title": "Gamescom 2026",
+      "type": "Live Event Internazionale",
       "date": "2026-11-17",
       "desc_en": "",
       "desc_it": "",
       "changed_at": "2026-11-17",
-      "cover_img": "_multimedia/Art Per Eventi/20 Milioni Pre REG.jpg",
-      "thumb": "_thumbs/Art Per Eventi/20 Milioni Pre REG.jpg",
+      "cover_img": "_multimedia/Art Per Eventi/Gamescom 2026.jpg",
+      "thumb": "_thumbs/Art Per Eventi/Gamescom 2026.jpg",
       "link": "",
-      "tags": [
-        "cynthia"
-      ]
+      "tags": []
     },
     {
-      "id": "disp_10",
+      "id": "disp_11",
       "title": "Japan EXPO 2026",
       "type": "Live Event Internazionale",
       "date": "2026-11-17",
@@ -1179,7 +1219,7 @@
       "tags": []
     },
     {
-      "id": "disp_11",
+      "id": "disp_12",
       "title": "Thailand Gameshow 2026",
       "type": "Live Event Internazionale",
       "date": "2026-11-17",
@@ -1194,7 +1234,7 @@
       ]
     },
     {
-      "id": "disp_14",
+      "id": "disp_15",
       "title": "April Fools 2026",
       "type": "Evento Festività",
       "date": "2026-11-17",
@@ -1209,7 +1249,7 @@
       ]
     },
     {
-      "id": "disp_15",
+      "id": "disp_16",
       "title": "Halloween 2026",
       "type": "Evento Festività",
       "date": "2026-11-17",
@@ -1225,6 +1265,21 @@
     },
     {
       "id": "disp_2",
+      "title": "20 Milioni Pre Reg ART",
+      "type": "Annuncio Ufficiale",
+      "date": "2026-11-17",
+      "desc_en": "",
+      "desc_it": "",
+      "changed_at": "2026-11-17",
+      "cover_img": "_multimedia/Art Per Eventi/20 Milioni Pre REG.jpg",
+      "thumb": "_thumbs/Art Per Eventi/20 Milioni Pre REG.jpg",
+      "link": "",
+      "tags": [
+        "cynthia"
+      ]
+    },
+    {
+      "id": "disp_3",
       "title": "4 Milioni PRE REG",
       "type": "Annuncio Ufficiale",
       "date": "2026-11-17",
@@ -1237,7 +1292,7 @@
       "tags": []
     },
     {
-      "id": "disp_4",
+      "id": "disp_5",
       "title": "Beta Test End",
       "type": "Annuncio Ufficiale",
       "date": "2026-11-17",
@@ -1252,7 +1307,7 @@
       ]
     },
     {
-      "id": "disp_5",
+      "id": "disp_6",
       "title": "Beta Test Recruitment",
       "type": "Annuncio Ufficiale",
       "date": "2026-11-17",
@@ -1267,7 +1322,7 @@
       ]
     },
     {
-      "id": "disp_6",
+      "id": "disp_7",
       "title": "Global Pre Registration",
       "type": "Annuncio Ufficiale",
       "date": "2026-11-17",
@@ -1280,7 +1335,7 @@
       "tags": []
     },
     {
-      "id": "disp_8",
+      "id": "disp_9",
       "title": "Anime EXPO 2026",
       "type": "Live Event Internazionale",
       "date": "2026-11-17",
@@ -1289,19 +1344,6 @@
       "changed_at": "2026-11-17",
       "cover_img": "_multimedia/Art Per Eventi/Anime EXPO 2026.jpg",
       "thumb": "_thumbs/Art Per Eventi/Anime EXPO 2026.jpg",
-      "link": "",
-      "tags": []
-    },
-    {
-      "id": "disp_9",
-      "title": "Gamescom 2026",
-      "type": "Live Event Internazionale",
-      "date": "2026-11-17",
-      "desc_en": "",
-      "desc_it": "",
-      "changed_at": "2026-11-17",
-      "cover_img": "_multimedia/Art Per Eventi/Gamescom 2026.jpg",
-      "thumb": "_thumbs/Art Per Eventi/Gamescom 2026.jpg",
       "link": "",
       "tags": []
     }
@@ -3603,6 +3645,42 @@
     },
     {
       "id": "mm_95",
+      "title": "Detective Field Manual 2",
+      "category": "personaggi_official",
+      "category_label_it": "Official Art Personaggi",
+      "category_label_en": "Official Character Art",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Official Art/Detective Field Manual 2.webp",
+      "thumb": "_thumbs/Personaggi/Official Art/Detective Field Manual 2.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_official",
+        "detective",
+        "field",
+        "manual"
+      ],
+      "changed_at": "2026-12-12"
+    },
+    {
+      "id": "mm_96",
+      "title": "Detective Field Manual",
+      "category": "personaggi_official",
+      "category_label_it": "Official Art Personaggi",
+      "category_label_en": "Official Character Art",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Official Art/Detective Field Manual.webp",
+      "thumb": "_thumbs/Personaggi/Official Art/Detective Field Manual.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_official",
+        "detective",
+        "field",
+        "manual"
+      ],
+      "changed_at": "2026-12-12"
+    },
+    {
+      "id": "mm_97",
       "title": "Gratia Moonlight Post",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -3620,7 +3698,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_96",
+      "id": "mm_98",
       "title": "Bunsen Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3638,7 +3716,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_97",
+      "id": "mm_99",
       "title": "Cinderella Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3656,7 +3734,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_98",
+      "id": "mm_100",
       "title": "Cordelia Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3674,7 +3752,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_99",
+      "id": "mm_101",
       "title": "Feys Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3692,7 +3770,7 @@
       "changed_at": "2026-11-24"
     },
     {
-      "id": "mm_100",
+      "id": "mm_102",
       "title": "Morgane Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3710,7 +3788,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_101",
+      "id": "mm_103",
       "title": "Red Rose Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3729,7 +3807,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_102",
+      "id": "mm_104",
       "title": "Skink Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3747,7 +3825,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_103",
+      "id": "mm_105",
       "title": "Susan Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3765,7 +3843,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_104",
+      "id": "mm_106",
       "title": "Tinsley Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3783,7 +3861,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_105",
+      "id": "mm_107",
       "title": "benthamcard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3799,7 +3877,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_106",
+      "id": "mm_108",
       "title": "cinderellacard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3815,7 +3893,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_107",
+      "id": "mm_109",
       "title": "firthocard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3831,7 +3909,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_108",
+      "id": "mm_110",
       "title": "gratiacard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3847,7 +3925,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_109",
+      "id": "mm_111",
       "title": "lorincard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3863,7 +3941,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_110",
+      "id": "mm_112",
       "title": "redcard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3879,7 +3957,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_111",
+      "id": "mm_113",
       "title": "redrosecard",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3895,7 +3973,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_112",
+      "id": "mm_114",
       "title": "webeventbackground",
       "category": "webevent",
       "category_label_it": "Web Event (Mystery Unveiled)",
@@ -3911,7 +3989,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_113",
+      "id": "mm_115",
       "title": "Nightmare 1",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3927,7 +4005,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_114",
+      "id": "mm_116",
       "title": "Nightmare 2",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3943,7 +4021,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_115",
+      "id": "mm_117",
       "title": "Nightmare 3",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3959,7 +4037,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_116",
+      "id": "mm_118",
       "title": "Mind Palace 1",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3976,7 +4054,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_117",
+      "id": "mm_119",
       "title": "Mind Palace 2",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -3993,7 +4071,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_118",
+      "id": "mm_120",
       "title": "Mind Palace live 1",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -4011,7 +4089,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_119",
+      "id": "mm_121",
       "title": "Mind Palace live 2",
       "category": "concetti",
       "category_label_it": "Concetti",
@@ -4029,7 +4107,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_120",
+      "id": "mm_122",
       "title": "Secret Trailer-1",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -4043,10 +4121,10 @@
         "secret",
         "trailer"
       ],
-      "changed_at": "2026-12-09"
+      "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_121",
+      "id": "mm_123",
       "title": "Secret Trailer-2",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -4060,10 +4138,10 @@
         "secret",
         "trailer"
       ],
-      "changed_at": "2026-12-09"
+      "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_122",
+      "id": "mm_124",
       "title": "Secret Trailer-3",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -4077,10 +4155,10 @@
         "secret",
         "trailer"
       ],
-      "changed_at": "2026-12-11"
+      "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_123",
+      "id": "mm_125",
       "title": "Secret Trailer-4",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -4094,10 +4172,10 @@
         "secret",
         "trailer"
       ],
-      "changed_at": "2026-12-09"
+      "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_124",
+      "id": "mm_126",
       "title": "Secret Trailer-5",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -4111,10 +4189,10 @@
         "secret",
         "trailer"
       ],
-      "changed_at": "2026-12-09"
+      "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_125",
+      "id": "mm_127",
       "title": "Detective Concept Design 1",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -4132,7 +4210,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_126",
+      "id": "mm_128",
       "title": "Detective Concept Design 2",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -4150,7 +4228,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_127",
+      "id": "mm_129",
       "title": "Detective Concept Design 3",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -4168,7 +4246,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_128",
+      "id": "mm_130",
       "title": "Detective Concept Design",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -4186,7 +4264,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_129",
+      "id": "mm_131",
       "title": "Ashley Night of Enchantment",
       "category": "personaggi_outfit",
       "category_label_it": "Outfit Art",
@@ -4204,7 +4282,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_130",
+      "id": "mm_132",
       "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4223,7 +4301,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_131",
+      "id": "mm_133",
       "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4242,7 +4320,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_132",
+      "id": "mm_134",
       "title": "Monotype Beta Test Trailer",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4261,7 +4339,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_133",
+      "id": "mm_135",
       "title": "TGA 2026 Special Trailer - Through the Flames",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4280,7 +4358,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_134",
+      "id": "mm_136",
       "title": "The Golden Age of Detectives",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4299,7 +4377,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_135",
+      "id": "mm_137",
       "title": "gamescom 2026 Special Trailer - The Price of Truth",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -4316,29 +4394,6 @@
         "ufficiale"
       ],
       "changed_at": "2026-12-11"
-    }
-  ],
-  "guides": [
-    {
-      "id": "caratteristiche-personaggi",
-      "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
-      "tappa": 1,
-      "published_at": "2026-12-12",
-      "youtube_id": "khvqXj-OpKU"
-    },
-    {
-      "id": "struttura-dei-team",
-      "title": "Guide a Silver Palace: Struttura dei Team",
-      "tappa": 2,
-      "published_at": "2026-12-12",
-      "youtube_id": "Q7FWuDDGkEE"
-    },
-    {
-      "id": "guardiamo-i-nuovi-trailer-e-demo-di-cinderella-silver-palace",
-      "title": "Guardiamo i nuovi Trailer e Demo di CINDERELLA - Silver Palace",
-      "tappa": 3,
-      "published_at": "2026-12-12",
-      "youtube_id": "80Jd9Msf-Hk"
     }
   ]
 }
