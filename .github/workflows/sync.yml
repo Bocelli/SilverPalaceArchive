@@ -3,7 +3,8 @@ name: Sync vault
 # Il db si aggiorna nel cloud: non serve il PC acceso.
 on:
   schedule:
-    - cron: "20 6,18 * * *"
+    # ogni 3 ore, al minuto 20 (UTC): 8 run al giorno
+    - cron: "20 */3 * * *"
   push:
     branches: [main]
   workflow_dispatch:
