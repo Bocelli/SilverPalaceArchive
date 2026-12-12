@@ -5138,7 +5138,6 @@
         'guide.step': 'Tappa',
         'guide.step.one': 'tappa',
         'guide.steps': 'tappe',
-        'guide.video': 'Video guida',
         'guide.play': 'Riproduci',
         'guide.watch': 'Guarda su YouTube',
         'guide.end': 'Fine pista — nuove tappe a ogni video di Catalyst.',
@@ -5244,7 +5243,6 @@
         'guide.step': 'Step',
         'guide.step.one': 'step',
         'guide.steps': 'steps',
-        'guide.video': 'Video guide',
         'guide.play': 'Play',
         'guide.watch': 'Watch on YouTube',
         'guide.end': 'End of the trail — a new step comes with every Catalyst video.',
@@ -6985,7 +6983,7 @@
       }
 
       trail.innerHTML = list.map((g, i) => {
-        const num = String(g.tappa || i + 1).padStart(2, '0');
+        const num = String(g.tappa || i + 1);
         const summary = currentLocale === 'it' ? (g.summary_it || '') : (g.summary_en || g.summary_it || '');
         const date = formatDate(g.published_at);
         const yt = esc(g.youtube_id);
@@ -6995,7 +6993,7 @@
 
             <article class="rounded-xl bg-surface border border-border hover:border-gold/60 card-hover-glow transition-[transform,box-shadow,border-color] duration-200 p-3 sm:p-4 space-y-3">
               <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="px-2 py-0.5 rounded bg-surface-raised border border-border text-[10px] sm:text-xs font-mono uppercase tracking-wider text-gold">${esc(t('guide.step'))} ${esc(num)} · ${esc(t('guide.video'))}</span>
+                <span class="px-2 py-0.5 rounded bg-surface-raised border border-border text-[10px] sm:text-xs font-mono uppercase tracking-wider text-gold">${esc(t('guide.step'))} ${esc(num)}</span>
                 ${date ? `<span class="text-xs text-muted">${esc(date)}</span>` : ''}
               </div>
 
