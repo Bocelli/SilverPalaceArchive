@@ -40,5 +40,33 @@
     ],
     "summary_it": "Il canale guarda e commenta i nuovi trailer e la demo di Cinderella.",
     "summary_en": "The channel watches and comments on the new Cinderella trailers and demo."
+  },
+  {
+    "id": "guide-a-silver-palace-5-stelle-standard-una-sintesi-di-cosa-",
+    "tappa": 4,
+    "title": "Guide a Silver Palace: 5 Stelle Standard - Una sintesi di cosa fanno",
+    "youtube_id": "M4N4kOFM4Fk",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-13",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "Cynthia, Gratia, Morgane, Rex e Tinsley: cosa fa ognuno dei cinque personaggi 5 stelle standard.",
+    "summary_en": "Cynthia, Gratia, Morgane, Rex and Tinsley: what each of the five standard 5-star characters does."
+  },
+  {
+    "id": "guide-a-silver-palace-danni-da-resonance-e-resonance-dps",
+    "tappa": 5,
+    "title": "Guide a Silver Palace: Danni da Resonance e Resonance DPS",
+    "youtube_id": "mC-KA8lYR5g",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-13",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "Come funzionano i danni da Resonance: condizioni, formula, statistiche e come aumentare l'applicazione.",
+    "summary_en": "How Resonance damage works: conditions, formula, stats and how to increase application."
   }
 ]

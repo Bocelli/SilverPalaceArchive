@@ -143,6 +143,9 @@ async function main() {
     xml = await loadFeed(SOURCE);
   } catch (err) {
     log('feed non raggiungibile (' + err.message + '): guide invariate, esco senza errore.');
+    // sync_spvault rigenera archive.json senza guides[]: qui le rimetto, altrimenti
+    // un errore di rete del feed fa sparire le tappe dal file e la CI le committa.
+    writeArchive(guides);
     return;
   }
 
