@@ -12,4 +12,4 @@ Scelte dall'utente il 12 dicembre 2026. Non si iniziano finché non scatta la co
 
 - **Quando**: il workflow resta fermo più di 5 giorni, o serve uno storico completo del canale.
 - **Cosa**: YouTube Data API con una chiave nei secrets, oppure un controllo manuale del canale.
-- **Perché**: il feed RSS mostra solo gli ultimi 15 video. Il sync gira ogni 3 ore, quindi in condizioni normali non perde niente.
+- **Perché**: il feed RSS mostra solo gli ultimi 15 video. Il sync gira ogni ora, quindi in condizioni normali non perde niente.

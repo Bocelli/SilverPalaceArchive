@@ -3,8 +3,10 @@ name: Sync vault
 # Il db si aggiorna nel cloud: non serve il PC acceso.
 on:
   schedule:
-    # ogni 3 ore, al minuto 20 (UTC): 8 run al giorno
-    - cron: "20 */3 * * *"
+    # ogni ora al minuto 20 (UTC), piu' un secondo tentativo al minuto 50:
+    # GitHub puo' ritardare o saltare un run programmato
+    - cron: "20 * * * *"
+    - cron: "50 * * * *"
   push:
     branches: [main]
   workflow_dispatch:
@@ -17,13 +19,47 @@ on:
 permissions:
   contents: write
   pages: write
+  actions: read
 
 concurrency:
   group: sync-vault
   cancel-in-progress: false
 
 jobs:
+  # Un sync all'ora: dei due tentativi parte solo quello che trova l'ultimo
+  # run riuscito piu' vecchio di 40 minuti. Se GitHub salta il :20, il :50
+  # recupera; se il :20 e' passato, il :50 non fa un doppione.
+  check:
+    if: github.event_name == 'schedule'
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.gate.outputs.go }}
+    steps:
+      - name: Controlla l'eta' dell'ultimo sync
+        id: gate
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          set -euo pipefail
+          last=$(curl -sS -H "Authorization: Bearer ${GH_TOKEN}" \
+            "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/sync.yml/runs?status=success&per_page=1" \
+            | jq -r '.workflow_runs[0].created_at // empty')
+          if [ -z "$last" ]; then
+            echo "nessun run riuscito: procedo"
+            echo "go=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          age=$(( $(date -u +%s) - $(date -d "$last" +%s) ))
+          echo "ultimo sync riuscito: ${last} (${age} s fa)"
+          if [ "$age" -lt 2400 ]; then
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          fi
+
   sync:
+    needs: check
+    if: always() && (github.event_name != 'schedule' || needs.check.outputs.go == 'true')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
