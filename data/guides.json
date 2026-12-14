@@ -80,26 +80,12 @@
       "detectivewanted",
       "spcreators"
     ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "primo-giorno-di-silver-palace-iniziamo-la-storia-patch-1-0",
-    "tappa": 7,
-    "title": "Primo Giorno di Silver Palace: Iniziamo la Storia! [Patch 1.0]",
-    "youtube_id": "YxvotSIokCQ",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-14",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
+    "summary_it": "Il canale apre il banner per i nuovi giocatori e fa le prime pull dell'account, commentando i risultati.",
+    "summary_en": "The channel opens the beginner banner and does the account's first pulls, commenting on the results."
   },
   {
     "id": "guide-a-silver-palace-cinderella",
-    "tappa": 8,
+    "tappa": 7,
     "title": "Guide a Silver Palace: Cinderella",
     "youtube_id": "nUeRG0hpSmU",
     "author": "CatalystOnline",
@@ -108,7 +94,7 @@
       "detectivewanted",
       "spcreators"
     ],
-    "summary_it": "",
-    "summary_en": ""
+    "summary_it": "Guida a Cinderella: come funziona il personaggio e come si usa in squadra.",
+    "summary_en": "A Cinderella guide: how the character works and how to use her in a team."
   }
 ]

@@ -55,14 +55,20 @@ function loadFeed(src) {
 }
 
 // Una live resta una live anche da registrata. Il feed non lo dice, la pagina del
-// video sì: "isLiveContent":true. Se la pagina non risponde, guardo i segnali nel testo.
+// video si': "isLive":true mentre e' in onda, "isLiveContent":true anche dopo.
+// Se la pagina non si legge (YouTube a volte risponde senza player) il video resta
+// fuori per questo giro e il run dopo riprova: meglio una tappa in ritardo che una
+// diretta in archivio.
 async function isLive(v) {
+  let page = '';
   try {
-    const page = await fetchText('https://www.youtube.com/watch?v=' + v.id);
-    return /"isLiveContent":true/.test(page);
-  } catch (err) {
-    return /\b(live|livestream|watch\s*party|stream)\b/i.test(v.title) || /restream/i.test(v.desc);
+    page = await fetchText('https://www.youtube.com/watch?v=' + v.id);
+  } catch (err) {}
+  if (!/"videoDetails"/.test(page)) {
+    log('pagina non leggibile, salto per ora: ' + v.title);
+    return true;
   }
+  return /"isLive(Content)?":true/.test(page);
 }
 
 function parseFeed(xml) {
