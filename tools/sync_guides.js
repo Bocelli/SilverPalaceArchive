@@ -71,6 +71,15 @@ async function isLive(v) {
   return /"isLive(Content)?":true/.test(page);
 }
 
+// Solo prove positive: se la pagina non si legge, la tappa resta dove sta.
+async function isStream(id) {
+  let page = '';
+  try {
+    page = await fetchText('https://www.youtube.com/watch?v=' + id);
+  } catch (err) {}
+  return /"isLive(Content)?":true/.test(page);
+}
+
 function parseFeed(xml) {
   const out = [];
   const re = /<entry>([\s\S]*?)<\/entry>/g;
@@ -192,6 +201,16 @@ async function main() {
   }
 
   if (!added.length) log('nessuna novita dalle guide.');
+
+  // Una diretta puo' entrare se la pagina non si leggeva nel momento giusto (o se
+  // YouTube la dava per finita appena chiusa): al controllo dopo esce da sola.
+  for (let i = guides.length - 1; i >= 0; i--) {
+    if (await isStream(guides[i].youtube_id)) {
+      log('tolgo la live gia in archivio: ' + guides[i].title);
+      guides.splice(i, 1);
+    }
+  }
+  guides.forEach((g, i) => { g.tappa = i + 1; });
 
   guides.sort((a, b) => (Number(a.tappa) || 0) - (Number(b.tappa) || 0));
 
