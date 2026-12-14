@@ -9,7 +9,7 @@
     "factions": 11,
     "lexicon": 42,
     "multimedia": 173,
-    "guides": 5
+    "guides": 8
   },
   "cases": [
     {
@@ -5198,6 +5198,27 @@
       "tappa": 5,
       "published_at": "2026-12-13",
       "youtube_id": "mC-KA8lYR5g"
+    },
+    {
+      "id": "silver-palace-beginner-banner-prime-pull-dell-account",
+      "title": "Silver Palace: BEGINNER BANNER! Prime Pull dell'account!",
+      "tappa": 6,
+      "published_at": "2026-12-14",
+      "youtube_id": "TVAUX6jQan0"
+    },
+    {
+      "id": "primo-giorno-di-silver-palace-iniziamo-la-storia-patch-1-0",
+      "title": "Primo Giorno di Silver Palace: Iniziamo la Storia! [Patch 1.0]",
+      "tappa": 7,
+      "published_at": "2026-12-14",
+      "youtube_id": "YxvotSIokCQ"
+    },
+    {
+      "id": "guide-a-silver-palace-cinderella",
+      "title": "Guide a Silver Palace: Cinderella",
+      "tappa": 8,
+      "published_at": "2026-12-14",
+      "youtube_id": "nUeRG0hpSmU"
     }
   ]
 }
