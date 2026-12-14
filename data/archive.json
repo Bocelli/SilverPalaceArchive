@@ -9,7 +9,7 @@
     "factions": 11,
     "lexicon": 42,
     "multimedia": 173,
-    "guides": 8
+    "guides": 7
   },
   "cases": [
     {
@@ -5212,13 +5212,6 @@
       "tappa": 7,
       "published_at": "2026-12-14",
       "youtube_id": "nUeRG0hpSmU"
-    },
-    {
-      "id": "primo-giorno-di-silver-palace-iniziamo-la-storia-patch-1-0",
-      "title": "Primo Giorno di Silver Palace: Iniziamo la Storia! [Patch 1.0]",
-      "tappa": 8,
-      "published_at": "2026-12-14",
-      "youtube_id": "YxvotSIokCQ"
     }
   ]
 }

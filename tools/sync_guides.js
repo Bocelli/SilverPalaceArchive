@@ -17,6 +17,7 @@ const CHANNEL_ID = 'UC9GX7hm2MrDLsRh3l8VSXtA';
 const FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL_ID;
 const START = '/*GUIDES_START*/';
 const END = '/*GUIDES_END*/';
+const LIVES_JSON = path.join(ROOT, 'data', 'lives.json');
 
 const args = process.argv.slice(2);
 const DRY = args.includes('--dry-run');
@@ -69,6 +70,16 @@ async function isLive(v) {
     return true;
   }
   return /"isLive(Content)?":true/.test(page);
+}
+
+// Dal runner di GitHub la pagina del video a volte non dice se e una diretta: gli id
+// noti stanno in data/lives.json e valgono sempre. Il resto lo dice la pagina.
+function knownLives() {
+  try {
+    return new Set(JSON.parse(fs.readFileSync(LIVES_JSON, 'utf8')));
+  } catch (err) {
+    return new Set();
+  }
 }
 
 // Solo prove positive: se la pagina non si legge, la tappa resta dove sta.
@@ -169,6 +180,7 @@ async function main() {
 
   const byVideo = new Map(guides.map((g) => [g.youtube_id, g]));
   let maxTappa = guides.reduce((n, g) => Math.max(n, Number(g.tappa) || 0), 0);
+  const lives = knownLives();
   const added = [];
 
   for (const v of videos) {
@@ -177,6 +189,10 @@ async function main() {
       // Titolo e data seguono YouTube; riassunto e tag restano quelli scritti a mano.
       known.title = v.title;
       if (v.date) known.published_at = v.date;
+      continue;
+    }
+    if (lives.has(v.id)) {
+      log('salto la live in lista: ' + v.title);
       continue;
     }
     if (await isLive(v)) {
@@ -205,7 +221,7 @@ async function main() {
   // Una diretta puo' entrare se la pagina non si leggeva nel momento giusto (o se
   // YouTube la dava per finita appena chiusa): al controllo dopo esce da sola.
   for (let i = guides.length - 1; i >= 0; i--) {
-    if (await isStream(guides[i].youtube_id)) {
+    if (lives.has(guides[i].youtube_id) || (await isStream(guides[i].youtube_id))) {
       log('tolgo la live gia in archivio: ' + guides[i].title);
       guides.splice(i, 1);
     }
