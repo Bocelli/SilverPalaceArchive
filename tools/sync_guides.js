@@ -268,6 +268,12 @@ async function main() {
     log('video non raggiungibile: ' + g.title + ' (' + why + ')');
     if (process.env.GITHUB_ACTIONS === 'true') console.log('::warning::Guida non raggiungibile: ' + g.title + ' (' + why + ')');
   }
+  // Se cadono tutte insieme e' quasi sempre YouTube che blocca il server, non il
+  // canale svuotato: meglio nessun avviso che un allarme falso su tutte le guide.
+  if (guides.length > 1 && dead.length === guides.length) {
+    log('tutte le guide risultano non disponibili: probabile blocco di YouTube, non segnalo.');
+    dead.length = 0;
+  }
 
   const last = guides.length ? guides[guides.length - 1] : null;
   const status = {
@@ -318,10 +324,23 @@ function writeArchive(guides) {
   writeIfChanged(file, JSON.stringify(archive, null, 2));
 }
 
+// Motivi con cui YouTube dice che il video non c'e' piu'. Tutto il resto
+// (pagina di consenso, blocco anti-bot, errore di rete) non e' un video morto:
+// un falso allarme direbbe che tutte le guide sono sparite.
+const DEAD_REASONS = /video unavailable|no longer available|has been removed|is private|video is not available|account associated with this video has been terminated|does not exist/i;
+const BOT_REASONS = /not a bot|unusual traffic|confirm you|sign in to confirm/i;
+
 async function linkProblem(g) {
   try {
     const page = await fetchText('https://www.youtube.com/watch?v=' + g.youtube_id);
-    return /"playabilityStatus":\{"status":"(ERROR|UNPLAYABLE)"/.test(page) ? 'non disponibile' : '';
+    const m = page.match(/"playabilityStatus":\{"status":"([A-Z_]+)"(?:,"reason":"((?:[^"\\]|\\.)*)")?/);
+    if (!m) return '';
+    const status = m[1];
+    const reason = (m[2] || '').replace(/\\u0026/g, '&');
+    if (status === 'OK') return '';
+    if (BOT_REASONS.test(reason)) return '';
+    if (DEAD_REASONS.test(reason)) return 'non disponibile';
+    return '';
   } catch (err) {
     const msg = String(err && err.message ? err.message : '');
     return /HTTP (404|410)/.test(msg) ? 'video rimosso' : '';
