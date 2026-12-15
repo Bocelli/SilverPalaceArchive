@@ -1,13 +1,14 @@
 {
-  "version": "spvault_sync_1f1b4d5dbb2a",
-  "generated_at": "2026-12-15T17:46:38.877Z",
+  "version": "spvault_sync_6545d9079356",
+  "vault_sha": "7abc9d113f5d5fbc3cc46a8c6c45b4b922b5aabe",
+  "generated_at": "2026-12-15T17:56:36.312Z",
   "drift_count": 1,
   "counts": {
     "cases": 21,
     "npcs": 3,
     "dispatches": 29,
     "factions": 12,
-    "lexicon": 42,
+    "lexicon": 43,
     "multimedia": 227,
     "guides": 7
   },
@@ -1713,6 +1714,16 @@
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Concetti Chiave/Cognito Sea.md"
+    },
+    {
+      "term": "Collective Nightmares",
+      "category": "Concetti Chiave",
+      "def_it": "Incubi collettivi si celano negli angoli bui della città, contaminati dai Puristi. Si tratta di strane lacerazioni nel tessuto della realtà, che deformano strade ed edifici familiari trasformandoli in qualcosa di insolito e pericoloso.",
+      "def_en": "Collective Nightmares Lurk in dark city corners, tainted by the Purists. Strange tears in the fabric of reality that warp familiar streets and buildings into something strange and dangerous",
+      "tags": [],
+      "date": "2026-12-09",
+      "changed_at": "2026-12-09",
+      "source_file": "Concetti Chiave/Collective Nightmares/index.md"
     },
     {
       "term": "Marchio",

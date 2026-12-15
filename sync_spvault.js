@@ -128,6 +128,16 @@ function vaultHeadDate() {
   return VAULT_HEAD;
 }
 
+// Sha del vault pubblicato: il workflow del sito lo confronta con il main del
+// fork per capire se c'e' contenuto nuovo da portare dentro.
+let VAULT_SHA = null;
+function vaultHeadSha() {
+  if (VAULT_SHA !== null) return VAULT_SHA;
+  try { VAULT_SHA = execSync(`git -C "${VAULT_REPO}" rev-parse HEAD`, { encoding: 'utf8' }).trim(); }
+  catch (_) { VAULT_SHA = ''; }
+  return VAULT_SHA;
+}
+
 function gitIsoDate(absPath) {
   const rel = path.relative(VAULT_REPO, absPath).replace(/\\/g, '/');
   try {
@@ -714,19 +724,41 @@ Object.entries(tagUsage).forEach(([tag, count]) => {
 
 // 4. lessico
 const lexicon = [];
+// Le sezioni "una nota per voce" possono annidare (Concetti Chiave/Collective
+// Nightmares/index.md): si cammina la cartella e per index.md vale il nome della
+// cartella. L'index.md della cartella principale e' un indice, non una voce.
+function noteFiles(dir) {
+  const out = [];
+  (function walk(d) {
+    ls(d, { withFileTypes: true }).forEach(e => {
+      const full = path.join(d, e.name);
+      if (e.isDirectory()) return walk(full);
+      if (!e.name.endsWith('.md')) return;
+      const base = path.basename(e.name, '.md');
+      if (/^index$/i.test(base)) {
+        if (d === dir) return;
+        out.push({ full, term: path.basename(d) });
+        return;
+      }
+      out.push({ full, term: base });
+    });
+  })(dir);
+  return out;
+}
+
 const dizDir = path.join(repoContent, 'Dizionario');
 if (fs.existsSync(dizDir)) {
-  ls(dizDir).filter(f => f.endsWith('.md')).forEach(f => {
-    const raw = fs.readFileSync(path.join(dizDir, f), 'utf8');
+  noteFiles(dizDir).forEach(({ full, term }) => {
+    const raw = fs.readFileSync(full, 'utf8');
     const p = splitBilingual(raw);
     lexicon.push({
-      term: f.replace('.md', ''),
+      term: term,
       category: 'Terminologia & Concetti',
       def_it: p.it || p.en,
       def_en: p.it ? p.en : '',
-      date: gitIsoDate(path.join(dizDir, f)),
-      changed_at: changedAt(path.join(dizDir, f)),
-      source_file: 'Dizionario/' + f
+      date: gitIsoDate(full),
+      changed_at: changedAt(full),
+      source_file: 'Dizionario/' + path.relative(dizDir, full).replace(/\\/g, '/')
     });
   });
 }
@@ -790,11 +822,10 @@ if (fs.existsSync(mapsRoot)) {
 const npcs = [];
 const npcDir = path.join(repoContent, 'NPC & Menzionati');
 if (fs.existsSync(npcDir)) {
-  ls(npcDir).filter(f => f.endsWith('.md')).forEach(f => {
-    const full = path.join(npcDir, f);
+  noteFiles(npcDir).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
     const p = splitBilingual(raw);
-    const name = path.basename(f, '.md');
+    const name = term;
     // nota bilingue solo se il file ha davvero il blocco Traduzione: senza,
     // il testo e' monolingua e non va copiato anche nell'altro campo (EN finto)
     const hasTranslation = !!p.it;
@@ -802,7 +833,7 @@ if (fs.existsSync(npcDir)) {
     const bioEn = hasTranslation ? p.en : '';
     const tags = noteTags(raw);
     if (!bioIt) {
-      drift('nota-vuota', `${name}: nota senza prosa`, `content/NPC & Menzionati/${f}`,
+      drift('nota-vuota', `${name}: nota senza prosa`, rel(full),
         'La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.', tags.map(t => '#' + t).join(' '));
       return;
     }
@@ -814,7 +845,7 @@ if (fs.existsSync(npcDir)) {
       changed_at: changedAt(full),
       tags: tags,
       links: resolveLinks(tags),
-      source_file: 'NPC & Menzionati/' + f
+      source_file: 'NPC & Menzionati/' + path.relative(npcDir, full).replace(/\\/g, '/')
     });
   });
 }
@@ -823,15 +854,13 @@ if (fs.existsSync(npcDir)) {
 // card (nome e tag sono contenuto): senza prosa si mostrano solo i tag.
 const concettiDir = path.join(repoContent, 'Concetti Chiave');
 if (fs.existsSync(concettiDir)) {
-  ls(concettiDir).filter(f => f.endsWith('.md')).forEach(f => {
-    const full = path.join(concettiDir, f);
+  noteFiles(concettiDir).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
     const p = splitBilingual(raw);
-    const term = path.basename(f, '.md');
     const it = p.it || p.en;
     const tags = noteTags(raw);
     if (!it && tags.length === 0) {
-      drift('nota-vuota', `${term}: nota senza prosa`, `content/Concetti Chiave/${f}`,
+      drift('nota-vuota', `${term}: nota senza prosa`, rel(full),
         'La nota non ha né prosa né tag: niente da mostrare.', '');
       return;
     }
@@ -843,7 +872,7 @@ if (fs.existsSync(concettiDir)) {
       tags: tags,
       date: gitIsoDate(full),
       changed_at: changedAt(full),
-      source_file: 'Concetti Chiave/' + f
+      source_file: 'Concetti Chiave/' + path.relative(concettiDir, full).replace(/\\/g, '/')
     });
   });
 }
@@ -851,15 +880,13 @@ if (fs.existsSync(concettiDir)) {
 // 4d. Motives: una nota "mistero" per personaggio (testo + eventuale video)
 const motivesDir = path.join(repoContent, 'Motives');
 if (fs.existsSync(motivesDir)) {
-  ls(motivesDir).filter(f => f.endsWith('.md') && !/^index\.md$/i.test(f)).forEach(f => {
-    const full = path.join(motivesDir, f);
+  noteFiles(motivesDir).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
     const p = splitBilingual(raw);
-    const term = path.basename(f, '.md');
     const it = p.it || p.en;
     const tags = noteTags(raw);
     if (!it && tags.length === 0) {
-      drift('nota-vuota', `${term}: nota senza prosa`, `content/Motives/${f}`,
+      drift('nota-vuota', `${term}: nota senza prosa`, rel(full),
         "La nota non ha ne' prosa ne' tag: niente da mostrare.", '');
       return;
     }
@@ -874,7 +901,7 @@ if (fs.existsSync(motivesDir)) {
       link: yt,
       date: gitIsoDate(full),
       changed_at: changedAt(full),
-      source_file: 'Motives/' + f
+      source_file: 'Motives/' + path.relative(motivesDir, full).replace(/\\/g, '/')
     });
   });
 }
@@ -1164,6 +1191,7 @@ ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()
   if (!knownRoots.has(r)) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });
 
+
 const knownSections = new Set(['traduzione', 'traduzioni', 'immagini', 'immagine', 'tags', 'tag', 'post', 'video', 'media', 'fonti', 'link', 'data di creazione', 'note aggiuntive', 'note extra', 'screenshots']);
 // "Immagini e Link", "Immagini & Link", "Immagini/Link": ogni parte deve essere nota.
 // L'estrazione asset non dipende dal titolo (va per nome file), qui conta solo il rumore nel drift.
@@ -1246,7 +1274,7 @@ const recent = [
   ...lexicon.map(l => ({ kind: 'term', name: l.term, date: l.changed_at, hash: '#/lessico' })),
   ...multimedia.map(m => ({ kind: 'multimedia', name: m.title, date: m.changed_at, hash: '#/multimedia' }))
 ].filter(r => r.date).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
-const archive = { version, generated_at: generatedAt, drift_count: DRIFT.length, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, multimedia };
+const archive = { version, vault_sha: vaultHeadSha(), generated_at: generatedAt, drift_count: DRIFT.length, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, multimedia };
 
 // 8b. fermo macchina se il sync perde voci. Un percorso sbagliato o un file
 // letto male svuota una categoria in silenzio: exit 0, zero drift, push verde,

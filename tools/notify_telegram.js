@@ -124,6 +124,17 @@ function successMessage() {
     }
   }
 
+  // quello che il vault ha ma il sito non sa mostrare: si legge qui, senza aprire
+  // la pagina Stato.
+  const drift = readJson(path.join(ROOT, 'data', 'drift.json'));
+  const driftItems = drift && Array.isArray(drift.items) ? drift.items : [];
+  if (driftItems.length) {
+    lines.push('');
+    lines.push('Da sistemare nel vault (' + driftItems.length + '):');
+    driftItems.slice(0, 5).forEach((it) => lines.push('• ' + (it.title || it.type || '?')));
+    if (driftItems.length > 5) lines.push('… e altri ' + (driftItems.length - 5));
+  }
+
   lines.push('');
   lines.push(
     `Totale: ${c.cases ?? '?'} personaggi, ${c.npcs ?? '?'} NPC, ${c.factions ?? '?'} fazioni, ` +

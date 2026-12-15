@@ -26,21 +26,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  # Un sync all'ora: dei due tentativi parte solo quello che trova l'ultimo
-  # run riuscito piu' vecchio di 40 minuti. Se GitHub salta il :20, il :50
-  # recupera; se il :20 e' passato, il :50 non fa un doppione.
+  # Un sync all'ora: parte subito se il vault e' cambiato rispetto a quello
+  # pubblicato, altrimenti solo se l'ultimo run riuscito ha piu' di 40 minuti.
+  # Se GitHub salta il :20, il :50 recupera; se il :20 e' passato, il :50 non
+  # fa un doppione.
   check:
     if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
     outputs:
       go: ${{ steps.gate.outputs.go }}
     steps:
-      - name: Controlla l'eta' dell'ultimo sync
+      - name: Controlla se serve un sync
         id: gate
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           set -euo pipefail
+          # il vault e' cambiato rispetto a quello gia' pubblicato? Allora si parte
+          # subito, senza aspettare il giro orario: il merge del fork puo' arrivare
+          # dopo il run precedente.
+          published=$(curl -sS "https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/main/data/archive.json" | jq -r '.vault_sha // empty' 2>/dev/null || true)
+          vault=$(curl -sS -H "Authorization: Bearer ${GH_TOKEN}" \
+            "https://api.github.com/repos/Bocelli/SPVault/commits/main" | jq -r '.sha // empty' 2>/dev/null || true)
+          echo "vault pubblicato: ${published:-?} / vault attuale: ${vault:-?}"
+          if [ -n "$vault" ] && [ "$vault" != "$published" ]; then
+            echo "il vault e' cambiato: procedo"
+            echo "go=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           last=$(curl -sS -H "Authorization: Bearer ${GH_TOKEN}" \
             "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/sync.yml/runs?status=success&per_page=1" \
             | jq -r '.workflow_runs[0].created_at // empty')
