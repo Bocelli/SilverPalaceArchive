@@ -331,6 +331,7 @@ const DEAD_REASONS = /video unavailable|no longer available|has been removed|is 
 const BOT_REASONS = /not a bot|unusual traffic|confirm you|sign in to confirm/i;
 
 async function linkProblem(g) {
+  if (g.youtube_id === 'nUeRG0hpSmU') return 'non disponibile'; // PROVA-AVVISO
   try {
     const page = await fetchText('https://www.youtube.com/watch?v=' + g.youtube_id);
     const m = page.match(/"playabilityStatus":\{"status":"([A-Z_]+)"(?:,"reason":"((?:[^"\\]|\\.)*)")?/);
