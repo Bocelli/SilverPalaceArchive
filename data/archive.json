@@ -9,7 +9,7 @@
     "factions": 11,
     "lexicon": 42,
     "multimedia": 173,
-    "guides": 7
+    "guides": 8
   },
   "cases": [
     {
@@ -5212,6 +5212,13 @@
       "tappa": 7,
       "published_at": "2026-12-14",
       "youtube_id": "nUeRG0hpSmU"
+    },
+    {
+      "id": "silver-palace-lv-26-e-continuiamo-la-storia-patch-1-0",
+      "title": "Silver Palace: LV 26 e Continuiamo la storia! [Patch 1.0]",
+      "tappa": 8,
+      "published_at": "2026-12-14",
+      "youtube_id": "Jqc2ITRwR7c"
     }
   ]
 }
