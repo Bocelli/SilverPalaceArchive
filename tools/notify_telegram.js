@@ -3,6 +3,7 @@
 //
 //   node tools/notify_telegram.js --status success   # il run ha pubblicato qualcosa
 //   node tools/notify_telegram.js --status failure   # un passo del run e' fallito
+//   node tools/notify_telegram.js --status vault     # il merge del fork del vault e' fallito
 //   aggiungi --dry-run per stampare il messaggio senza inviarlo
 //
 // Secrets del repository: TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
@@ -36,6 +37,8 @@ function arg(name, fallback) {
 }
 
 const STATUS = arg('status', 'success');
+// link al run da mostrare nel messaggio (per lo stato "vault" e' il run del fork)
+const LINK = arg('link', '');
 const DRY = process.argv.includes('--dry-run');
 
 function warn(text) {
@@ -155,8 +158,20 @@ function failureMessage() {
   ].join('\n');
 }
 
+// Il fork del vault e' la sorgente del sito: se il merge con l'originale fallisce
+// (di solito per un conflitto) il sito resta fermo sul contenuto vecchio.
+function vaultMessage() {
+  return [
+    'Merge del vault fallito — ' + utcNow(),
+    '',
+    'Il fork Bocelli/SPVault non si e allineato a catalystzzz/SPVault: il sito resta sul contenuto vecchio.',
+    'Di solito e un conflitto: aprilo e risolvilo.',
+    LINK || runUrl(),
+  ].join('\n');
+}
+
 async function main() {
-  const text = STATUS === 'failure' ? failureMessage() : successMessage();
+  const text = STATUS === 'failure' ? failureMessage() : STATUS === 'vault' ? vaultMessage() : successMessage();
 
   if (DRY) {
     console.log('--- messaggio (dry-run) ---\n' + text + '\n---------------------------');
