@@ -33,15 +33,21 @@ jobs:
   check:
     if: github.event_name == 'schedule'
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     outputs:
       go: ${{ steps.gate.outputs.go }}
     steps:
+      # serve solo per tools/notify_telegram.js nel passo di errore
+      - uses: actions/checkout@v4
+
+      # Il gate non deve mai fermare il sync: se qualcosa non torna, si parte
+      # (un run in piu' costa poco, un sito fermo no).
       - name: Controlla se serve un sync
         id: gate
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          set -euo pipefail
+          set -uo pipefail
           # il vault e' cambiato rispetto a quello gia' pubblicato? Allora si parte
           # subito, senza aspettare il giro orario: il merge del fork puo' arrivare
           # dopo il run precedente.
@@ -56,24 +62,33 @@ jobs:
           fi
           last=$(curl -sS -H "Authorization: Bearer ${GH_TOKEN}" \
             "https://api.github.com/repos/${GITHUB_REPOSITORY}/actions/workflows/sync.yml/runs?status=success&per_page=1" \
-            | jq -r '.workflow_runs[0].created_at // empty')
+            | jq -r '.workflow_runs[0].created_at // empty' 2>/dev/null || true)
           if [ -z "$last" ]; then
             echo "nessun run riuscito: procedo"
             echo "go=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          age=$(( $(date -u +%s) - $(date -d "$last" +%s) ))
+          age=$(( $(date -u +%s) - $(date -d "$last" +%s 2>/dev/null || echo 0) ))
           echo "ultimo sync riuscito: ${last} (${age} s fa)"
-          if [ "$age" -lt 2400 ]; then
+          if [ "$age" -ge 0 ] && [ "$age" -lt 2400 ]; then
             echo "go=false" >> "$GITHUB_OUTPUT"
           else
             echo "go=true" >> "$GITHUB_OUTPUT"
           fi
 
+      # se il controllo si rompe (API, jq, date) il sync non parte: meglio saperlo
+      - name: Notifica Telegram (controllo fallito)
+        if: failure() || cancelled()
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node tools/notify_telegram.js --status failure
+
   sync:
     needs: check
     if: always() && (github.event_name != 'schedule' || needs.check.outputs.go == 'true')
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -176,7 +191,7 @@ jobs:
         run: node tools/notify_telegram.js --status success
 
       - name: Notifica Telegram (errore)
-        if: failure()
+        if: failure() || cancelled()
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

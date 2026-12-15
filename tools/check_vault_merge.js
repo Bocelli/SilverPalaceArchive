@@ -1,26 +1,33 @@
 #!/usr/bin/env node
-// Avvisa su Telegram quando il fork del vault resta indietro o il merge si rompe.
+// Avvisa su Telegram quando il fork del vault resta indietro o il merge si rompe,
+// e quando il feed YouTube delle guide non risponde.
 //
-// Il fork Bocelli/SPVault e' la sorgente del sito. Due guasti possibili:
+// Il fork Bocelli/SPVault e' la sorgente del sito. Guasti possibili:
 //  - il merge con catalystzzz/SPVault e' fallito (run rosso, di solito un conflitto);
-//  - il fork e' indietro di commit ma nessun run rosso (per esempio un run saltato).
+//  - il fork e' indietro di commit ma nessun run rosso (per esempio un run saltato);
+//  - il feed delle guide non risponde e le tappe restano ferme.
 // Un messaggio quando il guasto comincia, poi un promemoria al giorno finche' dura.
 // Lo stato sta in data/vault-alert.json, cosi' i run non si ripetono a ogni ora.
 //
-// Uso: node tools/check_vault_merge.js [--dry-run]
+// Uso: node tools/check_vault_merge.js [--dry-run] [--self-test]
 // Env: GH_TOKEN (facoltativo), TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID.
 'use strict';
 
 const https = require('https');
 const fs = require('fs');
 const path = require('path');
-const { spawnSync } = require('child_process');
+const { spawnSync, execSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
 const STATE_FILE = path.join(ROOT, 'data', 'vault-alert.json');
+const GUIDES_STATUS = path.join(ROOT, 'data', 'guides-status.json');
 const RUNS_URL = 'https://api.github.com/repos/Bocelli/SPVault/actions/workflows/sync-upstream.yaml/runs?per_page=2';
 const UPSTREAM_URL = 'https://api.github.com/repos/catalystzzz/SPVault/commits/main';
+const LIVE_ARCHIVE = 'https://bocelli.github.io/SilverPalaceArchive/data/archive.json';
 const REMINDER_MS = 24 * 60 * 60 * 1000;
+// Dopo un push il sito puo' metterci qualche minuto a ricostruirsi: sotto questa
+// soglia una versione diversa non e' un guasto.
+const SITE_LAG_MS = 20 * 60 * 1000;
 // Il fork si allinea a :10 e :40: se resta indietro oltre questo tempo, un merge e' saltato.
 const LAG_MS = 75 * 60 * 1000;
 
@@ -42,63 +49,50 @@ function load(url) {
   });
 }
 
-// Decide se mandare il messaggio. Pura: si prova senza rete.
-// state: { key, notified_at } dell'ultimo avviso; key vale 'red', 'behind' o ''.
-function decide({ lastRun, behindBy, upstreamDate, state, now }) {
-  const problems = [];
-  let key = '';
-  if (lastRun && lastRun.conclusion === 'failure') {
-    key = 'red';
-    problems.push('il merge del fork con catalystzzz/SPVault e\' fallito (run rosso: ' + (lastRun.html_url || 'guarda i run del fork') + ')');
-  } else if (behindBy > 0 && upstreamDate && now - upstreamDate > LAG_MS) {
-    key = 'behind';
-    problems.push('il fork e\' indietro di ' + behindBy + ' commit rispetto a catalystzzz/SPVault e il merge non e\' partito');
+// Decide quali problemi mandare adesso. Pura: si prova senza rete.
+// problems: [{ key, text }]; state: { <key>: { notified_at: iso } }; now: ms.
+// Un problema nuovo parte subito; uno gia' noto riparte dopo 24 ore; i problemi
+// risolti escono dallo stato, cosi' se tornano avvisano di nuovo.
+function decide({ problems, state, now }) {
+  const prev = state && typeof state === 'object' ? state : {};
+  const due = [];
+  const next = {};
+  for (const p of problems) {
+    const old = prev[p.key];
+    const at = old && old.notified_at ? Date.parse(old.notified_at) : 0;
+    const isNew = !old;
+    const reminder = !isNew && (!(at > 0) || now - at >= REMINDER_MS);
+    if (isNew || reminder) {
+      due.push({ key: p.key, text: p.text, reminder, since: isNew ? now : at });
+    }
+    next[p.key] = { notified_at: isNew || reminder ? new Date(now).toISOString() : old.notified_at };
   }
-
-  const prevKey = (state && state.key) || '';
-  const notifiedAt = state && state.notified_at ? Date.parse(state.notified_at) : 0;
-  let send = false;
-  let reminder = false;
-  if (key) {
-    if (key !== prevKey) send = true;
-    else if (!(notifiedAt > 0) || now - notifiedAt >= REMINDER_MS) { send = true; reminder = true; }
-  }
-
-  const next = key
-    ? {
-        key,
-        notified_at: send ? new Date(now).toISOString() : (state && state.notified_at) || new Date(now).toISOString(),
-      }
-    : {};
-  return { key, problems, send, reminder, next };
+  return { due, next };
 }
 
 function utc(ms) {
   return new Date(ms).toISOString().replace('T', ' ').slice(0, 16) + ' UTC';
 }
 
-function buildMessage({ problems, reminder, state, now }) {
-  const lines = [];
-  if (reminder) {
-    lines.push('Promemoria: il vault e\' ancora indietro — ' + utc(now));
-    lines.push('');
-    const since = state && state.notified_at ? ' (segnalato dal ' + utc(Date.parse(state.notified_at)) + ')' : '';
-    lines.push('Il problema e\' aperto da piu\' di un giorno' + since + ': il sito mostra ancora il contenuto vecchio.');
-    lines.push('');
-  } else {
-    lines.push('Problema con il vault — ' + utc(now));
-    lines.push('');
-  }
-  problems.forEach((p) => lines.push('- ' + p));
+function buildMessage({ due, now }) {
+  const remindersOnly = due.every((d) => d.reminder);
+  const lines = [remindersOnly ? 'Promemoria: il sync ha ancora problemi — ' + utc(now) : 'Problema con il sync — ' + utc(now), ''];
+  due.forEach((d) => {
+    lines.push('- ' + d.text + (d.reminder ? ' (aperto dal ' + utc(d.since) + ')' : ''));
+  });
   lines.push('');
-  lines.push('Controlla i run: https://github.com/Bocelli/SPVault/actions/workflows/sync-upstream.yaml');
+  const server = process.env.GITHUB_SERVER_URL || 'https://github.com';
+  const repo = process.env.GITHUB_REPOSITORY || 'Bocelli/SilverPalaceArchive';
+  const id = process.env.GITHUB_RUN_ID || '';
+  if (id) lines.push('Log del run: ' + server + '/' + repo + '/actions/runs/' + id);
+  lines.push('Merge del vault: https://github.com/Bocelli/SPVault/actions/workflows/sync-upstream.yaml');
   lines.push('Sito: https://bocelli.github.io/SilverPalaceArchive/');
   return lines.join('\n');
 }
 
-function readState() {
+function readJson(file) {
   try {
-    const s = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
+    const s = JSON.parse(fs.readFileSync(file, 'utf8'));
     return s && typeof s === 'object' ? s : {};
   } catch (_) {
     return {};
@@ -120,18 +114,61 @@ async function main() {
     if (cmp && typeof cmp.behind_by === 'number') behindBy = cmp.behind_by;
   }
 
-  const state = readState();
   const now = Date.now();
-  const d = decide({ lastRun, behindBy, upstreamDate, state, now });
+  const state = readJson(STATE_FILE);
+  const guidesStatus = readJson(GUIDES_STATUS);
+
+  const problems = [];
+
+  // La pubblicazione e' andata? Il sito deve servire la stessa versione che sta
+  // su main. Se resta indietro (build Pages fallita, richiesta persa) non si vede
+  // da nessun'altra parte.
+  let siteNote = '';
+  try {
+    const live = await load(LIVE_ARCHIVE);
+    const mainVersion = JSON.parse(execSync('git show origin/main:data/archive.json', { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 })).version || '';
+    const mainTime = Number(execSync('git log -1 --format=%ct origin/main', { cwd: ROOT, encoding: 'utf8' }).trim()) * 1000;
+    if (live && live.version && mainVersion && live.version !== mainVersion && now - mainTime > SITE_LAG_MS) {
+      problems.push({
+        key: 'site',
+        text: 'il sito pubblicato non ha l\'ultima versione (' + live.version + ' invece di ' + mainVersion + '): la pubblicazione non e\' passata',
+      });
+    } else if (live && live.version) {
+      siteNote = 'sito ' + (live.version === mainVersion ? 'allineato' : 'in costruzione');
+    }
+  } catch (_) {}
+
+  if (lastRun && lastRun.conclusion === 'failure') {
+    problems.push({
+      key: 'red',
+      text: 'il merge del fork con catalystzzz/SPVault e\' fallito' + (lastRun.html_url ? ' (' + lastRun.html_url + ')' : ''),
+    });
+  }
+  if (behindBy > 0 && upstreamDate && now - upstreamDate > LAG_MS) {
+    problems.push({
+      key: 'behind',
+      text: 'il fork e\' indietro di ' + behindBy + ' commit rispetto a catalystzzz/SPVault e il merge non e\' partito',
+    });
+  }
+  if (guidesStatus.feed_error) {
+    problems.push({
+      key: 'guides',
+      text: 'il feed YouTube non risponde: le guide restano ferme (' + guidesStatus.feed_error + ')',
+    });
+  }
 
   console.log('[vault] ultimo merge: ' + (lastRun ? (lastRun.conclusion || lastRun.status) : '?')
-    + ' | indietro: ' + behindBy + ' | stato: ' + (state.key || 'nessuno'));
+    + ' | indietro: ' + behindBy + ' | guide: ' + (guidesStatus.feed_error ? 'feed ko' : 'ok')
+    + (siteNote ? ' | ' + siteNote : '')
+    + ' | problemi: ' + (problems.map((p) => p.key).join(', ') || 'nessuno'));
 
-  if (!d.send) {
-    console.log(d.key ? '[vault] problema gia\' segnalato, il promemoria non e\' ancora dovuto.' : '[vault] niente da segnalare.');
+  const d = decide({ problems, state, now });
+
+  if (!d.due.length) {
+    console.log(problems.length ? '[vault] problemi gia\' segnalati, il promemoria non e\' ancora dovuto.' : '[vault] niente da segnalare.');
   } else {
-    const text = buildMessage({ problems: d.problems, reminder: d.reminder, state, now });
-    console.log('[vault] ' + (d.reminder ? 'promemoria' : 'nuovo avviso') + ': ' + d.problems.join('; '));
+    const text = buildMessage({ due: d.due, now });
+    console.log('[vault] da mandare: ' + d.due.map((x) => x.key + (x.reminder ? ' (promemoria)' : ' (nuovo)')).join(', '));
     if (DRY) {
       console.log('--- messaggio (dry-run) ---\n' + text + '\n---------------------------');
     } else {
@@ -158,24 +195,25 @@ async function main() {
 function selfTest() {
   const NOW = Date.parse('2026-12-15T12:00:00Z');
   const H = 60 * 60 * 1000;
-  const red = { conclusion: 'failure', html_url: 'https://example/run/1' };
-  const ok = { conclusion: 'success' };
+  const P = (key) => ({ key, text: key });
+  const aged = (ms) => ({ [ms.key]: { notified_at: new Date(NOW - ms.age).toISOString() } });
   const cases = [
-    ['rosso nuovo', { lastRun: red, behindBy: 0, upstreamDate: 0, state: {}, now: NOW }, true, false, 'red'],
-    ['rosso gia segnalato', { lastRun: red, behindBy: 0, upstreamDate: 0, state: { key: 'red', notified_at: new Date(NOW - H).toISOString() }, now: NOW }, false, false, 'red'],
-    ['rosso da piu di un giorno', { lastRun: red, behindBy: 0, upstreamDate: 0, state: { key: 'red', notified_at: new Date(NOW - 25 * H).toISOString() }, now: NOW }, true, true, 'red'],
-    ['indietro ma upstream appena uscito', { lastRun: ok, behindBy: 2, upstreamDate: NOW - 10 * 60 * 1000, state: {}, now: NOW }, false, false, ''],
-    ['indietro da 2 ore', { lastRun: ok, behindBy: 2, upstreamDate: NOW - 2 * H, state: {}, now: NOW }, true, false, 'behind'],
-    ['indietro da piu di un giorno', { lastRun: ok, behindBy: 2, upstreamDate: NOW - 2 * H, state: { key: 'behind', notified_at: new Date(NOW - 25 * H).toISOString() }, now: NOW }, true, true, 'behind'],
-    ['tutto a posto, stato vecchio', { lastRun: ok, behindBy: 0, upstreamDate: NOW, state: { key: 'red', notified_at: new Date(NOW - H).toISOString() }, now: NOW }, false, false, ''],
-    ['rosso e indietro insieme', { lastRun: red, behindBy: 5, upstreamDate: NOW - 3 * H, state: {}, now: NOW }, true, false, 'red'],
+    ['nuovo problema', [P('red')], {}, ['red:new']],
+    ['gia segnalato da 1 ora', [P('red')], aged({ key: 'red', age: H }), []],
+    ['segnalato da 25 ore: promemoria', [P('red')], aged({ key: 'red', age: 25 * H }), ['red:reminder']],
+    ['due problemi nuovi insieme', [P('red'), P('behind')], {}, ['red:new', 'behind:new']],
+    ['uno nuovo e uno gia segnalato', [P('red'), P('behind')], aged({ key: 'red', age: H }), ['behind:new']],
+    ['problema risolto: esce dallo stato', [], aged({ key: 'red', age: H }), []],
+    ['guida ko nuovo', [P('guides')], {}, ['guides:new']],
+    ['guida ko da 25 ore', [P('guides')], aged({ key: 'guides', age: 25 * H }), ['guides:reminder']],
   ];
   let bad = 0;
-  for (const [name, input, send, reminder, key] of cases) {
-    const got = decide(input);
-    const okCase = got.send === send && got.reminder === reminder && got.key === key;
+  for (const [name, problems, state, want] of cases) {
+    const got = decide({ problems, state, now: NOW });
+    const tag = got.due.map((x) => x.key + ':' + (x.reminder ? 'reminder' : 'new')).join(',');
+    const okCase = tag === want.join(',');
     if (!okCase) bad++;
-    console.log((okCase ? 'ok   ' : 'FAIL ') + name + ' -> ' + JSON.stringify({ key: got.key, send: got.send, reminder: got.reminder }));
+    console.log((okCase ? 'ok   ' : 'FAIL ') + name + ' -> [' + tag + '] stato=' + JSON.stringify(got.next));
   }
   console.log(bad ? bad + ' casi falliti' : 'tutti i casi ok');
   return bad;

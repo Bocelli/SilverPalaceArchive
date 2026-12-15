@@ -149,6 +149,20 @@ function successMessage() {
   return lines.join('\n');
 }
 
+// Un commit che cambia solo lo stato degli avvisi (o lo stato delle guide) non
+// e' una novita' per il sito: meglio non mandare un messaggio "contenuto invariato".
+function contentChanged() {
+  try {
+    const out = execFileSync('git', ['diff', '--name-only', 'HEAD~1', 'HEAD'], { cwd: ROOT, encoding: 'utf8' });
+    const files = out.split('\n').map((s) => s.trim()).filter(Boolean);
+    if (!files.length) return true;
+    const stateFiles = new Set(['data/vault-alert.json', 'data/guides-status.json']);
+    return files.some((f) => !stateFiles.has(f));
+  } catch (_) {
+    return true;
+  }
+}
+
 function failureMessage() {
   return [
     'Sync SPVault fallito — ' + utcNow(),
@@ -173,6 +187,10 @@ function vaultMessage() {
 }
 
 async function main() {
+  if (STATUS === 'success' && !contentChanged()) {
+    console.log('Nessun contenuto nuovo: il commit tocca solo lo stato degli avvisi, non invio.');
+    return;
+  }
   const text = STATUS === 'failure' ? failureMessage() : STATUS === 'vault' ? vaultMessage() : successMessage();
 
   if (DRY) {

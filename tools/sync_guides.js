@@ -167,6 +167,14 @@ async function main() {
     // sync_spvault rigenera archive.json senza guides[]: qui le rimetto, altrimenti
     // un errore di rete del feed fa sparire le tappe dal file e la CI le committa.
     writeArchive(guides);
+    // il guasto non ferma il sync del vault, ma non deve restare invisibile:
+    // tools/check_vault_merge.js legge questo campo e avvisa su Telegram. Al primo
+    // giro riuscito lo status viene riscritto senza feed_error.
+    const statusFile = path.join(ROOT, 'data', 'guides-status.json');
+    let status = {};
+    try { status = JSON.parse(fs.readFileSync(statusFile, 'utf8')); } catch (_) {}
+    status.feed_error = String((err && err.message) || err);
+    writeIfChanged(statusFile, JSON.stringify(status, null, 2) + '\n');
     return;
   }
 
