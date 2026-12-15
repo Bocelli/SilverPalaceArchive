@@ -906,21 +906,17 @@ if (fs.existsSync(motivesDir)) {
   });
 }
 
-// 4e. Eventi Importanti: note di lore con immagini (cartella nuova del vault)
-const eventiDir = path.join(repoContent, 'Eventi Importanti');
-if (fs.existsSync(eventiDir)) {
-  const noteFiles = [];
-  (function walk(dir) {
-    ls(dir, { withFileTypes: true }).forEach(e => {
-      const full = path.join(dir, e.name);
-      if (e.isDirectory()) return walk(full);
-      if (e.name.endsWith('.md') && !/^index\.md$/i.test(e.name)) noteFiles.push(full);
-    });
-  })(eventiDir);
-  noteFiles.forEach(full => {
+// 4e. Eventi Importanti e Sintesi Patch: note di lore con immagini. Sono cartelle
+// nuove del vault: senza questa mappa restavano fuori dal sito.
+['Eventi Importanti', 'Sintesi Patch'].forEach(category => {
+  const root = path.join(repoContent, category);
+  if (!fs.existsSync(root)) return;
+  noteFiles(root).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
+    // Sintesi Patch tiene il disegno Excalidraw: il contenuto e' il PNG, che entra
+    // tra gli asset. Il testo del disegno non e' prosa.
+    if (/excalidraw/i.test(raw.slice(0, 400))) return;
     const p = splitBilingual(raw);
-    const term = path.basename(full, '.md');
     const it = p.it || p.en;
     const tags = noteTags(raw);
     if (!it && tags.length === 0) {
@@ -931,7 +927,7 @@ if (fs.existsSync(eventiDir)) {
     const image = imgMatch ? findAsset(imgMatch[1].split('|')[0].trim()) : '';
     lexicon.push({
       term: term,
-      category: 'Eventi Importanti',
+      category: category,
       def_it: it || '',
       def_en: p.it ? (p.en || '') : '',
       tags: tags,
@@ -942,7 +938,7 @@ if (fs.existsSync(eventiDir)) {
       source_file: path.relative(repoContent, full).replace(/\\/g, '/')
     });
   });
-}
+});
 
 // le mappe del glossario hanno gia' la loro date: niente seconda passata git
 lexicon.forEach(l => { if (!l.changed_at) l.changed_at = l.date || ''; });
