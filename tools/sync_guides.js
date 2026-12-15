@@ -55,40 +55,35 @@ function loadFeed(src) {
   return Promise.resolve(fs.readFileSync(src, 'utf8'));
 }
 
-// Una live resta una live anche da registrata. Il feed non lo dice, la pagina del
-// video si': "isLive":true mentre e' in onda, "isLiveContent":true anche dopo.
-// Se la pagina non si legge (YouTube a volte risponde senza player) il video resta
-// fuori per questo giro e il run dopo riprova: meglio una tappa in ritardo che una
-// diretta in archivio.
-async function isLive(v) {
+// Una diretta si riconosce dal testo del feed: Catalyst manda le live via Restream,
+// che scrive "Made with Restream. Livestream on 30+ platforms..." in testa alla
+// descrizione. Questo segnale arriva anche dal runner di GitHub, dove la pagina del
+// video a volte non ha il player: li' il filtro sulla pagina non vedeva niente.
+const LIVE_MARK = /restream\.io|made with restream|livestream on \d+/i;
+function isLiveDesc(v) {
+  return LIVE_MARK.test(v.desc || '');
+}
+
+// Seconda rete, solo prove positive: la pagina dice "isLiveContent":true anche a
+// diretta finita. Se la pagina non si legge non e' una prova, e il video passa.
+async function pageIsLive(id) {
   let page = '';
   try {
-    page = await fetchText('https://www.youtube.com/watch?v=' + v.id);
-  } catch (err) {}
-  if (!/"videoDetails"/.test(page)) {
-    log('pagina non leggibile, salto per ora: ' + v.title);
-    return true;
+    page = await fetchText('https://www.youtube.com/watch?v=' + id);
+  } catch (err) {
+    return false;
   }
   return /"isLive(Content)?":true/.test(page);
 }
 
-// Dal runner di GitHub la pagina del video a volte non dice se e una diretta: gli id
-// noti stanno in data/lives.json e valgono sempre. Il resto lo dice la pagina.
+// Gli id delle dirette gia' viste restano in data/lives.json: il feed tiene solo gli
+// ultimi 15 video, e una diretta vecchia non deve rientrare se ricompare.
 function knownLives() {
   try {
     return new Set(JSON.parse(fs.readFileSync(LIVES_JSON, 'utf8')));
   } catch (err) {
     return new Set();
   }
-}
-
-// Solo prove positive: se la pagina non si legge, la tappa resta dove sta.
-async function isStream(id) {
-  let page = '';
-  try {
-    page = await fetchText('https://www.youtube.com/watch?v=' + id);
-  } catch (err) {}
-  return /"isLive(Content)?":true/.test(page);
 }
 
 function parseFeed(xml) {
@@ -181,6 +176,10 @@ async function main() {
   const byVideo = new Map(guides.map((g) => [g.youtube_id, g]));
   let maxTappa = guides.reduce((n, g) => Math.max(n, Number(g.tappa) || 0), 0);
   const lives = knownLives();
+  const livesBefore = lives.size;
+  // una diretta gia' in archivio non passa dal filtro qui sotto: gli id del feed
+  // entrano in lista prima, cosi' il ripasso finale la toglie
+  videos.filter(isLiveDesc).forEach((v) => lives.add(v.id));
   const added = [];
 
   for (const v of videos) {
@@ -191,12 +190,18 @@ async function main() {
       if (v.date) known.published_at = v.date;
       continue;
     }
+    // il marchio nel feed e' la prova che vale sempre: l'id resta in lista
+    if (isLiveDesc(v)) {
+      lives.add(v.id);
+      log('salto la live: ' + v.title);
+      continue;
+    }
     if (lives.has(v.id)) {
       log('salto la live in lista: ' + v.title);
       continue;
     }
-    if (await isLive(v)) {
-      log('salto la live: ' + v.title);
+    if (await pageIsLive(v.id)) {
+      log('salto la live (pagina): ' + v.title);
       continue;
     }
     const entry = {
@@ -218,10 +223,10 @@ async function main() {
 
   if (!added.length) log('nessuna novita dalle guide.');
 
-  // Una diretta puo' entrare se la pagina non si leggeva nel momento giusto (o se
-  // YouTube la dava per finita appena chiusa): al controllo dopo esce da sola.
+  // Una diretta puo' essere entrata prima che il filtro la riconoscesse: esce
+  // appena il suo id e' in lista. Solo gli id in lista, nessun'altra prova.
   for (let i = guides.length - 1; i >= 0; i--) {
-    if (lives.has(guides[i].youtube_id) || (await isStream(guides[i].youtube_id))) {
+    if (lives.has(guides[i].youtube_id)) {
       log('tolgo la live gia in archivio: ' + guides[i].title);
       guides.splice(i, 1);
     }
@@ -238,6 +243,12 @@ async function main() {
   fs.writeFileSync(GUIDES_JSON, JSON.stringify(guides, null, 2) + '\n', 'utf8');
   writeBlock(guides);
   log('data/guides.json e blocco GUIDES in index.html aggiornati.');
+
+  // la lista delle dirette si mantiene da sola: nessun id da aggiungere a mano
+  if (lives.size !== livesBefore) {
+    writeIfChanged(LIVES_JSON, JSON.stringify([...lives].sort(), null, 2) + '\n');
+    log('data/lives.json: ' + lives.size + ' dirette note.');
+  }
 
   // Un video rimosso o privato lascia poster e play rotti. Rete giu' o errore
   // strano non contano come video morto: si segnala solo cio' che YouTube nega.

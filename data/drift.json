@@ -1,6 +1,14 @@
 {
-  "version": "spvault_sync_89b4b5a10454",
-  "generated_at": "2026-12-12T16:20:55.441Z",
-  "count": 0,
-  "items": []
+  "version": "spvault_sync_1f1b4d5dbb2a",
+  "generated_at": "2026-12-15T17:46:38.877Z",
+  "count": 1,
+  "items": [
+    {
+      "type": "nota-vuota",
+      "title": "Cinderella Case: nota senza prosa",
+      "location": "../spvault_repo/content/Eventi Importanti/Casi/Cinderella Case.md",
+      "why": "La nota non ha ne prosa ne tag: niente da mostrare.",
+      "preview": ""
+    }
+  ]
 }

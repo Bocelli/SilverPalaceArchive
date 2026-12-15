@@ -382,7 +382,38 @@ function copyRecursive(src, dest) {
 copyRecursive(mmSrc, mmDest);
 log(`Asset copiati: ${copied}`);
 
+// il vault e' la fonte: un asset spostato o tolto non resta al vecchio percorso.
+// 'Sintesi Patch' non viene dal vault in _Multimedia, quindi si salta.
+let pruned = 0;
+if (fs.existsSync(mmSrc)) {
+  (function prune(dir) {
+    ls(dir, { withFileTypes: true }).forEach(f => {
+      const full = path.join(dir, f.name);
+      const relPath = path.relative(mmDest, full);
+      if (f.isDirectory()) {
+        if (relPath === 'Sintesi Patch') return;
+        prune(full);
+        if (ls(full).length === 0) fs.rmdirSync(full);
+        return;
+      }
+      if (!fs.existsSync(path.join(mmSrc, relPath))) { fs.unlinkSync(full); pruned++; }
+    });
+  })(mmDest);
+}
+if (pruned) log(`Asset rimossi (non piu' nel vault): ${pruned}`);
+
 const repoContent = path.join(VAULT_REPO, 'content');
+// Sintesi Patch: le immagini stanno accanto alla nota Excalidraw, non in _Multimedia
+const patchSrc = path.join(repoContent, 'Sintesi Patch');
+if (fs.existsSync(patchSrc)) {
+  const patchDest = path.join(mmDest, 'Sintesi Patch');
+  fs.mkdirSync(patchDest, { recursive: true });
+  ls(patchSrc).filter(f => /\.(jpe?g|png|webp)$/i.test(f)).forEach(f => {
+    const from = path.join(patchSrc, f);
+    const to = path.join(patchDest, f);
+    if (!fs.existsSync(to) || fs.statSync(to).size !== fs.statSync(from).size) fs.copyFileSync(from, to);
+  });
+}
 const charBase = path.join(repoContent, 'Personaggi');
 
 // 2. personaggi
@@ -613,13 +644,9 @@ factionFolders.forEach(fDirName => {
   const PLACEHOLDER = /nessuna nota presente in questa sezione|no notes? (?:present )?in this section/i;
   const prose = s => PLACEHOLDER.test(s) ? '' : s;
 
-  let banner = '';
-  const artDir = path.join(SITE_DIR, '_multimedia', 'Art Per Fazioni');
-  if (fs.existsSync(artDir)) {
-    const cleanFName = fDirName.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
-    const match = ls(artDir).find(file => file.toLowerCase().replace(/[^a-zA-Z0-9]/g, '').includes(cleanFName));
-    if (match) banner = `_multimedia/Art Per Fazioni/${match}`;
-  }
+  // la cartella dell'art cambia nome nel vault ("Art Per Fazioni" -> "Fazioni")
+  const cleanFName = fDirName.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+  const banner = findAssetLike(cleanFName, /(^|\/)(Art Per Fazioni|Fazioni)\//);
 
   // il vault nuovo nomina le cartelle in maiuscolo: qui si riportano ai nomi canonici dei tag
   const cleanDir = fDirName.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -725,10 +752,10 @@ if (fs.existsSync(mapsRoot)) {
     const raw = fs.readFileSync(full, 'utf8');
     const p = splitBilingual(raw);
     const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
-    const img = imgMatch ? '_multimedia/Art Per Mappe/' + imgMatch[1] : '';
+    const img = imgMatch ? findAsset(imgMatch[1].split('|')[0].trim()) : '';
     const imgOk = !!img && fs.existsSync(path.join(SITE_DIR, img));
     if (img && !imgOk) {
-      drift('immagine-mancante', `Mappa ${base}: art assente`, 'content/Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/'), 'Embed `![[…]]` presente ma il file non e\' in `_multimedia/Art Per Mappe`.', imgMatch ? imgMatch[1] : '');
+      drift('immagine-mancante', `Mappa ${base}: art assente`, 'content/Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/'), 'Embed `![[…]]` presente ma il file non esiste in nessuna cartella di `_multimedia`.', imgMatch ? imgMatch[1] : '');
     }
     const it = p.it || p.en;
     const en = p.it ? p.en : '';
@@ -852,6 +879,44 @@ if (fs.existsSync(motivesDir)) {
   });
 }
 
+// 4e. Eventi Importanti: note di lore con immagini (cartella nuova del vault)
+const eventiDir = path.join(repoContent, 'Eventi Importanti');
+if (fs.existsSync(eventiDir)) {
+  const noteFiles = [];
+  (function walk(dir) {
+    ls(dir, { withFileTypes: true }).forEach(e => {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) return walk(full);
+      if (e.name.endsWith('.md') && !/^index\.md$/i.test(e.name)) noteFiles.push(full);
+    });
+  })(eventiDir);
+  noteFiles.forEach(full => {
+    const raw = fs.readFileSync(full, 'utf8');
+    const p = splitBilingual(raw);
+    const term = path.basename(full, '.md');
+    const it = p.it || p.en;
+    const tags = noteTags(raw);
+    if (!it && tags.length === 0) {
+      drift('nota-vuota', `${term}: nota senza prosa`, rel(full), 'La nota non ha ne prosa ne tag: niente da mostrare.', '');
+      return;
+    }
+    const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
+    const image = imgMatch ? findAsset(imgMatch[1].split('|')[0].trim()) : '';
+    lexicon.push({
+      term: term,
+      category: 'Eventi Importanti',
+      def_it: it || '',
+      def_en: p.it ? (p.en || '') : '',
+      tags: tags,
+      image: image,
+      thumb: image ? thumbPath(image) : '',
+      date: gitIsoDate(full),
+      changed_at: changedAt(full),
+      source_file: path.relative(repoContent, full).replace(/\\/g, '/')
+    });
+  });
+}
+
 // le mappe del glossario hanno gia' la loro date: niente seconda passata git
 lexicon.forEach(l => { if (!l.changed_at) l.changed_at = l.date || ''; });
 
@@ -880,6 +945,23 @@ function findAsset(fileName) {
       const full = path.join(dir, e.name);
       if (e.isDirectory()) walk(full);
       else if (e.name.toLowerCase() === wanted) hits.push(path.relative(SITE_DIR, full).replace(/\\/g, '/'));
+    });
+  })(root);
+  return hits[0] || '';
+}
+
+/** Primo file il cui nome contiene `needle`, cercato solo sotto `folderRe`.
+ *  Le art di fazioni e mappe cambiano cartella nel vault: il nome resta. */
+function findAssetLike(needle, folderRe) {
+  const root = path.join(SITE_DIR, '_multimedia');
+  const hits = [];
+  (function walk(dir) {
+    ls(dir, { withFileTypes: true }).forEach(e => {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) return walk(full);
+      const p = rel(full);
+      if (!folderRe.test(p)) return;
+      if (e.name.toLowerCase().replace(/[^a-z0-9]/g, '').includes(needle)) hits.push(p);
     });
   })(root);
   return hits[0] || '';
@@ -952,23 +1034,61 @@ dispatches.sort((a, b) => (b.date || '').localeCompare(a.date || '') || a.id.loc
 // 6. multimedia
 const multimedia = [];
 let mmId = 1;
-const KNOWN_MM_DIRS = new Set([
-  'Art Per Eventi', 'Art Per Festività', 'Art Per Fazioni', 'Art Per Mappe',
-  'Personaggi/Drip Marketing', 'Personaggi/Profile Art', 'Personaggi/Hidden Pages',
-  'Personaggi/Official Art', 'Personaggi/Acquaintance Intel', 'Personaggi/Transparent Art',
-  'Personaggi/Concept Design', 'Personaggi/Outfit Art', 'Concetti', 'Trailers',
-  'Calendario Eventi',
-  'Web Event/Mystery Unveiled', 'Personaggi', 'Web Event', 'Battlepass'
-]);
+// Le cartelle del vault cambiano nome ("Art Per Fazioni" -> "Fazioni") e si
+// annidano per citta': una lista fissa di percorsi faceva sparire gli asset senza
+// avviso (Transparent Art, Loghi Fazioni). Qui si cammina tutta _multimedia e la
+// categoria viene dal nome della cartella.
+const MM_FOLDERS = {
+  'eventi': ['eventi', 'Art Eventi', 'Event Art'],
+  'calendario eventi': ['eventi', 'Calendario Eventi', 'Patch Calendar'],
+  'avvenimenti': ['eventi', 'Avvenimenti', 'Lore Events'],
+  'sintesi patch': ['eventi', 'Sintesi Patch', 'Patch Summaries'],
+  'festivita': ['festivita', 'Festività', 'Holiday Art'],
+  'fazioni': ['fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps'],
+  'mappe': ['fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps'],
+  'battlepass': ['battlepass', 'Battlepass', 'Battle Pass'],
+  'concetti': ['concetti', 'Concetti', 'Concepts'],
+  'trailers': ['trailers', 'Trailer', 'Trailers'],
+  'web event': ['webevent', 'Web Event', 'Web Event'],
+  'altro': ['altro', 'Altro', 'Other']
+};
+const MM_CHARACTER_FOLDERS = {
+  'drip marketing': ['personaggi_drip', 'Drip Marketing', 'Drip Marketing'],
+  'profile art': ['personaggi_profile', 'Profile Art (Tarocchi)', 'Profile Art (Tarot)'],
+  'hidden pages': ['personaggi_hidden', 'Pagine Segrete', 'Hidden Pages Art'],
+  'official art': ['personaggi_official', 'Official Art Personaggi', 'Official Character Art'],
+  'transparent art': ['personaggi_official', 'Official Art Personaggi', 'Official Character Art'],
+  'acquaintance intel': ['personaggi_intel', 'Acquaintance Intel', 'Acquaintance Intel'],
+  'concept design': ['personaggi_concept', 'Concept Design', 'Concept Design'],
+  'outfit art': ['personaggi_outfit', 'Outfit Art', 'Outfit Art']
+};
+const mmNorm = s => String(s || '').toLowerCase()
+  .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+  .replace(/^(art per|post ufficiali)\s+/, '').trim();
+function mmCategory(relDir) {
+  const parts = relDir.split('/').filter(Boolean);
+  if (mmNorm(parts[0]) === 'personaggi') return MM_CHARACTER_FOLDERS[mmNorm(parts[1])] || null;
+  return MM_FOLDERS[mmNorm(parts[0])] || null;
+}
 
-function scanMediaDir(dir, category, labelIt, labelEn) {
-  if (!fs.existsSync(dir)) return;
+const mmUnknown = new Set();
+function walkMedia(dir, relDir) {
   ls(dir, { withFileTypes: true }).forEach(f => {
-    if (f.isDirectory()) return;
+    const full = path.join(dir, f.name);
+    const relPath = relDir ? relDir + '/' + f.name : f.name;
+    if (f.isDirectory()) return walkMedia(full, relPath);
     if (f.name === 'index.md' || f.name.startsWith('.')) return;
+    if (!/\.(jpe?g|png|webp|gif)$/i.test(f.name)) return;
+    const cat = mmCategory(relDir);
+    if (!cat && relDir && !mmUnknown.has(relDir)) {
+      mmUnknown.add(relDir);
+      drift('categoria-asset-nuova', `Nuova cartella di asset: ${relDir}`, `_multimedia/${relDir}`,
+        'Cartella non mappata in sync_spvault.js: gli asset finiscono sotto "Altro". Aggiungila a MM_FOLDERS per una categoria propria.', '');
+    }
+    const [category, labelIt, labelEn] = cat || MM_FOLDERS.altro;
     const ext = path.extname(f.name).toUpperCase().replace('.', '');
     const baseName = path.basename(f.name, path.extname(f.name));
-    const src = rel(path.join(dir, f.name));
+    const src = rel(full);
     const tags = [category];
     baseName.toLowerCase().split(/[\s\-_]+/).forEach(w => { if (w.length > 2 && !tags.includes(w)) tags.push(w); });
     multimedia.push({
@@ -985,29 +1105,8 @@ function scanMediaDir(dir, category, labelIt, labelEn) {
     });
   });
 }
+walkMedia(mmDest, '');
 
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Eventi'), 'eventi', 'Art Eventi', 'Event Art');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Eventi/Release Countdown'), 'eventi', 'Art Eventi', 'Event Art');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Battlepass'), 'battlepass', 'Battlepass', 'Battle Pass');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Festività'), 'festivita', 'Festività', 'Holiday Art');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Fazioni'), 'fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Art Per Mappe'), 'fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Drip Marketing'), 'personaggi_drip', 'Drip Marketing', 'Drip Marketing');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Profile Art'), 'personaggi_profile', 'Profile Art (Tarocchi)', 'Profile Art (Tarot)');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Hidden Pages'), 'personaggi_hidden', 'Pagine Segrete', 'Hidden Pages Art');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Official Art'), 'personaggi_official', 'Official Art Personaggi', 'Official Character Art');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Acquaintance Intel'), 'personaggi_intel', 'Acquaintance Intel', 'Acquaintance Intel');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Web Event/Mystery Unveiled'), 'webevent', 'Web Event (Mystery Unveiled)', 'Web Event (Mystery Unveiled)');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti'), 'concetti', 'Concetti', 'Concepts');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti/Collective Nightmares'), 'concetti', 'Concetti', 'Concepts');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Concetti/Mind palace'), 'concetti', 'Concetti', 'Concepts');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Trailers'), 'trailers', 'Trailer', 'Trailers');
-// i trailer hanno una sottocartella per video (Secret Trailer, Cinderella...)
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Trailers/Cinderella'), 'trailers', 'Trailer', 'Trailers');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Trailers/Secret Trailer'), 'trailers', 'Trailer', 'Trailers');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Calendario Eventi'), 'eventi', 'Calendario Eventi', 'Patch Calendar');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Concept Design'), 'personaggi_concept', 'Concept Design', 'Concept Design');
-scanMediaDir(path.join(SITE_DIR, '_multimedia/Personaggi/Outfit Art'), 'personaggi_outfit', 'Outfit Art', 'Outfit Art');
 
 // trailer come asset video
 const trailersDir = path.join(repoContent, 'Post Ufficiali/Trailers/Presentazione Gioco');
@@ -1060,7 +1159,7 @@ if (mmUndated) log(`Novita: ${mmUndated} asset senza data propria, usata la data
 
 // 7. drift strutturale
 // 'Note Recenti' e 'Tag' sono indici generati dagli script del vault, non contenuto
-const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives']);
+const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives', 'Eventi Importanti', 'Sintesi Patch']);
 ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()).forEach(r => {
   if (!knownRoots.has(r)) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });
@@ -1090,15 +1189,6 @@ charFolders.forEach(name => {
   ls(cDir).filter(f => f.endsWith('.md')).forEach(f => scanHeadings(path.join(cDir, f)));
 });
 
-ls(mmDest, { withFileTypes: true }).forEach(d => {
-  if (d.isDirectory() && !KNOWN_MM_DIRS.has(d.name)) drift('categoria-asset-nuova', `Nuova categoria di asset: ${d.name}`, `_multimedia/${d.name}`, 'La cartella non è indicizzata in extractMultimedia: le immagini non compaiono in archivio.', '');
-});
-const personaggiMm = path.join(mmDest, 'Personaggi');
-if (fs.existsSync(personaggiMm)) {
-  ls(personaggiMm, { withFileTypes: true }).forEach(d => {
-    if (d.isDirectory() && !KNOWN_MM_DIRS.has('Personaggi/' + d.name)) drift('categoria-asset-nuova', `Nuova categoria di asset: Personaggi/${d.name}`, `_multimedia/Personaggi/${d.name}`, 'Sottocartella non indicizzata: le immagini non compaiono in archivio.', '');
-  });
-}
 
 // 8. validazione (bloccante)
 function validate() {
@@ -1165,6 +1255,8 @@ const archive = { version, generated_at: generatedAt, drift_count: DRIFT.length,
 // stesso conteggio.
 const ALLOW_DROP = ARGV.includes('--allow-drop');
 const PREV_KEY = { cases: 'id', npcs: 'id', dispatches: 'id', factions: 'name', lexicon: 'term', multimedia: 'src' };
+// un asset che cambia cartella nel vault non e' un asset perso: conta il nome file
+const prevKeyOf = (k, r) => k === 'multimedia' ? String(r.src || '').split('/').pop() : r[PREV_KEY[k]];
 let prevArchive = null;
 try {
   prevArchive = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'archive.json'), 'utf8'));
@@ -1175,8 +1267,8 @@ if (prevArchive) {
   const lost = [];
   for (const k of Object.keys(PREV_KEY)) {
     if (!Array.isArray(prevArchive[k])) continue;
-    const now = new Set((archive[k] || []).map(r => r[PREV_KEY[k]]));
-    const gone = prevArchive[k].map(r => r[PREV_KEY[k]]).filter(x => x && !now.has(x));
+    const now = new Set((archive[k] || []).map(r => prevKeyOf(k, r)));
+    const gone = prevArchive[k].map(r => prevKeyOf(k, r)).filter(x => x && !now.has(x));
     if (gone.length) lost.push(k + ': -' + gone.length + ' (' + gone.slice(0, 6).join(', ') + (gone.length > 6 ? ', ...' : '') + ')');
   }
   if (lost.length) {
