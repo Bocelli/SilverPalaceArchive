@@ -156,7 +156,7 @@ function contentChanged() {
     const out = execFileSync('git', ['diff', '--name-only', 'HEAD~1', 'HEAD'], { cwd: ROOT, encoding: 'utf8' });
     const files = out.split('\n').map((s) => s.trim()).filter(Boolean);
     if (!files.length) return true;
-    const stateFiles = new Set(['data/vault-alert.json', 'data/guides-status.json']);
+    const stateFiles = new Set(['data/vault-alert.json', 'data/guides-status.json', 'status.html']);
     return files.some((f) => !stateFiles.has(f));
   } catch (_) {
     return true;

@@ -156,9 +156,20 @@ async function main() {
       text: 'il feed YouTube non risponde: le guide restano ferme (' + guidesStatus.feed_error + ')',
     });
   }
+  // Una guida tolta o privata lascia un video morto nella pagina Guide. La chiave
+  // contiene gli id, cosi' una guida diversa che muore avvisa di nuovo.
+  const dead = Array.isArray(guidesStatus.dead) ? guidesStatus.dead : [];
+  if (dead.length) {
+    const names = dead.slice(0, 3).map((d) => '«' + (d.title || d.youtube_id || '?') + '»' + (d.why ? ' (' + d.why + ')' : ''));
+    problems.push({
+      key: 'dead:' + dead.map((d) => d.youtube_id || d.id || '').sort().join(','),
+      text: (dead.length === 1 ? 'una guida non e\' piu\' raggiungibile su YouTube: ' : dead.length + ' guide non sono piu\' raggiungibili su YouTube: ')
+        + names.join(', ') + (dead.length > 3 ? ' e altre ' + (dead.length - 3) : ''),
+    });
+  }
 
   console.log('[vault] ultimo merge: ' + (lastRun ? (lastRun.conclusion || lastRun.status) : '?')
-    + ' | indietro: ' + behindBy + ' | guide: ' + (guidesStatus.feed_error ? 'feed ko' : 'ok')
+    + ' | indietro: ' + behindBy + ' | guide: ' + (guidesStatus.feed_error ? 'feed ko' : (dead.length ? dead.length + ' morte' : 'ok'))
     + (siteNote ? ' | ' + siteNote : '')
     + ' | problemi: ' + (problems.map((p) => p.key).join(', ') || 'nessuno'));
 
@@ -206,6 +217,9 @@ function selfTest() {
     ['problema risolto: esce dallo stato', [], aged({ key: 'red', age: H }), []],
     ['guida ko nuovo', [P('guides')], {}, ['guides:new']],
     ['guida ko da 25 ore', [P('guides')], aged({ key: 'guides', age: 25 * H }), ['guides:reminder']],
+    ['video morto nuovo', [P('dead:abc,def')], {}, ['dead:abc,def:new']],
+    ['video morto gia segnalato', [P('dead:abc,def')], aged({ key: 'dead:abc,def', age: H }), []],
+    ['muore un altro video', [P('dead:abc,def,ghi')], aged({ key: 'dead:abc,def', age: H }), ['dead:abc,def,ghi:new']],
   ];
   let bad = 0;
   for (const [name, problems, state, want] of cases) {
