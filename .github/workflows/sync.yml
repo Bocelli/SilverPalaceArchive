@@ -108,6 +108,17 @@ jobs:
       - name: Sync guide YouTube
         run: node tools/sync_guides.js
 
+      # Il fork puo' restare indietro (merge fallito o run saltato) e il sito resta
+      # fermo: un messaggio quando il guasto comincia, poi un promemoria al giorno.
+      # Prima del commit: lo stato dell'avviso (data/vault-alert.json) va committato.
+      - name: Controlla il fork del vault
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node tools/check_vault_merge.js || true
+
       - name: Commit e push su main e gh-pages
         id: push
         env:
@@ -163,16 +174,6 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: node tools/notify_telegram.js --status success
-
-      # Il merge del fork puo' fallire (conflitto) e il sito resta fermo: un
-      # messaggio quando il guasto comincia, non a ogni run.
-      - name: Controlla il merge del fork del vault
-        if: always()
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: node tools/check_vault_merge.js || true
 
       - name: Notifica Telegram (errore)
         if: failure()

@@ -161,11 +161,13 @@ function failureMessage() {
 // Il fork del vault e' la sorgente del sito: se il merge con l'originale fallisce
 // (di solito per un conflitto) il sito resta fermo sul contenuto vecchio.
 function vaultMessage() {
+  // il testo lo costruisce tools/check_vault_merge.js (run rosso, fork indietro,
+  // promemoria): qui si invia soltanto
+  if (process.env.VAULT_MSG) return process.env.VAULT_MSG;
   return [
-    'Merge del vault fallito — ' + utcNow(),
+    'Problema con il vault — ' + utcNow(),
     '',
     'Il fork Bocelli/SPVault non si e allineato a catalystzzz/SPVault: il sito resta sul contenuto vecchio.',
-    'Di solito e un conflitto: aprilo e risolvilo.',
     LINK || runUrl(),
   ].join('\n');
 }
