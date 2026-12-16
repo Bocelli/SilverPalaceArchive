@@ -10,7 +10,7 @@
     "factions": 12,
     "lexicon": 43,
     "multimedia": 227,
-    "guides": 9
+    "guides": 10
   },
   "cases": [
     {
@@ -6200,6 +6200,13 @@
       "tappa": 9,
       "published_at": "2026-12-16",
       "youtube_id": "5uWLKR2_I0w"
+    },
+    {
+      "id": "silver-palace-prima-volta-nell-hilbert-hotel",
+      "title": "Silver Palace: Prima volta nell'Hilbert Hotel!",
+      "tappa": 10,
+      "published_at": "2026-12-16",
+      "youtube_id": "eK4l-NWJNVQ"
     }
   ]
 }
