@@ -38,7 +38,7 @@ function decodeEntities(s) {
     .replace(/&amp;/g, '&');
 }
 
-function fetchText(url) {
+function fetchOnce(url) {
   return new Promise((resolve, reject) => {
     https.get(url, { headers: { 'User-Agent': 'Mozilla/5.0 (compatible; SilveriumDB/1.0)' } }, (res) => {
       if (res.statusCode !== 200) { reject(new Error('HTTP ' + res.statusCode)); res.resume(); return; }
@@ -48,6 +48,29 @@ function fetchText(url) {
       res.on('end', () => resolve(body));
     }).on('error', reject);
   });
+}
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+// Un 503 o un errore di rete capita (YouTube rifiuta gli indirizzi dei runner di
+// GitHub): prima di dire che il feed non risponde rifaccio la richiesta con una
+// pausa. Un 404 invece e' definitivo e non si ritenta.
+const RETRY_WAITS = [5000, 15000];
+
+async function fetchText(url) {
+  let last;
+  for (let i = 0; i <= RETRY_WAITS.length; i++) {
+    try {
+      return await fetchOnce(url);
+    } catch (err) {
+      last = err;
+      const msg = String((err && err.message) || '');
+      const retryable = /^HTTP (5\d\d|429)$/.test(msg) || !/^HTTP \d+$/.test(msg);
+      if (!retryable || i === RETRY_WAITS.length) break;
+      await sleep(RETRY_WAITS[i]);
+    }
+  }
+  throw last;
 }
 
 function loadFeed(src) {
