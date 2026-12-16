@@ -82,9 +82,12 @@ function loadFeed(src) {
 // che scrive "Made with Restream. Livestream on 30+ platforms..." in testa alla
 // descrizione. Questo segnale arriva anche dal runner di GitHub, dove la pagina del
 // video a volte non ha il player: li' il filtro sulla pagina non vedeva niente.
+// Appena parte la diretta pero' il feed puo' non avere ancora il marchio Restream,
+// quindi vale anche la parola "Live" nel titolo.
 const LIVE_MARK = /restream\.io|made with restream|livestream on \d+/i;
+const LIVE_TITLE = /\blive\b|\bdiretta\b|\blivestream\b/i;
 function isLiveDesc(v) {
-  return LIVE_MARK.test(v.desc || '');
+  return LIVE_MARK.test(v.desc || '') || LIVE_TITLE.test(v.title || '');
 }
 
 // Seconda rete, solo prove positive: la pagina dice "isLiveContent":true anche a
