@@ -10,7 +10,7 @@
     "factions": 12,
     "lexicon": 43,
     "multimedia": 227,
-    "guides": 11
+    "guides": 12
   },
   "cases": [
     {
@@ -6214,6 +6214,13 @@
       "tappa": 11,
       "published_at": "2026-12-16",
       "youtube_id": "KwVEPQI_NoA"
+    },
+    {
+      "id": "silver-palace-esplorazione-e-continuiamo-la-storia-live-6-pa",
+      "title": "Silver Palace:  Esplorazione e Continuiamo la storia! Live 6 [Patch 1.0]",
+      "tappa": 12,
+      "published_at": "2026-12-16",
+      "youtube_id": "HVeToVZE7os"
     }
   ]
 }
