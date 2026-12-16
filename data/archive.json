@@ -10,7 +10,7 @@
     "factions": 12,
     "lexicon": 43,
     "multimedia": 227,
-    "guides": 10
+    "guides": 11
   },
   "cases": [
     {
@@ -6207,6 +6207,13 @@
       "tappa": 10,
       "published_at": "2026-12-16",
       "youtube_id": "eK4l-NWJNVQ"
+    },
+    {
+      "id": "silver-palace-dubbi-sui-vari-shop-e-banner-quattro-chiaccher",
+      "title": "Silver Palace: Dubbi sui vari Shop e Banner! Quattro chiacchere su cosa faccio",
+      "tappa": 11,
+      "published_at": "2026-12-16",
+      "youtube_id": "KwVEPQI_NoA"
     }
   ]
 }
