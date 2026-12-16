@@ -10,7 +10,7 @@
     "factions": 12,
     "lexicon": 43,
     "multimedia": 227,
-    "guides": 7
+    "guides": 9
   },
   "cases": [
     {
@@ -6186,6 +6186,20 @@
       "tappa": 7,
       "published_at": "2026-12-14",
       "youtube_id": "nUeRG0hpSmU"
+    },
+    {
+      "id": "silver-palace-quante-gratia-endgame-sbloccato",
+      "title": "Silver Palace: Quante Gratia? Endgame Sbloccato!",
+      "tappa": 8,
+      "published_at": "2026-12-16",
+      "youtube_id": "QBTaVizbjhY"
+    },
+    {
+      "id": "silver-palace-storia-playthrough-parte-1-patch-1-0",
+      "title": "Silver Palace:  Storia Playthrough (Parte 1) [Patch 1.0]",
+      "tappa": 9,
+      "published_at": "2026-12-16",
+      "youtube_id": "5uWLKR2_I0w"
     }
   ]
 }
