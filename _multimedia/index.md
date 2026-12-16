@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (220 file in 29 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (222 file in 29 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -525,8 +525,12 @@ Raccolta organizzata dei file multimediali presenti nel database (220 file in 29
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Personaggi/Official Art</span><span class="sp-media-count">4 file</span></summary>
+  <summary><span class="sp-media-folder-name">Personaggi/Official Art</span><span class="sp-media-count">6 file</span></summary>
   <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/official-art/ashley-launch-celebration.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/ashley-launch-celebration.webp" alt="Ashley Launch Celebration.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Ashley Launch Celebration.webp">Ashley Launch Celebration.webp</div>
+    </a>
     <a href="/_multimedia/personaggi/official-art/cynthia-sky-art.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/cynthia-sky-art.jpg" alt="Cynthia Sky Art.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Cynthia Sky Art.jpg">Cynthia Sky Art.jpg</div>
@@ -538,6 +542,10 @@ Raccolta organizzata dei file multimediali presenti nel database (220 file in 29
     <a href="/_multimedia/personaggi/official-art/detective-field-manual.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/detective-field-manual.webp" alt="Detective Field Manual.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Detective Field Manual.webp">Detective Field Manual.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/official-art/gratia-launch-celeb.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/gratia-launch-celeb.webp" alt="Gratia Launch Celeb.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Gratia Launch Celeb.webp">Gratia Launch Celeb.webp</div>
     </a>
     <a href="/_multimedia/personaggi/official-art/gratia-moonlight-post.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/gratia-moonlight-post.jpg" alt="Gratia Moonlight Post.jpg" loading="lazy" /></div>
