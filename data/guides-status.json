@@ -3,5 +3,6 @@
   "last_tappa": 7,
   "last_title": "Guide a Silver Palace: Cinderella",
   "last_published_at": "2026-12-14",
-  "dead": []
+  "dead": [],
+  "feed_error": "HTTP 503"
 }
