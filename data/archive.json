@@ -10,7 +10,7 @@
     "factions": 12,
     "lexicon": 43,
     "multimedia": 229,
-    "guides": 12
+    "guides": 13
   },
   "cases": [
     {
@@ -6273,6 +6273,13 @@
       "tappa": 12,
       "published_at": "2026-12-17",
       "youtube_id": "gj_Wk07g6Os"
+    },
+    {
+      "id": "silver-palace-quest-di-gratia-playthrough-patch-1-0",
+      "title": "Silver Palace:  Quest di Gratia Playthrough [Patch 1.0]",
+      "tappa": 13,
+      "published_at": "2026-12-17",
+      "youtube_id": "wSFsAXjI3qI"
     }
   ]
 }
