@@ -10,7 +10,7 @@
     "factions": 12,
     "lexicon": 43,
     "multimedia": 229,
-    "guides": 11
+    "guides": 12
   },
   "cases": [
     {
@@ -6266,6 +6266,13 @@
       "tappa": 11,
       "published_at": "2026-12-16",
       "youtube_id": "KwVEPQI_NoA"
+    },
+    {
+      "id": "silver-palace-storia-playthrough-parte-2-patch-1-0",
+      "title": "Silver Palace:  Storia Playthrough (Parte 2) [Patch 1.0]",
+      "tappa": 12,
+      "published_at": "2026-12-17",
+      "youtube_id": "gj_Wk07g6Os"
     }
   ]
 }
