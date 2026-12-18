@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (222 file in 29 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (224 file in 29 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -173,8 +173,12 @@ Raccolta organizzata dei file multimediali presenti nel database (222 file in 29
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Fazioni</span><span class="sp-media-count">2 file</span></summary>
+  <summary><span class="sp-media-folder-name">Fazioni</span><span class="sp-media-count">3 file</span></summary>
   <div class="sp-media-grid">
+    <a href="/_multimedia/fazioni/oz-school-of-metallurgy-art.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/oz-school-of-metallurgy-art.webp" alt="Oz School of Metallurgy Art.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Oz School of Metallurgy Art.webp">Oz School of Metallurgy Art.webp</div>
+    </a>
     <a href="/_multimedia/fazioni/river-constabulary-art.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/fazioni/river-constabulary-art.jpg" alt="River Constabulary Art.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="River Constabulary Art.jpg">River Constabulary Art.jpg</div>
@@ -525,7 +529,7 @@ Raccolta organizzata dei file multimediali presenti nel database (222 file in 29
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Personaggi/Official Art</span><span class="sp-media-count">6 file</span></summary>
+  <summary><span class="sp-media-folder-name">Personaggi/Official Art</span><span class="sp-media-count">7 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/personaggi/official-art/ashley-launch-celebration.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/ashley-launch-celebration.webp" alt="Ashley Launch Celebration.webp" loading="lazy" /></div>
@@ -550,6 +554,10 @@ Raccolta organizzata dei file multimediali presenti nel database (222 file in 29
     <a href="/_multimedia/personaggi/official-art/gratia-moonlight-post.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/gratia-moonlight-post.jpg" alt="Gratia Moonlight Post.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Gratia Moonlight Post.jpg">Gratia Moonlight Post.jpg</div>
+    </a>
+    <a href="/_multimedia/personaggi/official-art/rex-launch-celebration.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/rex-launch-celebration.webp" alt="Rex Launch Celebration.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Rex Launch Celebration.webp">Rex Launch Celebration.webp</div>
     </a>
   </div>
 </details>

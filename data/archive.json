@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_5fa02d25a899",
-  "vault_sha": "8e20892e0bce7a0053f16e84c64890e04ebd6990",
-  "generated_at": "2026-12-16T19:30:26.680Z",
+  "version": "spvault_sync_fcba6075831f",
+  "vault_sha": "fc467a88dea0bdd59f381b99c1bdc48cd552dfa5",
+  "generated_at": "2026-12-18T00:01:33.993Z",
   "drift_count": 1,
   "counts": {
     "cases": 21,
@@ -9,7 +9,7 @@
     "dispatches": 30,
     "factions": 12,
     "lexicon": 43,
-    "multimedia": 229,
+    "multimedia": 231,
     "guides": 13
   },
   "cases": [
@@ -754,12 +754,12 @@
       "profile_img": "_multimedia/Personaggi/Profile Art/Rex Profile Art.jpg",
       "thumb": "_thumbs/Personaggi/Profile Art/Rex Profile Art.jpg",
       "thumb_hidden": "",
-      "thumb_official": "",
+      "thumb_official": "_thumbs/Personaggi/Official Art/Rex Launch Celebration.jpg",
       "hidden_img": "",
       "hidden_imgs": [],
       "intel_img": "",
       "intel_imgs": [],
-      "official_art": "",
+      "official_art": "_multimedia/Personaggi/Official Art/Rex Launch Celebration.webp",
       "trailer_url": "",
       "extra_videos": [],
       "x_url": "",
@@ -971,16 +971,17 @@
       "id": "disp_13",
       "title": "Silver Palace launch celebration",
       "type": "Annuncio Ufficiale",
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "desc_en": "",
       "desc_it": "",
-      "changed_at": "2026-12-16",
+      "changed_at": "2026-12-18",
       "cover_img": "_multimedia/Personaggi/Official Art/Ashley Launch Celebration.webp",
       "thumb": "_thumbs/Personaggi/Official Art/Ashley Launch Celebration.jpg",
       "link": "",
       "tags": [
         "ashley",
-        "gratia"
+        "gratia",
+        "rex"
       ]
     },
     {
@@ -1487,11 +1488,11 @@
     {
       "name": "Oz School of Metallurgy",
       "alias": "",
-      "desc_it": "",
-      "desc_en": "",
-      "banner": "",
-      "thumb": "",
-      "changed_at": "2026-11-21",
+      "desc_it": "La Scuola di Metallurgia di Oz vanta una storia lunga e ricca di vicende; fu fondata durante il regno della Regina Mary. La leggenda narra che quattro filosofi, ciascuno portatore di ideali differenti, abbiano dato vita a quattro distinti collegi, i quali, col tempo, si sono uniti per formare la scuola così come la conosciamo oggi.\n\nL'istituto è specializzato nello studio del Silverium e ha formato numerosi e straordinari \"sintonizzatori d'argento\" (Silvertuner). Gli studenti volgono lo sguardo altrove, con gli occhi colmi di una meraviglia giovanile, mentre il mondo che li circonda e il loro stesso io devono ancora prendere forma. Rivolgono un'occhiata fugace a quel mistero che chiamiamo \"futuro\": quale sorta di individuo emergerà, alla fine, dall'interno dell'alambicco?",
+      "desc_en": "With a long and storied history, the Oz School of Metallurgy was founded during the reign of Queen Mary. Legend has it that four philosophers, each with differing ideals, established four separate colleges, which eventually came together to form the school as we know it today. The school specialises in the study of Silverium, nurturing many exceptional Silvertuners. The students look up, their eyes filled with youthful wonder, their surroundings and inner selves yet to take shape. They cast a fleeting glance towards the mystery known as the \"future\"—what manner of self shall emerge from within the flask?",
+      "banner": "_multimedia/Fazioni/Oz School of Metallurgy Art.webp",
+      "thumb": "_thumbs/Fazioni/Oz School of Metallurgy Art.jpg",
+      "changed_at": "2026-12-18",
       "tags": [
         "ozschoolofmetallurgy"
       ]
@@ -2698,6 +2699,24 @@
     },
     {
       "id": "mm_36",
+      "title": "Oz School of Metallurgy Art",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Fazioni/Oz School of Metallurgy Art.webp",
+      "thumb": "_thumbs/Fazioni/Oz School of Metallurgy Art.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "school",
+        "metallurgy",
+        "art"
+      ],
+      "changed_at": "2026-12-18"
+    },
+    {
+      "id": "mm_37",
       "title": "River Constabulary Art",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2715,7 +2734,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_37",
+      "id": "mm_38",
       "title": "Sede STATS",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2732,7 +2751,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_38",
+      "id": "mm_39",
       "title": "Stats Faction Art",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2750,7 +2769,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_39",
+      "id": "mm_40",
       "title": "Evermore-1797326935575",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2767,7 +2786,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_40",
+      "id": "mm_41",
       "title": "Evermore-1797326954328",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2784,7 +2803,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_41",
+      "id": "mm_42",
       "title": "Evermore-1797326958864",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2801,7 +2820,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_42",
+      "id": "mm_43",
       "title": "Evermore-1797327095392",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2818,7 +2837,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_43",
+      "id": "mm_44",
       "title": "Evermore-1797327165630",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2835,7 +2854,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_44",
+      "id": "mm_45",
       "title": "Evermore-1797327185250",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2852,7 +2871,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_45",
+      "id": "mm_46",
       "title": "Gravelkin Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2869,7 +2888,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_46",
+      "id": "mm_47",
       "title": "Gravelkin Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2886,7 +2905,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_47",
+      "id": "mm_48",
       "title": "Gravelkin Live 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2903,7 +2922,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_48",
+      "id": "mm_49",
       "title": "Gravelkin Live 4",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2920,7 +2939,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_49",
+      "id": "mm_50",
       "title": "High Peers Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2938,7 +2957,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_50",
+      "id": "mm_51",
       "title": "High Peers Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2956,7 +2975,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_51",
+      "id": "mm_52",
       "title": "High Peers Live 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2974,7 +2993,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_52",
+      "id": "mm_53",
       "title": "High Peers Live 5",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2992,7 +3011,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_53",
+      "id": "mm_54",
       "title": "High Peers live 7",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3010,7 +3029,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_54",
+      "id": "mm_55",
       "title": "High Peers live 8",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3028,7 +3047,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_55",
+      "id": "mm_56",
       "title": "High Peers live 9",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3046,7 +3065,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_56",
+      "id": "mm_57",
       "title": "Gourmet Market",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3063,7 +3082,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_57",
+      "id": "mm_58",
       "title": "High Peers e Spinotrodes",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3081,7 +3100,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_58",
+      "id": "mm_59",
       "title": "Incinerator Abyss",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3098,7 +3117,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_59",
+      "id": "mm_60",
       "title": "Ispirazione Silvernia",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3115,7 +3134,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_60",
+      "id": "mm_61",
       "title": "Silvernia Map 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3132,7 +3151,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_61",
+      "id": "mm_62",
       "title": "Silvernia Map 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3149,7 +3168,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_62",
+      "id": "mm_63",
       "title": "Silvernia Map 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3166,7 +3185,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_63",
+      "id": "mm_64",
       "title": "Silvernia Map 4",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3183,7 +3202,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_64",
+      "id": "mm_65",
       "title": "Toroid Spine Traid Fair",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3202,7 +3221,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_65",
+      "id": "mm_66",
       "title": "Verdant Vale Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3220,7 +3239,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_66",
+      "id": "mm_67",
       "title": "Verdant Vale Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3238,7 +3257,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_67",
+      "id": "mm_68",
       "title": "Bunsen Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3256,7 +3275,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_68",
+      "id": "mm_69",
       "title": "Cinderella Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3274,7 +3293,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_69",
+      "id": "mm_70",
       "title": "Cordelia Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3292,7 +3311,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_70",
+      "id": "mm_71",
       "title": "Feys Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3310,7 +3329,7 @@
       "changed_at": "2026-11-24"
     },
     {
-      "id": "mm_71",
+      "id": "mm_72",
       "title": "Morgane Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3328,7 +3347,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_72",
+      "id": "mm_73",
       "title": "Red Rose Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3347,7 +3366,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_73",
+      "id": "mm_74",
       "title": "Skink Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3365,7 +3384,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_74",
+      "id": "mm_75",
       "title": "Susan Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3383,7 +3402,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_75",
+      "id": "mm_76",
       "title": "Tinsley Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3401,7 +3420,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_76",
+      "id": "mm_77",
       "title": "Detective Concept Design 1",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3419,7 +3438,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_77",
+      "id": "mm_78",
       "title": "Detective Concept Design 2",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3437,7 +3456,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_78",
+      "id": "mm_79",
       "title": "Detective Concept Design 3",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3455,7 +3474,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_79",
+      "id": "mm_80",
       "title": "Detective Concept Design",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3473,7 +3492,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_80",
+      "id": "mm_81",
       "title": "Alf Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3491,7 +3510,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_81",
+      "id": "mm_82",
       "title": "Argos Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3509,7 +3528,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_82",
+      "id": "mm_83",
       "title": "Bentham Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3527,7 +3546,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_83",
+      "id": "mm_84",
       "title": "Bunsen Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3545,7 +3564,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_84",
+      "id": "mm_85",
       "title": "Captain Kaboom Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3564,7 +3583,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_85",
+      "id": "mm_86",
       "title": "Cinderella Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3582,7 +3601,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_86",
+      "id": "mm_87",
       "title": "Cordelia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3600,7 +3619,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_87",
+      "id": "mm_88",
       "title": "Cynthia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3618,7 +3637,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_88",
+      "id": "mm_89",
       "title": "Detective F Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3636,7 +3655,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_89",
+      "id": "mm_90",
       "title": "Detective M Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3654,7 +3673,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_90",
+      "id": "mm_91",
       "title": "Detective Primo Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3673,7 +3692,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_91",
+      "id": "mm_92",
       "title": "Feys Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3691,7 +3710,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_92",
+      "id": "mm_93",
       "title": "Firtho Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3709,7 +3728,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_93",
+      "id": "mm_94",
       "title": "Gratia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3727,7 +3746,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_94",
+      "id": "mm_95",
       "title": "Grimm Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3745,7 +3764,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_95",
+      "id": "mm_96",
       "title": "Gucia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3763,7 +3782,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_96",
+      "id": "mm_97",
       "title": "Lorin Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3781,7 +3800,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_97",
+      "id": "mm_98",
       "title": "Morgane Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3799,7 +3818,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_98",
+      "id": "mm_99",
       "title": "Red Rose Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3818,7 +3837,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_99",
+      "id": "mm_100",
       "title": "Rex Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3836,7 +3855,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_100",
+      "id": "mm_101",
       "title": "Sking Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3854,7 +3873,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_101",
+      "id": "mm_102",
       "title": "Susan Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3872,7 +3891,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_102",
+      "id": "mm_103",
       "title": "Tinsley Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3890,7 +3909,7 @@
       "changed_at": "2026-11-18"
     },
     {
-      "id": "mm_103",
+      "id": "mm_104",
       "title": "Alf Hidden pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -3908,7 +3927,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_104",
+      "id": "mm_105",
       "title": "Cynthia Hidden Pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -3926,7 +3945,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_105",
+      "id": "mm_106",
       "title": "Detective Hidden Pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -3944,7 +3963,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_106",
+      "id": "mm_107",
       "title": "Detective Hidden page 2",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -3962,7 +3981,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_107",
+      "id": "mm_108",
       "title": "Ashley Launch Celebration",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -3977,10 +3996,10 @@
         "launch",
         "celebration"
       ],
-      "changed_at": "2026-12-16"
+      "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_108",
+      "id": "mm_109",
       "title": "Cynthia Sky Art",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -3998,7 +4017,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_109",
+      "id": "mm_110",
       "title": "Detective Field Manual 2",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4016,7 +4035,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_110",
+      "id": "mm_111",
       "title": "Detective Field Manual",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4034,7 +4053,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_111",
+      "id": "mm_112",
       "title": "Gratia Launch Celeb",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4052,7 +4071,7 @@
       "changed_at": "2026-12-16"
     },
     {
-      "id": "mm_112",
+      "id": "mm_113",
       "title": "Gratia Moonlight Post",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4070,7 +4089,25 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_113",
+      "id": "mm_114",
+      "title": "Rex Launch Celebration",
+      "category": "personaggi_official",
+      "category_label_it": "Official Art Personaggi",
+      "category_label_en": "Official Character Art",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Official Art/Rex Launch Celebration.webp",
+      "thumb": "_thumbs/Personaggi/Official Art/Rex Launch Celebration.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_official",
+        "rex",
+        "launch",
+        "celebration"
+      ],
+      "changed_at": "2026-12-18"
+    },
+    {
+      "id": "mm_115",
       "title": "Ashley Night of Enchantment",
       "category": "personaggi_outfit",
       "category_label_it": "Outfit Art",
@@ -4088,7 +4125,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_114",
+      "id": "mm_116",
       "title": "Alf Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4106,7 +4143,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_115",
+      "id": "mm_117",
       "title": "Argos Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4124,7 +4161,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_116",
+      "id": "mm_118",
       "title": "Bentham Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4142,7 +4179,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_117",
+      "id": "mm_119",
       "title": "Bunsen Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4160,7 +4197,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_118",
+      "id": "mm_120",
       "title": "Captain Kaboom Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4179,7 +4216,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_119",
+      "id": "mm_121",
       "title": "Cinderella Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4197,7 +4234,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_120",
+      "id": "mm_122",
       "title": "Cordelia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4215,7 +4252,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_121",
+      "id": "mm_123",
       "title": "Cynthia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4233,7 +4270,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_122",
+      "id": "mm_124",
       "title": "Detective F Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4251,7 +4288,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_123",
+      "id": "mm_125",
       "title": "Detective M Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4269,7 +4306,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_124",
+      "id": "mm_126",
       "title": "Feys Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4287,7 +4324,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_125",
+      "id": "mm_127",
       "title": "Firtho Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4305,7 +4342,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_126",
+      "id": "mm_128",
       "title": "Gratia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4323,7 +4360,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_127",
+      "id": "mm_129",
       "title": "Grimm Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4341,7 +4378,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_128",
+      "id": "mm_130",
       "title": "Gucia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4359,7 +4396,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_129",
+      "id": "mm_131",
       "title": "Lorin Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4377,7 +4414,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_130",
+      "id": "mm_132",
       "title": "Morgane Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4395,7 +4432,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_131",
+      "id": "mm_133",
       "title": "Red Rose Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4414,7 +4451,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_132",
+      "id": "mm_134",
       "title": "Rex Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4432,7 +4469,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_133",
+      "id": "mm_135",
       "title": "Skink Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4450,7 +4487,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_134",
+      "id": "mm_136",
       "title": "Susan Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4468,7 +4505,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_135",
+      "id": "mm_137",
       "title": "Tinsley Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4486,7 +4523,7 @@
       "changed_at": "2026-11-18"
     },
     {
-      "id": "mm_136",
+      "id": "mm_138",
       "title": "Alf",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4502,7 +4539,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_137",
+      "id": "mm_139",
       "title": "Argos",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4518,7 +4555,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_138",
+      "id": "mm_140",
       "title": "Bentham",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4534,7 +4571,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_139",
+      "id": "mm_141",
       "title": "Captain Kaboom",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4551,7 +4588,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_140",
+      "id": "mm_142",
       "title": "Cinderella",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4567,7 +4604,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_141",
+      "id": "mm_143",
       "title": "Cinthia II",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4583,7 +4620,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_142",
+      "id": "mm_144",
       "title": "Cordelia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4599,7 +4636,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_143",
+      "id": "mm_145",
       "title": "Detective F",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4615,7 +4652,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_144",
+      "id": "mm_146",
       "title": "Detective M",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4631,7 +4668,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_145",
+      "id": "mm_147",
       "title": "Feys",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4647,7 +4684,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_146",
+      "id": "mm_148",
       "title": "Firtho",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4663,7 +4700,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_147",
+      "id": "mm_149",
       "title": "Gratia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4679,7 +4716,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_148",
+      "id": "mm_150",
       "title": "Grimm",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4695,7 +4732,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_149",
+      "id": "mm_151",
       "title": "Gucia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4711,7 +4748,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_150",
+      "id": "mm_152",
       "title": "Lorin",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4727,7 +4764,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_151",
+      "id": "mm_153",
       "title": "Morgane",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4743,7 +4780,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_152",
+      "id": "mm_154",
       "title": "Red Rose",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4760,7 +4797,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_153",
+      "id": "mm_155",
       "title": "Rex",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4776,7 +4813,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_154",
+      "id": "mm_156",
       "title": "Skink",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4792,7 +4829,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_155",
+      "id": "mm_157",
       "title": "Susan",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4808,7 +4845,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_156",
+      "id": "mm_158",
       "title": "Tinsley",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4824,7 +4861,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_157",
+      "id": "mm_159",
       "title": "20 Milioni Pre REG",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4842,7 +4879,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_158",
+      "id": "mm_160",
       "title": "4 Milioni PRE REG",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4860,7 +4897,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_159",
+      "id": "mm_161",
       "title": "Anime EXPO 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4878,7 +4915,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_160",
+      "id": "mm_162",
       "title": "Beta Test Artwork Clean",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4897,7 +4934,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_161",
+      "id": "mm_163",
       "title": "Beta Test Artwork",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4915,7 +4952,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_162",
+      "id": "mm_164",
       "title": "Beta Test End",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4933,7 +4970,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_163",
+      "id": "mm_165",
       "title": "Gamescom 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4950,7 +4987,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_164",
+      "id": "mm_166",
       "title": "Global Pre Reg Art",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4969,7 +5006,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_165",
+      "id": "mm_167",
       "title": "Japan EXPO 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -4987,7 +5024,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_166",
+      "id": "mm_168",
       "title": "Official Launch Special Preview",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5006,7 +5043,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_167",
+      "id": "mm_169",
       "title": "Pre Download",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5023,7 +5060,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_168",
+      "id": "mm_170",
       "title": "10 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5039,7 +5076,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_169",
+      "id": "mm_171",
       "title": "3 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5055,7 +5092,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_170",
+      "id": "mm_172",
       "title": "5 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5071,7 +5108,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_171",
+      "id": "mm_173",
       "title": "7 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5087,7 +5124,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_172",
+      "id": "mm_174",
       "title": "Annuncio Live 1.0",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5105,7 +5142,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_173",
+      "id": "mm_175",
       "title": "Thailand Gameshow 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5123,7 +5160,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_174",
+      "id": "mm_176",
       "title": "April Fool Alf",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -5141,7 +5178,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_175",
+      "id": "mm_177",
       "title": "Halloween 2026",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -5158,7 +5195,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_176",
+      "id": "mm_178",
       "title": "Sintesi 1.0 Parte 1",
       "category": "eventi",
       "category_label_it": "Sintesi Patch",
@@ -5173,10 +5210,10 @@
         "1.0",
         "parte"
       ],
-      "changed_at": "2026-12-16"
+      "changed_at": "2026-12-17"
     },
     {
-      "id": "mm_177",
+      "id": "mm_179",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087263283",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5198,7 +5235,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_178",
+      "id": "mm_180",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087267692",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5220,7 +5257,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_179",
+      "id": "mm_181",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087271267",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5242,7 +5279,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_180",
+      "id": "mm_182",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087274574",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5264,7 +5301,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_181",
+      "id": "mm_183",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087278060",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5286,7 +5323,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_182",
+      "id": "mm_184",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087280227",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5308,7 +5345,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_183",
+      "id": "mm_185",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087282649",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5330,7 +5367,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_184",
+      "id": "mm_186",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087284766",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5352,7 +5389,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_185",
+      "id": "mm_187",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087288245",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5374,7 +5411,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_186",
+      "id": "mm_188",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087292281",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5396,7 +5433,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_187",
+      "id": "mm_189",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087295708",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5418,7 +5455,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_188",
+      "id": "mm_190",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087298276",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5440,7 +5477,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_189",
+      "id": "mm_191",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087301993",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5462,7 +5499,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_190",
+      "id": "mm_192",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087304718",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5484,7 +5521,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_191",
+      "id": "mm_193",
       "title": "Cinderella DEMO-1797087825008",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5502,7 +5539,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_192",
+      "id": "mm_194",
       "title": "Cinderella DEMO-1797087829962",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5520,7 +5557,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_193",
+      "id": "mm_195",
       "title": "Cinderella DEMO-1797087829963",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5538,7 +5575,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_194",
+      "id": "mm_196",
       "title": "Cinderella DEMO-1797087840584",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5556,7 +5593,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_195",
+      "id": "mm_197",
       "title": "Cinderella DEMO-1797087846149",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5574,7 +5611,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_196",
+      "id": "mm_198",
       "title": "Cinderella DEMO-1797087846150",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5592,7 +5629,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_197",
+      "id": "mm_199",
       "title": "Cinderella DEMO-1797087851786",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5610,7 +5647,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_198",
+      "id": "mm_200",
       "title": "Cinderella DEMO-1797087859765",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5628,7 +5665,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_199",
+      "id": "mm_201",
       "title": "Cinderella DEMO-1797087859766",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5646,7 +5683,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_200",
+      "id": "mm_202",
       "title": "Cinderella DEMO-1797087877827",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5664,7 +5701,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_201",
+      "id": "mm_203",
       "title": "Cinderella DEMO-1797087891505",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5682,7 +5719,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_202",
+      "id": "mm_204",
       "title": "Cinderella DEMO-1797087893564",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5700,7 +5737,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_203",
+      "id": "mm_205",
       "title": "Cinderella DEMO-1797087895684",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5718,7 +5755,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_204",
+      "id": "mm_206",
       "title": "Cinderella DEMO-1797087899694",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5736,7 +5773,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_205",
+      "id": "mm_207",
       "title": "Cinderella DEMO-1797087903222",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5754,7 +5791,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_206",
+      "id": "mm_208",
       "title": "Cinderella DEMO-1797087905750",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5772,7 +5809,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_207",
+      "id": "mm_209",
       "title": "Cinderella DEMO-1797087908501",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5790,7 +5827,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_208",
+      "id": "mm_210",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089989197",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5814,7 +5851,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_209",
+      "id": "mm_211",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089991626",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5838,7 +5875,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_210",
+      "id": "mm_212",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089993807",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5862,7 +5899,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_211",
+      "id": "mm_213",
       "title": "Secret Trailer-1",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5879,7 +5916,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_212",
+      "id": "mm_214",
       "title": "Secret Trailer-2",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5896,7 +5933,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_213",
+      "id": "mm_215",
       "title": "Secret Trailer-3",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5913,7 +5950,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_214",
+      "id": "mm_216",
       "title": "Secret Trailer-4",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5930,7 +5967,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_215",
+      "id": "mm_217",
       "title": "Secret Trailer-5",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -5947,7 +5984,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_216",
+      "id": "mm_218",
       "title": "benthamcard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -5963,7 +6000,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_217",
+      "id": "mm_219",
       "title": "cinderellacard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -5979,7 +6016,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_218",
+      "id": "mm_220",
       "title": "firthocard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -5995,7 +6032,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_219",
+      "id": "mm_221",
       "title": "gratiacard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -6011,7 +6048,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_220",
+      "id": "mm_222",
       "title": "lorincard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -6027,7 +6064,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_221",
+      "id": "mm_223",
       "title": "redcard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -6043,7 +6080,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_222",
+      "id": "mm_224",
       "title": "redrosecard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -6059,7 +6096,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_223",
+      "id": "mm_225",
       "title": "webeventbackground",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -6075,7 +6112,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_224",
+      "id": "mm_226",
       "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -6094,7 +6131,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_225",
+      "id": "mm_227",
       "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -6113,7 +6150,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_226",
+      "id": "mm_228",
       "title": "Monotype Beta Test Trailer",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -6132,7 +6169,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_227",
+      "id": "mm_229",
       "title": "TGA 2026 Special Trailer - Through the Flames",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -6151,7 +6188,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_228",
+      "id": "mm_230",
       "title": "The Golden Age of Detectives",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -6170,7 +6207,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_229",
+      "id": "mm_231",
       "title": "gamescom 2026 Special Trailer - The Price of Truth",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
