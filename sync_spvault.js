@@ -264,7 +264,7 @@ const FACTION_TAGS = [
   ['middensea', 'Crag Edgers'],
   ['huntersguild', "Hunter's Guild"],
   ['ozschoolofmetallurgy', 'Oz School of Metallurgy'],
-  ['fableborn', 'Fableborn'],
+  ['fableborne', 'Fableborne'],
   ['ivorytower', 'Ivory Tower']
 ];
 
@@ -687,7 +687,7 @@ const pushDerived = (name, alias, it, en, tags) => {
 pushDerived('Casa Reale & Nobiltà', 'La Corona di Silvernia', 'Casa reale e aristocrazia di Silvernia.', 'Royal house and aristocracy of Silvernia.', ['queen', 'royaltyandaristocracy']);
 pushDerived('House Luna', 'La Casata Reale di Silvernia', 'Casata nobiliare e dinastia reale di Silvernia.', 'Royal house of Silvernia.', ['houseluna']);
 pushDerived('Crag Edgers', 'Fazione Portuale di Middensea', 'Organizzazione portuale del distretto di Middensea.', 'Harbor organization of the Middensea district.', ['cragedgers', 'middensea']);
-pushDerived('Fableborn', 'Popolo delle Favole', 'Fazione citata negli atti dei personaggi Fableborn.', 'Faction referenced in Fableborn character records.', ['fableborn']);
+pushDerived('Fableborne', 'Popolo delle Favole', 'Fazione citata negli atti dei personaggi Fableborne.', 'Faction referenced in Fableborne character records.', ['fableborne']);
 pushDerived('Ivory Tower', 'La Torre d’Avorio', 'Accademia e circolo di studiosi di Silvernia.', 'Academy and scholars circle of Silvernia.', ['ivorytower']);
 pushDerived('Oz School of Metallurgy', 'Accademia di Metallurgia', 'Accademia di metallurgia citata negli atti di Tinsley e Cordelia.', 'Academy of Metallurgy referenced in Tinsley and Cordelia records.', ['ozschoolofmetallurgy']);
 
@@ -1073,6 +1073,7 @@ const MM_FOLDERS = {
   'concetti': ['concetti', 'Concetti', 'Concepts'],
   'trailers': ['trailers', 'Trailer', 'Trailers'],
   'web event': ['webevent', 'Web Event', 'Web Event'],
+  'quest': ['quest', 'Quest', 'Quest'],
   'altro': ['altro', 'Altro', 'Other']
 };
 const MM_CHARACTER_FOLDERS = {
@@ -1083,7 +1084,8 @@ const MM_CHARACTER_FOLDERS = {
   'transparent art': ['personaggi_official', 'Official Art Personaggi', 'Official Character Art'],
   'acquaintance intel': ['personaggi_intel', 'Acquaintance Intel', 'Acquaintance Intel'],
   'concept design': ['personaggi_concept', 'Concept Design', 'Concept Design'],
-  'outfit art': ['personaggi_outfit', 'Outfit Art', 'Outfit Art']
+  'outfit art': ['personaggi_outfit', 'Outfit Art', 'Outfit Art'],
+  'npc': ['personaggi_npc', 'Personaggi NPC', 'NPC Characters']
 };
 const mmNorm = s => String(s || '').toLowerCase()
   .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -1182,9 +1184,21 @@ if (mmUndated) log(`Novita: ${mmUndated} asset senza data propria, usata la data
 
 // 7. drift strutturale
 // 'Note Recenti' e 'Tag' sono indici generati dagli script del vault, non contenuto
+// una cartella nuova che contiene solo il segnaposto ("Nessuna nota presente...")
+// non ha ancora niente da mostrare: niente drift finché non arriva una nota vera.
+function rootHasContent(dir) {
+  return ls(dir, { withFileTypes: true }).some(f => {
+    if (f.name.startsWith('.')) return false;
+    const full = path.join(dir, f.name);
+    if (f.isDirectory()) return rootHasContent(full);
+    if (!f.name.endsWith('.md')) return true;
+    const raw = fs.readFileSync(full, 'utf8').replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '');
+    return raw.replace(/\*?Nessuna nota presente in questa sezione\.?\*?/i, '').trim().length > 0;
+  });
+}
 const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives', 'Eventi Importanti', 'Sintesi Patch']);
 ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()).forEach(r => {
-  if (!knownRoots.has(r)) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
+  if (!knownRoots.has(r) && rootHasContent(path.join(repoContent, r))) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });
 
 

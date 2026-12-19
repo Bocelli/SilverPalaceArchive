@@ -116,7 +116,7 @@ Una nota di `Concetti Chiave` senza prosa ma con tag produce comunque la card (s
 Ordine di priorità (primo match vince): `miss` → MISS, `riverconstabulary` → River Constabulary,
 `stats` → S.T.A.T.S., `umi` → UMI, `houseluna` → House Luna, `queen`/`royaltyandaristocracy` →
 Casa Reale & Nobiltà, `cragedgers`/`middensea` → Crag Edgers, `ozschoolofmetallurgy`,
-`fableborn`, `ivorytower`. Nessun match → `Indipendente`.
+`fableborne`, `ivorytower`. Nessun match → `Indipendente`.
 
 Aggiungere una fazione = aggiungere una riga a `FACTION_TAGS` in `sync_spvault.js`
 (altrimenti il tag finisce in drift).

@@ -1,15 +1,8 @@
 {
-  "version": "spvault_sync_8060644cdb6b",
-  "generated_at": "2026-12-19T06:52:57.568Z",
-  "count": 21,
+  "version": "spvault_sync_db64b4af3d37",
+  "generated_at": "2026-12-19T07:00:47.752Z",
+  "count": 16,
   "items": [
-    {
-      "type": "fazione-da-classificare",
-      "title": "Cinderella: nessun tag di fazione riconosciuto",
-      "location": "content/Personaggi/Cinderella/Cinderella Drip Marketing.md",
-      "why": "Tag presenti: fableborne, cinderella. Aggiungi il tag canonico o una riga in FACTION_TAGS.",
-      "preview": "The Vengeful Ant\n\nTruth and lies, kindness and deceit... I will be fooled by them no longer\n\nA woman of secrets with a thirst for vengeance. Sensitive, thrifty,"
-    },
     {
       "type": "nota-vuota",
       "title": "Baron Barton: nota senza prosa",
@@ -120,34 +113,6 @@
       "title": "Royal Equestrian Tournament: nota senza prosa",
       "location": "vault/content/Eventi Importanti/Royal Equestrian Tournament.md",
       "why": "La nota non ha ne prosa ne tag: niente da mostrare.",
-      "preview": ""
-    },
-    {
-      "type": "categoria-asset-nuova",
-      "title": "Nuova cartella di asset: Personaggi/NPC",
-      "location": "_multimedia/Personaggi/NPC",
-      "why": "Cartella non mappata in sync_spvault.js: gli asset finiscono sotto \"Altro\". Aggiungila a MM_FOLDERS per una categoria propria.",
-      "preview": ""
-    },
-    {
-      "type": "categoria-asset-nuova",
-      "title": "Nuova cartella di asset: Quest/Cynthia",
-      "location": "_multimedia/Quest/Cynthia",
-      "why": "Cartella non mappata in sync_spvault.js: gli asset finiscono sotto \"Altro\". Aggiungila a MM_FOLDERS per una categoria propria.",
-      "preview": ""
-    },
-    {
-      "type": "categoria-asset-nuova",
-      "title": "Nuova cartella di asset: Quest/Gratia",
-      "location": "_multimedia/Quest/Gratia",
-      "why": "Cartella non mappata in sync_spvault.js: gli asset finiscono sotto \"Altro\". Aggiungila a MM_FOLDERS per una categoria propria.",
-      "preview": ""
-    },
-    {
-      "type": "cartella-vault",
-      "title": "Nuova cartella nel vault: Oggetti",
-      "location": "content/Oggetti",
-      "why": "Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.",
       "preview": ""
     }
   ]
