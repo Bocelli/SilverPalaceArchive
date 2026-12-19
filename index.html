@@ -96,11 +96,14 @@
       font-family: 'Inter', sans-serif;
     }
 
-    /* Sintesi: su schermo stretto il disegno si legge ingrandito, scorrendo in orizzontale */
-    .sintesi-frame { overflow: hidden; }
+    /* Sintesi: visore con zoom e trascinamento dentro la pagina, immagine originale (nessuna perdita) */
+    .sintesi-frame { position: relative; height: clamp(380px, 68vh, 760px); overflow: hidden; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+    .sintesi-frame.is-dragging { cursor: grabbing; }
+    .sintesi-frame:focus-visible { outline: 2px solid #D4AF37; outline-offset: 2px; }
+    .sintesi-stage { position: absolute; top: 0; left: 0; transform-origin: 0 0; will-change: transform; }
+    .sintesi-stage img { display: block; width: 100%; height: auto; max-width: none; pointer-events: none; user-select: none; -webkit-user-drag: none; }
     @media (max-width: 639px) {
-      .sintesi-frame.is-zoom { overflow-x: auto; overflow-y: hidden; -webkit-overflow-scrolling: touch; }
-      .sintesi-frame.is-zoom img { width: 820px; max-width: none; }
+      .sintesi-frame { height: clamp(320px, 62vh, 560px); }
     }
 
     /* Refined Victorian card hover shadow */
@@ -416,7 +419,7 @@
         <div class="min-w-0">
           <p class="text-[11px] font-mono uppercase tracking-[0.2em] text-gold/80" data-i18n="view.sintesi.eyebrow">La cronaca</p>
           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white mt-1" data-i18n="view.sintesi.title">La storia fino a ora</h2>
-          <p class="text-xs sm:text-sm text-muted mt-1.5 max-w-xl leading-relaxed" data-i18n="view.sintesi.subtitle">I riassunti della storia di Silver Palace, scritti da Kata.</p>
+          <p class="text-xs sm:text-sm text-muted mt-1.5 max-w-xl leading-relaxed" data-i18n="view.sintesi.subtitle">I riassunti della storia di Silver Palace, scritti da Cata.</p>
         </div>
         <span id="sintesi-count" class="self-start px-3 py-1.5 rounded-lg bg-surface border border-border text-xs text-gold font-mono whitespace-nowrap">1 sintesi</span>
       </div>
@@ -9009,15 +9012,18 @@
         'guide.empty': 'Nessuna guida pubblicata per ora.',
         'view.sintesi.eyebrow': 'La cronaca',
         'view.sintesi.title': 'La storia fino a ora',
-        'view.sintesi.subtitle': 'I riassunti della storia di Silver Palace, scritti da Kata.',
+        'view.sintesi.subtitle': 'I riassunti della storia di Silver Palace, scritti da Cata.',
         'view.sintesi.kicker': 'Sintesi',
         'view.sintesi.one': 'sintesi',
         'view.sintesi.many': 'sintesi',
         'view.sintesi.open': 'Apri originale',
-        'view.sintesi.credit': 'Testo di Kata · disegno originale',
-        'view.sintesi.hint': 'Scorri per leggere tutta la storia',
+        'view.sintesi.credit': 'Testo di Cata · disegno originale',
+        'view.sintesi.hint': 'Trascina per spostarti · rotellina o doppio clic per lo zoom',
         'view.sintesi.zoom': 'Ingrandisci',
         'view.sintesi.fit': 'Adatta',
+        'view.sintesi.zoomIn': 'Zoom avanti',
+        'view.sintesi.zoomOut': 'Zoom indietro',
+        'view.sintesi.viewerAria': 'Disegno della storia: trascina per spostarti, usa più e meno per lo zoom',
         'view.sintesi.empty': 'Nessuna sintesi pubblicata per ora.',
         'lexicon.watch': 'Guarda il video su YouTube',
         'drawer.breadcrumb': 'Archivio',
@@ -9139,15 +9145,18 @@
         'guide.empty': 'No guides published yet.',
         'view.sintesi.eyebrow': 'The chronicle',
         'view.sintesi.title': 'The story so far',
-        'view.sintesi.subtitle': 'Silver Palace story recaps, written by Kata.',
+        'view.sintesi.subtitle': 'Silver Palace story recaps, written by Cata.',
         'view.sintesi.kicker': 'Summary',
         'view.sintesi.one': 'summary',
         'view.sintesi.many': 'summaries',
         'view.sintesi.open': 'Open original',
-        'view.sintesi.credit': 'Text by Kata · original drawing',
-        'view.sintesi.hint': 'Scroll to read the whole story',
+        'view.sintesi.credit': 'Text by Cata · original drawing',
+        'view.sintesi.hint': 'Drag to pan · wheel or double-click to zoom',
         'view.sintesi.zoom': 'Zoom in',
         'view.sintesi.fit': 'Fit',
+        'view.sintesi.zoomIn': 'Zoom in',
+        'view.sintesi.zoomOut': 'Zoom out',
+        'view.sintesi.viewerAria': 'Story drawing: drag to pan, use plus and minus to zoom',
         'view.sintesi.empty': 'No summaries published yet.',
         'lexicon.watch': 'Watch the video on YouTube',
         'drawer.breadcrumb': 'Archive',
@@ -11238,7 +11247,6 @@
                 </h3>
               </div>
               <div class="flex items-center gap-2 self-start sm:self-auto flex-shrink-0">
-                <button type="button" onclick="toggleSintesiZoom('${esc(it.id)}', this)" aria-pressed="false" class="sm:hidden inline-flex items-center justify-center min-h-[44px] px-3.5 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.sintesi.zoom'))}</button>
                 <a href="${esc(it.src)}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">
                   ${esc(t('view.sintesi.open'))}
                   <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
@@ -11248,8 +11256,16 @@
 
             <figure class="mt-4">
               <div class="rounded-2xl border border-gold/15 bg-surface p-1.5 sm:p-2.5 shadow-[0_30px_70px_-40px_rgba(0,0,0,0.95)]">
-                <div id="sintesi-frame-${esc(it.id)}" class="sintesi-frame rounded-xl bg-[#121212] ring-1 ring-black/60">
-                  <img src="${esc(it.src)}" alt="${esc(alt)}" width="2005" height="10796" loading="lazy" decoding="async" onload="if(this.naturalWidth){this.setAttribute('width',this.naturalWidth);this.setAttribute('height',this.naturalHeight);}" class="block w-full h-auto">
+                <div id="sintesi-frame-${esc(it.id)}" class="sintesi-frame rounded-xl bg-[#121212] ring-1 ring-black/60" tabindex="0" role="group" aria-label="${esc(alt)}">
+                  <div class="sintesi-stage" style="width:3960px;height:19396px">
+                    <img src="${esc(it.src)}" alt="${esc(alt)}" width="3960" height="19396" decoding="async" draggable="false" onload="if(this.naturalWidth){this.setAttribute('width',this.naturalWidth);this.setAttribute('height',this.naturalHeight);}">
+                  </div>
+                  <div class="sintesi-toolbar absolute bottom-3 right-3 z-10 flex items-center gap-1 rounded-lg bg-canvas/85 backdrop-blur-md border border-border p-1 shadow-lg">
+                    <button type="button" data-sintesi-act="out" aria-label="${esc(t('view.sintesi.zoomOut'))}" title="${esc(t('view.sintesi.zoomOut'))}" class="w-9 h-9 rounded-md text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors disabled:opacity-40 disabled:hover:text-slate-200 disabled:hover:bg-transparent">−</button>
+                    <span data-sintesi-pct class="min-w-[3.25rem] text-center text-xs font-mono text-muted tabular-nums">100%</span>
+                    <button type="button" data-sintesi-act="in" aria-label="${esc(t('view.sintesi.zoomIn'))}" title="${esc(t('view.sintesi.zoomIn'))}" class="w-9 h-9 rounded-md text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors disabled:opacity-40 disabled:hover:text-slate-200 disabled:hover:bg-transparent">+</button>
+                    <button type="button" data-sintesi-act="fit" class="min-h-[36px] px-2.5 rounded-md text-xs text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors">${esc(t('view.sintesi.fit'))}</button>
+                  </div>
                 </div>
               </div>
               <figcaption class="mt-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 text-[11px] sm:text-xs text-muted">
@@ -11271,17 +11287,198 @@
         }).join('') : '';
       }
       updateSintesiProgress();
+      initSintesiViewers();
     }
 
-    function toggleSintesiZoom(id, btn) {
-      const frame = document.getElementById('sintesi-frame-' + id);
-      if (!frame) return;
-      const on = frame.classList.toggle('is-zoom');
-      if (btn) {
-        btn.setAttribute('aria-pressed', String(on));
-        btn.textContent = t(on ? 'view.sintesi.fit' : 'view.sintesi.zoom');
+    function initSintesiViewers() {
+      document.querySelectorAll('#sintesi-list .sintesi-frame').forEach(initSintesiViewer);
+    }
+
+    function initSintesiViewer(viewer) {
+      if (!viewer || viewer._sintesi) return;
+      const img = viewer.querySelector('.sintesi-stage img');
+      const stage = viewer.querySelector('.sintesi-stage');
+      if (!img || !stage) return;
+      const state = {
+        viewer: viewer, img: img, stage: stage,
+        natW: Number(img.getAttribute('width')) || 3960,
+        natH: Number(img.getAttribute('height')) || 19396,
+        vw: 0, vh: 0, scale: 1, min: 1, max: 2, tx: 0, ty: 0,
+        drag: null, pinch: null, pointers: new Map()
+      };
+      viewer._sintesi = state;
+      stage.style.width = state.natW + 'px';
+      stage.style.height = state.natH + 'px';
+
+      const apply = () => {
+        stage.style.transform = 'translate3d(' + state.tx + 'px,' + state.ty + 'px,0) scale(' + state.scale + ')';
+        const pct = viewer.querySelector('[data-sintesi-pct]');
+        if (pct) pct.textContent = Math.round(state.scale * 100) + '%';
+        const zin = viewer.querySelector('[data-sintesi-act="in"]');
+        const zout = viewer.querySelector('[data-sintesi-act="out"]');
+        if (zin) zin.disabled = state.scale >= state.max - 0.001;
+        if (zout) zout.disabled = state.scale <= state.min + 0.001;
+      };
+      const clamp = () => {
+        const w = state.natW * state.scale, h = state.natH * state.scale;
+        state.tx = w <= state.vw ? (state.vw - w) / 2 : Math.min(0, Math.max(state.vw - w, state.tx));
+        state.ty = h <= state.vh ? (state.vh - h) / 2 : Math.min(0, Math.max(state.vh - h, state.ty));
+      };
+      const fit = () => {
+        if (!state.vw || !state.natW) return;
+        state.scale = state.vw / state.natW;
+        state.min = state.scale;
+        state.max = Math.max(2, state.scale * 4);
+        state.tx = 0;
+        state.ty = 0;
+        clamp(); apply();
+      };
+      const syncSize = () => {
+        const r = viewer.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        const wasEmpty = !state.vw;
+        const wasFit = wasEmpty || state.scale <= state.min + 0.001;
+        state.vw = r.width;
+        state.vh = r.height;
+        const newMin = state.vw / state.natW;
+        if (wasFit) {
+          fit();
+        } else {
+          state.min = newMin;
+          state.max = Math.max(2, newMin * 4);
+          state.scale = Math.max(state.scale, state.min);
+          clamp(); apply();
+        }
+      };
+      const zoomAt = (cx, cy, factor) => {
+        const target = Math.min(state.max, Math.max(state.min, state.scale * factor));
+        if (target === state.scale) return;
+        const k = target / state.scale;
+        state.tx = cx - (cx - state.tx) * k;
+        state.ty = cy - (cy - state.ty) * k;
+        state.scale = target;
+        clamp(); apply();
+      };
+      const panBy = (dx, dy) => { state.tx += dx; state.ty += dy; clamp(); apply(); };
+      const centerZoom = factor => zoomAt(state.vw / 2, state.vh / 2, factor);
+      const rel = e => {
+        const r = viewer.getBoundingClientRect();
+        return { x: e.clientX - r.left, y: e.clientY - r.top };
+      };
+
+      const onImgReady = () => {
+        if (!img.naturalWidth || !img.naturalHeight) return;
+        state.natW = img.naturalWidth;
+        state.natH = img.naturalHeight;
+        stage.style.width = state.natW + 'px';
+        stage.style.height = state.natH + 'px';
+        syncSize();
+      };
+      if (img.complete && img.naturalWidth) onImgReady();
+      else img.addEventListener('load', onImgReady);
+
+      viewer.querySelectorAll('[data-sintesi-act]').forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.stopPropagation();
+          const act = btn.getAttribute('data-sintesi-act');
+          if (act === 'in') centerZoom(1.35);
+          else if (act === 'out') centerZoom(1 / 1.35);
+          else if (act === 'fit') fit();
+        });
+      });
+
+      viewer.addEventListener('dblclick', e => {
+        if (e.target.closest('.sintesi-toolbar')) return;
+        if (state.scale > state.min * 1.05) { fit(); return; }
+        const p = rel(e);
+        const target = Math.min(state.max, Math.max(1, state.min));
+        zoomAt(p.x, p.y, target / state.scale);
+      });
+
+      viewer.addEventListener('wheel', e => {
+        if (e.target.closest('.sintesi-toolbar')) return;
+        e.preventDefault();
+        const p = rel(e);
+        const dy = e.deltaMode === 1 ? e.deltaY * 16 : (e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY);
+        zoomAt(p.x, p.y, Math.exp(-dy * 0.0015));
+      }, { passive: false });
+
+      viewer.addEventListener('pointerdown', e => {
+        if (e.target.closest('.sintesi-toolbar')) return;
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        e.preventDefault();
+        try { viewer.setPointerCapture(e.pointerId); } catch (err) {}
+        const p = rel(e);
+        state.pointers.set(e.pointerId, p);
+        if (state.pointers.size === 1) {
+          state.drag = { x: p.x, y: p.y, tx: state.tx, ty: state.ty };
+          state.pinch = null;
+          viewer.classList.add('is-dragging');
+        } else if (state.pointers.size === 2) {
+          const pts = [...state.pointers.values()];
+          state.pinch = {
+            dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1,
+            mx: (pts[0].x + pts[1].x) / 2,
+            my: (pts[0].y + pts[1].y) / 2,
+            scale: state.scale, tx: state.tx, ty: state.ty
+          };
+          state.drag = null;
+        }
+      });
+      viewer.addEventListener('pointermove', e => {
+        if (!state.pointers.has(e.pointerId)) return;
+        const p = rel(e);
+        state.pointers.set(e.pointerId, p);
+        if (state.pointers.size === 2 && state.pinch) {
+          const pts = [...state.pointers.values()];
+          const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
+          const mx = (pts[0].x + pts[1].x) / 2, my = (pts[0].y + pts[1].y) / 2;
+          const target = Math.min(state.max, Math.max(state.min, state.pinch.scale * (dist / state.pinch.dist)));
+          const k = target / state.pinch.scale;
+          state.scale = target;
+          state.tx = mx - (state.pinch.mx - state.pinch.tx) * k;
+          state.ty = my - (state.pinch.my - state.pinch.ty) * k;
+          clamp(); apply();
+        } else if (state.pointers.size === 1 && state.drag) {
+          state.tx = state.drag.tx + (p.x - state.drag.x);
+          state.ty = state.drag.ty + (p.y - state.drag.y);
+          clamp(); apply();
+        }
+      });
+      const endPointer = e => {
+        if (!state.pointers.has(e.pointerId)) return;
+        state.pointers.delete(e.pointerId);
+        if (state.pointers.size === 1) {
+          const p = [...state.pointers.values()][0];
+          state.pinch = null;
+          state.drag = { x: p.x, y: p.y, tx: state.tx, ty: state.ty };
+        } else if (state.pointers.size === 0) {
+          state.drag = null;
+          state.pinch = null;
+          viewer.classList.remove('is-dragging');
+        }
+      };
+      viewer.addEventListener('pointerup', endPointer);
+      viewer.addEventListener('pointercancel', endPointer);
+      viewer.addEventListener('lostpointercapture', endPointer);
+
+      viewer.addEventListener('keydown', e => {
+        if (e.target.closest('.sintesi-toolbar')) return;
+        if (e.key === '+' || e.key === '=') { e.preventDefault(); centerZoom(1.35); }
+        else if (e.key === '-' || e.key === '_') { e.preventDefault(); centerZoom(1 / 1.35); }
+        else if (e.key === '0') { e.preventDefault(); fit(); }
+        else if (e.key === 'ArrowUp') { e.preventDefault(); panBy(0, 80); }
+        else if (e.key === 'ArrowDown') { e.preventDefault(); panBy(0, -80); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); panBy(80, 0); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); panBy(-80, 0); }
+      });
+
+      if (typeof ResizeObserver !== 'undefined') {
+        new ResizeObserver(syncSize).observe(viewer);
+      } else {
+        window.addEventListener('resize', syncSize);
       }
-      if (on) frame.scrollLeft = 0;
+      syncSize();
     }
 
     function focusSintesi(id) {
