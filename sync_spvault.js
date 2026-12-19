@@ -896,28 +896,31 @@ if (fs.existsSync(concettiDir)) {
   });
 }
 
-// 4d. Racconti: Motives ed Eventi Importanti sono pagine lunghe, non termini di
-// glossario. Il testo (en/it) resta grezzo: il sito lo legge in blocchi.
+// 4d. Racconti: solo Eventi Importanti (i Motives restano fuori). Il testo
+// (en/it) resta grezzo: il sito lo legge in blocchi. Le note senza Traduzione
+// seguono la convenzione del vault: sono italiane.
 const stories = [];
 function storyProse(txt) {
   const cut = txt.match(TRAILING_SECTION);
   return (cut ? txt.slice(0, cut.index) : txt).trim();
 }
-function addStory(folder, full, term, raw, category) {
+function addStory(folder, full, term, raw, category, opts) {
   if (!raw.trim()) return; // file segnaposto vuoti
   const seg = bilingualSegments(raw);
-  const enRaw = storyProse(seg.en);
-  const itRaw = seg.it ? storyProse(seg.it) : '';
+  const hasTranslation = !!seg.it;
+  const enRaw = hasTranslation ? storyProse(seg.en) : '';
+  const itRaw = storyProse(hasTranslation ? seg.it : seg.en);
   if (!enRaw && !itRaw && noteTags(raw).length === 0) {
     drift('nota-vuota', `${term}: nota senza prosa`, rel(full), 'La nota non ha ne prosa ne tag: niente da mostrare.', '');
     return;
   }
   const links = [...new Set((raw.match(/https?:\/\/[^\s)"'>\]]+/g) || []).map(u => u.replace(/[.,;]+$/, '')))];
   stories.push({
-    id: (folder === 'Motives' ? 'motivo-' : 'racconto-') + slugify(term),
+    id: 'racconto-' + slugify(term),
     title: term,
     category: category,
     folder: folder,
+    ...(opts && opts.auto ? { auto: true } : {}),
     raw_en: enRaw,
     raw_it: itRaw,
     tags: noteTags(raw),
@@ -927,14 +930,65 @@ function addStory(folder, full, term, raw, category) {
     source_file: path.relative(repoContent, full).replace(/\\/g, '/')
   });
 }
-const motivesDir = path.join(repoContent, 'Motives');
-if (fs.existsSync(motivesDir)) {
-  noteFiles(motivesDir).forEach(({ full, term }) => addStory('Motives', full, term, fs.readFileSync(full, 'utf8'), 'Misteri'));
-}
 const eventiDir = path.join(repoContent, 'Eventi Importanti');
 if (fs.existsSync(eventiDir)) {
   noteFiles(eventiDir).forEach(({ full, term }) => addStory('Eventi Importanti', full, term, fs.readFileSync(full, 'utf8'), 'Eventi importanti'));
 }
+
+// 4d-bis. Regola racconti automatici: una nota del vault con prosa e strisce
+// di immagini (piu' embed sulla stessa riga, alternate a paragrafi) va nei
+// Racconti anche fuori da Eventi Importanti. I Motives e le raccolte gia'
+// mappate restano esclusi.
+function looksLikeStoryDocument(raw) {
+  const seg = bilingualSegments(raw);
+  const bodies = [storyProse(seg.en), seg.it ? storyProse(seg.it) : ''];
+  return bodies.some(txt => {
+    if (!txt) return false;
+    let images = 0, strips = 0, proseChars = 0, proseLines = 0;
+    txt.split(/\r?\n/).forEach(rawLine => {
+      const line = rawLine.trim();
+      if (!line) return;
+      if (/!\[\[[^\]]*\]\]/.test(line) && line.replace(/!\[\[[^\]]*\]\]/g, '').trim() === '') {
+        const n = (line.match(/!\[\[[^\]]*\]\]/g) || []).length;
+        images += n;
+        if (n >= 2) strips++;
+        return;
+      }
+      if (/^#{1,6}\s+/.test(line)) return;
+      proseLines++;
+      proseChars += line.length;
+    });
+    return strips >= 2 && images >= 4 && proseChars >= 300 && proseLines >= 2;
+  });
+}
+const STORY_AUTO_SKIP_ROOTS = new Set([
+  '_Multimedia', 'Template', 'Tag', 'Note Recenti', '!Indici', 'Post Ufficiali',
+  'Motives', 'Eventi Importanti', 'Dizionario', 'Fazioni', 'Mappe',
+  'NPC & Menzionati', 'Concetti Chiave', 'Sintesi Patch'
+]);
+const STORY_AUTO_SKIP_FILE = /drip marketing|acquaintance intel|hidden|concept design|profile art/i;
+const storySlugs = new Set(stories.map(s => slugify(s.title)));
+let autoStories = 0;
+ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()).forEach(root => {
+  if (STORY_AUTO_SKIP_ROOTS.has(root)) return;
+  (function walkStoryNotes(dir) {
+    ls(dir, { withFileTypes: true }).forEach(e => {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) return walkStoryNotes(full);
+      if (!e.name.endsWith('.md')) return;
+      const term = path.basename(e.name, '.md');
+      if (/^index$/i.test(term) || STORY_AUTO_SKIP_FILE.test(term)) return;
+      const slug = slugify(term);
+      if (storySlugs.has(slug)) return;
+      const raw = fs.readFileSync(full, 'utf8');
+      if (!looksLikeStoryDocument(raw)) return;
+      addStory('Racconti', full, term, raw, 'Eventi importanti', { auto: true });
+      storySlugs.add(slug);
+      autoStories++;
+    });
+  })(path.join(repoContent, root));
+});
+if (autoStories) log(`Racconti automatici da note con testo e immagini: ${autoStories}`);
 
 // 4e. Sintesi Patch: note di lore con immagini. Sono cartelle
 // nuove del vault: senza questa mappa restavano fuori dal sito.
@@ -1336,10 +1390,11 @@ if (prevArchive) {
     if (!Array.isArray(prevArchive[k])) continue;
     const now = new Set((archive[k] || []).map(r => prevKeyOf(k, r)));
     const storyTitles = new Set((archive.stories || []).map(s => s.title));
-    // I Motives e gli Eventi Importanti passano dal glossario ai Racconti:
-    // non sono voci perse se ora esistono come racconto.
+    // Gli Eventi Importanti passano dal glossario ai Racconti: non sono voci perse.
+    // I vecchi Motives nei Racconti sono stati rimossi apposta (solo Eventi Importanti).
     const moved = (r) => k === 'lexicon' && (r.category === 'Misteri' || r.category === 'Eventi Importanti') && storyTitles.has(r.term);
-    const gone = prevArchive[k].filter(r => !moved(r)).map(r => prevKeyOf(k, r)).filter(x => x && !now.has(x));
+    const dropOldMotive = (r) => k === 'stories' && (r.category === 'Misteri' || r.folder === 'Motives');
+    const gone = prevArchive[k].filter(r => !moved(r) && !dropOldMotive(r)).map(r => prevKeyOf(k, r)).filter(x => x && !now.has(x));
     if (gone.length) lost.push(k + ': -' + gone.length + ' (' + gone.slice(0, 6).join(', ') + (gone.length > 6 ? ', ...' : '') + ')');
   }
   if (lost.length) {

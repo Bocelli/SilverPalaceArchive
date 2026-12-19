@@ -13,6 +13,9 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 | `content/Dizionario/*.md` | termine | un termine per file, nome file = termine |
 | `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; senza prosa **e** senza tag resta `drift` `nota-vuota` |
 | `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami |
+| `content/Eventi Importanti/**/*.md` | racconto | sempre nei Racconti, anche senza immagini; nota vuota = `drift` `nota-vuota` |
+| `content/Motives/**/*.md` | escluso | non entra nei Racconti: i Racconti contengono solo Eventi Importanti |
+| Altra nota con prosa + strisce di immagini | racconto automatico | se contiene almeno 2 righe con 2+ embed `![[...]]`, 4+ immagini e 300+ caratteri di prosa, va nei Racconti (es. le note `(Quest)` in `Personaggi/<Nome>/`); restano esclusi i file Drip Marketing, Acquaintance Intel, Hidden, Concept Design, Profile Art e le raccolte già mappate |
 | `content/Mappe/Footnotes/*.md` | luogo | embed `![[immagine]]` per la mappa |
 | `content/Mappe/Distretti ed Aree Menzionate/*.md` | distretto | testo semplice |
 | `content/Post Ufficiali/**/*.md` | dispatch | la cartella padre determina il tipo |
@@ -126,7 +129,7 @@ Aggiungere una fazione = aggiungere una riga a `FACTION_TAGS` in `sync_spvault.j
 Il vault non dichiara la lingua di una nota. La regola e' per collezione:
 
 - **schede personaggio, post, fazioni**: l'inglese e' l'originale, `Traduzione` produce l'italiano;
-- **note** (NPC & Menzionati, Dizionario, Mappe, Distretti, Concetti Chiave): il testo senza `Traduzione` e' italiano.
+- **note** (NPC & Menzionati, Dizionario, Mappe, Distretti, Concetti Chiave, Eventi Importanti, Racconti automatici): il testo senza `Traduzione` e' italiano.
 
 Un campo non viene mai copiato nell'altra lingua per riempire un vuoto: se manca la
 traduzione resta vuoto e la UI mostra il testo originale con l'etichetta della lingua

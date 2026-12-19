@@ -1,75 +1,75 @@
 {
-  "version": "spvault_sync_534edce9d4a9",
-  "generated_at": "2026-12-19T22:14:28.223Z",
+  "version": "spvault_sync_21fdc99c94e5",
+  "generated_at": "2026-12-19T23:19:37.651Z",
   "count": 10,
   "items": [
     {
       "type": "nota-vuota",
       "title": "Cassina: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Cassina.md",
+      "location": "../spvault_repo/content/NPC & Menzionati/Cassina.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Daniel Boulden: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Daniel Boulden.md",
+      "location": "../spvault_repo/content/NPC & Menzionati/Daniel Boulden.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Dr Romme: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Dr Romme.md",
+      "location": "../spvault_repo/content/NPC & Menzionati/Dr Romme.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Evan King: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Evan King.md",
+      "location": "../spvault_repo/content/NPC & Menzionati/Evan King.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Paraffin: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Paraffin.md",
+      "location": "../spvault_repo/content/NPC & Menzionati/Paraffin.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Silverfist: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Silverfist.md",
+      "location": "../spvault_repo/content/NPC & Menzionati/Silverfist.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Vorsch: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Vorsch.md",
+      "location": "../spvault_repo/content/NPC & Menzionati/Vorsch.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Arpie: nota senza prosa",
-      "location": "vault/content/Concetti Chiave/Specie/Arpie.md",
+      "location": "../spvault_repo/content/Concetti Chiave/Specie/Arpie.md",
       "why": "La nota non ha né prosa né tag: niente da mostrare.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Vampiri: nota senza prosa",
-      "location": "vault/content/Concetti Chiave/Specie/Vampiri.md",
+      "location": "../spvault_repo/content/Concetti Chiave/Specie/Vampiri.md",
       "why": "La nota non ha né prosa né tag: niente da mostrare.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Werewolf: nota senza prosa",
-      "location": "vault/content/Concetti Chiave/Specie/Werewolf.md",
+      "location": "../spvault_repo/content/Concetti Chiave/Specie/Werewolf.md",
       "why": "La nota non ha né prosa né tag: niente da mostrare.",
       "preview": ""
     }
