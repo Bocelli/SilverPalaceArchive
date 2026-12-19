@@ -10531,7 +10531,7 @@ function renderEntry(type, slug) {
   facts.push([t('wiki.fact.updated'), fmtDate(e.date)]);
 
   const ibArt = e.img ? `
-    <div class="ib-art" data-zoom="${esc(imgUrl(e.img))}" data-cap="${esc(e.title)}">
+    <div class="ib-art" data-zoom="${esc(e.img)}" data-cap="${esc(e.title)}">
       <img src="${esc(imgUrl(e.img))}" alt="${esc(e.title)}">
       <span class="zoom-hint">${I.zoom} ${esc(t('wiki.zoom'))}</span>
     </div>` : '';
@@ -10654,7 +10654,7 @@ function storyBlocksHtml(e) {
       return `<div class="story-strip count-${count}">` + b.items.map(it => {
         imgNo++;
         const cap = tf('wiki.story.imageCap', { title: e.title, n: imgNo, total });
-        return `<figure class="story-figure" tabindex="0" role="button" aria-label="${esc(tf('wiki.story.zoomAria', { n: imgNo, total }))}" data-src="${esc(imgUrl(it.src))}" data-cap="${esc(cap)}">
+        return `<figure class="story-figure" tabindex="0" role="button" aria-label="${esc(tf('wiki.story.zoomAria', { n: imgNo, total }))}" data-src="${esc(it.src)}" data-cap="${esc(cap)}">
           <img src="${esc(imgUrl(it.src))}" alt="${esc(it.alt || tf('wiki.story.imageAlt', { title: e.title, n: imgNo }))}" loading="lazy">
           <span class="sf-zoom" aria-hidden="true">${I.zoom}</span>
         </figure>`;
@@ -10677,7 +10677,7 @@ function galleryHtml(e, single) {
     </figure>`;
   }
   return e.gallery.map((g, i) => `
-    <figure class="gallery-item ${(!single && e.gallery.length === 3 && i === 0) ? 'wide' : ''}" data-src="${esc(imgUrl(g.src))}" data-cap="${esc(g.label || e.title)}">
+    <figure class="gallery-item ${(!single && e.gallery.length === 3 && i === 0) ? 'wide' : ''}" data-src="${esc(g.src)}" data-cap="${esc(g.label || e.title)}">
       <img src="${esc(imgUrl(g.src))}" alt="${esc(g.label || e.title)}">
       <figcaption><span>${esc(g.label || e.title)}</span><span class="zoom">${esc(t('wiki.zoom'))}</span></figcaption>
     </figure>`).join('');
