@@ -10,7 +10,7 @@
     "factions": 12,
     "lexicon": 52,
     "multimedia": 307,
-    "guides": 17
+    "guides": 18
   },
   "cases": [
     {
@@ -8045,6 +8045,13 @@
       "tappa": 17,
       "published_at": "2026-12-19",
       "youtube_id": "7cqWB5nViYY"
+    },
+    {
+      "id": "silver-palace-quest-di-cynthia-playthrough-patch-1-0",
+      "title": "Silver Palace:  Quest di Cynthia Playthrough [Patch 1.0]",
+      "tappa": 18,
+      "published_at": "2026-12-19",
+      "youtube_id": "WqrHuaznZuo"
     }
   ]
 }
