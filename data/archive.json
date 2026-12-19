@@ -9,7 +9,8 @@
     "dispatches": 30,
     "factions": 12,
     "lexicon": 52,
-    "multimedia": 307
+    "multimedia": 307,
+    "guides": 15
   },
   "cases": [
     {
@@ -7923,6 +7924,113 @@
         "ufficiale"
       ],
       "changed_at": "2026-12-11"
+    }
+  ],
+  "guides": [
+    {
+      "id": "caratteristiche-personaggi",
+      "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
+      "tappa": 1,
+      "published_at": "2026-12-12",
+      "youtube_id": "khvqXj-OpKU"
+    },
+    {
+      "id": "struttura-dei-team",
+      "title": "Guide a Silver Palace: Struttura dei Team",
+      "tappa": 2,
+      "published_at": "2026-12-12",
+      "youtube_id": "Q7FWuDDGkEE"
+    },
+    {
+      "id": "guardiamo-i-nuovi-trailer-e-demo-di-cinderella-silver-palace",
+      "title": "Guardiamo i nuovi Trailer e Demo di CINDERELLA - Silver Palace",
+      "tappa": 3,
+      "published_at": "2026-12-12",
+      "youtube_id": "80Jd9Msf-Hk"
+    },
+    {
+      "id": "guide-a-silver-palace-5-stelle-standard-una-sintesi-di-cosa-",
+      "title": "Guide a Silver Palace: 5 Stelle Standard - Una sintesi di cosa fanno",
+      "tappa": 4,
+      "published_at": "2026-12-13",
+      "youtube_id": "M4N4kOFM4Fk"
+    },
+    {
+      "id": "guide-a-silver-palace-danni-da-resonance-e-resonance-dps",
+      "title": "Guide a Silver Palace: Danni da Resonance e Resonance DPS",
+      "tappa": 5,
+      "published_at": "2026-12-13",
+      "youtube_id": "mC-KA8lYR5g"
+    },
+    {
+      "id": "silver-palace-beginner-banner-prime-pull-dell-account",
+      "title": "Silver Palace: BEGINNER BANNER! Prime Pull dell'account!",
+      "tappa": 6,
+      "published_at": "2026-12-14",
+      "youtube_id": "TVAUX6jQan0"
+    },
+    {
+      "id": "guide-a-silver-palace-cinderella",
+      "title": "Guide a Silver Palace: Cinderella",
+      "tappa": 7,
+      "published_at": "2026-12-14",
+      "youtube_id": "nUeRG0hpSmU"
+    },
+    {
+      "id": "silver-palace-quante-gratia-endgame-sbloccato",
+      "title": "Silver Palace: Quante Gratia? Endgame Sbloccato!",
+      "tappa": 8,
+      "published_at": "2026-12-16",
+      "youtube_id": "QBTaVizbjhY"
+    },
+    {
+      "id": "silver-palace-storia-playthrough-parte-1-patch-1-0",
+      "title": "Silver Palace:  Storia Playthrough (Parte 1) [Patch 1.0]",
+      "tappa": 9,
+      "published_at": "2026-12-16",
+      "youtube_id": "5uWLKR2_I0w"
+    },
+    {
+      "id": "silver-palace-prima-volta-nell-hilbert-hotel",
+      "title": "Silver Palace: Prima volta nell'Hilbert Hotel!",
+      "tappa": 10,
+      "published_at": "2026-12-16",
+      "youtube_id": "eK4l-NWJNVQ"
+    },
+    {
+      "id": "silver-palace-dubbi-sui-vari-shop-e-banner-quattro-chiaccher",
+      "title": "Silver Palace: Dubbi sui vari Shop e Banner! Quattro chiacchere su cosa faccio",
+      "tappa": 11,
+      "published_at": "2026-12-16",
+      "youtube_id": "KwVEPQI_NoA"
+    },
+    {
+      "id": "silver-palace-storia-playthrough-parte-2-patch-1-0",
+      "title": "Silver Palace:  Storia Playthrough (Parte 2) [Patch 1.0]",
+      "tappa": 12,
+      "published_at": "2026-12-17",
+      "youtube_id": "gj_Wk07g6Os"
+    },
+    {
+      "id": "silver-palace-quest-di-gratia-playthrough-patch-1-0",
+      "title": "Silver Palace:  Quest di Gratia Playthrough [Patch 1.0]",
+      "tappa": 13,
+      "published_at": "2026-12-17",
+      "youtube_id": "wSFsAXjI3qI"
+    },
+    {
+      "id": "silver-palace-storia-playthrough-parte-3-finale-patch-1-0",
+      "title": "Silver Palace:  Storia Playthrough (Parte 3 - Finale) [Patch 1.0]",
+      "tappa": 14,
+      "published_at": "2026-12-18",
+      "youtube_id": "UbtfQ69lWtA"
+    },
+    {
+      "id": "silver-palace-le-mie-pull-per-cinderella",
+      "title": "Silver Palace: Le mie pull per Cinderella!",
+      "tappa": 15,
+      "published_at": "2026-12-18",
+      "youtube_id": "oVzoyAw7-cc"
     }
   ]
 }
