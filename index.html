@@ -261,31 +261,31 @@
 <div id="wiki-shell">
 <header class="topbar">
   <div class="topbar-in">
-    <a class="brand" href="#/" aria-label="Silver Palace Archive, home">
+    <a class="brand" href="#/" data-i18n-aria="wiki.brandAria" aria-label="Silver Palace Archive, home">
       <span class="eyebrow" data-i18n="header.eyebrow">Archivio ufficiale</span>
       <span class="name">Silver Palace <em>Archive</em></span>
     </a>
-    <nav class="nav" id="mainNav" aria-label="Portali"></nav>
+    <nav class="nav" id="mainNav" data-i18n-aria="wiki.home.portals" aria-label="Portali"></nav>
     <div class="top-actions">
-      <button type="button" class="search-trigger" id="searchTrigger" aria-label="Cerca in tutto l'archivio">
+      <button type="button" class="search-trigger" id="searchTrigger" data-i18n-aria="wiki.searchAria" aria-label="Cerca in tutto l'archivio">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-        <span class="label">Cerca</span><kbd>/</kbd>
+        <span class="label" data-i18n="nav.search">Cerca</span><kbd>/</kbd>
       </button>
-      <button type="button" class="icon-btn" id="randomBtn" title="Voce casuale" aria-label="Voce casuale">
+      <button type="button" class="icon-btn" id="randomBtn" title="Voce casuale" data-i18n-title="wiki.random" data-i18n-aria="wiki.random" aria-label="Voce casuale">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
-        <span>Voce casuale</span>
+        <span data-i18n="wiki.random">Voce casuale</span>
       </button>
-      <div class="lang-switch" role="group" aria-label="Lingua">
+      <div class="lang-switch" role="group" data-i18n-aria="wiki.lang" aria-label="Lingua">
         <button type="button" id="w-lang-it" data-w-lang="it" aria-pressed="true">IT</button>
         <button type="button" id="w-lang-en" data-w-lang="en" aria-pressed="false">EN</button>
       </div>
-      <button type="button" class="icon-btn" id="wiki-whatsnew" title="Novità" aria-label="Novità">
+      <button type="button" class="icon-btn" id="wiki-whatsnew" title="Novità" data-i18n-title="nav.whatsnew" data-i18n-aria="nav.whatsnew" aria-label="Novità">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L4 14h7l-1 7 9-11h-7l1-7z"/></svg>
-        <span>Novità</span>
+        <span data-i18n="nav.whatsnew">Novità</span>
       </button>
-      <a class="icon-btn" href="status.html" title="Stato archivio e drift del vault" aria-label="Stato archivio">
+      <a class="icon-btn" href="status.html" title="Stato archivio e drift del vault" data-i18n-title="wiki.statusAria" data-i18n-aria="wiki.statusAria" aria-label="Stato archivio">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM8.5 12.5l2.5 2.5 4.5-5"/></svg>
-        <span>Stato</span>
+        <span data-i18n="nav.status">Stato</span>
       </a>
     </div>
   </div>
@@ -295,33 +295,33 @@
 
 <footer id="wikiFooter">
   <div class="wrap foot-in">
-    <span><b>Silver Palace Archive</b> — archivio wiki del vault SPVault.</span>
-    <span>Dati dal vault SPVault · sito statico, nessuna scrittura sul vault</span>
+    <span><b>Silver Palace Archive</b> — <span data-i18n="wiki.footer.tag">archivio wiki del vault SPVault.</span></span>
+    <span data-i18n="wiki.footer.note">Dati dal vault SPVault · sito statico, nessuna scrittura sul vault</span>
   </div>
 </footer>
 
 <!-- ricerca globale -->
-<div class="search-overlay hidden" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Ricerca globale">
+<div class="search-overlay hidden" id="searchOverlay" role="dialog" aria-modal="true" data-i18n-aria="wiki.search.aria" aria-label="Ricerca globale">
   <div class="search-panel">
     <div class="search-top">
       <svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-      <input id="searchInput" type="text" autocomplete="off" spellcheck="false" placeholder="Cerca nell'archivio" aria-label="Cerca nell'archivio">
-      <button type="button" class="search-close" id="searchClose" aria-label="Chiudi ricerca"><kbd>Esc</kbd></button>
+      <input id="searchInput" type="text" autocomplete="off" spellcheck="false" data-i18n-ph="wiki.searchPlaceholder" data-i18n-aria="wiki.searchPlaceholder" placeholder="Cerca nell'archivio" aria-label="Cerca nell'archivio">
+      <button type="button" class="search-close" id="searchClose" data-i18n-aria="wiki.search.close" aria-label="Chiudi ricerca"><kbd>Esc</kbd></button>
     </div>
     <div class="search-chips" id="searchChips"></div>
-    <div class="search-results" id="searchResults" role="listbox" aria-label="Risultati della ricerca"></div>
+    <div class="search-results" id="searchResults" role="listbox" data-i18n-aria="wiki.search.resultsAria" aria-label="Risultati della ricerca"></div>
     <div class="search-foot">
-      <span><kbd>↑</kbd><kbd>↓</kbd> scorri</span>
-      <span><kbd>Invio</kbd> apri</span>
-      <span><kbd>Esc</kbd> chiudi</span>
-      <span style="margin-left:auto">Indice locale generato dal vault</span>
+      <span><kbd>↑</kbd><kbd>↓</kbd> <span data-i18n="wiki.search.help.nav">scorri</span></span>
+      <span><kbd data-i18n="wiki.search.enter">Invio</kbd> <span data-i18n="wiki.search.help.open">apri</span></span>
+      <span><kbd>Esc</kbd> <span data-i18n="wiki.search.help.close">chiudi</span></span>
+      <span style="margin-left:auto" data-i18n="wiki.search.help.local">Indice locale generato dal vault</span>
     </div>
   </div>
 </div>
 
 <!-- lightbox -->
-<div class="lightbox hidden" id="wLightbox" role="dialog" aria-modal="true" aria-label="Immagine ingrandita">
-  <button type="button" class="lb-x" id="lbClose" aria-label="Chiudi">×</button>
+<div class="lightbox hidden" id="wLightbox" role="dialog" aria-modal="true" data-i18n-aria="wiki.lightbox.label" aria-label="Immagine ingrandita">
+  <button type="button" class="lb-x" id="lbClose" data-i18n-aria="wiki.close" aria-label="Chiudi">×</button>
   <img id="lbImg" src="" alt="">
   <div class="lb-cap" id="lbCap"></div>
 </div>
@@ -9456,6 +9456,363 @@
       }
     };
 
+    Object.assign(I18N.it, {
+  "wiki.searchAria": "Cerca in tutto l'archivio",
+  "wiki.random": "Voce casuale",
+  "wiki.statusAria": "Stato archivio e drift del vault",
+  "wiki.lang": "Lingua",
+  "wiki.brandAria": "Silver Palace Archive, home",
+  "wiki.footer.tag": "archivio wiki del vault SPVault.",
+  "wiki.footer.note": "Dati dal vault SPVault · sito statico, nessuna scrittura sul vault",
+  "wiki.search.aria": "Ricerca globale",
+  "wiki.searchPlaceholder": "Cerca nell'archivio",
+  "wiki.search.close": "Chiudi ricerca",
+  "wiki.search.resultsAria": "Risultati della ricerca",
+  "wiki.search.help.nav": "scorri",
+  "wiki.search.help.open": "apri",
+  "wiki.search.help.close": "chiudi",
+  "wiki.search.help.local": "Indice locale generato dal vault",
+  "wiki.lightbox.label": "Immagine ingrandita",
+  "wiki.close": "Chiudi",
+  "wiki.nav.personaggi": "Personaggi",
+  "wiki.nav.fazioni": "Fazioni",
+  "wiki.nav.racconti": "Racconti",
+  "wiki.nav.glossario": "Glossario",
+  "wiki.nav.timeline": "Timeline",
+  "wiki.nav.guide": "Guide",
+  "wiki.nav.sintesi": "Sintesi",
+  "wiki.nav.media": "Media",
+  "wiki.type.personaggio": "Personaggio",
+  "wiki.type.npc": "NPC",
+  "wiki.type.fazione": "Fazione",
+  "wiki.type.termine": "Termine",
+  "wiki.type.dispaccio": "Dispaccio",
+  "wiki.type.guida": "Guida",
+  "wiki.type.racconto": "Racconto",
+  "wiki.type.media": "Media",
+  "wiki.types.all": "Tutti",
+  "wiki.types.personaggio": "Personaggi",
+  "wiki.types.npc": "NPC",
+  "wiki.types.fazione": "Fazioni",
+  "wiki.types.racconto": "Racconti",
+  "wiki.types.termine": "Glossario",
+  "wiki.types.dispaccio": "Dispacci",
+  "wiki.types.guida": "Guide",
+  "wiki.types.media": "Media",
+  "wiki.search.group.termine": "Glossario e luoghi",
+  "wiki.portal.personaggi.label": "Personaggi",
+  "wiki.portal.personaggi.desc": "Dossier dei personaggi giocanti",
+  "wiki.portal.npc.label": "NPC",
+  "wiki.portal.npc.desc": "Volti e nomi citati nel lore",
+  "wiki.portal.fazioni.label": "Fazioni",
+  "wiki.portal.fazioni.desc": "Schieramenti e poteri di Silvernia",
+  "wiki.portal.racconti.label": "Racconti",
+  "wiki.portal.racconti.desc": "Eventi e misteri del vault, con testo e immagini in sequenza",
+  "wiki.portal.glossario.label": "Glossario",
+  "wiki.portal.glossario.desc": "Termini, concetti e misteri",
+  "wiki.portal.luoghi.label": "Luoghi",
+  "wiki.portal.luoghi.desc": "Distretti, mappe e aree notabili",
+  "wiki.portal.dispacci.label": "Dispacci",
+  "wiki.portal.dispacci.desc": "Annunci e post ufficiali",
+  "wiki.portal.guide.label": "Guide",
+  "wiki.portal.guide.desc": "Video e approfondimenti",
+  "wiki.portal.media.label": "Media",
+  "wiki.portal.media.desc": "Art, wallpaper e tarocchi",
+  "wiki.cat.misteri": "Misteri",
+  "wiki.cat.eventi": "Eventi importanti",
+  "wiki.cat.concetti": "Concetti Chiave",
+  "wiki.cat.distretti": "Distretti & Aree Notabili",
+  "wiki.cat.npc": "NPC & Menzionati",
+  "wiki.cat.mappe": "Mappe & Ambientazione",
+  "wiki.cat.sintesi": "Sintesi Patch",
+  "wiki.month.1": "gen",
+  "wiki.month.2": "feb",
+  "wiki.month.3": "mar",
+  "wiki.month.4": "apr",
+  "wiki.month.5": "mag",
+  "wiki.month.6": "giu",
+  "wiki.month.7": "lug",
+  "wiki.month.8": "ago",
+  "wiki.month.9": "set",
+  "wiki.month.10": "ott",
+  "wiki.month.11": "nov",
+  "wiki.month.12": "dic",
+  "wiki.home.title.a": "L'archivio di",
+  "wiki.home.lead": "Le voci del vault di Silver Palace: personaggi, fazioni, luoghi, termini e dispacci, collegati tra loro.",
+  "wiki.home.search": "Cerca nell'archivio",
+  "wiki.home.featuredAria": "Voce in evidenza: {title}",
+  "wiki.home.featured": "In evidenza",
+  "wiki.home.read": "Leggi",
+  "wiki.home.readEntry": "Leggi la voce",
+  "wiki.home.portals": "Portali",
+  "wiki.home.sections": "{n} sezioni",
+  "wiki.home.latest": "Ultime modifiche",
+  "wiki.home.allChanges": "Tutte le modifiche",
+  "wiki.home.index": "Indice generale",
+  "wiki.home.browseAll": "Sfoglia tutte le {n} voci",
+  "wiki.home.letters": "Scegli una lettera per filtrare l'elenco alfabetico di tutte le voci.",
+  "wiki.stat.voices": "voci",
+  "wiki.stat.media": "media",
+  "wiki.stat.terms": "termini",
+  "wiki.stat.factions": "fazioni",
+  "wiki.voices.one": "1 voce",
+  "wiki.voices.many": "{n} voci",
+  "wiki.assets.one": "1 asset",
+  "wiki.assets.many": "{n} asset",
+  "wiki.alpha": "in ordine alfabetico",
+  "wiki.all": "Tutte",
+  "wiki.empty.mediaLetter": "Nessun asset per questa lettera.",
+  "wiki.empty.entryLetter": "Nessuna voce per questa lettera.",
+  "wiki.index.title": "Indice generale",
+  "wiki.index.desc": "Tutte le {n} voci dell'archivio, in ordine alfabetico.",
+  "wiki.changes.title": "Modifiche recenti",
+  "wiki.changes.desc": "Le voci aggiornate per ultime, in ordine di data.",
+  "wiki.crumb.home": "Home",
+  "wiki.aria.open": "Apri {title}",
+  "wiki.section.descrizione": "Descrizione",
+  "wiki.section.storia": "Storia e ruolo",
+  "wiki.section.definizione": "Definizione",
+  "wiki.section.dettagli": "Dettagli",
+  "wiki.section.video": "Video",
+  "wiki.section.citazione": "Citazione",
+  "wiki.section.galleria": "Galleria",
+  "wiki.section.note": "Note del creatore",
+  "wiki.section.nascosta": "Pagina nascosta",
+  "wiki.section.collegamenti": "Collegamenti",
+  "wiki.section.membri": "Membri e affiliati",
+  "wiki.section.correlati": "Voci correlate",
+  "wiki.section.backlink": "Pagine che citano questa voce",
+  "wiki.guide.published": "Guida pubblicata il {date}. Il video si apre su YouTube in una nuova scheda.",
+  "wiki.faction.placeholder": "Il vault non ha ancora una descrizione per {title}. La voce esiste ed è già collegata a tag e voci correlate: appena il vault si arricchisce, il testo compare qui.",
+  "wiki.backlinks.empty": "Nessun'altra voce cita ancora «{title}». I backlink compaiono automaticamente quando i wikilink del vault puntano qui.",
+  "wiki.fact.role": "Ruolo",
+  "wiki.fact.faction": "Fazione",
+  "wiki.fact.art": "Art",
+  "wiki.fact.alias": "Alias",
+  "wiki.fact.category": "Categoria",
+  "wiki.fact.type": "Tipo",
+  "wiki.fact.stage": "Tappa",
+  "wiki.fact.images": "Immagini",
+  "wiki.fact.reading": "Lettura",
+  "wiki.fact.tag": "Tag",
+  "wiki.fact.updated": "Aggiornato",
+  "wiki.reading.min": "{n} min",
+  "wiki.reading.minutes": "{n} min di lettura",
+  "wiki.entry.sheet": "Scheda {code}",
+  "wiki.entry.lastModified": "Ultima modifica {date}",
+  "wiki.entry.updatedLong": "Ultimo aggiornamento",
+  "wiki.entry.source": "Fonte",
+  "wiki.entry.type": "Tipo voce",
+  "wiki.entry.ref": "Riferimento",
+  "wiki.entry.roleFallback": "Personaggio",
+  "wiki.entry.factionUnknown": "Fazione sconosciuta",
+  "wiki.entry.tocAria": "In questa pagina",
+  "wiki.entry.tocTitle": "In questa pagina",
+  "wiki.entry.storyAria": "Dati del racconto",
+  "wiki.entry.storyInThis": "In questo racconto",
+  "wiki.entry.infoboxAria": "Scheda della voce",
+  "wiki.entry.npcSub": "Personaggio non giocante",
+  "wiki.entry.factionFallback": "Fazione",
+  "wiki.entry.termGlossary": "Glossario",
+  "wiki.entry.stage": "Tappa {n}",
+  "wiki.art.drip": "Drip Marketing Art",
+  "wiki.art.profile": "Profile Art",
+  "wiki.art.official": "Official Art",
+  "wiki.art.hidden": "Illustrazione pagina nascosta",
+  "wiki.art.intel": "Acquaintance Intel Art",
+  "wiki.story.imageCap": "{title} · immagine {n} di {total}",
+  "wiki.story.zoomAria": "Ingrandisci immagine {n} di {total}",
+  "wiki.story.imageAlt": "{title} immagine {n}",
+  "wiki.zoom": "Ingrandisci",
+  "wiki.guide.openYoutube": "Apri su YouTube",
+  "wiki.guide.watchYoutube": "Guarda su YouTube",
+  "wiki.search.suggest.title": "Cerca in tutto l'archivio",
+  "wiki.search.suggest.text": "{n} elementi indicizzati tra voci, termini, luoghi, fazioni, dispacci, guide e media.",
+  "wiki.search.noResults": "Nessun risultato per «{q}»",
+  "wiki.search.noResultsHint": "Prova con un termine più breve, un tag o una categoria diversa.",
+  "wiki.search.enter": "Invio ↵",
+  "wiki.search.snippet.guide": "Guida video del canale ufficiale · Tappa {n}",
+  "wiki.search.snippet.media": "Asset multimediale"
+});
+    Object.assign(I18N.en, {
+  "wiki.searchAria": "Search the whole archive",
+  "wiki.random": "Random entry",
+  "wiki.statusAria": "Archive status and vault drift",
+  "wiki.lang": "Language",
+  "wiki.brandAria": "Silver Palace Archive, home",
+  "wiki.footer.tag": "wiki archive of the SPVault vault.",
+  "wiki.footer.note": "Data from the SPVault vault · static site, no writes to the vault",
+  "wiki.search.aria": "Global search",
+  "wiki.searchPlaceholder": "Search the archive",
+  "wiki.search.close": "Close search",
+  "wiki.search.resultsAria": "Search results",
+  "wiki.search.help.nav": "navigate",
+  "wiki.search.help.open": "open",
+  "wiki.search.help.close": "close",
+  "wiki.search.help.local": "Local index generated from the vault",
+  "wiki.lightbox.label": "Enlarged image",
+  "wiki.close": "Close",
+  "wiki.nav.personaggi": "Characters",
+  "wiki.nav.fazioni": "Factions",
+  "wiki.nav.racconti": "Stories",
+  "wiki.nav.glossario": "Glossary",
+  "wiki.nav.timeline": "Timeline",
+  "wiki.nav.guide": "Guides",
+  "wiki.nav.sintesi": "Summary",
+  "wiki.nav.media": "Media",
+  "wiki.type.personaggio": "Character",
+  "wiki.type.npc": "NPC",
+  "wiki.type.fazione": "Faction",
+  "wiki.type.termine": "Term",
+  "wiki.type.dispaccio": "Dispatch",
+  "wiki.type.guida": "Guide",
+  "wiki.type.racconto": "Story",
+  "wiki.type.media": "Media",
+  "wiki.types.all": "All",
+  "wiki.types.personaggio": "Characters",
+  "wiki.types.npc": "NPC",
+  "wiki.types.fazione": "Factions",
+  "wiki.types.racconto": "Stories",
+  "wiki.types.termine": "Glossary",
+  "wiki.types.dispaccio": "Dispatches",
+  "wiki.types.guida": "Guides",
+  "wiki.types.media": "Media",
+  "wiki.search.group.termine": "Glossary and places",
+  "wiki.portal.personaggi.label": "Characters",
+  "wiki.portal.personaggi.desc": "Playable character dossiers",
+  "wiki.portal.npc.label": "NPC",
+  "wiki.portal.npc.desc": "Faces and names mentioned in the lore",
+  "wiki.portal.fazioni.label": "Factions",
+  "wiki.portal.fazioni.desc": "Factions and powers of Silvernia",
+  "wiki.portal.racconti.label": "Stories",
+  "wiki.portal.racconti.desc": "Vault events and mysteries, with text and images in sequence",
+  "wiki.portal.glossario.label": "Glossary",
+  "wiki.portal.glossario.desc": "Terms, concepts and mysteries",
+  "wiki.portal.luoghi.label": "Places",
+  "wiki.portal.luoghi.desc": "Districts, maps and notable areas",
+  "wiki.portal.dispacci.label": "Dispatches",
+  "wiki.portal.dispacci.desc": "Official announcements and posts",
+  "wiki.portal.guide.label": "Guides",
+  "wiki.portal.guide.desc": "Videos and in-depth guides",
+  "wiki.portal.media.label": "Media",
+  "wiki.portal.media.desc": "Art, wallpapers and tarot cards",
+  "wiki.cat.misteri": "Mysteries",
+  "wiki.cat.eventi": "Important events",
+  "wiki.cat.concetti": "Key Concepts",
+  "wiki.cat.distretti": "Districts & Notable Areas",
+  "wiki.cat.npc": "NPCs & Mentioned",
+  "wiki.cat.mappe": "Maps & Setting",
+  "wiki.cat.sintesi": "Patch Summaries",
+  "wiki.month.1": "Jan",
+  "wiki.month.2": "Feb",
+  "wiki.month.3": "Mar",
+  "wiki.month.4": "Apr",
+  "wiki.month.5": "May",
+  "wiki.month.6": "Jun",
+  "wiki.month.7": "Jul",
+  "wiki.month.8": "Aug",
+  "wiki.month.9": "Sep",
+  "wiki.month.10": "Oct",
+  "wiki.month.11": "Nov",
+  "wiki.month.12": "Dec",
+  "wiki.home.title.a": "The archive of",
+  "wiki.home.lead": "Entries from the Silver Palace vault: characters, factions, places, terms and dispatches, linked together.",
+  "wiki.home.search": "Search the archive",
+  "wiki.home.featuredAria": "Featured entry: {title}",
+  "wiki.home.featured": "Featured",
+  "wiki.home.read": "Read",
+  "wiki.home.readEntry": "Read entry",
+  "wiki.home.portals": "Portals",
+  "wiki.home.sections": "{n} sections",
+  "wiki.home.latest": "Latest changes",
+  "wiki.home.allChanges": "All changes",
+  "wiki.home.index": "General index",
+  "wiki.home.browseAll": "Browse all {n} entries",
+  "wiki.home.letters": "Choose a letter to filter the alphabetical list of all entries.",
+  "wiki.stat.voices": "entries",
+  "wiki.stat.media": "media",
+  "wiki.stat.terms": "terms",
+  "wiki.stat.factions": "factions",
+  "wiki.voices.one": "1 entry",
+  "wiki.voices.many": "{n} entries",
+  "wiki.assets.one": "1 asset",
+  "wiki.assets.many": "{n} assets",
+  "wiki.alpha": "in alphabetical order",
+  "wiki.all": "All",
+  "wiki.empty.mediaLetter": "No assets for this letter.",
+  "wiki.empty.entryLetter": "No entries for this letter.",
+  "wiki.index.title": "General index",
+  "wiki.index.desc": "All {n} entries in the archive, in alphabetical order.",
+  "wiki.changes.title": "Recent changes",
+  "wiki.changes.desc": "The most recently updated entries, ordered by date.",
+  "wiki.crumb.home": "Home",
+  "wiki.aria.open": "Open {title}",
+  "wiki.section.descrizione": "Description",
+  "wiki.section.storia": "History and role",
+  "wiki.section.definizione": "Definition",
+  "wiki.section.dettagli": "Details",
+  "wiki.section.video": "Video",
+  "wiki.section.citazione": "Quote",
+  "wiki.section.galleria": "Gallery",
+  "wiki.section.note": "Creator's notes",
+  "wiki.section.nascosta": "Hidden page",
+  "wiki.section.collegamenti": "Links",
+  "wiki.section.membri": "Members and affiliates",
+  "wiki.section.correlati": "Related entries",
+  "wiki.section.backlink": "Pages that cite this entry",
+  "wiki.guide.published": "Guide published on {date}. The video opens on YouTube in a new tab.",
+  "wiki.faction.placeholder": "The vault has no description for {title} yet. The entry exists and is already linked to tags and related entries: as soon as the vault is updated, the text appears here.",
+  "wiki.backlinks.empty": "No other entry cites \"{title}\" yet. Backlinks appear automatically when vault wikilinks point here.",
+  "wiki.fact.role": "Role",
+  "wiki.fact.faction": "Faction",
+  "wiki.fact.art": "Art",
+  "wiki.fact.alias": "Alias",
+  "wiki.fact.category": "Category",
+  "wiki.fact.type": "Type",
+  "wiki.fact.stage": "Stage",
+  "wiki.fact.images": "Images",
+  "wiki.fact.reading": "Reading",
+  "wiki.fact.tag": "Tags",
+  "wiki.fact.updated": "Updated",
+  "wiki.reading.min": "{n} min",
+  "wiki.reading.minutes": "{n} min read",
+  "wiki.entry.sheet": "Entry {code}",
+  "wiki.entry.lastModified": "Last modified {date}",
+  "wiki.entry.updatedLong": "Last updated",
+  "wiki.entry.source": "Source",
+  "wiki.entry.type": "Entry type",
+  "wiki.entry.ref": "Reference",
+  "wiki.entry.roleFallback": "Character",
+  "wiki.entry.factionUnknown": "Unknown faction",
+  "wiki.entry.tocAria": "On this page",
+  "wiki.entry.tocTitle": "On this page",
+  "wiki.entry.storyAria": "Story details",
+  "wiki.entry.storyInThis": "In this story",
+  "wiki.entry.infoboxAria": "Entry card",
+  "wiki.entry.npcSub": "Non-playable character",
+  "wiki.entry.factionFallback": "Faction",
+  "wiki.entry.termGlossary": "Glossary",
+  "wiki.entry.stage": "Stage {n}",
+  "wiki.art.drip": "Drip Marketing Art",
+  "wiki.art.profile": "Profile Art",
+  "wiki.art.official": "Official Art",
+  "wiki.art.hidden": "Hidden page illustration",
+  "wiki.art.intel": "Acquaintance Intel Art",
+  "wiki.story.imageCap": "{title} · image {n} of {total}",
+  "wiki.story.zoomAria": "Enlarge image {n} of {total}",
+  "wiki.story.imageAlt": "{title} image {n}",
+  "wiki.zoom": "Enlarge",
+  "wiki.guide.openYoutube": "Open on YouTube",
+  "wiki.guide.watchYoutube": "Watch on YouTube",
+  "wiki.search.suggest.title": "Search the whole archive",
+  "wiki.search.suggest.text": "{n} indexed items across entries, terms, places, factions, dispatches, guides and media.",
+  "wiki.search.noResults": "No results for \"{q}\"",
+  "wiki.search.noResultsHint": "Try a shorter term, a tag or a different category.",
+  "wiki.search.enter": "Enter ↵",
+  "wiki.search.snippet.guide": "Official channel video guide · Stage {n}",
+  "wiki.search.snippet.media": "Media asset"
+});
+
     const t = (key) => (I18N[currentLocale] && I18N[currentLocale][key]) || I18N.it[key] || key;
 
     function syncDrawerLanguage() {
@@ -12071,6 +12428,9 @@
 
 const slugify = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'voce';
 const L = () => (typeof currentLocale !== 'undefined' && currentLocale === 'en') ? 'en' : 'it';
+const tf = (key, vars) => String(t(key)).replace(/\{(\w+)\}/g, (m, k) => (vars && vars[k] != null ? vars[k] : m));
+const CAT_KEYS = { 'Misteri': 'wiki.cat.misteri', 'Eventi importanti': 'wiki.cat.eventi', 'Concetti Chiave': 'wiki.cat.concetti', 'Distretti & Aree Notabili': 'wiki.cat.distretti', 'NPC & Menzionati': 'wiki.cat.npc', 'Mappe & Ambientazione': 'wiki.cat.mappe', 'Sintesi Patch': 'wiki.cat.sintesi' };
+const catLabel = (raw) => CAT_KEYS[raw] ? t(CAT_KEYS[raw]) : (raw || '');
 const pick = (it, en) => L() === 'en' ? (en || it || '') : (it || en || '');
 
 function parseStory(raw, mediaByBase) {
@@ -12123,13 +12483,13 @@ function buildData() {
 
   a.cases.forEach(c => {
     const gallery = [];
-    if (c.drip_img) gallery.push({ src: c.drip_img, label: 'Drip Marketing Art' });
-    if (c.profile_img && c.profile_img !== c.drip_img) gallery.push({ src: c.profile_img, label: 'Profile Art' });
-    if (c.official_art) gallery.push({ src: c.official_art, label: 'Official Art' });
-    uniq([...(c.hidden_imgs || []), c.hidden_img]).forEach(s => gallery.push({ src: s, label: 'Illustrazione pagina nascosta' }));
-    (c.intel_imgs || []).forEach(s => gallery.push({ src: s, label: 'Acquaintance Intel Art' }));
+    if (c.drip_img) gallery.push({ src: c.drip_img, label: t('wiki.art.drip') });
+    if (c.profile_img && c.profile_img !== c.drip_img) gallery.push({ src: c.profile_img, label: t('wiki.art.profile') });
+    if (c.official_art) gallery.push({ src: c.official_art, label: t('wiki.art.official') });
+    uniq([...(c.hidden_imgs || []), c.hidden_img]).forEach(s => gallery.push({ src: s, label: t('wiki.art.hidden') }));
+    (c.intel_imgs || []).forEach(s => gallery.push({ src: s, label: t('wiki.art.intel') }));
     add({
-      key: 'p-' + slugify(c.name), type: 'personaggio', typeLabel: 'Personaggio', portal: 'personaggi', slug: slugify(c.name), caseId: c.id,
+      key: 'p-' + slugify(c.name), type: 'personaggio', typeLabel: t('wiki.type.personaggio'), portal: 'personaggi', slug: slugify(c.name), caseId: c.id,
       title: c.name, sub: [pick(c.title_it, c.title_en), c.faction].filter(Boolean).join(' · '), text: pick(c.bio_it, c.bio_en),
       quote: pick(c.quote_it, c.quote_en), tags: c.tags || [], date: c.changed_at || '',
       img: c.profile_img || c.drip_img || c.thumb || '', gallery,
@@ -12137,13 +12497,13 @@ function buildData() {
     });
   });
   a.npcs.forEach(n => add({
-    key: 'n-' + slugify(n.name), type: 'npc', typeLabel: 'NPC', portal: 'npc', slug: slugify(n.name),
-    title: n.name, sub: 'Personaggio non giocante', text: pick(n.bio_it, n.bio_en), quote: '', tags: n.tags || [],
+    key: 'n-' + slugify(n.name), type: 'npc', typeLabel: t('wiki.type.npc'), portal: 'npc', slug: slugify(n.name),
+    title: n.name, sub: t('wiki.entry.npcSub'), text: pick(n.bio_it, n.bio_en), quote: '', tags: n.tags || [],
     date: n.changed_at || '', img: '', gallery: [], extra: { links: n.links || [] }
   }));
   a.factions.forEach(f => add({
-    key: 'f-' + slugify(f.name), type: 'fazione', typeLabel: 'Fazione', portal: 'fazioni', slug: slugify(f.name),
-    title: f.name, sub: f.alias || 'Fazione', text: pick(f.desc_it, f.desc_en), quote: '', tags: f.tags || [],
+    key: 'f-' + slugify(f.name), type: 'fazione', typeLabel: t('wiki.type.fazione'), portal: 'fazioni', slug: slugify(f.name),
+    title: f.name, sub: f.alias || t('wiki.entry.factionFallback'), text: pick(f.desc_it, f.desc_en), quote: '', tags: f.tags || [],
     date: f.changed_at || '', img: f.banner || f.thumb || '', gallery: [], extra: { alias: f.alias || '' }
   }));
   // Eventi Importanti e Motives ora sono Racconti: restano fuori dal glossario.
@@ -12151,8 +12511,8 @@ function buildData() {
     const gallery = [];
     if (l.image) gallery.push({ src: l.image, label: l.term });
     add({
-      key: 'l-' + slugify(l.term), type: 'termine', typeLabel: 'Termine', portal: 'glossario', slug: slugify(l.term),
-      title: l.term, sub: l.category || 'Glossario', text: pick(l.def_it, l.def_en), quote: '', tags: l.tags || [],
+      key: 'l-' + slugify(l.term), type: 'termine', typeLabel: t('wiki.type.termine'), portal: 'glossario', slug: slugify(l.term),
+      title: l.term, sub: catLabel(l.category) || t('wiki.entry.termGlossary'), text: pick(l.def_it, l.def_en), quote: '', tags: l.tags || [],
       date: l.changed_at || '', img: l.image || l.thumb || '', gallery,
       extra: { category: l.category || '', link: l.link || '' }
     });
@@ -12161,15 +12521,15 @@ function buildData() {
     const gallery = [];
     if (d.cover_img) gallery.push({ src: d.cover_img, label: d.title });
     add({
-      key: 'd-' + slugify(d.id || d.title), type: 'dispaccio', typeLabel: 'Dispaccio', portal: 'dispacci', slug: slugify(d.id || d.title),
+      key: 'd-' + slugify(d.id || d.title), type: 'dispaccio', typeLabel: t('wiki.type.dispaccio'), portal: 'dispacci', slug: slugify(d.id || d.title),
       title: d.title, sub: [d.type, d.date].filter(Boolean).join(' · '), text: pick(d.desc_it, d.desc_en), quote: '',
       tags: d.tags || [], date: d.changed_at || d.date || '', img: d.cover_img || d.thumb || '', gallery,
       extra: { kind: d.type || '', link: d.link || '' }
     });
   });
   a.guides.forEach(g => add({
-    key: 'g-' + slugify(g.id || g.title), type: 'guida', typeLabel: 'Guida', portal: 'guide', slug: slugify(g.id || g.title),
-    title: g.title, sub: 'Tappa ' + (g.tappa || '—'), text: '', quote: '', tags: [], date: g.published_at || '',
+    key: 'g-' + slugify(g.id || g.title), type: 'guida', typeLabel: t('wiki.type.guida'), portal: 'guide', slug: slugify(g.id || g.title),
+    title: g.title, sub: g.tappa ? tf('wiki.entry.stage', { n: g.tappa }) : '—', text: '', quote: '', tags: [], date: g.published_at || '',
     img: g.youtube_id ? 'https://i.ytimg.com/vi/' + g.youtube_id + '/hqdefault.jpg' : '', gallery: [],
     extra: { youtube_id: g.youtube_id || '', tappa: g.tappa || 0 }
   }));
@@ -12187,8 +12547,8 @@ function buildData() {
     const sSlug = slugify(s.title);
     const words = (use.plain || '').split(/\s+/).filter(Boolean).length;
     add({
-      key: 'r-' + sSlug, type: 'racconto', typeLabel: 'Racconto', portal: 'racconti', slug: sSlug,
-      title: s.title, sub: s.category || 'Racconto', text: use.plain || '', quote: '', tags: s.tags || [],
+      key: 'r-' + sSlug, type: 'racconto', typeLabel: t('wiki.type.racconto'), portal: 'racconti', slug: sSlug,
+      title: s.title, sub: catLabel(s.category) || t('wiki.type.racconto'), text: use.plain || '', quote: '', tags: s.tags || [],
       date: s.changed_at || s.date || '', img: images[0] ? images[0].src : '',
       gallery: images.map(it => ({ src: it.src, label: it.alt })),
       blocks, extra: { category: s.category || 'Racconto', imageCount: images.length, readingMin: Math.max(1, Math.round(words / 180)), links: s.links || [] }
@@ -12196,7 +12556,7 @@ function buildData() {
   });
 
   const media = a.multimedia.map(m => ({
-    key: 'm-' + slugify(m.id || m.title), type: 'media', typeLabel: 'Media', portal: 'media', slug: slugify(m.id || m.title),
+    key: 'm-' + slugify(m.id || m.title), type: 'media', typeLabel: t('wiki.type.media'), portal: 'media', slug: slugify(m.id || m.title),
     title: m.title, sub: L() === 'en' ? (m.category_label_en || m.category || '') : (m.category_label_it || m.category || ''), text: '', tags: m.tags || [], date: m.changed_at || '',
     img: m.thumb || m.src || '', src: m.src || m.thumb || '', format: m.format || '', mediaType: m.type || 'image',
     extra: { category: m.category || '', label: m.category_label_it || m.category || '' }
@@ -12217,34 +12577,14 @@ function buildData() {
     heroKey: 'p-' + slugify('Captain Kaboom'),
     featured: ['l-' + slugify("The Incinerator's Abyss")].map(k => entries.find(e => e.key === k)).filter(Boolean).map(e => e.key),
     featuredText: ['l-' + slugify('Mind Palace'), 'f-' + slugify('UMI'), 'n-' + slugify('Baron Barton')],
-    portals: [
-      { id: 'personaggi', label: 'Personaggi', desc: 'Dossier dei personaggi giocanti' },
-      { id: 'npc', label: 'NPC', desc: 'Volti e nomi citati nel lore' },
-      { id: 'fazioni', label: 'Fazioni', desc: 'Schieramenti e poteri di Silvernia' },
-      { id: 'racconti', label: 'Racconti', desc: 'Eventi e misteri del vault, con testo e immagini in sequenza' },
-      { id: 'glossario', label: 'Glossario', desc: 'Termini, concetti e misteri' },
-      { id: 'luoghi', label: 'Luoghi', desc: 'Distretti, mappe e aree notabili' },
-      { id: 'dispacci', label: 'Dispacci', desc: 'Annunci e post ufficiali' },
-      { id: 'guide', label: 'Guide', desc: 'Video e approfondimenti' },
-      { id: 'media', label: 'Media', desc: 'Art, wallpaper e tarocchi' },
-    ]
+    portals: ['personaggi', 'npc', 'fazioni', 'racconti', 'glossario', 'luoghi', 'dispacci', 'guide', 'media'].map(id => ({ id, label: t('wiki.portal.' + id + '.label'), desc: t('wiki.portal.' + id + '.desc') }))
   };
 }
 let DATA = buildData();
+let dataLang = L();
 const IMG_BASE = '';
-const TYPES = [
-  { id: 'all', label: 'Tutti' },
-  { id: 'personaggio', label: 'Personaggi' },
-  { id: 'npc', label: 'NPC' },
-  { id: 'fazione', label: 'Fazioni' },
-  { id: 'racconto', label: 'Racconti' },
-  { id: 'termine', label: 'Glossario' },
-  { id: 'dispaccio', label: 'Dispacci' },
-  { id: 'guida', label: 'Guide' },
-  { id: 'media', label: 'Media' },
-];
+const TYPES = ['all', 'personaggio', 'npc', 'fazione', 'racconto', 'termine', 'dispaccio', 'guida', 'media'].map(id => ({ id, labelKey: 'wiki.types.' + id }));
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
-const MONTHS = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
 
 
 const imgUrl = (p) => !p ? '' : (/^(https?:)?\/\//.test(p) ? p : IMG_BASE + String(p).split('/').map(encodeURIComponent).join('/'));
@@ -12254,7 +12594,7 @@ const fmtDate = (d) => {
   const p = String(d).split('-');
   if (p.length !== 3) return d;
   const m = Number(p[1]);
-  return Number(p[2]) + ' ' + (MONTHS[m - 1] || p[1]) + ' ' + p[0];
+  return Number(p[2]) + ' ' + ((m >= 1 && m <= 12) ? t('wiki.month.' + m) : p[1]) + ' ' + p[0];
 };
 
 function portalEntries(pid) {
@@ -12279,14 +12619,14 @@ function renderNav(active) {
   const nav = document.getElementById('mainNav');
   if (!nav) return;
   const items = [
-    ['personaggi', 'Personaggi', '#/portale/personaggi'],
-    ['fazioni', 'Fazioni', '#/portale/fazioni'],
-    ['racconti', 'Racconti', '#/portale/racconti'],
-    ['glossario', 'Glossario', '#/portale/glossario'],
-    ['timeline', 'Timeline', '#/timeline'],
-    ['guide', 'Guide', '#/guida'],
-    ['sintesi', 'Sintesi', '#/sintesi'],
-    ['media', 'Media', '#/portale/media'],
+    ['personaggi', t('wiki.nav.personaggi'), '#/portale/personaggi'],
+    ['fazioni', t('wiki.nav.fazioni'), '#/portale/fazioni'],
+    ['racconti', t('wiki.nav.racconti'), '#/portale/racconti'],
+    ['glossario', t('wiki.nav.glossario'), '#/portale/glossario'],
+    ['timeline', t('wiki.nav.timeline'), '#/timeline'],
+    ['guide', t('wiki.nav.guide'), '#/guida'],
+    ['sintesi', t('wiki.nav.sintesi'), '#/sintesi'],
+    ['media', t('wiki.nav.media'), '#/portale/media'],
   ];
   nav.innerHTML = items.map(([id, label, href]) => '<a href="' + href + '" class="' + (active === id ? 'on' : '') + '"' + (active === id ? ' aria-current="page"' : '') + '>' + label + '</a>').join('');
 }
@@ -12301,16 +12641,16 @@ function renderHome() {
   const hero = DATA.entries.find(e => e.key === DATA.heroKey);
 
   const heroPlate = hero ? `
-    <a class="plate" href="${entryHash(hero)}" aria-label="Voce in evidenza: ${esc(hero.title)}">
-      <div class="plate-art"><img src="${esc(imgUrl(hero.img))}" alt="${esc(hero.title)} Profile Art"></div>
+    <a class="plate" href="${entryHash(hero)}" aria-label="${esc(tf('wiki.home.featuredAria', { title: hero.title }))}">
+      <div class="plate-art"><img src="${esc(imgUrl(hero.img))}" alt="${esc(hero.title)} ${esc(t('wiki.art.profile'))}"></div>
       <div class="plate-cap">
         <span class="plate-code mono">${esc(hero.code)}</span>
         <span class="plate-text">
-          <span class="plate-kicker" style="display:block">In evidenza · ${esc(hero.typeLabel)}</span>
+          <span class="plate-kicker" style="display:block">${esc(t('wiki.home.featured'))} · ${esc(hero.typeLabel)}</span>
           <span class="plate-title" style="display:block">${esc(hero.title)}</span>
           <span class="plate-quote" style="display:block">${esc(hero.quote || hero.sub || '')}</span>
         </span>
-        <span class="plate-go">Leggi ${I.arrow}</span>
+        <span class="plate-go">${esc(t('wiki.home.read'))} ${I.arrow}</span>
       </div>
     </a>` : '';
 
@@ -12336,7 +12676,7 @@ function renderHome() {
         <div class="fw-kicker">${esc(e.typeLabel)} · ${esc(e.sub || '')} · <span class="mono">${esc(e.code)}</span></div>
         <div class="fw-title">${esc(e.title)}</div>
         <p class="fw-text">${esc(e.text || e.quote || '')}</p>
-        <span class="fw-go">Leggi la voce ${I.arrow}</span>
+        <span class="fw-go">${esc(t('wiki.home.readEntry'))} ${I.arrow}</span>
       </div>
     </a>`).join('');
   const featText = DATA.featuredText.map(k => DATA.entries.find(e => e.key === k)).filter(Boolean).map(e => `
@@ -12353,21 +12693,21 @@ function renderHome() {
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <h1>L'archivio di <span>Silver Palace</span></h1>
-          <p class="lead">Le voci del vault di Silver Palace: personaggi, fazioni, luoghi, termini e dispacci, collegati tra loro.</p>
+          <h1>${esc(t('wiki.home.title.a'))} <span>Silver Palace</span></h1>
+          <p class="lead">${esc(t('wiki.home.lead'))}</p>
           <div class="hero-actions">
             <button type="button" class="hero-search" id="heroSearchBtn">
               ${I.search}
-              <span class="hs-text">Cerca nell'archivio</span>
+              <span class="hs-text">${esc(t('wiki.home.search'))}</span>
               <kbd>/</kbd>
             </button>
-            <button type="button" class="btn btn-ghost" id="heroRandom">${I.random} Voce casuale</button>
+            <button type="button" class="btn btn-ghost" id="heroRandom">${I.random} ${esc(t('wiki.random'))}</button>
           </div>
           <div class="hero-stats">
-            <div class="st"><b>${total}</b>voci</div>
-            <div class="st"><b>${DATA.media.length}</b>media</div>
-            <div class="st"><b>${portalCount('glossario')}</b>termini</div>
-            <div class="st"><b>${portalCount('fazioni')}</b>fazioni</div>
+            <div class="st"><b>${total}</b>${esc(t('wiki.stat.voices'))}</div>
+            <div class="st"><b>${DATA.media.length}</b>${esc(t('wiki.stat.media'))}</div>
+            <div class="st"><b>${portalCount('glossario')}</b>${esc(t('wiki.stat.terms'))}</div>
+            <div class="st"><b>${portalCount('fazioni')}</b>${esc(t('wiki.stat.factions'))}</div>
           </div>
         </div>
         ${heroPlate}
@@ -12376,28 +12716,28 @@ function renderHome() {
 
     <section class="section">
       <div class="wrap">
-        <div class="sec-head"><h2>Portali</h2><span class="rule"></span><span class="count">${DATA.portals.length} sezioni</span></div>
+        <div class="sec-head"><h2>${esc(t('wiki.home.portals'))}</h2><span class="rule"></span><span class="count">${esc(tf('wiki.home.sections', { n: DATA.portals.length }))}</span></div>
         <div class="portal-list">${portalRows}</div>
 
         <div class="home-cols">
           <div>
-            <div class="sec-head"><h2>In evidenza</h2><span class="rule"></span></div>
+            <div class="sec-head"><h2>${esc(t('wiki.home.featured'))}</h2><span class="rule"></span></div>
             ${featuredWide}
             <div class="feat-list">${featText}</div>
           </div>
           <div>
-            <div class="sec-head"><h2>Ultime modifiche</h2><span class="rule"></span></div>
+            <div class="sec-head"><h2>${esc(t('wiki.home.latest'))}</h2><span class="rule"></span></div>
             <div class="recent-list">${recentRows}</div>
-            <a class="recent-more" href="#/modifiche">Tutte le modifiche ${I.arrow}</a>
+            <a class="recent-more" href="#/modifiche">${esc(t('wiki.home.allChanges'))} ${I.arrow}</a>
           </div>
         </div>
 
         <div class="index-card">
           <div class="index-head">
-            <h3>Indice generale</h3>
-            <a href="#/tutte">Sfoglia tutte le ${total} voci ${I.arrow}</a>
+            <h3>${esc(t('wiki.home.index'))}</h3>
+            <a href="#/tutte">${esc(tf('wiki.home.browseAll', { n: total }))} ${I.arrow}</a>
           </div>
-          <p>Scegli una lettera per filtrare l'elenco alfabetico di tutte le voci.</p>
+          <p>${esc(t('wiki.home.letters'))}</p>
           <div class="letters">${letters.map(l => `<a href="#/tutte?l=${l}" class="${present.has(l) ? '' : 'dis'}" ${present.has(l) ? '' : 'tabindex="-1" aria-disabled="true"'}>${l}</a>`).join('')}</div>
         </div>
       </div>
@@ -12408,7 +12748,7 @@ function renderHome() {
 }
 
 // ---------- portal / list views ----------
-function vociLabel(n) { return n === 1 ? '1 voce' : n + ' voci'; }
+function vociLabel(n) { return n === 1 ? t('wiki.voices.one') : tf('wiki.voices.many', { n }); }
 function entryRowHtml(e) {
   const thumb = e.img ? `<span class="ec-thumb${e.type === 'racconto' ? ' wide' : ''}"><img src="${esc(imgUrl(e.img))}" alt="" loading="lazy"></span>` : '';
   const meta = [e.typeLabel, e.sub && e.sub !== e.typeLabel ? e.sub : '', e.date ? fmtDate(e.date) : ''].filter(Boolean).join(' · ');
@@ -12420,7 +12760,7 @@ function entryRowHtml(e) {
 }
 
 function mediaTileHtml(m, idx) {
-  return `<div class="media-tile" data-mi="${idx}" role="button" tabindex="0" aria-label="Apri ${esc(m.title)}">
+  return `<div class="media-tile" data-mi="${idx}" role="button" tabindex="0" aria-label="${esc(tf('wiki.aria.open', { title: m.title }))}">
     <img src="${esc(imgUrl(m.img))}" alt="${esc(m.title)}" loading="lazy">
     <div class="mt-label">${esc(m.title)}</div>
   </div>`;
@@ -12435,29 +12775,29 @@ function renderPortal(pid) {
 
   if (isMedia) {
     document.getElementById('app').innerHTML = `
-      ${crumbs([['#/', 'Home'], [null, portal.label]])}
+      ${crumbs([['#/', t('wiki.crumb.home')], [null, portal.label]])}
       <div class="wrap">
-        <div class="page-head"><h1>${esc(portal.label)}</h1><p>${esc(portal.desc)} · ${list.length} asset</p></div>
+        <div class="page-head"><h1>${esc(portal.label)}</h1><p>${esc(portal.desc)} · ${esc(list.length === 1 ? t('wiki.assets.one') : tf('wiki.assets.many', { n: list.length }))}</p></div>
         <div class="list-tools" id="letterBar"></div>
         <div class="media-grid" id="mediaGrid">${list.map((m, i) => mediaTileHtml(m, i)).join('')}</div>
       </div>`;
     bindMediaGrid(list);
     bindLetterBar(list, (filtered) => {
-      document.getElementById('mediaGrid').innerHTML = filtered.map(m => mediaTileHtml(m, list.indexOf(m))).join('') || '<div class="empty">Nessun asset per questa lettera.</div>';
+      document.getElementById('mediaGrid').innerHTML = filtered.map(m => mediaTileHtml(m, list.indexOf(m))).join('') || `<div class="empty">${esc(t('wiki.empty.mediaLetter'))}</div>`;
     });
     return;
   }
 
   const sorted = list.slice().sort((a, b) => a.title.localeCompare(b.title, 'it'));
   document.getElementById('app').innerHTML = `
-    ${crumbs([['#/', 'Home'], [null, portal.label]])}
+    ${crumbs([['#/', t('wiki.crumb.home')], [null, portal.label]])}
     <div class="wrap">
-      <div class="page-head"><h1>${esc(portal.label)}</h1><p>${esc(portal.desc)} · ${vociLabel(list.length)} in ordine alfabetico</p></div>
+      <div class="page-head"><h1>${esc(portal.label)}</h1><p>${esc(portal.desc)} · ${vociLabel(list.length)} ${esc(t('wiki.alpha'))}</p></div>
       <div class="list-tools" id="letterBar"></div>
       <div class="entry-list" id="entryList">${sorted.map(entryRowHtml).join('')}</div>
     </div>`;
   bindLetterBar(sorted, (filtered) => {
-    document.getElementById('entryList').innerHTML = filtered.map(entryRowHtml).join('') || '<div class="empty">Nessuna voce per questa lettera.</div>';
+    document.getElementById('entryList').innerHTML = filtered.map(entryRowHtml).join('') || `<div class="empty">${esc(t('wiki.empty.entryLetter'))}</div>`;
   });
 }
 
@@ -12468,7 +12808,7 @@ function bindLetterBar(list, onFilter) {
   if (!bar) return;
   const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
   const present = new Set(list.map(letterOf));
-  bar.innerHTML = `<button type="button" class="letter-btn on" data-l="">Tutte</button>` +
+  bar.innerHTML = `<button type="button" class="letter-btn on" data-l="">${esc(t('wiki.all'))}</button>` +
     letters.map(l => `<button type="button" class="letter-btn" data-l="${l}" ${present.has(l) ? '' : 'disabled'}>${l}</button>`).join('');
   bar.addEventListener('click', ev => {
     const b = ev.target.closest('button[data-l]'); if (!b || b.disabled) return;
@@ -12499,17 +12839,17 @@ function renderAllEntries() {
   const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
   const present = new Set(sorted.map(letterOf));
   document.getElementById('app').innerHTML = `
-    ${crumbs([['#/', 'Home'], [null, 'Indice generale']])}
+    ${crumbs([['#/', t('wiki.crumb.home')], [null, t('wiki.index.title')]])}
     <div class="wrap">
-      <div class="page-head"><h1>Indice generale</h1><p>Tutte le ${sorted.length} voci dell'archivio, in ordine alfabetico.</p></div>
+      <div class="page-head"><h1>${esc(t('wiki.index.title'))}</h1><p>${esc(tf('wiki.index.desc', { n: sorted.length }))}</p></div>
       <div class="list-tools" id="letterBar">
-        <button type="button" class="letter-btn ${initial ? '' : 'on'}" data-l="">Tutte</button>
+        <button type="button" class="letter-btn ${initial ? '' : 'on'}" data-l="">${esc(t('wiki.all'))}</button>
         ${letters.map(l => `<button type="button" class="letter-btn ${initial === l ? 'on' : ''}" data-l="${l}" ${present.has(l) ? '' : 'disabled'}>${l}</button>`).join('')}
       </div>
       <div class="entry-list" id="entryList"></div>
     </div>`;
   const grid = document.getElementById('entryList');
-  const draw = (items) => { grid.innerHTML = items.map(entryRowHtml).join('') || '<div class="empty">Nessuna voce per questa lettera.</div>'; };
+  const draw = (items) => { grid.innerHTML = items.map(entryRowHtml).join('') || `<div class="empty">${esc(t('wiki.empty.entryLetter'))}</div>`; };
   document.getElementById('letterBar').addEventListener('click', ev => {
     const b = ev.target.closest('button[data-l]'); if (!b || b.disabled) return;
     document.querySelectorAll('#letterBar .letter-btn').forEach(x => x.classList.remove('on')); b.classList.add('on');
@@ -12522,9 +12862,9 @@ function renderChanges() {
   renderNav('');
   const list = allEntries().filter(e => e.date).sort((a, b) => String(b.date).localeCompare(String(a.date)));
   document.getElementById('app').innerHTML = `
-    ${crumbs([['#/', 'Home'], [null, 'Modifiche recenti']])}
+    ${crumbs([['#/', t('wiki.crumb.home')], [null, t('wiki.changes.title')]])}
     <div class="wrap">
-      <div class="page-head"><h1>Modifiche recenti</h1><p>Le voci aggiornate per ultime, in ordine di data.</p></div>
+      <div class="page-head"><h1>${esc(t('wiki.changes.title'))}</h1><p>${esc(t('wiki.changes.desc'))}</p></div>
       <div class="entry-list" style="padding-top:20px">${list.map(entryRowHtml).join('')}</div>
     </div>`;
 }
@@ -12565,77 +12905,77 @@ function renderEntry(type, slug) {
   }
 
   if (!isStory) {
-    const sectionNames = { personaggio: 'Descrizione', npc: 'Descrizione', fazione: 'Storia e ruolo', termine: 'Definizione', dispaccio: 'Dettagli', guida: 'Video' };
+    const sectionNames = { personaggio: t('wiki.section.descrizione'), npc: t('wiki.section.descrizione'), fazione: t('wiki.section.storia'), termine: t('wiki.section.definizione'), dispaccio: t('wiki.section.dettagli'), guida: t('wiki.section.video') };
     if (e.type === 'guida') {
-      addSec('descrizione', 'Video', `<div class="gallery-grid" style="grid-template-columns:1fr">${galleryHtml(e, true)}</div>
-        <p style="margin-top:14px">Guida pubblicata il ${esc(fmtDate(e.date))}. Il video si apre su YouTube in una nuova scheda.</p>`);
+      addSec('descrizione', t('wiki.section.video'), `<div class="gallery-grid" style="grid-template-columns:1fr">${galleryHtml(e, true)}</div>
+        <p style="margin-top:14px">${esc(tf('wiki.guide.published', { date: fmtDate(e.date) }))}</p>`);
     } else if (bodyText) {
-      addSec('descrizione', sectionNames[e.type] || 'Descrizione',
+      addSec('descrizione', sectionNames[e.type] || t('wiki.section.descrizione'),
         `${lead ? `<p class="lead">${esc(lead)}</p>` : ''}${rest ? `<p>${esc(rest)}</p>` : ''}`);
     } else if (e.type === 'fazione') {
-      addSec('descrizione', 'Storia e ruolo', `<div class="placeholder-box">Il vault non ha ancora una descrizione per ${esc(e.title)}. La voce esiste ed è già collegata a tag e voci correlate: appena il vault si arricchisce, il testo compare qui.</div>`);
+      addSec('descrizione', t('wiki.section.storia'), `<div class="placeholder-box">${esc(tf('wiki.faction.placeholder', { title: e.title }))}</div>`);
     }
-    if (e.quote) addSec('citazione', 'Citazione', `<blockquote class="quote-box"><p>${esc(e.quote)}</p><div class="who">— ${esc(e.title)}</div></blockquote>`);
+    if (e.quote) addSec('citazione', t('wiki.section.citazione'), `<blockquote class="quote-box"><p>${esc(e.quote)}</p><div class="who">— ${esc(e.title)}</div></blockquote>`);
     if (e.type !== 'guida' && e.gallery && e.gallery.length && (e.gallery.length > 1 || e.type === 'dispaccio' || e.type === 'termine')) {
-      addSec('galleria', 'Galleria', `<div class="gallery-grid">${galleryHtml(e, false)}</div>`);
+      addSec('galleria', t('wiki.section.galleria'), `<div class="gallery-grid">${galleryHtml(e, false)}</div>`);
     }
-    if (e.extra && e.extra.notes) addSec('note', 'Note del creatore', `<p>${esc(e.extra.notes)}</p>`);
-    if (e.extra && e.extra.hiddenStory) addSec('storia-nascosta', 'Pagina nascosta', `<p>${esc(e.extra.hiddenStory)}</p>`);
+    if (e.extra && e.extra.notes) addSec('note', t('wiki.section.note'), `<p>${esc(e.extra.notes)}</p>`);
+    if (e.extra && e.extra.hiddenStory) addSec('storia-nascosta', t('wiki.section.nascosta'), `<p>${esc(e.extra.hiddenStory)}</p>`);
     if (e.extra && e.extra.links && e.extra.links.length) {
-      addSec('collegamenti', 'Collegamenti', `<div class="backlink-list">${e.extra.links.map(l => {
+      addSec('collegamenti', t('wiki.section.collegamenti'), `<div class="backlink-list">${e.extra.links.map(l => {
         const target = DATA.entries.find(x => (x.type === 'personaggio') && (norm(x.title) === norm(l.label) || (x.tags || []).some(t => (l.tags || []).includes(t))));
         return target ? `<a href="${entryHash(target)}">${esc(l.label)}</a>` : `<span class="muted-line">${esc(l.label)}</span>`;
       }).join('')}</div>`);
     }
     if (e.type === 'fazione') {
       const members = DATA.entries.filter(x => x.type === 'personaggio' && (norm(x.extra.faction) === norm(e.title) || (x.tags || []).some(t => (e.tags || []).includes(t))));
-      if (members.length) addSec('membri', 'Membri e affiliati', `<div class="rel-grid">${members.map(relCardHtml).join('')}</div>`);
+      if (members.length) addSec('membri', t('wiki.section.membri'), `<div class="rel-grid">${members.map(relCardHtml).join('')}</div>`);
     }
     const rel = relatedEntries(e, 6);
-    if (rel.length) addSec('correlati', 'Voci correlate', `<div class="rel-grid">${rel.map(relCardHtml).join('')}</div>`);
+    if (rel.length) addSec('correlati', t('wiki.section.correlati'), `<div class="rel-grid">${rel.map(relCardHtml).join('')}</div>`);
   }
   const bl = backlinksOf(e);
-  addSec('backlink', 'Pagine che citano questa voce', bl.length
+  addSec('backlink', t('wiki.section.backlink'), bl.length
     ? `<div class="backlink-list">${bl.map(o => `<a href="${entryHash(o)}">${esc(o.title)}<span class="k">${esc(o.typeLabel)}</span></a>`).join('')}</div>`
-    : `<p class="muted-line">Nessun'altra voce cita ancora «${esc(e.title)}». I backlink compaiono automaticamente quando i wikilink del vault puntano qui.</p>`);
+    : `<p class="muted-line">${esc(tf('wiki.backlinks.empty', { title: e.title }))}</p>`);
 
   const facts = [];
-  if (e.type === 'personaggio') { if (e.extra.role) facts.push(['Ruolo', e.extra.role]); if (e.extra.faction) facts.push(['Fazione', e.extra.faction]); facts.push(['Art', String(e.gallery.length)]); }
-  if (e.type === 'fazione' && e.extra.alias) facts.push(['Alias', e.extra.alias]);
-  if (e.type === 'termine' && e.extra.category) facts.push(['Categoria', e.extra.category]);
-  if (e.type === 'dispaccio' && e.extra.kind) facts.push(['Tipo', e.extra.kind]);
-  if (e.type === 'guida') facts.push(['Tappa', String(e.extra.tappa || '—')]);
-  if (e.type === 'npc') facts.push(['Tipo', 'NPC']);
-  if (isStory) { facts.push(['Immagini', String(e.extra.imageCount)]); facts.push(['Lettura', e.extra.readingMin + ' min']); }
-  if (e.tags && e.tags.length) facts.push(['Tag', String(e.tags.length)]);
-  facts.push(['Aggiornato', fmtDate(e.date)]);
+  if (e.type === 'personaggio') { if (e.extra.role) facts.push([t('wiki.fact.role'), e.extra.role]); if (e.extra.faction) facts.push([t('wiki.fact.faction'), e.extra.faction]); facts.push([t('wiki.fact.art'), String(e.gallery.length)]); }
+  if (e.type === 'fazione' && e.extra.alias) facts.push([t('wiki.fact.alias'), e.extra.alias]);
+  if (e.type === 'termine' && e.extra.category) facts.push([t('wiki.fact.category'), catLabel(e.extra.category)]);
+  if (e.type === 'dispaccio' && e.extra.kind) facts.push([t('wiki.fact.type'), e.extra.kind]);
+  if (e.type === 'guida') facts.push([t('wiki.fact.stage'), String(e.extra.tappa || '—')]);
+  if (e.type === 'npc') facts.push([t('wiki.fact.type'), t('wiki.type.npc')]);
+  if (isStory) { facts.push([t('wiki.fact.images'), String(e.extra.imageCount)]); facts.push([t('wiki.fact.reading'), tf('wiki.reading.min', { n: e.extra.readingMin })]); }
+  if (e.tags && e.tags.length) facts.push([t('wiki.fact.tag'), String(e.tags.length)]);
+  facts.push([t('wiki.fact.updated'), fmtDate(e.date)]);
 
   const ibArt = e.img ? `
     <div class="ib-art" data-zoom="${esc(imgUrl(e.img))}" data-cap="${esc(e.title)}">
       <img src="${esc(imgUrl(e.img))}" alt="${esc(e.title)}">
-      <span class="zoom-hint">${I.zoom} Ingrandisci</span>
+      <span class="zoom-hint">${I.zoom} ${esc(t('wiki.zoom'))}</span>
     </div>` : '';
   const ibVideo = e.type === 'guida' && e.extra.youtube_id
-    ? `<div class="ib-cta"><a class="ib-btn gold" href="https://www.youtube.com/watch?v=${esc(e.extra.youtube_id)}" target="_blank" rel="noopener">${I.external} Guarda su YouTube</a></div>` : '';
+    ? `<div class="ib-cta"><a class="ib-btn gold" href="https://www.youtube.com/watch?v=${esc(e.extra.youtube_id)}" target="_blank" rel="noopener">${I.external} ${esc(t('wiki.guide.watchYoutube'))}</a></div>` : '';
   const storyLinks = isStory ? storyLinkedEntries(e) : [];
   const infobox = isStory ? `
-    <aside class="infobox story-aside" aria-label="Dati del racconto">
+    <aside class="infobox story-aside" aria-label="${esc(t('wiki.entry.storyAria'))}">
       <div class="ib-head">
         <div class="k">${esc(e.typeLabel)} · <span class="mono">${esc(e.code || '')}</span></div>
         <h3>${esc(e.title)}</h3>
         ${e.sub ? `<div class="s">${esc(e.sub)}</div>` : ''}
       </div>
-      ${storyLinks.length ? `<div class="rail-block"><div class="rail-title">In questo racconto</div>${storyLinks.map(o => `<a class="rail-link" href="${entryHash(o)}"><span class="rail-code mono">${esc(o.code || '')}</span><span class="rail-name">${esc(o.title)}</span><span class="rail-type">${esc(o.typeLabel)}</span></a>`).join('')}</div>` : ''}
+      ${storyLinks.length ? `<div class="rail-block"><div class="rail-title">${esc(t('wiki.entry.storyInThis'))}</div>${storyLinks.map(o => `<a class="rail-link" href="${entryHash(o)}"><span class="rail-code mono">${esc(o.code || '')}</span><span class="rail-name">${esc(o.title)}</span><span class="rail-type">${esc(o.typeLabel)}</span></a>`).join('')}</div>` : ''}
       <div class="ib-facts">${facts.map(([k, v]) => `<div class="ib-fact"><span class="fk">${esc(k)}</span><span class="fv">${esc(v)}</span></div>`).join('')}</div>
       ${e.tags && e.tags.length ? `<div class="ib-tags">${e.tags.map(t => `<a href="#/cerca?q=${encodeURIComponent(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
       <div class="ib-cta">
-        <button type="button" class="ib-btn" id="ibRandom">${I.random} Voce casuale</button>
+        <button type="button" class="ib-btn" id="ibRandom">${I.random} ${esc(t('wiki.random'))}</button>
       </div>
     </aside>` : `
-    <aside class="infobox" aria-label="Scheda della voce">
+    <aside class="infobox" aria-label="${esc(t('wiki.entry.infoboxAria'))}">
       ${ibArt}
       <div class="ib-head">
-        <div class="k">${esc(e.typeLabel)}${e.type === 'termine' ? ' · Glossario' : ''} · <span class="mono">${esc(e.code || '')}</span></div>
+        <div class="k">${esc(e.typeLabel)}${e.type === 'termine' ? ' · ' + esc(t('wiki.entry.termGlossary')) : ''} · <span class="mono">${esc(e.code || '')}</span></div>
         <h3>${esc(e.title)}</h3>
         ${e.sub ? `<div class="s">${esc(e.sub)}</div>` : ''}
       </div>
@@ -12643,34 +12983,34 @@ function renderEntry(type, slug) {
       ${e.tags && e.tags.length ? `<div class="ib-tags">${e.tags.map(t => `<a href="#/cerca?q=${encodeURIComponent(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
       ${ibVideo}
       <div class="ib-cta">
-        <button type="button" class="ib-btn" id="ibRandom">${I.random} Voce casuale</button>
+        <button type="button" class="ib-btn" id="ibRandom">${I.random} ${esc(t('wiki.random'))}</button>
       </div>
     </aside>`;
 
   const toc = isStory ? '' : sections.map((s, i) => `<a href="#${s.id}" data-toc="${s.id}" class="${i === 0 ? 'on' : ''}">${esc(s.label)}</a>`).join('');
-  const refMeta = [e.typeLabel, isStory && e.extra.readingMin ? e.extra.readingMin + ' min di lettura' : '', 'Ultima modifica ' + fmtDate(e.date)].filter(Boolean).map(esc).join(' · ');
+  const refMeta = [e.typeLabel, isStory && e.extra.readingMin ? tf('wiki.reading.minutes', { n: e.extra.readingMin }) : '', tf('wiki.entry.lastModified', { date: fmtDate(e.date) })].filter(Boolean).map(esc).join(' · ');
 
   document.getElementById('app').innerHTML = `
-    ${crumbs([['#/', 'Home'], ['#/portale/' + e.portal, portal ? portal.label : e.typeLabel], [null, e.title]])}
+    ${crumbs([['#/', t('wiki.crumb.home')], ['#/portale/' + e.portal, portal ? portal.label : e.typeLabel], [null, e.title]])}
     <div class="wrap">
       <div class="entry-hero">
-        <div class="ref"><span class="code mono">Scheda ${esc(e.code || '')}</span><span class="dot"></span><span>${esc(refMeta)}</span></div>
+        <div class="ref"><span class="code mono">${esc(tf('wiki.entry.sheet', { code: e.code || '' }))}</span><span class="dot"></span><span>${esc(refMeta)}</span></div>
         <h1>${esc(e.title)}</h1>
         <div class="sub">
-          ${e.type === 'personaggio' ? `<span>${esc(e.extra.role || 'Personaggio')}</span><span class="dot"></span><span>${esc(e.extra.faction || 'Fazione sconosciuta')}</span>` : (e.sub && e.sub !== e.typeLabel ? `<span>${esc(e.sub)}</span>` : '')}
+          ${e.type === 'personaggio' ? `<span>${esc(e.extra.role || t('wiki.entry.roleFallback'))}</span><span class="dot"></span><span>${esc(e.extra.faction || t('wiki.entry.factionUnknown'))}</span>` : (e.sub && e.sub !== e.typeLabel ? `<span>${esc(e.sub)}</span>` : '')}
         </div>
         <div class="entry-rule"></div>
       </div>
       <div class="wiki-grid${isStory ? ' no-toc' : ''}">
-        ${isStory ? '' : `<nav class="toc" aria-label="In questa pagina"><div class="toc-title">In questa pagina</div>${toc}</nav>`}
+        ${isStory ? '' : `<nav class="toc" aria-label="${esc(t('wiki.entry.tocAria'))}"><div class="toc-title">${esc(t('wiki.entry.tocTitle'))}</div>${toc}</nav>`}
         <article class="article${isStory ? ' story' : ''}">
           ${isStory ? `<div class="story-body">${storyBlocksHtml(e)}</div>` : ''}
           ${sections.map(s => `<section id="${s.id}"><h2>${esc(s.label)}</h2>${s.html}</section>`).join('')}
           <div class="article-footer">
-            <span><b>Fonte</b> vault SPVault</span>
-            <span><b>Tipo voce</b> ${esc(e.typeLabel)}</span>
-            <span><b>Ultimo aggiornamento</b> ${esc(fmtDate(e.date))}</span>
-            <span><b>Riferimento</b> ${esc(e.code || '')}</span>
+            <span><b>${esc(t('wiki.entry.source'))}</b> vault SPVault</span>
+            <span><b>${esc(t('wiki.entry.type'))}</b> ${esc(e.typeLabel)}</span>
+            <span><b>${esc(t('wiki.entry.updatedLong'))}</b> ${esc(fmtDate(e.date))}</span>
+            <span><b>${esc(t('wiki.entry.ref'))}</b> ${esc(e.code || '')}</span>
           </div>
         </article>
         ${infobox}
@@ -12740,9 +13080,9 @@ function storyBlocksHtml(e) {
       const count = Math.min(b.items.length, 4);
       return `<div class="story-strip count-${count}">` + b.items.map(it => {
         imgNo++;
-        const cap = `${e.title} · immagine ${imgNo} di ${total}`;
-        return `<figure class="story-figure" tabindex="0" role="button" aria-label="Ingrandisci immagine ${imgNo} di ${total}" data-src="${esc(imgUrl(it.src))}" data-cap="${esc(cap)}">
-          <img src="${esc(imgUrl(it.src))}" alt="${esc(it.alt || (e.title + ' immagine ' + imgNo))}" loading="lazy">
+        const cap = tf('wiki.story.imageCap', { title: e.title, n: imgNo, total });
+        return `<figure class="story-figure" tabindex="0" role="button" aria-label="${esc(tf('wiki.story.zoomAria', { n: imgNo, total }))}" data-src="${esc(imgUrl(it.src))}" data-cap="${esc(cap)}">
+          <img src="${esc(imgUrl(it.src))}" alt="${esc(it.alt || tf('wiki.story.imageAlt', { title: e.title, n: imgNo }))}" loading="lazy">
           <span class="sf-zoom" aria-hidden="true">${I.zoom}</span>
         </figure>`;
       }).join('') + `</div>`;
@@ -12760,13 +13100,13 @@ function galleryHtml(e, single) {
   if (e.type === 'guida' && e.extra.youtube_id) {
     return `<figure class="gallery-item" style="cursor:default">
       <img src="${esc(imgUrl(e.img))}" alt="${esc(e.title)}">
-      <figcaption><span>${esc(e.title)}</span><a class="zoom" href="https://www.youtube.com/watch?v=${esc(e.extra.youtube_id)}" target="_blank" rel="noopener">Apri su YouTube ${I.external}</a></figcaption>
+      <figcaption><span>${esc(e.title)}</span><a class="zoom" href="https://www.youtube.com/watch?v=${esc(e.extra.youtube_id)}" target="_blank" rel="noopener">${esc(t('wiki.guide.openYoutube'))} ${I.external}</a></figcaption>
     </figure>`;
   }
   return e.gallery.map((g, i) => `
     <figure class="gallery-item ${(!single && e.gallery.length === 3 && i === 0) ? 'wide' : ''}" data-src="${esc(imgUrl(g.src))}" data-cap="${esc(g.label || e.title)}">
       <img src="${esc(imgUrl(g.src))}" alt="${esc(g.label || e.title)}">
-      <figcaption><span>${esc(g.label || e.title)}</span><span class="zoom">Ingrandisci</span></figcaption>
+      <figcaption><span>${esc(g.label || e.title)}</span><span class="zoom">${esc(t('wiki.zoom'))}</span></figcaption>
     </figure>`).join('');
 }
 
@@ -12812,13 +13152,13 @@ function highlight(text, tokens) {
   let out = esc(text || '');
   const uniq = [...new Set(tokens.filter(t => t.length > 1))].sort((a, b) => b.length - a.length);
   for (const t of uniq) {
-    const re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\</body>') + ')', 'gi');
+    const re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi');
     out = out.replace(re, '<mark>$1</mark>');
   }
   return out;
 }
 function snippetFor(it, tokens) {
-  const raw = it.text || (it.type === 'guida' ? 'Guida video del canale ufficiale · Tappa ' + (it.extra.tappa || '') : '') || (it.type === 'media' ? (it.sub || 'Asset multimediale') : '');
+  const raw = it.text || (it.type === 'guida' ? tf('wiki.search.snippet.guide', { n: it.extra.tappa || '' }) : '') || (it.type === 'media' ? (it.sub || t('wiki.search.snippet.media')) : '');
   if (!raw) return '';
   const nr = norm(raw);
   let pos = -1;
@@ -12869,8 +13209,8 @@ function renderSearch() {
     : [];
   const chipsEl = document.getElementById('searchChips');
   const counts = { all: matched.length };
-  TYPES.slice(1).forEach(t => counts[t.id] = matched.filter(it => it.type === t.id).length);
-  chipsEl.innerHTML = TYPES.map(t => `<button type="button" class="chip ${searchFilter === t.id ? 'on' : ''}" data-tf="${t.id}" aria-pressed="${searchFilter === t.id}">${t.label} <span class="n">${t.id === 'all' ? matched.length : counts[t.id]}</span></button>`).join('');
+  TYPES.slice(1).forEach(tp => counts[tp.id] = matched.filter(it => it.type === tp.id).length);
+  chipsEl.innerHTML = TYPES.map(tp => `<button type="button" class="chip ${searchFilter === tp.id ? 'on' : ''}" data-tf="${tp.id}" aria-pressed="${searchFilter === tp.id}">${esc(t(tp.labelKey))} <span class="n">${tp.id === 'all' ? matched.length : counts[tp.id]}</span></button>`).join('');
   chipsEl.querySelectorAll('[data-tf]').forEach(b => b.addEventListener('click', () => { searchFilter = b.dataset.tf; searchActive = 0; renderSearch(); }));
 
   const resEl = document.getElementById('searchResults');
@@ -12887,7 +13227,7 @@ function renderSearch() {
     }));
   };
   if (!tokens.length) {
-    showSuggestions('Cerca in tutto l\'archivio', `${SEARCH_INDEX.length} elementi indicizzati tra voci, termini, luoghi, fazioni, dispacci, guide e media.`);
+    showSuggestions(t('wiki.search.suggest.title'), tf('wiki.search.suggest.text', { n: SEARCH_INDEX.length }));
     return;
   }
   let list = matched;
@@ -12895,7 +13235,7 @@ function renderSearch() {
   searchResultsList = list;
   if (searchActive >= list.length) searchActive = 0;
   if (!list.length) {
-    showSuggestions(`Nessun risultato per «${searchQuery}»`, 'Prova con un termine più breve, un tag o una categoria diversa.');
+    showSuggestions(tf('wiki.search.noResults', { q: searchQuery }), t('wiki.search.noResultsHint'));
     return;
   }
   const rowHtml = (it, idx) => {
@@ -12905,7 +13245,7 @@ function renderSearch() {
     return `<div class="sr-item ${idx === searchActive ? 'active' : ''}" data-si="${idx}" role="option" aria-selected="${idx === searchActive}">
       <span class="sr-thumb">${thumb}</span>
       <span class="sr-body">
-        <span class="sr-line"><span class="sr-type">${esc(it.typeLabel)}</span><span class="sr-title">${highlight(it.title, tokens)}</span><span class="sr-enter">Invio ↵</span></span>
+        <span class="sr-line"><span class="sr-type">${esc(it.typeLabel)}</span><span class="sr-title">${highlight(it.title, tokens)}</span><span class="sr-enter">${esc(t('wiki.search.enter'))}</span></span>
         <div class="sr-sub">${esc(it.sub || '')}${it.date ? ' · ' + esc(fmtDate(it.date)) : ''}${it.code ? ' · ' + esc(it.code) : ''}</div>
         ${snip ? `<div class="sr-snippet">${snip}</div>` : ''}
         ${tags ? `<div class="sr-tags">${tags}</div>` : ''}
@@ -12915,11 +13255,11 @@ function renderSearch() {
   let html = '';
   if (searchFilter === 'all') {
     let idx = 0;
-    const groups = [['personaggio', 'Personaggi'], ['npc', 'NPC'], ['fazione', 'Fazioni'], ['racconto', 'Racconti'], ['termine', 'Glossario e luoghi'], ['dispaccio', 'Dispacci'], ['guida', 'Guide'], ['media', 'Media']];
-    for (const [tid, label] of groups) {
+    const groups = [['personaggio', 'wiki.types.personaggio'], ['npc', 'wiki.types.npc'], ['fazione', 'wiki.types.fazione'], ['racconto', 'wiki.types.racconto'], ['termine', 'wiki.search.group.termine'], ['dispaccio', 'wiki.types.dispaccio'], ['guida', 'wiki.types.guida'], ['media', 'wiki.types.media']];
+    for (const [tid, labelKey] of groups) {
       const items = list.filter(it => it.type === tid);
       if (!items.length) continue;
-      html += `<div class="sr-group-label"><span>${label}</span><span class="mono">${items.length}</span></div>`;
+      html += `<div class="sr-group-label"><span>${esc(t(labelKey))}</span><span class="mono">${items.length}</span></div>`;
       items.forEach(it => { html += rowHtml(it, idx); idx++; });
     }
   } else {
@@ -13055,6 +13395,12 @@ function legacyRedirect(h) {
   return null;
 }
 const LEGACY_VIEWS = { '#/timeline': 'timeline', '#/guida': 'guide', '#/sintesi': 'sintesi' };
+function applyWikiChrome() {
+  document.querySelectorAll('#wiki-shell [data-i18n-title]').forEach(el => el.setAttribute('title', t(el.dataset.i18nTitle)));
+  document.querySelectorAll('#wiki-shell [data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
+  document.querySelectorAll('#wiki-shell [data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
+  document.querySelectorAll('#wiki-shell [data-i18n-aria]').forEach(el => el.setAttribute('aria-label', t(el.dataset.i18nAria)));
+}
 function syncLangButtons() {
   document.querySelectorAll('[data-w-lang]').forEach(b => {
     const on = b.getAttribute('data-w-lang') === L();
@@ -13063,10 +13409,12 @@ function syncLangButtons() {
   });
 }
 function route() {
+  if (dataLang !== L()) { DATA = buildData(); rebuildSearchIndex(); dataLang = L(); }
   let h = location.hash || '#/';
   const red = legacyRedirect(h);
   if (red) { history.replaceState(null, '', red); h = red; }
   syncLangButtons();
+  applyWikiChrome();
   // overlay legacy (lightbox arte, tag, novita): restano sopra la vista corrente
   if (h.startsWith('#/art/') || h.startsWith('#/tag/') || h === '#/novita' || h.startsWith('#/novita/')) {
     legacyRoute();
@@ -13100,7 +13448,7 @@ function renderWikiRoute() {
   searchBase = h;
   renderBaseRoute(h);
 }
-window.WikiRouter = { route, showLegacy, showWiki, rebuild() { DATA = buildData(); rebuildSearchIndex(); } };
+window.WikiRouter = { route, showLegacy, showWiki, rebuild() { DATA = buildData(); rebuildSearchIndex(); dataLang = L(); } };
 
 // lingua: il toggle legacy aggiorna anche i contenuti wiki
 const legacySetLanguage = window.setLanguage;
@@ -13108,14 +13456,17 @@ window.setLanguage = function (lang) {
   if (typeof legacySetLanguage === 'function') legacySetLanguage(lang);
   DATA = buildData(); rebuildSearchIndex();
   syncLangButtons();
+  applyWikiChrome();
   const h = location.hash || '#/';
   if (LEGACY_VIEWS[h] || Object.keys(LEGACY_VIEWS).some(k => h.startsWith(k + '/')) || h.startsWith('#/art/') || h.startsWith('#/tag/') || h.startsWith('#/novita')) return;
   route();
 };
+document.querySelectorAll('[data-w-lang]').forEach(b => b.addEventListener('click', () => window.setLanguage(b.getAttribute('data-w-lang'))));
 document.getElementById('wiki-whatsnew').addEventListener('click', () => { if (typeof openWhatsNew === 'function') openWhatsNew(); });
 window.addEventListener('hashchange', route);
 window.addEventListener('popstate', route);
 if (typeof refreshWhatsNewBadge === 'function') refreshWhatsNewBadge();
+applyWikiChrome();
 route();
 
 })();
