@@ -389,7 +389,20 @@
         </div>
       </div>
 
-      <div id="lexicon-grid" class="directory-3">
+      <div class="flex flex-col gap-3">
+        <div class="relative w-full sm:max-w-md">
+          <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-500">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+          </span>
+          <input type="text" id="lexicon-search" oninput="onLexiconSearch(this.value)" aria-label="Cerca nel Glossario" data-i18n-aria="view.lexicon.searchAria" data-i18n-ph="view.lexicon.searchPh" placeholder="Cerca termini, definizioni, tag..." class="w-full pl-9 pr-9 py-2 rounded-lg bg-surface border border-border text-xs text-white placeholder-slate-500 focus:outline-none focus:border-gold transition-colors">
+          <button type="button" id="lexicon-search-clear" onclick="clearLexiconSearch()" aria-label="Cancella ricerca" data-i18n-aria="view.lexicon.clear" class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 hover:text-white">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div id="lexicon-filter-pills" class="flex sm:flex-wrap items-center gap-2 overflow-x-auto sm:overflow-visible no-scrollbar py-1 text-xs pr-4 sm:pr-0" style="-webkit-overflow-scrolling: touch;"></div>
+      </div>
+
+      <div id="lexicon-grid" class="space-y-4">
         <!-- Rendered by JS -->
       </div>
     </section>
@@ -9001,6 +9014,13 @@
         'view.factions.subtitle': "Organizzazioni, casate nobiliari e forze dell'ordine del mondo di gioco.",
         'view.lexicon.title': 'Glossario Lore',
         'view.lexicon.subtitle': 'Termini chiave, tecnologie a vapore e concetti filosofici di Silver Palace.',
+        'view.lexicon.searchPh': 'Cerca termini, definizioni, tag...',
+        'view.lexicon.searchAria': 'Cerca nel Glossario',
+        'view.lexicon.clear': 'Cancella ricerca',
+        'view.lexicon.all': 'Tutte',
+        'view.lexicon.empty': 'Nessun termine trovato con questa ricerca.',
+        'view.lexicon.reset': 'Azzera filtri',
+        'view.lexicon.showMore': 'Mostra altri',
         'view.guide.title': 'Le Piste di Catalyst',
         'view.guide.subtitle': 'Video di CatalystOnline, tappa dopo tappa.',
         'guide.step': 'Tappa',
@@ -9134,6 +9154,13 @@
         'view.factions.subtitle': 'Organizations, noble houses and law enforcement of the game world.',
         'view.lexicon.title': 'Lore Lexicon',
         'view.lexicon.subtitle': 'Key terms, steam technology and philosophical concepts of Silver Palace.',
+        'view.lexicon.searchPh': 'Search terms, definitions, tags...',
+        'view.lexicon.searchAria': 'Search the Lexicon',
+        'view.lexicon.clear': 'Clear search',
+        'view.lexicon.all': 'All',
+        'view.lexicon.empty': 'No terms match this search.',
+        'view.lexicon.reset': 'Reset filters',
+        'view.lexicon.showMore': 'Show more',
         'view.guide.title': "Catalyst's Trails",
         'view.guide.subtitle': 'CatalystOnline\u2019s videos, step by step.',
         'guide.step': 'Step',
@@ -9664,6 +9691,7 @@
       routeSilent = true;
       setView(view);
       routeSilent = false;
+      if (view === 'lexicon') revealLexiconTerm(targetId);
       const el = document.getElementById(targetId);
       if (!el) return;
       el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -10806,9 +10834,7 @@
     }
 
     function openLinkedConcept(term) {
-      setView('lexicon');
-      const el = document.getElementById('lex-' + slugifyClient(term));
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      focusInView('lexicon', 'lex-' + slugifyClient(term));
     }
 
     function openLinkedCharacter(id) {
@@ -10864,43 +10890,199 @@
       return currentLocale === 'it' ? m.it : m.en;
     }
 
+    // Stato della UI del Glossario (ricerca, filtro, gruppi aperti e limite per gruppo)
+    let lexiconQuery = '';
+    let lexiconCategory = 'ALL';
+    const lexiconOpen = {};
+    let lexiconShown = {};
+    const LEXICON_PAGE_SIZE = 6;
+    const LEXICON_CLOSED_DEFAULT = new Set(['Misteri']);
+
+    function lexFold(s) {
+      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    }
+
+    function lexiconMatches(l, query) {
+      if (!query) return true;
+      const tags = Array.isArray(l.tags) ? l.tags : [];
+      const hay = lexFold([l.term, l.def_it, l.def_en, categoryLabel(l.category)].concat(tags).join(' '));
+      return query.split(/\s+/).filter(Boolean).every(w => hay.indexOf(w) !== -1);
+    }
+
+    function onLexiconSearch(value) {
+      lexiconQuery = String(value || '');
+      const inp = document.getElementById('lexicon-search');
+      if (inp && inp.value !== lexiconQuery) inp.value = lexiconQuery;
+      // una nuova ricerca riparte dallo stato di default: i gruppi con risultati si aprono
+      for (const key in lexiconOpen) delete lexiconOpen[key];
+      lexiconShown = {};
+      renderLexicon();
+    }
+
+    function clearLexiconSearch() {
+      const inp = document.getElementById('lexicon-search');
+      if (inp) inp.value = '';
+      onLexiconSearch('');
+      if (inp) inp.focus();
+    }
+
+    function setLexiconCategory(cat) {
+      lexiconCategory = cat || 'ALL';
+      if (lexiconCategory !== 'ALL') lexiconOpen[lexiconCategory] = true;
+      lexiconShown = {};
+      renderLexicon();
+    }
+
+    function resetLexiconFilters() {
+      lexiconQuery = '';
+      lexiconCategory = 'ALL';
+      lexiconShown = {};
+      const inp = document.getElementById('lexicon-search');
+      if (inp) inp.value = '';
+      renderLexicon();
+    }
+
+    function isLexiconCatOpen(cat, searching) {
+      if (typeof lexiconOpen[cat] === 'boolean') return lexiconOpen[cat];
+      if (searching || lexiconCategory === cat) return true;
+      return !LEXICON_CLOSED_DEFAULT.has(cat);
+    }
+
+    function toggleLexiconCategory(cat) {
+      lexiconOpen[cat] = !isLexiconCatOpen(cat, !!lexiconQuery.trim());
+      renderLexicon();
+    }
+
+    function showMoreLexicon(cat) {
+      lexiconShown[cat] = (lexiconShown[cat] || LEXICON_PAGE_SIZE) + LEXICON_PAGE_SIZE;
+      renderLexicon();
+    }
+
+    // Apre il termine richiesto da un link/tag: azzera cio' che lo nasconde
+    function revealLexiconTerm(targetId) {
+      const item = lexicon.find(l => 'lex-' + slugifyClient(l.term) === targetId);
+      if (!item) return;
+      let changed = false;
+      if (lexiconQuery) {
+        lexiconQuery = '';
+        const inp = document.getElementById('lexicon-search');
+        if (inp) inp.value = '';
+        changed = true;
+      }
+      if (lexiconCategory !== 'ALL' && lexiconCategory !== item.category) {
+        lexiconCategory = 'ALL';
+        changed = true;
+      }
+      if (!isLexiconCatOpen(item.category, false)) {
+        lexiconOpen[item.category] = true;
+        changed = true;
+      }
+      if ((lexiconShown[item.category] || LEXICON_PAGE_SIZE) < lexicon.length) {
+        lexiconShown[item.category] = lexicon.length;
+        changed = true;
+      }
+      if (changed) renderLexicon();
+    }
+
     function renderLexicon() {
       const container = document.getElementById('lexicon-grid');
-      // raggruppa per categoria mantenendo l'ordine di arrivo dei dati
+      if (!container) return;
+      const pills = document.getElementById('lexicon-filter-pills');
+      const clearBtn = document.getElementById('lexicon-search-clear');
+      if (clearBtn) clearBtn.classList.toggle('hidden', !lexiconQuery);
+
+      const query = lexFold(lexiconQuery.trim());
+      const searching = !!query;
       const catOrder = [];
       lexicon.forEach(l => { if (!catOrder.includes(l.category)) catOrder.push(l.category); });
-      const items = [...lexicon].sort((a, b) =>
-        catOrder.indexOf(a.category) - catOrder.indexOf(b.category) || String(a.term).localeCompare(String(b.term)));
-      container.innerHTML = items.map(l => {
-        const def = bilingualText(l.def_it || '', l.def_en || '');
-        const defLabel = def.label
-          ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold">${esc(def.label)}</p>`
-          : '';
-        // una nota di soli tag non ha prosa: la card resta e mostra i tag
-        const tags = Array.isArray(l.tags) ? l.tags : [];
+      const searched = lexicon.filter(l => lexiconMatches(l, query));
+
+      if (pills) {
+        const activeClass = 'bg-gold text-canvas font-semibold border-gold shadow-sm';
+        const inactiveClass = 'bg-surface text-slate-400 hover:text-white hover:border-border-active border-border';
+        const pill = (id, label, count) => {
+          const active = lexiconCategory === id;
+          return `<button type="button" onclick="setLexiconCategory('${esc(id)}')" aria-pressed="${active}" class="px-3.5 py-1.5 rounded-lg border text-xs whitespace-nowrap flex-shrink-0 sm:flex-shrink transition-colors ${active ? activeClass : inactiveClass}"><span>${esc(label)}</span><span class="ml-1 opacity-70 text-xs">(${count})</span></button>`;
+        };
+        pills.innerHTML = pill('ALL', t('view.lexicon.all'), searched.length)
+          + catOrder.map(cat => pill(cat, categoryLabel(cat), searched.filter(l => l.category === cat).length)).join('');
+      }
+
+      const emptyHtml = `<div class="py-12 text-center space-y-3">
+        <p class="text-sm text-slate-400">${esc(t('view.lexicon.empty'))}</p>
+        <button type="button" onclick="resetLexiconFilters()" class="inline-flex items-center min-h-[40px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.reset'))}</button>
+      </div>`;
+      if (!searched.length) {
+        container.innerHTML = emptyHtml;
+        return;
+      }
+
+      const groups = catOrder
+        .filter(cat => lexiconCategory === 'ALL' || cat === lexiconCategory)
+        .map(cat => ({
+          cat: cat,
+          items: searched.filter(l => l.category === cat).sort((a, b) => String(a.term).localeCompare(String(b.term)))
+        }))
+        .filter(g => g.items.length);
+      if (!groups.length) {
+        container.innerHTML = emptyHtml;
+        return;
+      }
+
+      container.innerHTML = groups.map(g => {
+        const cat = g.cat;
+        const isOpen = isLexiconCatOpen(cat, searching);
+        const shown = isOpen ? (searching ? g.items.length : Math.min(g.items.length, lexiconShown[cat] || LEXICON_PAGE_SIZE)) : g.items.length;
+        const visible = g.items.slice(0, shown);
+        const remaining = g.items.length - shown;
+        const countLabel = isOpen && shown < g.items.length ? shown + ' / ' + g.items.length : String(g.items.length);
+        const cards = visible.map(l => {
+          const def = bilingualText(l.def_it || '', l.def_en || '');
+          const defLabel = def.label
+            ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold">${esc(def.label)}</p>`
+            : '';
+          // una nota di soli tag non ha prosa: la card resta e mostra i tag
+          const tags = Array.isArray(l.tags) ? l.tags : [];
+          return `
+            <div id="lex-${esc(slugifyClient(l.term))}" class="p-5 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3 flex flex-col justify-between shadow-sm">
+              <div class="space-y-2">
+                ${l.image ? `
+                  <div class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[16/9] mb-3 cursor-pointer group relative shadow-inner" onclick="openLightbox('${esc(l.image)}')">
+                    <img src="${esc(l.image)}" alt="${esc(l.term)}" class="w-full h-full object-cover transition-opacity" loading="lazy">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity"></div>
+                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-xs text-slate-300 border border-border flex items-center gap-1">
+                      <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
+                      Art
+                    </span>
+                  </div>
+                ` : ''}
+                <span class="text-xs font-medium text-muted inline-block">${esc(categoryLabel(l.category))}</span>
+                <h4 class="font-serif font-semibold text-lg text-white pt-0.5">${esc(l.term)}</h4>
+                ${defLabel}
+                ${def.text ? `<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line font-sans">${esc(def.text)}</p>` : ''}
+                ${l.link ? `<a href="${esc(l.link)}" target="_blank" rel="noopener" class="text-xs text-gold hover:underline">${t('lexicon.watch')}</a>` : ''}
+                ${tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${tags.map(tag => `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
+              </div>
+            </div>
+          `;
+        }).join('');
 
         return `
-          <div id="lex-${esc(slugifyClient(l.term))}" class="p-5 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3 flex flex-col justify-between shadow-sm">
-            <div class="space-y-2">
-              ${l.image ? `
-                <div class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[16/9] mb-3 cursor-pointer group relative shadow-inner" onclick="openLightbox('${esc(l.image)}')">
-                  <img src="${esc(l.image)}" alt="${esc(l.term)}" class="w-full h-full object-cover transition-opacity" loading="lazy">
-                  <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity"></div>
-                  <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-xs text-slate-300 border border-border flex items-center gap-1">
-                    <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
-                    Art
-                  </span>
-                </div>
-              ` : ''}
-              <span class="text-xs font-medium text-muted inline-block">${esc(categoryLabel(l.category))}</span>
-              <h4 class="font-serif font-semibold text-lg text-white pt-0.5">${esc(l.term)}</h4>
-              ${defLabel}
-              ${def.text ? `<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line font-sans">${esc(def.text)}</p>` : ''}
-              ${l.link ? `<a href="${esc(l.link)}" target="_blank" rel="noopener" class="text-xs text-gold hover:underline">${t('lexicon.watch')}</a>` : ''}
-              ${tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${tags.map(tag => `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
-            </div>
-          </div>
-        `;
+          <section class="rounded-2xl border border-border bg-surface/40 overflow-hidden">
+            <button type="button" onclick="toggleLexiconCategory('${esc(cat)}')" aria-expanded="${isOpen}" class="w-full flex items-center justify-between gap-3 px-4 sm:px-5 py-3.5 text-left hover:bg-surface-raised/50 transition-colors">
+              <span class="flex items-center gap-2 min-w-0">
+                <svg class="w-4 h-4 text-gold flex-shrink-0 transition-transform ${isOpen ? 'rotate-90' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                <span class="font-serif text-lg font-semibold text-white truncate">${esc(categoryLabel(cat))}</span>
+              </span>
+              <span class="text-xs text-muted font-mono flex-shrink-0">${countLabel}</span>
+            </button>
+            ${isOpen ? `<div class="px-3 sm:px-4 pt-4 pb-4 border-t border-border/60">
+              <div class="directory-3">${cards}</div>
+              ${remaining > 0 ? `<div class="flex justify-center">
+                <button type="button" onclick="showMoreLexicon('${esc(cat)}')" class="min-h-[40px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.showMore'))} <span class="opacity-70">(${remaining})</span></button>
+              </div>` : ''}
+            </div>` : ''}
+          </section>`;
       }).join('');
     }
 
