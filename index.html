@@ -394,8 +394,8 @@
           <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-500">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
           </span>
-          <input type="text" id="lexicon-search" oninput="onLexiconSearch(this.value)" aria-label="Cerca nel Glossario" data-i18n-aria="view.lexicon.searchAria" data-i18n-ph="view.lexicon.searchPh" placeholder="Cerca termini, definizioni, tag..." class="w-full pl-9 pr-9 py-2 rounded-lg bg-surface border border-border text-xs text-white placeholder-slate-500 focus:outline-none focus:border-gold transition-colors">
-          <button type="button" id="lexicon-search-clear" onclick="clearLexiconSearch()" aria-label="Cancella ricerca" data-i18n-aria="view.lexicon.clear" class="hidden absolute inset-y-0 right-0 pr-3 flex items-center text-slate-500 hover:text-white">
+          <input type="text" id="lexicon-search" oninput="onLexiconSearch(this.value)" aria-label="Cerca nel Glossario" data-i18n-aria="view.lexicon.searchAria" data-i18n-ph="view.lexicon.searchPh" placeholder="Cerca termini, definizioni, tag..." class="w-full min-h-[44px] sm:min-h-0 pl-9 pr-11 sm:pr-9 py-2.5 sm:py-2 rounded-lg bg-surface border border-border text-base sm:text-xs text-white placeholder-slate-500 focus:outline-none focus:border-gold transition-colors">
+          <button type="button" id="lexicon-search-clear" onclick="clearLexiconSearch()" aria-label="Cancella ricerca" data-i18n-aria="view.lexicon.clear" class="hidden absolute inset-y-0 right-0 w-11 sm:w-9 justify-center flex items-center text-slate-500 hover:text-white">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
           </button>
         </div>
@@ -11002,7 +11002,7 @@
         const inactiveClass = 'bg-surface text-slate-400 hover:text-white hover:border-border-active border-border';
         const pill = (id, label, count) => {
           const active = lexiconCategory === id;
-          return `<button type="button" onclick="setLexiconCategory('${esc(id)}')" aria-pressed="${active}" class="px-3.5 py-1.5 rounded-lg border text-xs whitespace-nowrap flex-shrink-0 sm:flex-shrink transition-colors ${active ? activeClass : inactiveClass}"><span>${esc(label)}</span><span class="ml-1 opacity-70 text-xs">(${count})</span></button>`;
+          return `<button type="button" onclick="setLexiconCategory('${esc(id)}')" aria-pressed="${active}" class="min-h-[44px] sm:min-h-0 inline-flex items-center px-3.5 py-1.5 rounded-lg border text-xs whitespace-nowrap flex-shrink-0 sm:flex-shrink transition-colors ${active ? activeClass : inactiveClass}"><span>${esc(label)}</span><span class="ml-1 opacity-70 text-xs">(${count})</span></button>`;
         };
         pills.innerHTML = pill('ALL', t('view.lexicon.all'), searched.length)
           + catOrder.map(cat => pill(cat, categoryLabel(cat), searched.filter(l => l.category === cat).length)).join('');
@@ -11010,7 +11010,7 @@
 
       const emptyHtml = `<div class="py-12 text-center space-y-3">
         <p class="text-sm text-slate-400">${esc(t('view.lexicon.empty'))}</p>
-        <button type="button" onclick="resetLexiconFilters()" class="inline-flex items-center min-h-[40px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.reset'))}</button>
+        <button type="button" onclick="resetLexiconFilters()" class="inline-flex items-center min-h-[44px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.reset'))}</button>
       </div>`;
       if (!searched.length) {
         container.innerHTML = emptyHtml;
@@ -11079,7 +11079,7 @@
             ${isOpen ? `<div class="px-3 sm:px-4 pt-4 pb-4 border-t border-border/60">
               <div class="directory-3">${cards}</div>
               ${remaining > 0 ? `<div class="flex justify-center">
-                <button type="button" onclick="showMoreLexicon('${esc(cat)}')" class="min-h-[40px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.showMore'))} <span class="opacity-70">(${remaining})</span></button>
+                <button type="button" onclick="showMoreLexicon('${esc(cat)}')" class="min-h-[44px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.showMore'))} <span class="opacity-70">(${remaining})</span></button>
               </div>` : ''}
             </div>` : ''}
           </section>`;
@@ -11443,10 +11443,10 @@
                     <img src="${esc(it.src)}" alt="${esc(alt)}" width="3960" height="19396" decoding="async" draggable="false" onload="if(this.naturalWidth){this.setAttribute('width',this.naturalWidth);this.setAttribute('height',this.naturalHeight);}">
                   </div>
                   <div class="sintesi-toolbar absolute bottom-3 right-3 z-10 flex items-center gap-1 rounded-lg bg-canvas/85 backdrop-blur-md border border-border p-1 shadow-lg">
-                    <button type="button" data-sintesi-act="out" aria-label="${esc(t('view.sintesi.zoomOut'))}" title="${esc(t('view.sintesi.zoomOut'))}" class="w-9 h-9 rounded-md text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors disabled:opacity-40 disabled:hover:text-slate-200 disabled:hover:bg-transparent">−</button>
+                    <button type="button" data-sintesi-act="out" aria-label="${esc(t('view.sintesi.zoomOut'))}" title="${esc(t('view.sintesi.zoomOut'))}" class="w-11 h-11 sm:w-9 sm:h-9 rounded-md text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors disabled:opacity-40 disabled:hover:text-slate-200 disabled:hover:bg-transparent">−</button>
                     <span data-sintesi-pct class="min-w-[3.25rem] text-center text-xs font-mono text-muted tabular-nums">100%</span>
-                    <button type="button" data-sintesi-act="in" aria-label="${esc(t('view.sintesi.zoomIn'))}" title="${esc(t('view.sintesi.zoomIn'))}" class="w-9 h-9 rounded-md text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors disabled:opacity-40 disabled:hover:text-slate-200 disabled:hover:bg-transparent">+</button>
-                    <button type="button" data-sintesi-act="fit" class="min-h-[36px] px-2.5 rounded-md text-xs text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors">${esc(t('view.sintesi.fit'))}</button>
+                    <button type="button" data-sintesi-act="in" aria-label="${esc(t('view.sintesi.zoomIn'))}" title="${esc(t('view.sintesi.zoomIn'))}" class="w-11 h-11 sm:w-9 sm:h-9 rounded-md text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors disabled:opacity-40 disabled:hover:text-slate-200 disabled:hover:bg-transparent">+</button>
+                    <button type="button" data-sintesi-act="fit" class="min-h-[44px] sm:min-h-[36px] px-2.5 rounded-md text-xs text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors">${esc(t('view.sintesi.fit'))}</button>
                   </div>
                 </div>
               </div>
