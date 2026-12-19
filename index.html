@@ -328,68 +328,6 @@
 </div>
 
 
-  <!-- ================= TOP NAVIGATION (CENTERED LUXURY NOIR HEADER) ================= -->
-  <header id="legacy-header" class="hidden border-b border-border bg-canvas sticky top-0 z-30">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-3 pb-2 sm:pt-4 sm:pb-3">
-
-      <!-- Primo schermo: brand e registro a sinistra, utility in fondo a destra -->
-      <div class="flex items-start justify-between gap-3 sm:gap-6">
-        <div class="flex flex-col items-start min-w-0">
-          <a href="#home" onclick="setView('characters')" class="inline-flex flex-col items-start group cursor-pointer">
-            <span class="text-gold text-xs font-medium" id="header-eyebrow" data-i18n="header.eyebrow">Archivio ufficiale</span>
-            <h1 class="font-serif text-2xl sm:text-3xl lg:text-[32px] font-semibold tracking-tight text-white group-hover:text-gold transition-colors flex flex-wrap items-baseline gap-x-2">
-              <span>Silver Palace</span>
-              <span class="text-gold font-serif italic text-xl sm:text-2xl lg:text-[28px]">Database</span>
-            </h1>
-            <p id="header-tagline" class="hidden sm:block text-xs text-muted font-sans mt-1" data-i18n="header.tagline">Dossier investigativi, cronache e lore del multiverso</p>
-          </a>
-
-          <!-- Registro: le cifre vere dell'archivio, in linea sotto il nome -->
-          <div id="header-register" class="grid grid-cols-1 min-[360px]:grid-cols-2 gap-x-4 gap-y-1 mt-2 sm:flex sm:flex-wrap sm:items-baseline sm:gap-x-5" aria-label="Registro dell'archivio"></div>
-        </div>
-
-        <!-- Lingua e stato: utility del sito, non dati dell'archivio -->
-        <div class="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
-          <div class="flex items-center bg-surface border border-border rounded-lg p-0.5">
-            <button id="lang-it" onclick="setLanguage('it')" aria-pressed="true" class="px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold bg-surface-raised text-white transition-colors">IT</button>
-            <button id="lang-en" onclick="setLanguage('en')" aria-pressed="false" class="px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold text-slate-400 hover:text-white transition-colors">EN</button>
-          </div>
-          <button id="search-btn" type="button" onclick="openSearch()" aria-label="Cerca" data-i18n-aria="search.title"
-             class="relative flex items-center justify-center gap-1.5 min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-0 p-3 sm:px-2 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-            <span class="hidden sm:inline" data-i18n="nav.search">Cerca</span>
-          </button>
-          <button id="whatsnew-btn" type="button" onclick="openWhatsNew()" aria-label="Novità"
-             class="relative flex items-center justify-center gap-1.5 p-3 sm:pl-2 sm:pr-8 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            <span class="hidden sm:inline" data-i18n="nav.whatsnew">Novità</span>
-            <span id="whatsnew-count" class="hidden absolute -top-1 -right-1 sm:top-0 sm:right-1 min-w-[18px] h-[18px] px-1 rounded-full bg-gold text-canvas text-[10px] font-bold leading-[18px] text-center shadow">0</span>
-          </button>
-          <a href="status.html" aria-label="Stato archivio e drift del vault" title="Stato archivio e drift del vault"
-             class="relative flex items-center justify-center gap-1.5 p-3 sm:px-2 sm:py-1 rounded-md text-muted hover:text-gold transition-colors text-xs">
-            <span id="status-dot" class="hidden absolute top-1 right-1 w-2 h-2 rounded-full bg-gold"></span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-            <span class="hidden sm:inline" data-i18n="nav.status">Stato</span>
-          </a>
-        </div>
-      </div>
-
-      <!-- Navigazione: riga singola che scorre, mai a capo -->
-      <nav data-scrollfade class="mt-4 pt-3 border-t border-border/40 flex items-center justify-start gap-1.5 sm:gap-2 text-xs sm:text-sm font-medium overflow-x-auto no-scrollbar" aria-label="Sezioni dell'archivio" style="-webkit-overflow-scrolling: touch;">
-        <button onclick="setView('characters')" id="nav-characters" data-i18n="nav.characters" class="px-3.5 py-1.5 rounded-md text-white bg-surface-raised border border-border whitespace-nowrap flex-shrink-0 transition-colors">
-          Personaggi
-        </button>        <button onclick="setView('timeline')" id="nav-timeline" data-i18n="nav.timeline" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">
-          Timeline & Notizie
-        </button>        <button onclick="setView('factions')" id="nav-factions" data-i18n="nav.factions" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">
-          Fazioni
-        </button>        <button onclick="setView('lexicon')" id="nav-lexicon" data-i18n="nav.lexicon" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">
-          Glossario Lore
-        </button>        <button onclick="setView('guide')" id="nav-guide" data-i18n="nav.guide" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">CataZone</button>        <button onclick="setView('sintesi')" id="nav-sintesi" data-i18n="nav.sintesi" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">La storia fino a ora</button>        <button onclick="setView('multimedia')" id="nav-multimedia" data-i18n="nav.multimedia" class="px-3.5 py-1.5 rounded-md text-muted hover:text-white border border-transparent whitespace-nowrap flex-shrink-0 transition-colors">
-          Multimedia
-        </button>
-      </nav>
-  </header>
-
   <!-- ================= MAIN CONTENT ================= -->
   <main id="legacy-main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
 
@@ -443,182 +381,6 @@
 
   </main>
 
-  <!-- ================= CHARACTER DETAIL DRAWER / OVERLAY ================= -->
-  <div id="character-drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-name" class="fixed inset-0 z-50 flex justify-end bg-black/75 backdrop-blur-sm opacity-0 pointer-events-none" onclick="handleDrawerBackdropClick(event)">
-    <div id="character-drawer-panel" tabindex="-1" class="w-full max-w-3xl outline-none bg-surface border-l border-border h-full overflow-y-auto flex flex-col shadow-2xl transform translate-x-full" onclick="event.stopPropagation()">
-      
-      <!-- Drawer Top Bar -->
-      <div class="flex-shrink-0 px-4 sm:px-6 py-3 border-b border-border bg-canvas/90 backdrop-blur-md flex items-center justify-between sticky top-0 z-20">
-        <div class="flex items-center gap-2.5 min-w-0">
-          <button onclick="closeCharacterDrawer()" class="p-1.5 -ml-1 sm:hidden rounded-lg text-slate-400 hover:text-gold hover:bg-surface-raised border border-transparent hover:border-border transition-colors flex items-center justify-center group flex-shrink-0" data-i18n-aria="ui.back">
-            <svg class="w-4 h-4 transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
-            </svg>
-          </button>
-          <span class="text-xs text-slate-400 font-sans truncate"><span data-i18n="drawer.breadcrumb">Archivio</span> / <span id="drawer-breadcrumb-name" class="text-white font-medium">Nome</span></span>
-          <span class="text-slate-600 flex-shrink-0">•</span>
-          <span id="drawer-faction-badge" class="px-2 py-0.5 rounded bg-surface border border-border text-xs font-medium text-muted flex-shrink-0">FACTION</span>
-        </div>
-        <button onclick="closeCharacterDrawer()" class="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-300 hover:text-gold hover:bg-surface-raised border border-border/70 hover:border-gold/50 transition-colors group flex-shrink-0 ml-3" title="Torna indietro">
-          <svg class="w-4 h-4 text-slate-400 group-hover:text-gold transition-transform group-hover:-translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/>
-          </svg>
-          <span data-i18n="ui.back">Indietro</span>
-        </button>
-      </div>
-
-      <!-- Drawer Hero Profile -->
-      <div class="flex-shrink-0 p-4 sm:p-6 border-b border-border bg-surface flex flex-col sm:flex-row gap-4 sm:gap-6 items-start">
-        <!-- Portrait -->
-        <div class="w-36 h-52 sm:w-44 sm:h-60 rounded-xl overflow-hidden border border-border/80 flex-shrink-0 bg-canvas relative shadow-xl group cursor-pointer" onclick="openLightbox(activeChar ? (activeChar.drip_img || activeChar.profile_img) : '')">
-          <img id="drawer-portrait" src="" alt="Portrait" class="w-full h-full object-cover transition-opacity">
-          <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity text-xs text-white gap-1 font-medium">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
-            Ingrandisci
-          </div>
-        </div>
-
-        <!-- Identity -->
-        <div class="space-y-3 flex-1 min-w-0">
-          <div>
-            <h2 id="drawer-name" class="font-serif text-3xl sm:text-4xl font-semibold text-white tracking-tight">Nome</h2>
-            <p id="drawer-title" class="font-serif italic text-gold text-lg mt-0.5">Titolo Personaggio</p>
-          </div>
-          
-          <div class="p-3.5 rounded-xl bg-canvas/80 border border-border/80 text-sm text-slate-200 italic font-serif leading-relaxed relative">
-            <span class="text-gold font-serif text-2xl absolute -top-1.5 left-2 select-none opacity-40">“</span>
-            <p id="drawer-quote" class="pl-3">«Citazione»</p>
-          </div>
-
-          <!-- Diegetic Stat Badges -->
-          <div class="flex flex-wrap gap-2 pt-1 text-xs">
-            <div class="px-3 py-1 rounded-lg bg-surface-raised border border-border flex items-center gap-1.5">
-              <span class="text-slate-400 font-medium" data-i18n="drawer.role">Ruolo / Vocazione:</span>
-              <strong id="drawer-role" class="text-gold font-semibold">Cameriera</strong>
-            </div>
-            <div class="px-3 py-1 rounded-lg bg-surface-raised border border-border flex items-center gap-1.5">
-              <span class="text-slate-400 font-medium" data-i18n="drawer.faction">Fazione Vault:</span>
-              <strong id="drawer-faction" class="text-white font-semibold">MISS</strong>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Chip di ancoraggio: JS li genera solo per le sezioni che hanno contenuto -->
-      <nav id="drawer-section-nav" role="tablist" aria-label="Sezioni del dossier" class="flex-shrink-0 flex items-center border-b border-border bg-canvas px-4 sm:px-6 text-xs font-medium overflow-x-auto no-scrollbar min-h-[46px] w-full sticky top-[49px] z-10 shadow-sm" style="-webkit-overflow-scrolling: touch;"></nav>
-
-      <!-- Tab Content Area -->
-      <div id="drawer-content" class="p-4 sm:p-6 space-y-8 flex-1">
-        
-        <!-- TAB 1: BIO & BILINGUAL LORE -->
-        <div id="d-sec-bio" data-drawer-section="bio" role="tabpanel" class="space-y-4">
-          <div class="grid grid-cols-1 gap-4">
-            <!-- Italian Translation -->
-            <div id="drawer-bio-it-wrap" class="p-5 rounded-xl bg-surface-raised border border-border/80 space-y-2.5">
-              <div class="flex items-center justify-between text-xs text-gold font-semibold border-b border-border pb-2">
-                <span data-i18n="drawer.bio.it">🇮🇹 Traduzione Italiana</span>
-                <span class="text-xs text-slate-400 font-normal">Archivio Traduzioni IT</span>
-              </div>
-              <p id="drawer-bio-it" class="text-sm text-slate-200 leading-relaxed font-sans whitespace-pre-line max-w-[70ch]">...</p>
-            </div>
-
-            <!-- English Lore -->
-            <div id="drawer-bio-en-wrap" class="p-5 rounded-xl bg-surface-raised border border-border/80 space-y-2.5">
-              <div class="flex items-center justify-between text-xs text-slate-300 font-semibold border-b border-border pb-2">
-                <span data-i18n="drawer.bio.en">🇬🇧 Testo Ufficiale Inglese</span>
-                <span class="text-xs text-slate-400 font-normal">Elementa Games</span>
-              </div>
-              <p id="drawer-bio-en" class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line max-w-[70ch]">...</p>
-            </div>
-          </div>
-
-          <div class="flex flex-wrap items-center gap-2 pt-2 text-xs text-slate-400">
-            <span class="font-medium" data-i18n="drawer.tags">Tag Lore:</span>
-            <div id="drawer-tags" class="flex flex-wrap gap-x-2.5 gap-y-1 text-xs text-muted"></div>
-          </div>
-        </div>
-
-        <!-- TAB 2: HIDDEN PAGES LORE -->
-        <div id="d-sec-hidden" data-drawer-section="hidden" role="tabpanel" class="hidden space-y-4">
-          <div class="p-4 rounded-xl bg-surface-raised border border-gold/40 space-y-3">
-            <div class="flex items-center justify-between border-b border-border pb-2">
-              <span id="drawer-hidden-title" class="font-serif font-semibold text-gold text-base sm:text-lg"></span>
-              <span class="px-2 py-0.5 rounded bg-canvas border border-border text-xs text-muted">Silver Palace Confidential</span>
-            </div>
-
-
-            <div class="p-3.5 rounded-lg bg-canvas/80 border border-border space-y-1.5">
-              <span id="drawer-hidden-source" class="text-xs font-medium text-slate-400"></span>
-              <p id="drawer-hidden-story" class="text-sm text-slate-200 leading-relaxed font-sans whitespace-pre-line"></p>
-            </div>
-
-          </div>
-        </div>
-
-        <!-- TAB 3: GALLERY -->
-        <div id="d-sec-gallery" data-drawer-section="gallery" role="tabpanel" class="hidden space-y-4">
-          <p class="text-xs text-muted" data-i18n="drawer.gallery.hint">Clicca su un'immagine per aprirla a schermo intero ad alta risoluzione.</p>
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4" id="drawer-gallery-grid"></div>
-        </div>
-
-        <!-- TAB 3: MEDIA (SMART YOUTUBE PLAYER) -->
-        <div id="d-sec-media" data-drawer-section="media" role="tabpanel" class="hidden space-y-4">
-          <div class="p-4 rounded-lg bg-canvas border border-border space-y-3">
-            <div class="flex items-center justify-between text-xs pb-2 border-b border-border">
-              <span class="font-semibold text-white" data-i18n="drawer.media.heading">Filmati e trailer</span>
-              <a id="drawer-media-external-link" href="#" target="_blank" class="text-gold hover:underline flex items-center gap-1">
-                <span>Apri su YouTube</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-              </a>
-            </div>
-
-            <!-- Smart Click-to-Play Video Box -->
-            <div id="drawer-video-container" class="aspect-video w-full rounded-lg overflow-hidden bg-black border border-border relative">
-              <!-- Rendered via JS -->
-            </div>
-
-            <h4 id="drawer-media-title" class="font-serif text-lg font-semibold text-white pt-1">Titolo Video</h4>
-
-            <p id="drawer-media-text-lang" class="hidden text-[11px] uppercase tracking-wider text-muted font-semibold"></p>
-            <p id="drawer-media-text" class="hidden text-sm text-slate-200 leading-relaxed font-sans whitespace-pre-line"></p>
-
-            <div id="drawer-extra-videos-wrap" class="hidden pt-3 border-t border-border space-y-2">
-              <p class="text-xs text-muted" data-i18n="drawer.extra.title">Altri filmati</p>
-              <div id="drawer-extra-videos" class="space-y-1.5"></div>
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 4: CREATOR NOTES -->
-        <div id="d-sec-notes" data-drawer-section="notes" role="tabpanel" class="hidden space-y-4">
-          <div class="p-5 rounded-lg border border-gold/40 bg-surface-raised space-y-3">
-            <div class="flex items-center gap-3">
-              <div class="w-9 h-9 rounded-full bg-gold/10 border border-gold/40 flex items-center justify-center font-serif font-semibold text-gold">
-                C
-              </div>
-              <div>
-                <h4 class="font-serif font-semibold text-white">L'Opinione di CatalystOnline</h4>
-                <p class="text-xs text-gold">Analisi, kit e speculazioni di lore</p>
-              </div>
-            </div>
-
-            <p id="drawer-creator-notes-lang" class="hidden text-[11px] uppercase tracking-wider text-muted font-semibold"></p>
-            <p id="drawer-creator-notes" class="text-sm text-slate-200 leading-relaxed font-sans italic border-l-2 border-gold pl-3">
-              ...
-            </p>
-
-            <div class="pt-3 border-t border-border flex items-center justify-between text-xs text-muted">
-              <span>Unisciti alla discussione:</span>
-              <a href="https://discord.gg/KAughr4AHc" target="_blank" class="text-gold hover:underline">Server Discord di Catalyst →</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-    </div>
-  </div>
-
   <!-- ================= TAG SUMMARY OVERLAY ================= -->
   <div id="tag-drawer" role="dialog" aria-modal="true" aria-labelledby="tag-drawer-title" class="fixed inset-0 z-[60] flex justify-end bg-black/75 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity" onclick="if (event.target === this) closeTagDrawer()">
     <div class="w-full max-w-xl h-full bg-surface border-l border-border shadow-2xl flex flex-col">
@@ -652,27 +414,6 @@
       </div>
       <div id="whatsnew-filters" class="flex-shrink-0 flex flex-wrap items-center gap-2 px-4 sm:px-6 py-3 border-b border-border text-xs"></div>
       <div id="whatsnew-body" class="flex-1 overflow-y-auto p-4 sm:p-6 space-y-2"></div>
-    </div>
-  </div>
-
-  <!-- ================= RICERCA GLOBALE ================= -->
-  <div id="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title" class="fixed inset-0 z-[75] hidden bg-black/80 backdrop-blur-sm sm:p-6" onclick="if (event.target === this) closeSearch()">
-    <div class="mx-auto w-full max-w-2xl h-full sm:h-auto sm:mt-14 bg-surface border border-border sm:rounded-2xl shadow-2xl flex flex-col overflow-hidden sm:max-h-[76vh]">
-      <div class="flex-shrink-0 border-b border-border bg-canvas/90 px-4 py-3">
-        <div class="flex items-center justify-between gap-3">
-          <h2 id="search-title" class="font-serif text-sm font-semibold text-white" data-i18n="search.title">Cerca nell’archivio</h2>
-          <button type="button" onclick="closeSearch()" aria-label="Chiudi ricerca" data-i18n-aria="search.close" class="w-11 h-11 sm:w-9 sm:h-9 flex items-center justify-center flex-shrink-0 rounded-lg text-slate-400 hover:text-gold hover:bg-surface-raised border border-transparent hover:border-border transition-colors">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-          </button>
-        </div>
-        <div class="relative mt-2">
-          <svg class="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-          <input id="search-input" type="search" oninput="runSearch()" onkeydown="handleSearchKey(event)" autocomplete="off"
-            placeholder="Cerca personaggi, post, termini, asset, guide…" data-i18n-ph="search.placeholder"
-            class="w-full min-h-[44px] sm:min-h-0 pl-9 pr-3 py-2.5 sm:py-2 rounded-lg bg-canvas border border-border text-base sm:text-sm text-white placeholder-slate-500 outline-none focus:border-gold/60">
-        </div>
-      </div>
-      <div id="search-results" class="flex-1 overflow-y-auto p-3 sm:p-4 space-y-4 text-sm"></div>
     </div>
   </div>
 
@@ -9003,7 +8744,6 @@
     const npcs = DEFAULT_NPCS;
 
     let currentLocale = 'it';
-    let activeChar = cases[0];
     // Ogni stringa che arriva dal vault passa da qui prima di finire in HTML.
     const esc = (v) => String(v ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
     // Se un'immagine non si carica, prova l'alternativa indicata in data-fallback (una sola volta).
@@ -9674,15 +9414,6 @@
 
     const t = (key) => (I18N[currentLocale] && I18N[currentLocale][key]) || I18N.it[key] || key;
 
-    function syncDrawerLanguage() {
-      const show = (id, on) => {
-        const el = document.getElementById(id);
-        if (el) el.classList.toggle('hidden', !on);
-      };
-      show('drawer-bio-it-wrap', currentLocale === 'it');
-      show('drawer-bio-en-wrap', currentLocale === 'en');
-    }
-
     // La sfumatura compare solo quando la striscia ha ancora contenuto oltre il bordo.
     function syncScrollFades() {
       document.querySelectorAll('[data-scrollfade]').forEach(el => {
@@ -9704,7 +9435,6 @@
       const langClass = (code) => `px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold ${currentLocale === code ? on : off} transition-colors`;
       if (itBtn) { itBtn.className = langClass('it'); itBtn.setAttribute('aria-pressed', String(currentLocale === 'it')); }
       if (enBtn) { enBtn.className = langClass('en'); enBtn.setAttribute('aria-pressed', String(currentLocale === 'en')); }
-      syncDrawerLanguage();
       syncScrollFades();
     }
 
@@ -9712,8 +9442,6 @@
     const VIEW_SLUG = { timeline: 'timeline', guide: 'guida', sintesi: 'sintesi' };
     const SLUG_VIEW = { timeline: 'timeline', guida: 'guide', sintesi: 'sintesi' };
     let routeSilent = false;
-    let drawerOpen = false;
-    let lastFocused = null;
     let lastWhatsNewFocus = null;
 
     function setHash(hash) {
@@ -9727,7 +9455,7 @@
     function consumeHistoryEntry(kind, key) {
       const state = history.state || {};
       if (state[kind] === key) { history.back(); return; }
-      history.replaceState(null, '', '#/personaggi');
+      history.replaceState(null, '', '#/');
       route();
     }
 
@@ -9743,7 +9471,6 @@
       closeLightbox({ silent: true });
       if (parts[0] === 'novita') {
         if (tagDrawerOpen) closeTagDrawer({ silent: true });
-        if (drawerOpen) closeCharacterDrawer(true);
         routeSilent = true;
         openWhatsNew({ fromHistory: true });
         routeSilent = false;
@@ -9760,7 +9487,6 @@
       const view = SLUG_VIEW[parts[0]] || 'timeline';
       routeSilent = true;
       setView(view);
-      closeCharacterDrawer(true);
       // #/timeline/<id> e #/guida/<id>: scorrono alla voce indicata.
       if (view === 'timeline' && parts[1]) focusPost(parts[1]);
       if (view === 'guide' && parts[1]) focusGuideStep(parts[1]);
@@ -9774,20 +9500,11 @@
       currentLocale = lang === 'en' ? 'en' : 'it';
       try { localStorage.setItem('sdb_lang', currentLocale); } catch (_) {}
       applyChrome();
-      renderHeaderRegister();
       renderTimeline();
       renderGuides();
       renderSintesi();
-      // I titoli cambiano lingua: l'indice di ricerca va rifatto al primo uso.
-      globalSearchIndex = null;
       if (whatsNewOpen) renderWhatsNew();
       refreshWhatsNewBadge();
-      if (activeChar) {
-        renderCreatorNotes(activeChar);
-        document.getElementById('drawer-title').innerText = titleOf(activeChar);
-        setDrawerQuote(document.getElementById('drawer-quote'), activeChar.quote_it, activeChar.quote_en);
-        renderHiddenSection(activeChar);
-      }
     }
 
 
@@ -9798,7 +9515,6 @@
       renderGuides();
       renderSintesi();
       applyChrome();
-      renderHeaderRegister();
       route();
       refreshWhatsNewBadge();
       refreshStatusDot();
@@ -9808,16 +9524,13 @@
       window.addEventListener('resize', syncScrollFades);
       window.addEventListener('load', syncScrollFades);
 
-      // Esc chiude un livello per volta: prima il lightbox, poi il sommario tag, poi la scheda.
-      // Chiudere tutti insieme faceva perdere la scheda sotto la foto e lasciava una voce di storico.
+      // Esc chiude un livello per volta: prima il lightbox, poi Novita', poi il sommario tag.
       document.addEventListener('keydown', (e) => {
         if (e.key !== 'Escape') return;
-        if (searchOpen) { closeSearch(); return; }
         const lb = document.getElementById('lightbox');
         if (lb && !lb.classList.contains('hidden')) { closeLightbox(); return; }
         if (whatsNewOpen) { closeWhatsNew(); return; }
         if (tagDrawerOpen) { closeTagDrawer(); return; }
-        if (drawerOpen) closeCharacterDrawer();
       });
 
       // Il pannello Novita' e' modale: Tab non deve uscire verso la pagina sotto.
@@ -9836,61 +9549,14 @@
 
     window.addEventListener('popstate', route);
 
-    function openCharacterDrawer(id) {
-      const opened = cases.find(c => c.id === id);
-      if (!opened) return;
-      markSeenKey('character', opened.name, opened.changed_at);
-      fadeCardGlow(document.querySelector('[data-open-char="' + id + '"]'));
-      _openCharacterDrawer(id);
-      drawerOpen = true;
-      lastFocused = document.activeElement;
-      syncDrawerLanguage();
-      document.body.style.overflow = 'hidden';
-      const panel = document.getElementById('character-drawer-panel');
-      if (panel) panel.focus({ preventScroll: true });
-      if (!routeSilent) setHash('#/personaggi/' + encodeURIComponent(id));
-    }
-
-    function closeCharacterDrawer(silent) {
-      const wasOpen = drawerOpen;
-      _closeCharacterDrawer();
-      drawerOpen = false;
-      document.body.style.overflow = '';
-      if (wasOpen && lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus({ preventScroll: true });
-      if (wasOpen && !silent && !routeSilent) setHash('#/personaggi');
-    }
-
-    // Tastiera: le card sono raggiungibili con Tab e si aprono con Invio/Spazio.
-    document.addEventListener('keydown', (e) => {
-      if (e.key !== 'Enter' && e.key !== ' ') return;
-      const card = e.target instanceof Element ? e.target.closest('[data-open-char]') : null;
-      if (!card) return;
-      e.preventDefault();
-      openCharacterDrawer(card.getAttribute('data-open-char'));
-    });
-
     // Le card costruite con un div (asset, copertine) rispondono a Invio e Spazio
-    // come un vero bottone; quelle con data-open-char hanno gia' il loro gestore.
+    // come un vero bottone.
     document.addEventListener('keydown', (e) => {
       if (e.key !== 'Enter' && e.key !== ' ') return;
       const el = e.target instanceof Element ? e.target.closest('[role="button"][tabindex="0"]') : null;
-      if (!el || el.matches('button, a, [data-open-char]')) return;
+      if (!el || el.matches('button, a')) return;
       e.preventDefault();
       el.click();
-    });
-
-    // Focus trap nel drawer: il Tab non deve uscire dal dialog aperto.
-    document.addEventListener('keydown', (e) => {
-      if (!drawerOpen || e.key !== 'Tab') return;
-      const panel = document.getElementById('character-drawer-panel');
-      if (!panel) return;
-      const focusables = [...panel.querySelectorAll('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])')]
-        .filter(el => el.offsetParent !== null);
-      if (!focusables.length) return;
-      const first = focusables[0];
-      const last = focusables[focusables.length - 1];
-      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
-      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     });
 
     // --- NOVITA: le ultime aggiunte del vault, ognuna cliccabile ---
@@ -10099,7 +9765,7 @@
       if (wbody && wasOpen) whatsNewScroll = wbody.scrollTop;
       drawer.classList.add('opacity-0', 'pointer-events-none');
       whatsNewOpen = false;
-      if (!drawerOpen && !tagDrawerOpen) document.body.style.overflow = '';
+      if (!tagDrawerOpen) document.body.style.overflow = '';
       if (lastWhatsNewFocus && typeof lastWhatsNewFocus.focus === 'function') lastWhatsNewFocus.focus({ preventScroll: true });
       lastWhatsNewFocus = null;
       if (silent || !wasOpen) return;
@@ -10191,125 +9857,12 @@
     }
 
     // --- RICERCA GLOBALE ---
-    // Un indice solo, costruito al primo uso: i dati sono gia' tutti nella pagina.
-    let globalSearchIndex = null;
-    let searchHits = [];
-    let searchOpen = false;
-    let searchReturnFocus = null;
-
-    function buildSearchIndex() {
-      const index = [];
-      const add = (kind, name, sub, extra, act) => {
-        const text = normalizeSearch([name, sub, extra].filter(Boolean).join(' '));
-        if (text) index.push({ kind, name, sub, text, act });
-      };
-      cases.forEach(c => add('character', c.name, titleOf(c), [c.faction, (c.tags || []).join(' '), c.bio_it || '', c.bio_en || ''].join(' '), () => openCharacterDrawer(c.id)));
-      npcs.forEach(n => add('npc', n.name, (n.tags || []).slice(0, 3).map(x => '#' + x).join(' '), [n.bio_it || '', n.bio_en || ''].join(' '), () => openLinkedNpc(n.id)));
-      factions.filter(factionHasText).forEach(f => add('faction', f.name, f.alias || '', [f.desc_it || '', f.desc_en || ''].join(' '), () => openLinkedFaction(slugifyClient(f.name))));
-      lexicon.forEach(l => add('term', l.term, categoryLabel(l.category), [l.def_it || '', l.def_en || ''].join(' '), () => focusInView('lexicon', 'lex-' + slugifyClient(l.term))));
-      dispatches.forEach(d => add('post', d.title, d.type || '', [(d.tags || []).join(' '), d.desc_it || '', d.desc_en || ''].join(' '), () => openPost(d.id)));
-      (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => add('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), (m.tags || []).join(' '), () => openMultimediaCard(m.id)));
-      (typeof GUIDES !== 'undefined' ? GUIDES : []).forEach(g => add('guide', g.title, g.author || '', [(g.tags || []).join(' '), g.summary_it || '', g.summary_en || ''].join(' '), () => openGuideCard(g.id)));
-      return index;
-    }
-
-    function openSearch() {
-      const panel = document.getElementById('search-panel');
-      if (!panel || searchOpen) return;
-      searchReturnFocus = document.activeElement;
-      panel.classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-      searchOpen = true;
-      const input = document.getElementById('search-input');
-      if (input) { input.value = ''; input.focus({ preventScroll: true }); }
-      runSearch();
-    }
-
-    function closeSearch() {
-      const panel = document.getElementById('search-panel');
-      if (!panel || !searchOpen) return;
-      panel.classList.add('hidden');
-      searchOpen = false;
-      if (!drawerOpen && !tagDrawerOpen && !whatsNewOpen) document.body.style.overflow = '';
-      if (searchReturnFocus && typeof searchReturnFocus.focus === 'function') searchReturnFocus.focus({ preventScroll: true });
-      searchReturnFocus = null;
-    }
-
-    function handleSearchKey(e) {
-      if (e.key === 'Enter' && searchHits.length) {
-        e.preventDefault();
-        const hit = searchHits[0];
-        closeSearch();
-        hit.act();
-      }
-    }
-
-    function runSearch() {
-      const box = document.getElementById('search-results');
-      const input = document.getElementById('search-input');
-      if (!box || !input) return;
-      const q = normalizeSearch(input.value.trim());
-      if (!q) {
-        searchHits = [];
-        box.innerHTML = '<p class="px-1.5 py-6 text-center text-xs text-muted">' + esc(t('search.hint')) + '</p>';
-        return;
-      }
-      if (!globalSearchIndex) globalSearchIndex = buildSearchIndex();
-      const found = globalSearchIndex.filter(x => x.text.includes(q));
-      if (!found.length) {
-        searchHits = [];
-        box.innerHTML = '<p class="px-1.5 py-6 text-center text-xs text-muted">' + esc(t('search.empty')) + '</p>';
-        return;
-      }
-      const order = ['character', 'npc', 'faction', 'term', 'post', 'guide', 'multimedia'];
-      const shown = [];
-      order.forEach(kind => found.filter(h => h.kind === kind).slice(0, 6).forEach(h => shown.push(h)));
-      searchHits = shown;
-      box.innerHTML = order.map(kind => {
-        const group = shown.filter(h => h.kind === kind);
-        if (!group.length) return '';
-        return '<div><p class="px-1.5 pb-1 text-[10px] uppercase tracking-[0.12em] text-gold/80 font-semibold">' + esc(t('whatsnew.type.' + kind)) + '</p><div class="space-y-1">'
-          + group.map(h => {
-            const i = shown.indexOf(h);
-            return '<button type="button" data-hit="' + i + '" class="w-full text-left px-3 py-2 rounded-lg bg-surface-raised border border-border hover:border-gold/60 transition-colors"><span class="block text-sm text-white font-medium truncate">' + esc(h.name) + '</span>'
-              + (h.sub ? '<span class="block text-[11px] text-muted truncate">' + esc(h.sub) + '</span>' : '') + '</button>';
-          }).join('') + '</div></div>';
-      }).join('');
-      box.querySelectorAll('[data-hit]').forEach(btn => btn.addEventListener('click', () => {
-        const hit = searchHits[Number(btn.getAttribute('data-hit'))];
-        if (!hit) return;
-        closeSearch();
-        hit.act();
-      }));
-    }
-
-    // --- REGISTRO DEL PRIMO SCHERMO ---
-    // Le cifre dell'archivio, in mono: è il dettaglio firma di questo sito.
-    function renderHeaderRegister() {
-      const el = document.getElementById('header-register');
-      if (!el) return;
-      const assets = (typeof DEFAULT_MULTIMEDIA !== 'undefined') ? DEFAULT_MULTIMEDIA.length : 0;
-      const cells = [
-        [cases.length, 'register.cases'],
-        [npcs.length, 'register.npcs'],
-        [factions.filter(factionHasText).length, 'register.factions'],
-        [dispatches.length, 'register.dispatches'],
-        [assets, 'register.assets']
-      ];
-      el.innerHTML = cells.map(([n, key]) => `
-        <div class="flex flex-wrap items-baseline gap-x-1.5">
-          <span class="font-mono tabular-nums text-sm text-white leading-none">${n}</span>
-          <span class="text-xs text-muted">${esc(t(key))}</span>
-        </div>`).join('');
-    }
-
     // --- VIEW SWITCHING ---
     function setView(view) {
       if (window.WikiRouter && window.WikiRouter.showLegacy) window.WikiRouter.showLegacy();
       const views = ['timeline', 'guide', 'sintesi'];
       if (!views.includes(view)) view = 'timeline';
       closeTagDrawer({ silent: true });
-      closeCharacterDrawer(true);
       closeLightbox({ silent: true });
       views.forEach(v => {
         const el = document.getElementById(`view-${v}`);
@@ -10337,12 +9890,9 @@
       updateSintesiProgress();
       syncScrollFades();
     }
-    // --- CHARACTER DETAIL DRAWER ---
-    // Il drawer chiude con un ritardo di 320ms per l'animazione: se nel frattempo
-    // se ne apre un altro, il timer va annullato o richiude quello appena aperto.
-    let drawerCloseTimer = null;
+    // --- HELPERS CONDIVISI ---
     // Testo bilingue con la lingua dichiarata: se il vault ha una sola versione,
-    // l'etichetta dice in che lingua si sta leggendo (note e descrizioni fazioni).
+    // l'etichetta dice in che lingua si sta leggendo.
     function bilingualText(it, en) {
       const lang = currentLocale === 'it' ? (it ? 'it' : 'en') : (en ? 'en' : 'it');
       const text = (lang === 'en' ? en : it) || '';
@@ -10352,348 +9902,6 @@
 
     // Il titolo è un nome: se manca la lingua corrente si usa l'altra, mai una riga vuota.
     const titleOf = (c) => (c ? (currentLocale === 'it' ? (c.title_it || c.title_en) : (c.title_en || c.title_it)) : '') || '';
-
-    // La citazione invece non si traduce a vista: se manca in questa lingua resta nascosta.
-    function setDrawerQuote(el, it, en) {
-      if (!el) return;
-      const text = (currentLocale === 'it' ? it : en) || '';
-      el.innerText = text;
-      el.classList.toggle('hidden', !String(text).trim());
-    }
-
-    // La nota del vault puo' esistere in una sola lingua: il fallback lo dichiara,
-    // invece di far passare l'italiano per inglese (o viceversa).
-    // Tab Segrete: titolo e prosa possono esistere in una lingua sola, e il fallback
-    // lo dichiara come altrove invece di far passare l'italiano per inglese.
-    function renderHiddenSection(c) {
-      const title = bilingualText(c.hidden_title_it || '', c.hidden_title_en || '');
-      const story = bilingualText(c.hidden_story_it || '', c.hidden_story_en || '');
-      document.getElementById('drawer-hidden-title').innerText = title.text || t('hidden.title.fallback');
-      document.getElementById('drawer-hidden-story').innerText = story.text || t('hidden.empty');
-      // l'intestazione dice da dove viene il testo che si legge, cosi' non lo contraddice
-      document.getElementById('drawer-hidden-source').innerText = story.lang ? t('hidden.source.' + story.lang) : '';
-    }
-
-    function renderCreatorNotes(c) {
-      const notes = bilingualText(c.creator_notes_it || '', c.creator_notes_en || '');
-      const labelEl = document.getElementById('drawer-creator-notes-lang');
-      if (labelEl) {
-        labelEl.classList.toggle('hidden', !notes.label);
-        labelEl.innerText = notes.label;
-      }
-      document.getElementById('drawer-creator-notes').innerText = notes.text
-        || (currentLocale === 'it'
-          ? "Nessun appunto personale registrato nel vault per questo fascicolo. Puoi discutere le teorie e i misteri sul server Discord di CatalystOnline."
-          : "No personal notes recorded in the vault for this file yet.");
-    }
-
-    function _openCharacterDrawer(id) {
-      const c = cases.find(item => item.id === id);
-      if (!c) return;
-      if (drawerCloseTimer) { clearTimeout(drawerCloseTimer); drawerCloseTimer = null; }
-      activeChar = c;
-
-      const breadcrumbEl = document.getElementById('drawer-breadcrumb-name');
-      if (breadcrumbEl) breadcrumbEl.innerText = c.name;
-
-      document.getElementById('drawer-name').innerText = c.name;
-      document.getElementById('drawer-title').innerText = titleOf(c);
-      setDrawerQuote(document.getElementById('drawer-quote'), c.quote_it, c.quote_en);
-      const portraitEl = document.getElementById('drawer-portrait');
-      const portraitSrc = c.drip_img || c.profile_img || '';
-      const portraitAlt = c.profile_img && c.profile_img !== portraitSrc ? c.profile_img : '';
-      portraitEl.onerror = null;
-      if (portraitAlt) {
-        portraitEl.setAttribute('data-fallback', portraitAlt);
-        portraitEl.onerror = function () { imgFallback(this); };
-      } else {
-        portraitEl.removeAttribute('data-fallback');
-      }
-      portraitEl.src = portraitSrc;
-      document.getElementById('drawer-faction-badge').innerText = c.faction;
-      const drawerFactionEl = document.getElementById('drawer-faction'); if (drawerFactionEl) drawerFactionEl.innerText = c.faction;
-      document.getElementById('drawer-role').innerText = c.role;
-
-      document.getElementById('drawer-bio-it').innerText = c.bio_it;
-      document.getElementById('drawer-bio-en').innerText = c.bio_en;
-      renderCreatorNotes(c);
-      renderDrawerMedia(c);
-
-      // Tags with clear styling
-      document.getElementById('drawer-tags').innerHTML = (c.tags || []).map(tag =>
-        `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="text-muted hover:text-gold underline-offset-4 hover:underline transition-colors">#${esc(tag)}</button>`).join('');
-
-      // Gallery with zoom prompt (only authentic existing artworks)
-      const hImgs = (c.hidden_imgs && c.hidden_imgs.length > 0) ? c.hidden_imgs : (c.hidden_img ? [c.hidden_img] : []);
-      const galleryItems = [];
-      if (c.drip_img) {
-        galleryItems.push({ label: 'Drip Marketing Art', src: c.drip_img });
-      }
-      if (c.profile_img && c.profile_img !== c.drip_img) {
-        galleryItems.push({ label: 'Profile Art', src: c.profile_img });
-      }
-      if (c.official_art) {
-        galleryItems.push({ label: 'Official Art', src: c.official_art });
-      }
-      hImgs.forEach(src => {
-        galleryItems.push({ label: currentLocale === 'it' ? 'Illustrazione Ufficiale Pagina Nascosta' : 'Hidden Page Official Art', src });
-      });
-      (c.intel_imgs || []).forEach(src => {
-        galleryItems.push({ label: 'Acquaintance Intel Art', src });
-      });
-
-      document.getElementById('drawer-gallery-grid').innerHTML = galleryItems.map(item => `
-        <div class="space-y-1.5">
-          <p class="text-xs text-slate-300 font-medium">${esc(item.label)}</p>
-          <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="aspect-[3/4] rounded-xl overflow-hidden border border-border bg-canvas cursor-pointer group relative shadow-md" data-src="${esc(item.src)}" onclick="openLightbox(this.dataset.src)">
-            <img src="${esc(item.src)}" alt="${esc(item.label)}" class="w-full h-full object-cover transition-opacity" decoding="async">
-            <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity text-xs text-white gap-1 font-medium">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
-              Ingrandisci
-            </div>
-          </div>
-        </div>
-      `).join('');
-
-      renderHiddenSection(c);
-
-      const extraLinkEl = document.getElementById('drawer-hidden-extra-link');
-      const linksHtml = [];
-      if (c.x_post_url) {
-        linksHtml.push(`<a href="${esc(c.x_post_url)}" target="_blank" class="px-2.5 py-1 rounded-md bg-surface border border-border hover:border-gold hover:text-gold text-xs text-slate-300 flex items-center gap-1.5 transition-colors font-medium"><span>Post Ufficiale su X</span> <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>`);
-      }
-      if (c.trailer_url) {
-        linksHtml.push(`<a href="${esc(c.trailer_url)}" target="_blank" class="px-2.5 py-1 rounded-md bg-surface border border-border hover:border-red-500 hover:text-red-400 text-xs text-slate-300 flex items-center gap-1.5 transition-colors font-medium"><span>Teaser su YouTube</span> <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>`);
-      }
-      if (linksHtml.length > 0) {
-        extraLinkEl.innerHTML = `<span class="text-slate-400 text-xs">Fonti Ufficiali:</span> <div class="flex flex-wrap items-center gap-2">${linksHtml.join('')}</div>`;
-      } else {
-        extraLinkEl.innerHTML = `<span class="text-slate-400 text-xs">Archivio Ufficiale Silver Palace — Elementa Games</span>`;
-      }
-
-      renderDrawerTabs(c);
-
-      const drawer = document.getElementById('character-drawer');
-      const panel = document.getElementById('character-drawer-panel');
-      if (drawer && panel) {
-        panel.scrollTop = 0;
-        drawer.classList.remove('opacity-0', 'pointer-events-none');
-        drawer.classList.add('opacity-100', 'pointer-events-auto');
-        requestAnimationFrame(() => {
-          panel.classList.remove('translate-x-full');
-          panel.classList.add('translate-x-0');
-        });
-        document.body.classList.add('overflow-hidden');
-      }
-    }
-
-    function _closeCharacterDrawer() {
-      const drawer = document.getElementById('character-drawer');
-      const panel = document.getElementById('character-drawer-panel');
-      if (!drawer || !panel) return;
-
-      // Stop and reset character video iframe immediately on close
-      if (activeChar) showDrawerClip(drawerDefaultClip(activeChar));
-
-      panel.classList.remove('translate-x-0');
-      panel.classList.add('translate-x-full');
-
-      drawer.classList.remove('opacity-100', 'pointer-events-auto');
-      drawer.classList.add('opacity-0');
-
-      if (drawerCloseTimer) clearTimeout(drawerCloseTimer);
-      drawerCloseTimer = setTimeout(() => {
-        drawerCloseTimer = null;
-        drawer.classList.add('pointer-events-none');
-        document.body.classList.remove('overflow-hidden');
-      }, 320);
-    }
-
-    function handleDrawerBackdropClick(e) {
-      if (e.target === document.getElementById('character-drawer')) {
-        closeCharacterDrawer();
-      }
-    }
-
-    // --- TAB DEL DRAWER: compaiono solo se hanno contenuto ---
-    // Una tab vuota è una promessa che il vault non mantiene: meglio non averla.
-    const DRAWER_TABS = ['bio', 'hidden', 'gallery', 'media', 'notes'];
-
-    function drawerHasText(v) {
-      return Array.isArray(v) ? v.length > 0 : Boolean(v && String(v).trim());
-    }
-
-    // Stessa regola del data contract: il flag has_hidden non decide, decide il contenuto.
-    function drawerSectionHasContent(c, id) {
-      if (!c) return false;
-      if (id === 'bio') return drawerHasText(c.bio_it) || drawerHasText(c.bio_en) || (c.tags || []).length > 0;
-      if (id === 'hidden') {
-        return drawerHasText(c.hidden_title_it) || drawerHasText(c.hidden_title_en) ||
-          drawerHasText(c.hidden_story_it) || drawerHasText(c.hidden_story_en) ||
-          drawerHasText(c.hidden_img) || (c.hidden_imgs || []).length > 0;
-      }
-      if (id === 'gallery') return Boolean(c.drip_img || c.profile_img || c.official_art);
-      if (id === 'media') return drawerHasText(c.trailer_url) || (c.extra_videos || []).length > 0;
-      if (id === 'notes') return drawerHasText(c.creator_notes_it) || drawerHasText(c.creator_notes_en);
-      return false;
-    }
-
-    function setActiveDrawerTab(id) {
-      const nav = document.getElementById('drawer-section-nav');
-      if (!nav) return;
-      nav.querySelectorAll('[data-tab]').forEach(btn => {
-        const on = btn.dataset.tab === id;
-        btn.classList.toggle('is-active', on);
-        btn.setAttribute('aria-selected', String(on));
-      });
-    }
-
-    // Una tab visibile per volta: si riparte dall'alto e il video si ferma
-    // quando si lascia il trailer, come faceva il vecchio setDrawerTab.
-    function setDrawerPanel(id) {
-      DRAWER_TABS.forEach(t => {
-        const sec = document.getElementById('d-sec-' + t);
-        if (sec) sec.classList.toggle('hidden', t !== id);
-      });
-      if (id !== 'media' && activeChar) showDrawerClip(drawerDefaultClip(activeChar));
-      const panel = document.getElementById('character-drawer-panel');
-      if (panel) panel.scrollTop = 0;
-      setActiveDrawerTab(id);
-    }
-
-    function renderDrawerTabs(c) {
-      const available = DRAWER_TABS.filter(id => drawerSectionHasContent(c, id));
-
-      const nav = document.getElementById('drawer-section-nav');
-      if (nav) {
-        nav.innerHTML = available.map(id => `
-          <button type="button" role="tab" id="d-tab-${id}" data-tab="${id}" aria-selected="false" aria-controls="d-sec-${id}"
-            onclick="setDrawerPanel('${id}')" data-i18n="drawer.tab.short.${id}">${esc(t('drawer.tab.short.' + id))}</button>
-        `).join('');
-        nav.scrollLeft = 0;
-      }
-
-      DRAWER_TABS.forEach(id => {
-        const sec = document.getElementById('d-sec-' + id);
-        if (!sec) return;
-        const on = id === available[0];
-        sec.classList.toggle('hidden', !on);
-        if (on) sec.setAttribute('aria-labelledby', 'd-tab-' + id);
-      });
-
-      if (available.length) setActiveDrawerTab(available[0]);
-      return available;
-    }
-
-    // Le fonti ufficiali sono una riga di servizio in coda al dossier, non una sezione:
-    // vanno tolte dal blocco "Pagine Segrete" che oggi le contiene.
-    (function placeDrawerSources() {
-      const content = document.getElementById('drawer-content');
-      if (!content) return;
-      let extra = document.getElementById('drawer-hidden-extra-link');
-      if (!extra) {
-        extra = document.createElement('div');
-        extra.id = 'drawer-hidden-extra-link';
-        content.appendChild(extra);
-      }
-      extra.className = 'pt-4 border-t border-border flex flex-wrap items-center justify-between gap-2 text-xs';
-    })();
-
-    // --- TAB MEDIA: trailer principale + le altre pagine del vault con un video ---
-    // Ogni pagina "hero" (DEMO, trailer dedicati) porta con sé la sua prosa: la si
-    // legge sotto al lettore, con la lingua dichiarata come nelle altre tab.
-    function drawerDefaultClip(c) {
-      if (c && c.trailer_url) {
-        const official = t('drawer.media.official');
-        return {
-          youtube_id: extractYouTubeId(c.trailer_url),
-          url: c.trailer_url,
-          title_it: c.trailer_title || official,
-          title_en: c.trailer_title || official,
-          text_it: '',
-          text_en: ''
-        };
-      }
-      const extras = (c && Array.isArray(c.extra_videos)) ? c.extra_videos : [];
-      return extras[0] || null;
-    }
-
-    function showDrawerClip(clip) {
-      const container = document.getElementById('drawer-video-container');
-      if (!container) return;
-      const titleEl = document.getElementById('drawer-media-title');
-      const linkEl = document.getElementById('drawer-media-external-link');
-      const textEl = document.getElementById('drawer-media-text');
-      const langEl = document.getElementById('drawer-media-text-lang');
-      if (!clip) {
-        resetDrawerVideo(extractYouTubeId(''));
-        if (textEl) textEl.classList.add('hidden');
-        if (langEl) langEl.classList.add('hidden');
-        return;
-      }
-      const title = bilingualText(clip.title_it || '', clip.title_en || '');
-      const text = bilingualText(clip.text_it || '', clip.text_en || '');
-      if (titleEl) titleEl.innerText = title.text || '';
-      if (linkEl) linkEl.href = clip.url || `https://www.youtube.com/watch?v=${clip.youtube_id}`;
-      resetDrawerVideo(clip.youtube_id);
-      if (textEl) {
-        textEl.classList.toggle('hidden', !text.text);
-        textEl.innerText = text.text || '';
-      }
-      if (langEl) {
-        langEl.classList.toggle('hidden', !text.label);
-        langEl.innerText = text.label || '';
-      }
-    }
-
-    function renderDrawerMedia(c) {
-      const extras = (c && Array.isArray(c.extra_videos)) ? c.extra_videos : [];
-      const wrap = document.getElementById('drawer-extra-videos-wrap');
-      const list = document.getElementById('drawer-extra-videos');
-      if (wrap && list) {
-        wrap.classList.toggle('hidden', extras.length === 0);
-        list.innerHTML = extras.map((v, i) => `
-          <button type="button" onclick="showDrawerClipByIndex(${i})" class="w-full text-left px-3 py-2 rounded-lg bg-surface-raised border border-border hover:border-gold/60 hover:text-gold transition-colors text-xs flex items-center gap-2">
-            <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-            <span>${esc(bilingualText(v.title_it || '', v.title_en || '').text)}</span>
-          </button>`).join('');
-      }
-      showDrawerClip(drawerDefaultClip(c));
-    }
-
-    function showDrawerClipByIndex(i) {
-      const extras = (activeChar && activeChar.extra_videos) || [];
-      if (extras[i]) showDrawerClip(extras[i]);
-    }
-
-    function resetDrawerVideo(ytId) {
-      const container = document.getElementById('drawer-video-container');
-      container.innerHTML = `
-        <div onclick="playDrawerVideo('${ytId}')" class="group w-full h-full relative cursor-pointer">
-          <img src="https://img.youtube.com/vi/${ytId}/maxresdefault.jpg" alt="Trailer Thumbnail" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity" onerror="this.src='https://img.youtube.com/vi/${ytId}/hqdefault.jpg'">
-          <div class="absolute inset-0 flex items-center justify-center">
-            <div class="w-14 h-14 rounded-full bg-canvas/90 border border-border text-white flex items-center justify-center transition-colors">
-              <svg class="w-6 h-6 fill-current translate-x-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-            </div>
-          </div>
-
-        </div>
-      `;
-    }
-
-    function playDrawerVideo(ytId) {
-      const container = document.getElementById('drawer-video-container');
-      container.innerHTML = `
-        <iframe 
-          src="https://www.youtube.com/embed/${ytId}?autoplay=1&rel=0" 
-          title="Character Trailer" 
-          class="w-full h-full border-0" 
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-          allowfullscreen>
-        </iframe>
-      `;
-    }
 
     // --- TIMELINE RENDERING ---
     function formatDate(iso) {
@@ -10881,7 +10089,7 @@
       const wasOpen = tagDrawerOpen;
       drawer.classList.add('opacity-0', 'pointer-events-none');
       tagDrawerOpen = false;
-      if (!drawerOpen) document.body.style.overflow = '';
+      if (!whatsNewOpen) document.body.style.overflow = '';
       // Uscita esplicita (Indietro/Esc/fuori): si consuma la voce di storico del tag,
       // così il back del browser non salta al fascicolo sottostante.
       const silent = !!(opts && opts.silent);
@@ -12417,7 +11625,6 @@ function showWiki() {
   if (app) app.classList.remove('hidden');
   if (foot) foot.classList.remove('hidden');
   if (leg) leg.classList.add('hidden');
-  if (typeof closeCharacterDrawer === 'function') closeCharacterDrawer(true);
   if (typeof closeTagDrawer === 'function') closeTagDrawer({ silent: true });
   if (typeof closeLightbox === 'function') closeLightbox({ silent: true });
 }
