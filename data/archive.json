@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_21fdc99c94e5",
-  "vault_sha": "00a317d5df20c43f0f2961c665a1e4e5949b6ebe",
-  "generated_at": "2026-12-19T23:19:37.651Z",
+  "version": "spvault_sync_91a2c97f7c03",
+  "vault_sha": "9b6af1f8132eb3fe51cc189a6507b6d2467e2270",
+  "generated_at": "2026-12-19T23:49:29.648Z",
   "drift_count": 10,
   "counts": {
     "cases": 21,
@@ -886,6 +886,9 @@
       "name": "Erwing",
       "bio_it": "Studioso della Royal Academy, padre di Firtho.",
       "bio_en": "",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-11-23",
       "tags": [
         "firtho",
@@ -907,6 +910,14 @@
       "name": "Queen Auguria",
       "bio_it": "Regina di Silvernia\n\nGrazie ad una serie di politiche ed in collaborazione con UMI organizza un banchetto per inaugurare l'uso comune e pubblico del Silverium tramite i Reactor, sfruttando la UMI stessa, dandogli diritti sulle lavorazioni del Silverium\n\nQuesto succede togliendo il diritto esclusivo alla nobiltà sull'uso del Silverium, che porta la nobiltà stessa, ormai abituata a quell'esclusività, a scontrarsi con lei.",
       "bio_en": "",
+      "images": [
+        "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326380126.webp",
+        "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326723277.webp",
+        "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326731695.webp",
+        "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326741784.webp"
+      ],
+      "image": "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326380126.webp",
+      "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Auguria-1797326380126.jpg",
       "changed_at": "2026-12-18",
       "tags": [
         "queenauguria",
@@ -937,6 +948,12 @@
       "name": "Queen Feliana",
       "bio_it": "Regina di Silvernia, cugina di Cynthia.\nÈ ancora giovane e sta per arrivare al potere dopo l'assassinio della precedente Queen Auguria",
       "bio_en": "",
+      "images": [
+        "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
+        "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271436.webp"
+      ],
+      "image": "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
+      "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Feliana-1797326271434.jpg",
       "changed_at": "2026-12-18",
       "tags": [
         "silvernia",
@@ -1582,6 +1599,9 @@
       "category": "Mappe & Ambientazione",
       "def_it": "L'abisso dell'inceneritore\nLe strutture sotterranee dell'inceneritore, situato in periferia, sono collegate alla rete fognaria dell'impianto di fusione. Anni di abbandono hanno ridotto ogni cosa sull'orlo del crollo. Fanghi metallici scorrono in cicli infiniti di raffreddamento e riaccensione. Da qualche parte, lontano da sguardi indiscreti, un fiume silenzioso erompe con furia bruciante, rispecchiando la verità che viene a galla. \"Questa è la notte... in cui tutto finisce.\"",
       "def_en": "Footnotes // The Incinerator's Abyss\n\nThe underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
+      "images": [
+        "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg"
+      ],
       "image": "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg",
       "thumb": "_thumbs/Mappe/Silvernia/Incinerator Abyss.jpg",
       "changed_at": "2026-12-18",
@@ -1592,6 +1612,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Incynerator Abyss/Incynerator Abyss.md"
     },
@@ -1600,6 +1623,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Middensea/Middensea.md"
     },
@@ -1608,6 +1634,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Middensea/Shadow's End.md"
     },
@@ -1616,6 +1645,17 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Dirigibile costruito dall'UMI per celebrare eventi importanti.\n\nIn Questo evento viene consegnato un nuovo modello di Reactor fatto da UMI e Royalty and Aristocracy al detective per premiarli delle loro imprese\n\nIl reactor della Evermore viene corrotto da un entità fatta di Silverium, evento che porta all'Assassinio di Auguria e la morte del fratello sorella del Detective",
       "def_en": "District registered in official database records.",
+      "images": [
+        "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
+        "_multimedia/Mappe/Evermore/Evermore-1797326954328.webp",
+        "_multimedia/Mappe/Evermore/Evermore-1797326958864.webp",
+        "_multimedia/Avvenimenti/Assassinio di Auguria/Evermore-1797328483554.webp",
+        "_multimedia/Mappe/Evermore/Evermore-1797327165630.webp",
+        "_multimedia/Mappe/Evermore/Evermore-1797327185250.webp",
+        "_multimedia/Mappe/Evermore/Evermore-1797327095392.webp"
+      ],
+      "image": "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
+      "thumb": "_thumbs/Mappe/Evermore/Evermore-1797326935575.jpg",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore.md"
     },
@@ -1624,6 +1664,14 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto a valle lungo il fiume che scorre verso il nord di High Peers\nche viene ancora usato come mezzo di trasporto da molti.\n\nRispetto ad High Peers, Gravelkin si trova più a valle rispetto alle fabbriche, che la inquinano in misura notevole.",
       "def_en": "District registered in official database records.",
+      "images": [
+        "_multimedia/Mappe/Gravelkin/Gravelkin Live 1.webp",
+        "_multimedia/Mappe/Gravelkin/Gravelkin Live 2.webp",
+        "_multimedia/Mappe/Gravelkin/Gravelkin Live 3.webp",
+        "_multimedia/Mappe/Gravelkin/Gravelkin Live 4.webp"
+      ],
+      "image": "_multimedia/Mappe/Gravelkin/Gravelkin Live 1.webp",
+      "thumb": "_thumbs/Mappe/Gravelkin/Gravelkin Live 1.jpg",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Gravelkin.md"
     },
@@ -1632,6 +1680,9 @@
       "category": "Mappe & Ambientazione",
       "def_it": "High Peers. Il gioiello più prezioso di Silvernia: un luogo splendente, tranquillo e prospero. A dominare il distretto si ergono le Spinotrode — particolari reattori dalla sommità conica che trasformano il Silverium in energia elettrica. Esse costituiscono la spina dorsale dell'infrastruttura elettrica della città e sono le artefici delle sue meraviglie moderne. È qui che gli abitanti si dedicano a festeggiamenti e piaceri lussuosi, chiudendo deliberatamente un occhio sulla presenza di non umani che si celano tra loro. High Peers non è priva di ombre, ma il giorno in cui le sue torri dorate crolleranno non è ancora giunto... per ora.",
       "def_en": "Footnotes // High Peers & Spinotrode\n\nHigh Peers. The gleaming, tranquil, and prosperous crowning jewel of Silvernia. Dominating the district stand the Spinotrodes—a type of cone-tipped reactor that convert Silverium into electricity. They are the spinal column of the city's electrical infrastructure and the architects of its modern marvels. This is the place where residents host celebrations and indulge in luxuries while turning a blind eye to the non-humans disguised among them. High Peers is not without its shadows, but the day when the gilded towers fall hasn't arrived... yet.",
+      "images": [
+        "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg"
+      ],
       "image": "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
       "thumb": "_thumbs/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
       "changed_at": "2026-12-09",
@@ -1642,6 +1693,11 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "BENVENUTI AL GOURMET MARKET\n\nDalle sfrigolanti prelibatezze di strada alle più raffinate delizie culinarie, ogni visitatore può scoprire un sapore che vale la pena assaporare.",
       "def_en": "WELCOME TO THE GOURMET MARKET\n\nFrom sizzling street-side treats to the finest culinary delights, every visitor can discover a flavour worth savouring.",
+      "images": [
+        "_multimedia/Mappe/Silvernia/Gourmet Market.webp"
+      ],
+      "image": "_multimedia/Mappe/Silvernia/Gourmet Market.webp",
+      "thumb": "_thumbs/Mappe/Silvernia/Gourmet Market.jpg",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Gourmet Market.md"
     },
@@ -1650,6 +1706,17 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto dell'arte e della Nobiltà di Silvernia\nè la facciata della prosperità di Silvernia, con condizioni di vita sicure e positive.\nI residenti sono appassionati di arte e tendono ad essere educati, si vestono in modo adeguato e vivono nel comfort.",
       "def_en": "District registered in official database records.",
+      "images": [
+        "_multimedia/Mappe/High Peers/High Peers Live 2.webp",
+        "_multimedia/Mappe/High Peers/High Peers Live 1.webp",
+        "_multimedia/Mappe/High Peers/High Peers Live 3.webp",
+        "_multimedia/Mappe/High Peers/High Peers Live 5.webp",
+        "_multimedia/Mappe/High Peers/High Peers live 8.webp",
+        "_multimedia/Mappe/High Peers/High Peers live 9.webp",
+        "_multimedia/Mappe/High Peers/High Peers live 7.webp"
+      ],
+      "image": "_multimedia/Mappe/High Peers/High Peers Live 2.webp",
+      "thumb": "_thumbs/Mappe/High Peers/High Peers Live 2.jpg",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers.md"
     },
@@ -1658,6 +1725,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Memoir Bar.md"
     },
@@ -1666,6 +1736,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Midsummer Night's Ballroom.md"
     },
@@ -1674,6 +1747,11 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "è una delle strade principali di High Peers e Cynthia è la sua proprietaria.\nL'ufficio del detective si trova in questa via",
       "def_en": "District registered in official database records.",
+      "images": [
+        "_multimedia/Quest/Cynthia/Morgue Street-1797617605990.webp"
+      ],
+      "image": "_multimedia/Quest/Cynthia/Morgue Street-1797617605990.webp",
+      "thumb": "_thumbs/Quest/Cynthia/Morgue Street-1797617605990.jpg",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Morgue Street.md"
     },
@@ -1682,6 +1760,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Pinchgate Cemetery.md"
     },
@@ -1690,6 +1771,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Preton Villas.md"
     },
@@ -1698,6 +1782,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Sparrow Post.md"
     },
@@ -1706,6 +1793,9 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
       "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/The Corner Clinic.md"
     },
@@ -1714,6 +1804,11 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "FIERA COMMERCIALE DEL TOROID SPINE\n\nCuriosi di scoprire le ultime novità nella tecnologia dei Reactor? Non perdetevi questa spettacolare vetrina dell'innovazione.",
       "def_en": "TOROID SPINE TRADE FAIR\n\nCurious about the latest in Reactor technology? Don't miss this spectacular showcase of innovation.",
+      "images": [
+        "_multimedia/Mappe/Silvernia/Toroid Spine Traid Fair.webp"
+      ],
+      "image": "_multimedia/Mappe/Silvernia/Toroid Spine Traid Fair.webp",
+      "thumb": "_thumbs/Mappe/Silvernia/Toroid Spine Traid Fair.jpg",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair.md"
     },
@@ -1722,6 +1817,12 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Situato a Nord di Gravelkin\nUna volta era un tranquillo lembo di campagna, oggi però è deserto",
       "def_en": "District registered in official database records.",
+      "images": [
+        "_multimedia/Mappe/Verdant Vale Live 2.webp",
+        "_multimedia/Mappe/Verdant Vale Live 1.webp"
+      ],
+      "image": "_multimedia/Mappe/Verdant Vale Live 2.webp",
+      "thumb": "_thumbs/Mappe/Verdant Vale Live 2.jpg",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Verdant Vale/Verdant Vale.md"
     },
@@ -1730,6 +1831,14 @@
       "category": "Distretti & Aree Notabili",
       "def_it": "Informazioni\n\nTHE CITY'S SILVER LIFEBLOOD\nSilvernia is a living, breathing metropolis; Silverium flows through the veins of the city and its people.\n\nMaggiorparte delle infrastrutture di Silvernia vengono fatte grazie al Silverium.",
       "def_en": "District registered in official database records.",
+      "images": [
+        "_multimedia/Mappe/Silvernia/Silvernia Map 1.webp",
+        "_multimedia/Mappe/Silvernia/Silvernia Map 2.webp",
+        "_multimedia/Mappe/Silvernia/Silvernia Map 3.webp",
+        "_multimedia/Mappe/Silvernia/Silvernia Map 4.webp"
+      ],
+      "image": "_multimedia/Mappe/Silvernia/Silvernia Map 1.webp",
+      "thumb": "_thumbs/Mappe/Silvernia/Silvernia Map 1.jpg",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Silvernia.md"
     },
@@ -1739,6 +1848,9 @@
       "def_it": "",
       "def_en": "",
       "tags": [],
+      "images": [
+        "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp"
+      ],
       "image": "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp",
       "thumb": "_thumbs/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.jpg",
       "date": "2026-12-19",
@@ -1751,6 +1863,9 @@
       "def_it": "",
       "def_en": "",
       "tags": [],
+      "images": [
+        "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp"
+      ],
       "image": "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp",
       "thumb": "_thumbs/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.jpg",
       "date": "2026-12-19",
@@ -1765,6 +1880,7 @@
       "tags": [
         "queenrosemary"
       ],
+      "images": [],
       "image": "",
       "thumb": "",
       "date": "2026-12-19",
@@ -1777,6 +1893,12 @@
       "def_it": "",
       "def_en": "",
       "tags": [],
+      "images": [
+        "_multimedia/Personaggi/NPC/Queen's Herald-1797648501094.webp",
+        "_multimedia/Personaggi/NPC/Queen's Herald-1797648506501.webp",
+        "_multimedia/Personaggi/NPC/Queen's Herald-1797648526639.webp",
+        "_multimedia/Personaggi/NPC/Queen's Herald-1797648533044.webp"
+      ],
       "image": "_multimedia/Personaggi/NPC/Queen's Herald-1797648501094.webp",
       "thumb": "_thumbs/Personaggi/NPC/Queen's Herald-1797648501094.jpg",
       "date": "2026-12-19",
@@ -1792,6 +1914,9 @@
         "morgane",
         "detective"
       ],
+      "images": [],
+      "image": "",
+      "thumb": "",
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Concetti Chiave/Cognito Sea.md"
@@ -1802,6 +1927,13 @@
       "def_it": "Incubi collettivi si celano negli angoli bui della città, contaminati dai Puristi. Si tratta di strane lacerazioni nel tessuto della realtà, che deformano strade ed edifici familiari trasformandoli in qualcosa di insolito e pericoloso.",
       "def_en": "Collective Nightmares Lurk in dark city corners, tainted by the Purists. Strange tears in the fabric of reality that warp familiar streets and buildings into something strange and dangerous",
       "tags": [],
+      "images": [
+        "_multimedia/Concetti/Collective Nightmares/Nightmare 3.webp",
+        "_multimedia/Concetti/Collective Nightmares/Nightmare 2.webp",
+        "_multimedia/Concetti/Collective Nightmares/Nightmare 1.webp"
+      ],
+      "image": "_multimedia/Concetti/Collective Nightmares/Nightmare 3.webp",
+      "thumb": "_thumbs/Concetti/Collective Nightmares/Nightmare 3.jpg",
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Concetti Chiave/Collective Nightmares/Collective Nightmares.md"
@@ -1815,6 +1947,13 @@
         "marchio",
         "detective"
       ],
+      "images": [
+        "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
+        "_multimedia/Concetti/Marchio/marchio-1797328835583.webp",
+        "_multimedia/Concetti/Marchio/marchio-1797328849673.webp"
+      ],
+      "image": "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
+      "thumb": "_thumbs/Concetti/Marchio/marchio-1797328736773.jpg",
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Concetti Chiave/Marchio.md"
@@ -1828,6 +1967,14 @@
         "mindpalace",
         "detective"
       ],
+      "images": [
+        "_multimedia/Concetti/Mind palace/Mind Palace 1.webp",
+        "_multimedia/Concetti/Mind palace/Mind Palace 2.webp",
+        "_multimedia/Concetti/Mind palace/Mind Palace live 1.webp",
+        "_multimedia/Concetti/Mind palace/Mind Palace live 2.webp"
+      ],
+      "image": "_multimedia/Concetti/Mind palace/Mind Palace 1.webp",
+      "thumb": "_thumbs/Concetti/Mind palace/Mind Palace 1.jpg",
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Concetti Chiave/Mind Palace.md"
@@ -1838,6 +1985,9 @@
       "def_it": "Movimento Artistico, architettonico e di design nato tra fine 1800 e inizio 1900, celebre per le linee sinuose e l'ispirazione alla natura.\nIn Italia prende il nome di stile Liberty o  Floreale",
       "def_en": "",
       "tags": [],
+      "images": [],
+      "image": "",
+      "thumb": "",
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Concetti Chiave/Riferimenti Artistici/Art Nouveau.md"
@@ -1850,6 +2000,9 @@
       "tags": [
         "silverium"
       ],
+      "images": [],
+      "image": "",
+      "thumb": "",
       "date": "2026-12-19",
       "changed_at": "2026-12-19",
       "source_file": "Concetti Chiave/Silverium Steed.md"
@@ -1864,6 +2017,9 @@
         "silveriumlifeforms",
         "silvernia"
       ],
+      "images": [],
+      "image": "",
+      "thumb": "",
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Concetti Chiave/Silverium.md"

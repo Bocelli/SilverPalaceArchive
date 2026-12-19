@@ -751,11 +751,16 @@ if (fs.existsSync(dizDir)) {
   noteFiles(dizDir).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
     const p = splitBilingual(raw);
+    const images = noteImages(raw);
+    const image = images[0] || '';
     lexicon.push({
       term: term,
       category: 'Terminologia & Concetti',
       def_it: p.it || p.en,
       def_en: p.it ? p.en : '',
+      images: images,
+      image: image,
+      thumb: image ? thumbPath(image) : '',
       date: gitIsoDate(full),
       changed_at: changedAt(full),
       source_file: 'Dizionario/' + path.relative(dizDir, full).replace(/\\/g, '/')
@@ -783,11 +788,11 @@ if (fs.existsSync(mapsRoot)) {
     if (/^ispirazione$/i.test(base)) return;
     const raw = fs.readFileSync(full, 'utf8');
     const p = splitBilingual(raw);
+    const images = noteImages(raw);
+    const image = images[0] || '';
     const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
-    const img = imgMatch ? findAsset(imgMatch[1].split('|')[0].trim()) : '';
-    const imgOk = !!img && fs.existsSync(path.join(SITE_DIR, img));
-    if (img && !imgOk) {
-      drift('immagine-mancante', `Mappa ${base}: art assente`, 'content/Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/'), 'Embed `![[…]]` presente ma il file non esiste in nessuna cartella di `_multimedia`.', imgMatch ? imgMatch[1] : '');
+    if (imgMatch && !images.length) {
+      drift('immagine-mancante', `Mappa ${base}: art assente`, 'content/Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/'), 'Embed `![[…]]` presente ma il file non esiste in nessuna cartella di `_multimedia`.', imgMatch[1]);
     }
     const it = p.it || p.en;
     const en = p.it ? p.en : '';
@@ -799,8 +804,9 @@ if (fs.existsSync(mapsRoot)) {
         category: 'Mappe & Ambientazione',
         def_it: it,
         def_en: en,
-        image: imgOk ? img : '',
-        thumb: imgOk ? thumbPath(img) : '',
+        images: images,
+        image: image,
+        thumb: image ? thumbPath(image) : '',
         changed_at: changedAt(full),
         source_file: 'Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
       });
@@ -811,6 +817,9 @@ if (fs.existsSync(mapsRoot)) {
       category: 'Distretti & Aree Notabili',
       def_it: it || 'Distretto censito negli atti ufficiali del database.',
       def_en: en || 'District registered in official database records.',
+      images: images,
+      image: image,
+      thumb: image ? thumbPath(image) : '',
       changed_at: changedAt(full),
       source_file: 'Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
     });
@@ -835,8 +844,8 @@ if (fs.existsSync(npcDir)) {
     if (!bioIt) {
       // senza prosa la tab NPC non la mostra, ma se ha un'immagine o un tag
       // entra nel Glossario come card (solo immagine/tag). Il vuoto totale resta drift.
-      const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
-      const image = imgMatch ? findAsset(imgMatch[1].split('|')[0].trim()) : '';
+      const images = noteImages(raw);
+      const image = images[0] || '';
       if (image || tags.length) {
         lexicon.push({
           term: name,
@@ -844,6 +853,7 @@ if (fs.existsSync(npcDir)) {
           def_it: '',
           def_en: '',
           tags: tags,
+          images: images,
           image: image,
           thumb: image ? thumbPath(image) : '',
           date: gitIsoDate(full),
@@ -856,11 +866,16 @@ if (fs.existsSync(npcDir)) {
       }
       return;
     }
+    const images = noteImages(raw);
+    const image = images[0] || '';
     npcs.push({
       id: 'npc_' + slugify(name),
       name: name,
       bio_it: bioIt,
       bio_en: bioEn,
+      images: images,
+      image: image,
+      thumb: image ? thumbPath(image) : '',
       changed_at: changedAt(full),
       tags: tags,
       links: resolveLinks(tags),
@@ -883,12 +898,17 @@ if (fs.existsSync(concettiDir)) {
         'La nota non ha né prosa né tag: niente da mostrare.', '');
       return;
     }
+    const images = noteImages(raw);
+    const image = images[0] || '';
     lexicon.push({
       term: term,
       category: 'Concetti Chiave',
       def_it: it || '',
       def_en: p.it ? (p.en || '') : '',
       tags: tags,
+      images: images,
+      image: image,
+      thumb: image ? thumbPath(image) : '',
       date: gitIsoDate(full),
       changed_at: changedAt(full),
       source_file: 'Concetti Chiave/' + path.relative(concettiDir, full).replace(/\\/g, '/')
@@ -1005,14 +1025,15 @@ if (autoStories) log(`Racconti automatici da note con testo e immagini: ${autoSt
       drift('nota-vuota', `${term}: nota senza prosa`, rel(full), 'La nota non ha ne prosa ne tag: niente da mostrare.', '');
       return;
     }
-    const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
-    const image = imgMatch ? findAsset(imgMatch[1].split('|')[0].trim()) : '';
+    const images = noteImages(raw);
+    const image = images[0] || '';
     lexicon.push({
       term: term,
       category: category,
       def_it: it || '',
       def_en: p.it ? (p.en || '') : '',
       tags: tags,
+      images: images,
       image: image,
       thumb: image ? thumbPath(image) : '',
       date: gitIsoDate(full),
@@ -1070,6 +1091,20 @@ function findAssetLike(needle, folderRe) {
     });
   })(root);
   return hits[0] || '';
+}
+
+/** Immagini incorporate in una nota (embed Obsidian ![[file.ext|width]]), nell'ordine in cui compaiono. */
+function noteImages(raw) {
+  const out = [];
+  const re = /!\[\[([^\]|]+?)(?:\|[^\]]*)?\]\]/g;
+  let m;
+  while ((m = re.exec(String(raw || ''))) !== null) {
+    const name = m[1].trim();
+    if (!/\.(jpe?g|png|webp|gif|svg|avif)$/i.test(name)) continue;
+    const asset = findAsset(name);
+    if (asset && !out.includes(asset)) out.push(asset);
+  }
+  return out;
 }
 
 function parsePost(fullPath, folder) {
