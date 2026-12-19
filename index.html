@@ -8943,6 +8943,14 @@
     let activeChar = cases[0];
     // Ogni stringa che arriva dal vault passa da qui prima di finire in HTML.
     const esc = (v) => String(v ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+    // Se un'immagine non si carica, prova l'alternativa indicata in data-fallback (una sola volta).
+    function imgFallback(el) {
+      const next = el && el.getAttribute('data-fallback');
+      if (!next) { if (el) el.onerror = null; return; }
+      el.onerror = null;
+      el.removeAttribute('data-fallback');
+      el.src = next;
+    }
 
     // Un URL dentro la prosa va a capo e si puo aprire: senza questo, su telefono
     // esce dal riquadro della card e il testo a destra sparisce.
@@ -9974,6 +9982,7 @@
       grid.innerHTML = filtered.map(c => {
         const title = titleOf(c);
         const src = c.thumb || c.profile_img || c.drip_img;
+        const imgAlt = c.profile_img || c.drip_img || '';
         const isNew = !seenNow.has('character|' + c.name + '|' + c.changed_at);
         return `
           <article data-open-char="${esc(c.id)}" role="button" tabindex="0"
@@ -9982,7 +9991,7 @@
             onclick="openCharacterDrawer('${esc(c.id)}')"
             class="group cursor-pointer rounded-xl bg-surface border border-border card-hover-glow hover:border-gold/60 hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5${isNew ? ' is-new' : ''}">
             <div class="media-frame aspect-[1/2] w-full rounded-lg overflow-hidden relative shadow-inner">
-              <img src="${esc(src)}" alt="${esc(c.name)}" loading="lazy" decoding="async" class="w-full h-full object-cover transition-opacity">
+              <img src="${esc(src)}" alt="${esc(c.name)}" decoding="async"${imgAlt && imgAlt !== src ? ` data-fallback="${esc(imgAlt)}" onerror="imgFallback(this)"` : ''} class="w-full h-full object-cover transition-opacity">
             </div>
             <div class="space-y-1 px-1 pb-0.5">
               <div class="flex items-center justify-between gap-1">
@@ -10307,7 +10316,17 @@
       document.getElementById('drawer-name').innerText = c.name;
       document.getElementById('drawer-title').innerText = titleOf(c);
       setDrawerQuote(document.getElementById('drawer-quote'), c.quote_it, c.quote_en);
-      document.getElementById('drawer-portrait').src = c.drip_img || c.profile_img;
+      const portraitEl = document.getElementById('drawer-portrait');
+      const portraitSrc = c.drip_img || c.profile_img || '';
+      const portraitAlt = c.profile_img && c.profile_img !== portraitSrc ? c.profile_img : '';
+      portraitEl.onerror = null;
+      if (portraitAlt) {
+        portraitEl.setAttribute('data-fallback', portraitAlt);
+        portraitEl.onerror = function () { imgFallback(this); };
+      } else {
+        portraitEl.removeAttribute('data-fallback');
+      }
+      portraitEl.src = portraitSrc;
       document.getElementById('drawer-faction-badge').innerText = c.faction;
       const drawerFactionEl = document.getElementById('drawer-faction'); if (drawerFactionEl) drawerFactionEl.innerText = c.faction;
       document.getElementById('drawer-role').innerText = c.role;
@@ -10344,7 +10363,7 @@
         <div class="space-y-1.5">
           <p class="text-xs text-slate-300 font-medium">${esc(item.label)}</p>
           <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="aspect-[3/4] rounded-xl overflow-hidden border border-border bg-canvas cursor-pointer group relative shadow-md" onclick="openLightbox('${esc(item.src)}')">
-            <img src="${esc(item.src)}" alt="${esc(item.label)}" class="w-full h-full object-cover transition-opacity" loading="lazy" decoding="async">
+            <img src="${esc(item.src)}" alt="${esc(item.label)}" class="w-full h-full object-cover transition-opacity" decoding="async">
             <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity text-xs text-white gap-1 font-medium">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
               Ingrandisci
@@ -11076,7 +11095,7 @@
               <div class="space-y-2">
                 ${l.image ? `
                   <div class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[16/9] mb-3 cursor-pointer group relative shadow-inner" onclick="openLightbox('${esc(l.image)}')">
-                    <img src="${esc(l.image)}" alt="${esc(l.term)}" class="w-full h-full object-cover transition-opacity" loading="lazy">
+                    <img src="${esc(l.image)}" alt="${esc(l.term)}" class="w-full h-full object-cover transition-opacity">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity"></div>
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-xs text-slate-300 border border-border flex items-center gap-1">
                       <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -11265,13 +11284,16 @@
         }
 
         const isVideo = it.type === 'video';
+        const isPortrait = it.category === 'personaggi_profile';
+        const mediaSrc = it.thumb || it.src;
+        const mediaAlt = it.src && it.src !== mediaSrc ? it.src : '';
 
         return `
           <div id="media-${esc(it.id)}" role="button" tabindex="0" onclick="openMultimediaItem('${esc(it.id)}')" class="group cursor-pointer rounded-xl bg-surface border border-border hover:border-gold/60 card-hover-glow hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5">
             
             <!-- Media Frame -->
             <div class="${aspectClass} w-full rounded-lg overflow-hidden bg-canvas relative shadow-inner">
-              <img src="${esc(it.thumb || it.src)}" alt="${esc(it.title)}" loading="lazy" decoding="async" class="w-full h-full object-cover transition-opacity" loading="lazy">
+              <img src="${esc(mediaSrc)}" alt="${esc(it.title)}"${isPortrait ? '' : ' loading="lazy"'} decoding="async"${mediaAlt ? ` data-fallback="${esc(mediaAlt)}" onerror="imgFallback(this)"` : ''} class="w-full h-full object-cover transition-opacity">
               
               
 
