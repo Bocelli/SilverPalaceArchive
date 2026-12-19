@@ -896,44 +896,53 @@ if (fs.existsSync(concettiDir)) {
   });
 }
 
-// 4d. Motives: una nota "mistero" per personaggio (testo + eventuale video)
-const motivesDir = path.join(repoContent, 'Motives');
-if (fs.existsSync(motivesDir)) {
-  noteFiles(motivesDir).forEach(({ full, term }) => {
-    const raw = fs.readFileSync(full, 'utf8');
-    const p = splitBilingual(raw);
-    const it = p.it || p.en;
-    const tags = noteTags(raw);
-    if (!it && tags.length === 0) {
-      drift('nota-vuota', `${term}: nota senza prosa`, rel(full),
-        "La nota non ha ne' prosa ne' tag: niente da mostrare.", '');
-      return;
-    }
-    const links = raw.match(/https?:\/\/[^\s)"'>]+/g) || [];
-    const yt = links.find(l => l.includes('youtube.com') || l.includes('youtu.be')) || '';
-    lexicon.push({
-      term: term,
-      category: 'Misteri',
-      def_it: it || '',
-      def_en: p.it ? (p.en || '') : '',
-      tags: tags,
-      link: yt,
-      date: gitIsoDate(full),
-      changed_at: changedAt(full),
-      source_file: 'Motives/' + path.relative(motivesDir, full).replace(/\\/g, '/')
-    });
+// 4d. Racconti: Motives ed Eventi Importanti sono pagine lunghe, non termini di
+// glossario. Il testo (en/it) resta grezzo: il sito lo legge in blocchi.
+const stories = [];
+function storyProse(txt) {
+  const cut = txt.match(TRAILING_SECTION);
+  return (cut ? txt.slice(0, cut.index) : txt).trim();
+}
+function addStory(folder, full, term, raw, category) {
+  if (!raw.trim()) return; // file segnaposto vuoti
+  const seg = bilingualSegments(raw);
+  const enRaw = storyProse(seg.en);
+  const itRaw = seg.it ? storyProse(seg.it) : '';
+  if (!enRaw && !itRaw && noteTags(raw).length === 0) {
+    drift('nota-vuota', `${term}: nota senza prosa`, rel(full), 'La nota non ha ne prosa ne tag: niente da mostrare.', '');
+    return;
+  }
+  const links = [...new Set((raw.match(/https?:\/\/[^\s)"'>\]]+/g) || []).map(u => u.replace(/[.,;]+$/, '')))];
+  stories.push({
+    id: (folder === 'Motives' ? 'motivo-' : 'racconto-') + slugify(term),
+    title: term,
+    category: category,
+    folder: folder,
+    raw_en: enRaw,
+    raw_it: itRaw,
+    tags: noteTags(raw),
+    links: links,
+    date: gitIsoDate(full),
+    changed_at: changedAt(full),
+    source_file: path.relative(repoContent, full).replace(/\\/g, '/')
   });
 }
+const motivesDir = path.join(repoContent, 'Motives');
+if (fs.existsSync(motivesDir)) {
+  noteFiles(motivesDir).forEach(({ full, term }) => addStory('Motives', full, term, fs.readFileSync(full, 'utf8'), 'Misteri'));
+}
+const eventiDir = path.join(repoContent, 'Eventi Importanti');
+if (fs.existsSync(eventiDir)) {
+  noteFiles(eventiDir).forEach(({ full, term }) => addStory('Eventi Importanti', full, term, fs.readFileSync(full, 'utf8'), 'Eventi importanti'));
+}
 
-// 4e. Eventi Importanti e Sintesi Patch: note di lore con immagini. Sono cartelle
+// 4e. Sintesi Patch: note di lore con immagini. Sono cartelle
 // nuove del vault: senza questa mappa restavano fuori dal sito.
-['Eventi Importanti', 'Sintesi Patch'].forEach(category => {
+['Sintesi Patch'].forEach(category => {
   const root = path.join(repoContent, category);
   if (!fs.existsSync(root)) return;
   noteFiles(root).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
-    // Sintesi Patch tiene il disegno Excalidraw: il contenuto e' il PNG, che entra
-    // tra gli asset. Il testo del disegno non e' prosa.
     if (/excalidraw/i.test(raw.slice(0, 400))) return;
     const p = splitBilingual(raw);
     const it = p.it || p.en;
@@ -1276,7 +1285,7 @@ validate();
 if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
 // la versione è l'impronta del contenuto: se il vault non è cambiato resta uguale,
 // così un sync pianificato non produce commit vuoti né redeploy inutili
-const fingerprint = JSON.stringify({ cases, dispatches, factions: allFactions, lexicon, multimedia, npcs });
+const fingerprint = JSON.stringify({ cases, dispatches, factions: allFactions, lexicon, stories, multimedia, npcs });
 const version = 'spvault_sync_' + crypto.createHash('sha1').update(fingerprint).digest('hex').slice(0, 12);
 let generatedAt = new Date().toISOString();
 try {
@@ -1300,10 +1309,11 @@ const recent = [
   ...npcs.map(n => ({ kind: 'npc', name: n.name, date: n.changed_at, hash: '#/personaggi/npc' })),
   ...allFactions.filter(f => !f.derived).map(f => ({ kind: 'faction', name: f.name, date: f.changed_at, hash: '#/fazioni' })),
   ...dispatches.map(d => ({ kind: 'post', name: d.title, date: d.changed_at, hash: '#/timeline' })),
-  ...lexicon.map(l => ({ kind: 'term', name: l.term, date: l.changed_at, hash: '#/lessico' })),
-  ...multimedia.map(m => ({ kind: 'multimedia', name: m.title, date: m.changed_at, hash: '#/multimedia' }))
+  ...lexicon.map(l => ({ kind: 'term', name: l.term, date: l.changed_at, hash: '#/voce/termine/' + slugify(l.term) })),
+  ...stories.map(s => ({ kind: 'story', name: s.title, date: s.changed_at, hash: '#/voce/racconto/' + slugify(s.title) })),
+  ...multimedia.map(m => ({ kind: 'multimedia', name: m.title, date: m.changed_at, hash: '#/portale/media' }))
 ].filter(r => r.date).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
-const archive = { version, vault_sha: vaultHeadSha(), generated_at: generatedAt, drift_count: DRIFT.length, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, multimedia };
+const archive = { version, vault_sha: vaultHeadSha(), generated_at: generatedAt, drift_count: DRIFT.length, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, stories: stories.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, stories, multimedia };
 
 // 8b. fermo macchina se il sync perde voci. Un percorso sbagliato o un file
 // letto male svuota una categoria in silenzio: exit 0, zero drift, push verde,
@@ -1311,7 +1321,7 @@ const archive = { version, vault_sha: vaultHeadSha(), generated_at: generatedAt,
 // pubblicazione per nome, non solo per totale: 5 aggiunte e 6 perse danno lo
 // stesso conteggio.
 const ALLOW_DROP = ARGV.includes('--allow-drop');
-const PREV_KEY = { cases: 'id', npcs: 'id', dispatches: 'id', factions: 'name', lexicon: 'term', multimedia: 'src' };
+const PREV_KEY = { cases: 'id', npcs: 'id', dispatches: 'id', factions: 'name', lexicon: 'term', stories: 'title', multimedia: 'src' };
 // un asset che cambia cartella nel vault non e' un asset perso: conta il nome file
 const prevKeyOf = (k, r) => k === 'multimedia' ? String(r.src || '').split('/').pop() : r[PREV_KEY[k]];
 let prevArchive = null;
@@ -1325,7 +1335,11 @@ if (prevArchive) {
   for (const k of Object.keys(PREV_KEY)) {
     if (!Array.isArray(prevArchive[k])) continue;
     const now = new Set((archive[k] || []).map(r => prevKeyOf(k, r)));
-    const gone = prevArchive[k].map(r => prevKeyOf(k, r)).filter(x => x && !now.has(x));
+    const storyTitles = new Set((archive.stories || []).map(s => s.title));
+    // I Motives e gli Eventi Importanti passano dal glossario ai Racconti:
+    // non sono voci perse se ora esistono come racconto.
+    const moved = (r) => k === 'lexicon' && (r.category === 'Misteri' || r.category === 'Eventi Importanti') && storyTitles.has(r.term);
+    const gone = prevArchive[k].filter(r => !moved(r)).map(r => prevKeyOf(k, r)).filter(x => x && !now.has(x));
     if (gone.length) lost.push(k + ': -' + gone.length + ' (' + gone.slice(0, 6).join(', ') + (gone.length > 6 ? ', ...' : '') + ')');
   }
   if (lost.length) {
@@ -1356,6 +1370,8 @@ const block = [
   '    const DEFAULT_NPCS = ' + safeJson(npcs) + ';',
   '',
   '    const DEFAULT_MULTIMEDIA = ' + safeJson(multimedia) + ';',
+  '',
+  '    const DEFAULT_STORIES = ' + safeJson(stories) + ';',
   '',
   '    '
 ].join('\n');

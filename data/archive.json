@@ -1,16 +1,16 @@
 {
-  "version": "spvault_sync_24d873c4e81f",
-  "vault_sha": "00a317d5df20c43f0f2961c665a1e4e5949b6ebe",
-  "generated_at": "2026-12-19T07:10:29.933Z",
-  "drift_count": 12,
+  "version": "spvault_sync_534edce9d4a9",
+  "vault_sha": "9b6af1f8132eb3fe51cc189a6507b6d2467e2270",
+  "generated_at": "2026-12-19T22:14:28.223Z",
+  "drift_count": 10,
   "counts": {
     "cases": 21,
     "npcs": 3,
     "dispatches": 30,
     "factions": 12,
-    "lexicon": 52,
-    "multimedia": 307,
-    "guides": 18
+    "lexicon": 30,
+    "stories": 22,
+    "multimedia": 307
   },
   "cases": [
     {
@@ -1866,296 +1866,392 @@
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Concetti Chiave/Silverium.md"
-    },
+    }
+  ],
+  "stories": [
     {
-      "term": "The Adolescence Mystery",
+      "id": "motivo-the-adolescence-mystery",
+      "title": "The Adolescence Mystery",
       "category": "Misteri",
-      "def_it": "Abiti pieni di balze, unghie dipinte in un tripudio di colori. Di giorno, l'adolescente sfoggia la propria spigolosità con sconsiderato abbandono, posando uno sguardo altezzoso su tutto ciò che la circonda a scuola, come se il mondo intero le stesse sotto i piedi.\nCala la notte e la piccola ribelle, indomita, stringe a sé una bambola silenziosa nel vuoto della sua stanza. Mamma e papà non sono in casa. E allora? Coniglietti, orsacchiotti e rose le fanno compagnia nel silenzio.\nNon ha paura. Non si sente sola. E domani, al risveglio, terrà la testa alta e continuerà la sua sfida aperta contro il mondo.",
-      "def_en": "Frilly dresses, nails painted in a riot of colours. By day, the adolescent girl flaunts her sharp edges with reckless abandon, casting a haughty gaze upon everything in the school, as though the whole world lies beneath her. Night falls, and the lawless little rebel clutches a silent doll in the emptiness of her room. Mummy and Daddy aren't home. So what? Little bunnies, teddy bears, and roses gather around her in the stillness. She isn't afraid. She isn't lonely. And when she wakes tomorrow, she'll hold her head high and continue her defiant war against the world.",
+      "folder": "Motives",
+      "raw_en": "Frilly dresses, nails painted in a riot of colours. By day, the adolescent girl flaunts her sharp edges with reckless abandon, casting a haughty gaze upon everything in the school, as though the whole world lies beneath her. Night falls, and the lawless little rebel clutches a silent doll in the emptiness of her room. Mummy and Daddy aren't home. So what? Little bunnies, teddy bears, and roses gather around her in the stillness. She isn't afraid. She isn't lonely. And when she wakes tomorrow, she'll hold her head high and continue her defiant war against the world.",
+      "raw_it": "Abiti pieni di balze, unghie dipinte in un tripudio di colori. Di giorno, l'adolescente sfoggia la propria spigolosità con sconsiderato abbandono, posando uno sguardo altezzoso su tutto ciò che la circonda a scuola, come se il mondo intero le stesse sotto i piedi.\nCala la notte e la piccola ribelle, indomita, stringe a sé una bambola silenziosa nel vuoto della sua stanza. Mamma e papà non sono in casa. E allora? Coniglietti, orsacchiotti e rose le fanno compagnia nel silenzio.\nNon ha paura. Non si sente sola. E domani, al risveglio, terrà la testa alta e continuerà la sua sfida aperta contro il mondo.",
       "tags": [
         "cordelia"
       ],
-      "link": "https://www.youtube.com/watch?v=RkB5i6PvwJ4",
+      "links": [
+        "https://www.youtube.com/watch?v=RkB5i6PvwJ4"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Adolescence Mystery.md"
     },
     {
-      "term": "The Bloodbath Mystery",
+      "id": "motivo-the-bloodbath-mystery",
+      "title": "The Bloodbath Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero del bagno di sangue\n\nIl colore degli abiti indossati dai membri di Casata Flora è dettato rigorosamente dalla gerarchia. I bambini vestono di bianco, le fanciulle di rosa, mentre l'età adulta è contrassegnata da un rosso vivace. Eppure, esiste un segreto noto solo alla cerchia più ristretta: oltre al prestigioso rosso si cela un livello nascosto, quello del nero. Il nero rappresenta i loro peccati: è il colore del sangue ormai secco e sbiadito. Red Rose ha atteso e si è preparata per quel giorno per tutta la vita.",
-      "def_en": "The colour of the dresses worn by members of House Flora is strictly dictated by hierarchy. Children wear white, young maidens wear pink, and adulthood is marked in vibrant red. Yet there remains a secret known only to its innermost circles: beyond the esteemed red there lies a hidden echelon, that of black. Black represents their sins—the colour of dried, faded blood. Red Rose has waited and prepared for that day her entire life.",
+      "folder": "Motives",
+      "raw_en": "The colour of the dresses worn by members of [[House Flora]] is strictly dictated by hierarchy. **Children wear white, young maidens wear pink, and adulthood is marked in vibrant red**. Yet there remains a secret known only to its innermost circles: beyond the esteemed red there lies a hidden echelon, that of black. Black represents their sins—the colour of dried, faded blood. Red Rose has waited and prepared for that day her entire life.",
+      "raw_it": "Il mistero del bagno di sangue\n\nIl colore degli abiti indossati dai membri di Casata Flora è dettato rigorosamente dalla gerarchia. **I bambini vestono di bianco, le fanciulle di rosa, mentre l'età adulta è contrassegnata da un rosso vivace**. Eppure, esiste un segreto noto solo alla cerchia più ristretta: oltre al prestigioso rosso si cela un livello nascosto, quello del nero. Il nero rappresenta i loro peccati: è il colore del sangue ormai secco e sbiadito. Red Rose ha atteso e si è preparata per quel giorno per tutta la vita.",
       "tags": [
         "redrose",
         "houseflora"
       ],
-      "link": "https://www.youtube.com/watch?v=w66RUZvAPgM",
+      "links": [
+        "https://www.youtube.com/watch?v=w66RUZvAPgM"
+      ],
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Motives/The Bloodbath Mystery.md"
     },
     {
-      "term": "The Burning Stone Mystery",
+      "id": "motivo-the-burning-stone-mystery",
+      "title": "The Burning Stone Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero della pietra ardente\nIl peso di vivere una menzogna, il senso di colpa per essere sopravvissuti, il rimorso per un passo falso... Un cuore bruciato dall'odio si trasforma in pietra silenziosa. Impugna arma e spada, monta in sella a un destriero esausto e immergi il tuo corpo immortale nella lava dal calore rovente. Semi di conoscenza giacciono sopiti all'interno della pietra; dopo un incendio, l'erba torna a germogliare. Lascia che si apra un'ulteriore crepa, e la luce vi filtrerà attraverso.",
-      "def_en": "The strain of living a lie, the guilt of surviving, the remorse of one false step... A heart seared by hatred turns to silent stone. Take up gun and sword, mount a broken-down steed, and plunge your undying body into the lava of searing heat. Seeds of knowledge sleep within the stone; spring grass returns after wildfire. Let one more crack open, and light spills through.",
+      "folder": "Motives",
+      "raw_en": "The strain of living a lie, the guilt of surviving, the remorse of one false step... A heart seared by hatred turns to silent stone. Take up gun and sword, mount a broken-down steed, and plunge your undying body into the lava of searing heat. Seeds of knowledge sleep within the stone; spring grass returns after wildfire. Let one more crack open, and light spills through.",
+      "raw_it": "Il mistero della pietra ardente\nIl peso di vivere una menzogna, il senso di colpa per essere sopravvissuti, il rimorso per un passo falso... Un cuore bruciato dall'odio si trasforma in pietra silenziosa. Impugna arma e spada, monta in sella a un destriero esausto e immergi il tuo corpo immortale nella lava dal calore rovente. Semi di conoscenza giacciono sopiti all'interno della pietra; dopo un incendio, l'erba torna a germogliare. Lascia che si apra un'ulteriore crepa, e la luce vi filtrerà attraverso.",
       "tags": [
         "cinderella"
       ],
-      "link": "https://www.youtube.com/watch?v=CvIycOsxBM8",
+      "links": [
+        "https://www.youtube.com/watch?v=CvIycOsxBM8"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Burning Stone Mystery.md"
     },
     {
-      "term": "The Chivalry Mystery",
+      "id": "motivo-the-chivalry-mystery",
+      "title": "The Chivalry Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero della cavalleria\n\nLa cavalleria, celebrata nei poemi epici, è ormai sbiadita; la reputazione dei cavalieri, d’altro canto, non si è ancora ripresa dopo l’incidente del dirigibile.\nProteggere i deboli: è forse un torto verso qualcuno? Servire la nobiltà: che ne è, allora, del popolo? La cavaliera dalle orecchie di coniglio affronta i pericoli che le si parano davanti, gestisce le crisi alla sua portata e non compie mai nulla che vada contro la propria coscienza.\n\nUn cuore puro... si rivela essere, a sorpresa, una forma di forza. La giovane donna che detiene il potere ha sentenziato: che sia lei a farsi portavoce degli ideali cavallereschi, finché non torneremo a credere, ancora una volta, nelle virtù dell’onestà, della gentilezza e del coraggio.",
-      "def_en": "The chivalry sung of in epics has grown faint, and the Knights' reputation has yet to recover since the airship incident. To protect the weak—does that do injustice to anyone? To serve the nobility—what then of the people? The knight with rabbit ears handles the dangers within her sight, confronts the crises within her reach, and does nothing that goes against her conscience. A guileless heart... turns out to be a strength as well. The young woman in a position of power said: let her become the representative of chivalric ideals, until we once again believe in the virtues of honesty, kindness, and courage.",
+      "folder": "Motives",
+      "raw_en": "The chivalry sung of in epics has grown faint, and the Knights' reputation has yet to recover since the airship incident. To protect the weak—does that do injustice to anyone? To serve the nobility—what then of the people? The knight with rabbit ears handles the dangers within her sight, confronts the crises within her reach, and does nothing that goes against her conscience. A guileless heart... turns out to be a strength as well. The young woman in a position of power said: let her become the representative of chivalric ideals, until we once again believe in the virtues of honesty, kindness, and courage.",
+      "raw_it": "Il mistero della cavalleria\n\nLa cavalleria, celebrata nei poemi epici, è ormai sbiadita; la reputazione dei cavalieri, d’altro canto, non si è ancora ripresa dopo l’incidente del dirigibile. \nProteggere i deboli: è forse un torto verso qualcuno? Servire la nobiltà: che ne è, allora, del popolo? La cavaliera dalle orecchie di coniglio affronta i pericoli che le si parano davanti, gestisce le crisi alla sua portata e non compie mai nulla che vada contro la propria coscienza. \n\nUn cuore puro... si rivela essere, a sorpresa, una forma di forza. La giovane donna che detiene il potere ha sentenziato: che sia lei a farsi portavoce degli ideali cavallereschi, finché non torneremo a credere, ancora una volta, nelle virtù dell’onestà, della gentilezza e del coraggio.",
       "tags": [
         "gratia",
         "queenassassination"
       ],
-      "link": "https://www.youtube.com/watch?v=aR_OE6R1_gA",
+      "links": [
+        "https://www.youtube.com/watch?v=aR_OE6R1_gA",
+        "https://x.com/SilverPalace_EN/status/2116017248725086680"
+      ],
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Motives/The Chivalry Mystery.md"
     },
     {
-      "term": "The Clever Tricks Mystery",
+      "id": "motivo-the-clever-tricks-mystery",
+      "title": "The Clever Tricks Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero dei trucchi ingegnosi\n\nLe faccende domestiche? Una ventata di fresca fragranza! I fiori di carta profumati sono molto più facili da curare di quelli veri. Le scartoffie? Tutto in perfetto ordine! Tieni a portata di mano l'essenziale per la settimana e riponi il resto in un armadio. Il tè del pomeriggio? Ogni giorno una novità! Fatti amica la pasticcera del quartiere: sarai la prima a poter assaggiare, gratuitamente, le sue ultime creazioni. Una brava domestica ottiene di più in meno tempo. E se ancora non dovesse bastare, il sorriso di Feys è il tocco finale.",
-      "def_en": "Housekeeping? A breath of fresh fragrance! Scented paper flowers are far easier to tend than real ones. Paperwork? All in perfect order! Keep this week's essentials to hand and tuck the rest away in a cupboard. Afternoon tea? Something new every day! Befriend the local confectioner and be first to sample their latest creations, free of charge. A good maid achieves more in less time. And if that still isn't quite enough, Feys's smile provides the finishing touch.",
+      "folder": "Motives",
+      "raw_en": "Housekeeping? A breath of fresh fragrance! Scented paper flowers are far easier to tend than real ones. Paperwork? All in perfect order! Keep this week's essentials to hand and tuck the rest away in a cupboard. Afternoon tea? Something new every day! Befriend the local confectioner and be first to sample their latest creations, free of charge. A good maid achieves more in less time. And if that still isn't quite enough, Feys's smile provides the finishing touch.",
+      "raw_it": "Il mistero dei trucchi ingegnosi\n\nLe faccende domestiche? Una ventata di fresca fragranza! I fiori di carta profumati sono molto più facili da curare di quelli veri. Le scartoffie? Tutto in perfetto ordine! Tieni a portata di mano l'essenziale per la settimana e riponi il resto in un armadio. Il tè del pomeriggio? Ogni giorno una novità! Fatti amica la pasticcera del quartiere: sarai la prima a poter assaggiare, gratuitamente, le sue ultime creazioni. Una brava domestica ottiene di più in meno tempo. E se ancora non dovesse bastare, il sorriso di Feys è il tocco finale.",
       "tags": [
         "feys"
       ],
-      "link": "https://www.youtube.com/watch?v=Ef-XmdduWok",
+      "links": [
+        "https://www.youtube.com/watch?v=Ef-XmdduWok"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Clever Tricks Mystery.md"
     },
     {
-      "term": "The Curiosity Mystery",
+      "id": "motivo-the-curiosity-mystery",
+      "title": "The Curiosity Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero della curiosità\n\nPerché dopo la pioggia appare l’arcobaleno? Perché il cielo è azzurro? Perché il focolare scoppietta?\nI gattini circondano la fanciulla e miagolano. Hanno fame, oppure considerano Alf una creatura della loro stessa specie?\nIl sole splende e la fanciulla è indaffarata. La luce solare illumina ogni sorta di novità che lei desidera scoprire e imparare insieme al suo maestro.",
-      "def_en": "Why is there a rainbow after rain? Why is the sky blue? Why does the hearth roar? The kittens surround the maid and mew. Are they hungry, or are they treating Alf as their own kind? The sun is shining, and the maid is busy. The sun shines upon all sorts of novelties that the maid wants to experience and learn with her master.",
+      "folder": "Motives",
+      "raw_en": "Why is there a rainbow after rain? Why is the sky blue? Why does the hearth roar? The kittens surround the maid and mew. Are they hungry, or are they treating Alf as their own kind? The sun is shining, and the maid is busy. The sun shines upon all sorts of novelties that the maid wants to experience and learn with her master.",
+      "raw_it": "Il mistero della curiosità\n\nPerché dopo la pioggia appare l’arcobaleno? Perché il cielo è azzurro? Perché il focolare scoppietta?\nI gattini circondano la fanciulla e miagolano. Hanno fame, oppure considerano Alf una creatura della loro stessa specie?\nIl sole splende e la fanciulla è indaffarata. La luce solare illumina ogni sorta di novità che lei desidera scoprire e imparare insieme al suo maestro.",
       "tags": [
         "alf"
       ],
-      "link": "https://www.youtube.com/watch?v=_jgw-zHYyTw",
+      "links": [
+        "https://www.youtube.com/watch?v=_jgw-zHYyTw",
+        "https://x.com/SilverPalace_EN/status/2116734476298674523"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Curiosity Mystery.md"
     },
     {
-      "term": "The Daydream Mystery",
+      "id": "motivo-the-daydream-mystery",
+      "title": "The Daydream Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero del sogno a occhi aperti\n\nCynthia fece un sogno che riguardava sua cugina. Il Duca le disse che si trattava di un magnifico sogno di potere. La Contessa le disse che era un incantevole sogno legato ai vincoli di parentela. Un servitore stava accanto a sua cugina, stringendole il braccio. Un mantello la avvolgeva, attorcigliandosi attorno al suo collo.\n\nNel sogno, Cynthia radunò una legione di giocattoli e invocò cavalieri — incapaci anche solo di concepire il tradimento — affinché salvassero sua cugina... Poi si svegliò. Si scoprì che sua cugina era, in realtà, la porta d'accesso per tornare alla realtà.",
-      "def_en": "Cynthia had a dream about her cousin. The Duke told her it was a beautiful dream of power. The Countess told her it was a lovely dream of kinship. A servant stood beside her cousin, gripping her arm. A cape draped over her, coiling around her neck. In the dream, Cynthia rallied the toy legion and called upon knights who would never think of betrayal to save her cousin... She then awoke. It turned out her cousin was the very gateway back to reality.",
+      "folder": "Motives",
+      "raw_en": "Cynthia had a dream about her cousin. The Duke told her it was a beautiful dream of power. The Countess told her it was a lovely dream of kinship. A servant stood beside her cousin, gripping her arm. A cape draped over her, coiling around her neck. In the dream, Cynthia rallied the toy legion and called upon knights who would never think of betrayal to save her cousin... She then awoke. It turned out her cousin was the very gateway back to reality.",
+      "raw_it": "Il mistero del sogno a occhi aperti\n\nCynthia fece un sogno che riguardava sua cugina. Il Duca le disse che si trattava di un magnifico sogno di potere. La Contessa le disse che era un incantevole sogno legato ai vincoli di parentela. Un servitore stava accanto a sua cugina, stringendole il braccio. Un mantello la avvolgeva, attorcigliandosi attorno al suo collo.\n\nNel sogno, Cynthia radunò una legione di giocattoli e invocò cavalieri — incapaci anche solo di concepire il tradimento — affinché salvassero sua cugina... Poi si svegliò. Si scoprì che sua cugina era, in realtà, la porta d'accesso per tornare alla realtà.",
       "tags": [
         "queen",
         "cynthia"
       ],
-      "link": "https://www.youtube.com/watch?v=ooik-NFEYRY",
+      "links": [
+        "https://www.youtube.com/watch?v=ooik-NFEYRY"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Daydream Mystery.md"
     },
     {
-      "term": "The Doppelganger Mystery",
+      "id": "motivo-the-doppelganger-mystery",
+      "title": "The Doppelganger Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero del sosia\n\nI fratelli detective formano una squadra perfetta. Basta uno sguardo o un gesto perché si scambino informazioni: marinare la scuola, lanciarsi in avventure, giocare a fare gli investigatori.\n\nUn tempo credevano che il legame di fiducia che li univa potesse durare per sempre, finché non è arrivato il giorno in cui lo specchio è diventato l'unico modo per vedere il volto dell'altro. Sui due lati del vetro, il riflesso e la sua fonte diventano, l'uno per l'altro, assistente, investigatore, causa ed effetto.",
-      "def_en": "The Detective siblings make a perfect team. A glance or a gesture is enough for them to exchange information—skipping class, going on adventures, playing detective games together. They once believed that their blood-bound trust could last forever, until the day came when the mirror became the only way to see the other's face. On either side of the glass, the reflection and its source each become the other's assistant, detective, cause, and effect.",
+      "folder": "Motives",
+      "raw_en": "The Detective siblings make a perfect team. A glance or a gesture is enough for them to exchange information—skipping class, going on adventures, playing detective games together. They once believed that their blood-bound trust could last forever, until the day came when the mirror became the only way to see the other's face. On either side of the glass, the reflection and its source each become the other's assistant, detective, cause, and effect.",
+      "raw_it": "Il mistero del sosia\n\nI fratelli detective formano una squadra perfetta. Basta uno sguardo o un gesto perché si scambino informazioni: marinare la scuola, lanciarsi in avventure, giocare a fare gli investigatori.\n\nUn tempo credevano che il legame di fiducia che li univa potesse durare per sempre, finché non è arrivato il giorno in cui lo specchio è diventato l'unico modo per vedere il volto dell'altro. Sui due lati del vetro, il riflesso e la sua fonte diventano, l'uno per l'altro, assistente, investigatore, causa ed effetto.",
       "tags": [
         "detective",
         "doppelganger"
       ],
-      "link": "https://www.youtube.com/watch?v=X613mQHuQaA",
+      "links": [
+        "https://www.youtube.com/watch?v=X613mQHuQaA",
+        "https://x.com/SilverPalace_EN/status/2115775664725049627"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Doppelganger Mystery.md"
     },
     {
-      "term": "The Duplicity Mystery",
+      "id": "motivo-the-duplicity-mystery",
+      "title": "The Duplicity Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero della doppiezza\n\nUn bravo barista stringe amicizie, o è sulla buona strada per farlo.\nUn cocktail speciale, con i suoi 30 millilitri di alcol, è capace di sciogliere in fretta qualsiasi lingua; poi, non resta che stare a sentire: che si tratti di un miscuglio di verità e sciocchezze, o di un groviglio di inganni e onestà.\nIl barista non è un esperto nel distinguere le une dagli altri, ma conosce qualcuno che lo è. L'enigma è già sotto gli occhi, e Argos attende chi sarà in grado di risolverlo.",
-      "def_en": "A good bartender is either making friends, or on his way to making them. A special with 30 millilitres of alcohol can quickly loosen any tongue, then it's just a matter of listening afterwards, may it be a potpourri of truths and nonsense, or a jumble of deceit and honesty. The bartender is no expert at telling them apart, but he knows someone who is. The puzzle is already in sight, and Argos is waiting for the one who can solve it.",
+      "folder": "Motives",
+      "raw_en": "A good bartender is either making friends, or on his way to making them. A special with 30 millilitres of alcohol can quickly loosen any tongue, then it's just a matter of listening afterwards, may it be a potpourri of truths and nonsense, or a jumble of deceit and honesty. The bartender is no expert at telling them apart, but he knows someone who is. The puzzle is already in sight, and Argos is waiting for the one who can solve it.",
+      "raw_it": "Il mistero della doppiezza\n\nUn bravo barista stringe amicizie, o è sulla buona strada per farlo.\nUn cocktail speciale, con i suoi 30 millilitri di alcol, è capace di sciogliere in fretta qualsiasi lingua; poi, non resta che stare a sentire: che si tratti di un miscuglio di verità e sciocchezze, o di un groviglio di inganni e onestà.\nIl barista non è un esperto nel distinguere le une dagli altri, ma conosce qualcuno che lo è. L'enigma è già sotto gli occhi, e Argos attende chi sarà in grado di risolverlo.",
       "tags": [
         "argos"
       ],
-      "link": "https://www.youtube.com/watch?v=mmvOmNaBZAc",
+      "links": [
+        "https://www.youtube.com/watch?v=mmvOmNaBZAc",
+        "https://x.com/SilverPalace_EN/status/2117459251991888125"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Duplicity Mystery.md"
     },
     {
-      "term": "The Final Journey Mystery",
+      "id": "motivo-the-final-journey-mystery",
+      "title": "The Final Journey Mystery",
       "category": "Misteri",
-      "def_it": "Il Mistero dell'ultimo viaggio\n\nEsprimi un desiderio. Desidera che le stelle non posino più il loro sguardo sulla terra con dolore.\nEsprimi un desiderio. Desidera che la lunga notte non inchiodi più gli eroi, uno dopo l’altro, alle loro lapidi.\nEsprimi un desiderio. Desidera che il fiume azzurro scorra all’indietro, che quei bambini continuino a credere in speranze, tanto vicine da poter essere afferrate quanto lontane, oltre ogni loro portata.\n\nTutto questo è il tuo compito.\nMa lo hai portato a termine?",
-      "def_en": "Make a wish. Wish that the stars no longer gaze upon the earth in sorrow. Make a wish. Wish that the long night no longer nails heroes, one by one, to their gravestones. Make a wish. Wish that the blue river flows backwards, that those children still believe in hopes both close at hand and far beyond their reach. All this is your charge. But have you fulfilled it?",
+      "folder": "Motives",
+      "raw_en": "Make a wish. Wish that the stars no longer gaze upon the earth in sorrow. Make a wish. Wish that the long night no longer nails heroes, one by one, to their gravestones. Make a wish. Wish that the blue river flows backwards, that those children still believe in hopes both close at hand and far beyond their reach. All this is your charge. But have you fulfilled it?",
+      "raw_it": "Il Mistero dell'ultimo viaggio\n\nEsprimi un desiderio. Desidera che le stelle non posino più il loro sguardo sulla terra con dolore.\nEsprimi un desiderio. Desidera che la lunga notte non inchiodi più gli eroi, uno dopo l’altro, alle loro lapidi.\nEsprimi un desiderio. Desidera che il fiume azzurro scorra all’indietro, che quei bambini continuino a credere in speranze, tanto vicine da poter essere afferrate quanto lontane, oltre ogni loro portata.\n\nTutto questo è il tuo compito.\nMa lo hai portato a termine?",
       "tags": [
         "bunsen"
       ],
-      "link": "https://www.youtube.com/watch?v=8LuWP3_1xC4",
+      "links": [
+        "https://www.youtube.com/watch?v=8LuWP3_1xC4"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Final Journey Mystery.md"
     },
     {
-      "term": "The Flashbulb Mystery",
+      "id": "motivo-the-flashbulb-mystery",
+      "title": "The Flashbulb Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero del flash\nFotografa le prove.\nFotografa la scena del crimine. Fotografa le figure al centro della storia e le ombre sensazionali che proiettano. Le solite strade, l’ordinario e l’inaspettato, e tutti noi qui riuniti. E, naturalmente, fotografa la tua stessa espressione. Appare più felice di quanto avresti mai immaginato. Documenta tutto ciò che è reale. Usa le fotografie per opporti all’inesorabile scorrere del tempo. Quando il passato sarà svanito, portato via dal vento, il lampo del flash rimarrà: un faro di ricordi che brilla attraverso la distanza.",
-      "def_en": "Photograph the evidence.\nPhotograph the crime scene. Photograph the figures at the centre of the story, and the sensational shadows they cast. The same old streets, the ordinary and the unexpected, and all of us who are gathered here together. And, of course, photograph your own expression. It looks happier than you ever imagined. Document all that is real. Use photographs to stand against the relentless tide of time. When the past has drifted away on the wind, the camera's flash will remain—a lighthouse of memories, shining across the distance.",
+      "folder": "Motives",
+      "raw_en": "Photograph the evidence. \nPhotograph the crime scene. Photograph the figures at the centre of the story, and the sensational shadows they cast. The same old streets, the ordinary and the unexpected, and all of us who are gathered here together. And, of course, photograph your own expression. It looks happier than you ever imagined. Document all that is real. Use photographs to stand against the relentless tide of time. When the past has drifted away on the wind, the camera's flash will remain—a lighthouse of memories, shining across the distance.",
+      "raw_it": "Il mistero del flash\nFotografa le prove.\nFotografa la scena del crimine. Fotografa le figure al centro della storia e le ombre sensazionali che proiettano. Le solite strade, l’ordinario e l’inaspettato, e tutti noi qui riuniti. E, naturalmente, fotografa la tua stessa espressione. Appare più felice di quanto avresti mai immaginato. Documenta tutto ciò che è reale. Usa le fotografie per opporti all’inesorabile scorrere del tempo. Quando il passato sarà svanito, portato via dal vento, il lampo del flash rimarrà: un faro di ricordi che brilla attraverso la distanza.",
       "tags": [
         "grimm"
       ],
-      "link": "https://www.youtube.com/watch?v=d9UavBwEqYw",
+      "links": [
+        "https://www.youtube.com/watch?v=d9UavBwEqYw"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Flashbulb Mystery.md"
     },
     {
-      "term": "The Formalism Mystery",
+      "id": "motivo-the-formalism-mystery",
+      "title": "The Formalism Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero del formalismo\n\nRapporti investigativi, verbali di interrogatorio, appunti sui casi. Un lavoro logorante e senza fine, al confronto del quale sradicare la criminalità dalle strade sembra quasi una passeggiata. Rendiconti finanziari, resoconti mensili, valutazioni per i bonus: un ciclo incessante, sostenuto da regole inflessibili e procedure puramente formali. Ma chi diavolo ha inventato tutto questo? È un enigma fatto di burocrazia che metterebbe in difficoltà persino l'ispettore più navigato.",
-      "def_en": "Investigation reports, interrogation logs, case notes. An endless drudgery that makes stamping out crime in the streets look easy by comparison. Financial statements, monthly reports, bonus evaluations produced in a ceaseless cycle, upheld by steadfast rules and superficial processes. Honestly, who on earth came up with it all? It's a riddle of red tape that could stump even the most seasoned of inspectors.",
+      "folder": "Motives",
+      "raw_en": "Investigation reports, interrogation logs, case notes. An endless drudgery that makes stamping out crime in the streets look easy by comparison. Financial statements, monthly reports, bonus evaluations produced in a ceaseless cycle, upheld by steadfast rules and superficial processes. Honestly, who on earth came up with it all? It's a riddle of red tape that could stump even the most seasoned of inspectors.",
+      "raw_it": "Il mistero del formalismo\n\nRapporti investigativi, verbali di interrogatorio, appunti sui casi. Un lavoro logorante e senza fine, al confronto del quale sradicare la criminalità dalle strade sembra quasi una passeggiata. Rendiconti finanziari, resoconti mensili, valutazioni per i bonus: un ciclo incessante, sostenuto da regole inflessibili e procedure puramente formali. Ma chi diavolo ha inventato tutto questo? È un enigma fatto di burocrazia che metterebbe in difficoltà persino l'ispettore più navigato.",
       "tags": [
         "lorin"
       ],
-      "link": "https://www.youtube.com/watch?v=qk5pR5im4cU",
+      "links": [
+        "https://www.youtube.com/watch?v=qk5pR5im4cU",
+        "https://x.com/SilverPalace_EN/status/2117821641837498553"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Formalism Mystery.md"
     },
     {
-      "term": "The Heart Rate Mystery",
+      "id": "motivo-the-heart-rate-mystery",
+      "title": "The Heart Rate Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero del battito cardiaco\n\nRapido. Lento. Un battito mancato, o uno che martella con sempre maggiore intensità.\nUn battito accelerato era segno di pericolo; uno troppo lento, presagio di morte.\n\nLa ragazza, da sempre perseguitata dalla Morte in persona, aveva imparato fin dall'infanzia a scandire la propria esistenza al ritmo del suo battito cardiaco.\nEppure, dopo il ritorno di una certa persona, il suo cuore sembrava accelerare ogni volta che le era accanto. Ma perché? Dopotutto, il suo cuore non era nemmeno reale.",
-      "def_en": "Rapid. Slow. Skipping a beat, or pounding ever harder. A fast heartbeat signaled danger; too slow, and it meant death. The girl, long haunted by the Grim Reaper, had learned to live by the rhythm of her pulse since childhood. Yet after a certain someone returned, her heart seemed to quicken somehow in their presence. But why? After all, her heart wasn't even real.",
+      "folder": "Motives",
+      "raw_en": "Rapid. Slow. Skipping a beat, or pounding ever harder. A fast heartbeat signaled danger; too slow, and it meant death. The girl, long haunted by the Grim Reaper, had learned to live by the rhythm of her pulse since childhood. Yet after a certain someone returned, her heart seemed to quicken somehow in their presence. But why? After all, her heart wasn't even real.",
+      "raw_it": "Il mistero del battito cardiaco\n\nRapido. Lento. Un battito mancato, o uno che martella con sempre maggiore intensità.\nUn battito accelerato era segno di pericolo; uno troppo lento, presagio di morte.\n\nLa ragazza, da sempre perseguitata dalla Morte in persona, aveva imparato fin dall'infanzia a scandire la propria esistenza al ritmo del suo battito cardiaco.\nEppure, dopo il ritorno di una certa persona, il suo cuore sembrava accelerare ogni volta che le era accanto. Ma perché? Dopotutto, il suo cuore non era nemmeno reale.",
       "tags": [
         "firtho"
       ],
-      "link": "https://www.youtube.com/watch?v=8jLgmoY1Z_A",
+      "links": [
+        "https://www.youtube.com/watch?v=8jLgmoY1Z_A",
+        "https://x.com/SilverPalace_EN/status/2118184030931747274"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Heart Rate Mystery.md"
     },
     {
-      "term": "The Ivory Tower Mystery",
+      "id": "motivo-the-ivory-tower-mystery",
+      "title": "The Ivory Tower Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero della Ivory Tower\n\nGucia non si era mai interessata alle dinamiche di potere o alle sottili battaglie che si consumano negli ambienti di lavoro, né era mai riuscita a padroneggiare l'arte della retorica tipica del mondo degli affari. No, gli interessi di Gucia risiedevano altrove: nella vita non umana.\nUna forma di vita che non aveva bisogno né di denaro né di amici. Decise di raccogliere ulteriori informazioni, di documentare altri fenomeni di questo tipo, finché un giorno non Cfosse riuscita a comprendere la sofferenza umana attraverso ciò che umano non era.",
-      "def_en": "Gucia had never cared for office politics or the subtle battles of the workplace, nor could she master the silver tongues of businesspeople. No, Gucia's interests lay elsewhere: in non-human life. Life that needed neither money nor friends. She decided to collect more information, document more such phenomena, until the day she could come to understand human suffering through what was not human.",
+      "folder": "Motives",
+      "raw_en": "Gucia had never cared for office politics or the subtle battles of the workplace, nor could she master the silver tongues of businesspeople. No, Gucia's interests lay elsewhere: in non-human life. Life that needed neither money nor friends. She decided to collect more information, document more such phenomena, until the day she could come to understand human suffering through what was not human.",
+      "raw_it": "Il mistero della Ivory Tower\n\nGucia non si era mai interessata alle dinamiche di potere o alle sottili battaglie che si consumano negli ambienti di lavoro, né era mai riuscita a padroneggiare l'arte della retorica tipica del mondo degli affari. No, gli interessi di Gucia risiedevano altrove: nella vita non umana.\nUna forma di vita che non aveva bisogno né di denaro né di amici. Decise di raccogliere ulteriori informazioni, di documentare altri fenomeni di questo tipo, finché un giorno non Cfosse riuscita a comprendere la sofferenza umana attraverso ciò che umano non era.",
       "tags": [
         "gucia",
         "ivorytower"
       ],
-      "link": "https://www.youtube.com/watch?v=poJFBBF8rnY&pp=0gcJCcgHAYcqIYzv",
+      "links": [
+        "https://www.youtube.com/watch?v=poJFBBF8rnY&pp=0gcJCcgHAYcqIYzv",
+        "https://x.com/SilverPalace_EN/status/2118908805274857564"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Ivory Tower Mystery.md"
     },
     {
-      "term": "The Love and Death Mystery",
+      "id": "motivo-the-love-and-death-mystery",
+      "title": "The Love and Death Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero dell'amore e della morte\n\nIl corvo parla: come sempre, devi affrontare la morte da solo. La tomba canta: non c'è ritorno. Dona tutto ciò che hai al presente. Lapidi senza nome, sepolcri vuoti, attendono chi torna troppo tardi: che luogo è mai questo? La strega nei boschi predice: la luce del giorno ucciderà la notte; quando accadrà? E l'amore è un egoista Trismegisto, fatto di ragione e di anima: chi può distinguerle?",
-      "def_en": "The raven speaks: as ever, you must face death alone. The grave sings: there is no return. Give everything you have to the present. Nameless headstones, empty tombs, await those who return too late—where is this place? The witch in the woods foretells: daylight shall slay the night—when will it be? And love is a selfish Trismegistus, of reason and of soul—who can tell them apart?",
+      "folder": "Motives",
+      "raw_en": "The raven speaks: as ever, you must face death alone. The grave sings: there is no return. Give everything you have to the present. Nameless headstones, empty tombs, await those who return too late—where is this place? The witch in the woods foretells: daylight shall slay the night—when will it be? And love is a selfish Trismegistus, of reason and of soul—who can tell them apart?",
+      "raw_it": "Il mistero dell'amore e della morte\n\nIl corvo parla: come sempre, devi affrontare la morte da solo. La tomba canta: non c'è ritorno. Dona tutto ciò che hai al presente. Lapidi senza nome, sepolcri vuoti, attendono chi torna troppo tardi: che luogo è mai questo? La strega nei boschi predice: la luce del giorno ucciderà la notte; quando accadrà? E l'amore è un egoista Trismegisto, fatto di ragione e di anima: chi può distinguerle?",
       "tags": [
         "raven",
         "morgane"
       ],
-      "link": "https://www.youtube.com/watch?v=LCe_aloqHbM",
+      "links": [
+        "https://www.youtube.com/watch?v=LCe_aloqHbM"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Love and Death Mystery.md"
     },
     {
-      "term": "The Office Mystery",
+      "id": "motivo-the-office-mystery",
+      "title": "The Office Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero dell'ufficio.\n\nDopo essere uscita vittoriosa dalla spietata arena della UMI, Bentham ha finalmente ottenuto un ufficio tutto suo. Solo lì può lasciar cadere, almeno per un po', la maschera che indossa: quella di un membro impeccabile dell'élite aziendale. Cosa sceglierà oggi? Una tazza di caffè macinato al momento? Un po' di musica pop? O magari un meritato riposo? Con il carico di lavoro che deve gestire, non ha né il tempo né le energie per preoccuparsi se la sua postura sia abbastanza «da signora» oppure no. Perciò, se hai finito di fare rapporto, esci pure e lasciala godersi la sua pausa.",
-      "def_en": "Having emerged victorious from the ruthless arena of UMI, Bentham finally secured her own private office. Only there could she temporarily drop her mask, that of a flawless corporate elite. What will it be today: a cup of hand-ground coffee? A little pop music? Or perhaps a well-needed nap? With a workload like hers, there's no time nor energy to fret over whether her posture is ladylike enough, or not. So if you've finished reporting, get out and let her take her break",
+      "folder": "Motives",
+      "raw_en": "Having emerged victorious from the ruthless arena of [[UMI]], Bentham finally secured her own private office. Only there could she temporarily drop her mask, that of a flawless corporate elite. What will it be today: a cup of hand-ground coffee? A little pop music? Or perhaps a well-needed nap? With a workload like hers, there's no time nor energy to fret over whether her posture is ladylike enough, or not. So if you've finished reporting, get out and let her take her break",
+      "raw_it": "Il mistero dell'ufficio.\n\nDopo essere uscita vittoriosa dalla spietata arena della UMI, Bentham ha finalmente ottenuto un ufficio tutto suo. Solo lì può lasciar cadere, almeno per un po', la maschera che indossa: quella di un membro impeccabile dell'élite aziendale. Cosa sceglierà oggi? Una tazza di caffè macinato al momento? Un po' di musica pop? O magari un meritato riposo? Con il carico di lavoro che deve gestire, non ha né il tempo né le energie per preoccuparsi se la sua postura sia abbastanza «da signora» oppure no. Perciò, se hai finito di fare rapporto, esci pure e lasciala godersi la sua pausa.",
       "tags": [
         "bentham",
         "umi",
         "arena"
       ],
-      "link": "https://www.youtube.com/watch?v=b8KzcX_peqs",
+      "links": [
+        "https://www.youtube.com/watch?v=b8KzcX_peqs"
+      ],
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Motives/The Office Mystery.md"
     },
     {
-      "term": "The Ordinance Mystery",
+      "id": "motivo-the-ordinance-mystery",
+      "title": "The Ordinance Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero dell'ordinamento\n\nIl primo obiettivo: estirpare la corruzione tra le fila delle forze dell'ordine. Le regole scritte sui manuali si deformano sempre al contatto con la realtà, e persino l'istinto più acuto non riesce sempre a distinguere un bugiardo da una persona onesta.\n\nGli agenti inattivi sono semplicemente pigri, o nascondono qualcosa di più sinistro? Cosa hanno portato via con sé coloro che se ne sono andati? Correnti complesse erodono i confini dell'ordine, proprio come la pioggia sfuma i contorni di una città. Eppure, la sua determinazione resta incrollabile. All'interno dello spazio ancora sotto il suo controllo, preserverà quell'ordine che non deve essere infranto.",
-      "def_en": "The first order: root out the corrupt within the force. The rules written in textbooks always warp when they meet the real world, and even the sharpest instincts cannot always distinguish a liar from an honest man. Are idle constables merely lazy, or hiding something more sinister? What did those who left take with them? Complex currents erode the edges of order, like rain blurring the outline of a city. Yet his resolve remains unshaken. Within the space still under his control, he will preserve the order that must not be broken.",
+      "folder": "Motives",
+      "raw_en": "The first order: root out the corrupt within the force. The rules written in textbooks always warp when they meet the real world, and even the sharpest instincts cannot always distinguish a liar from an honest man. Are idle constables merely lazy, or hiding something more sinister? What did those who left take with them? Complex currents erode the edges of order, like rain blurring the outline of a city. Yet his resolve remains unshaken. Within the space still under his control, he will preserve the order that must not be broken.",
+      "raw_it": "Il mistero dell'ordinamento\n\nIl primo obiettivo: estirpare la corruzione tra le fila delle forze dell'ordine. Le regole scritte sui manuali si deformano sempre al contatto con la realtà, e persino l'istinto più acuto non riesce sempre a distinguere un bugiardo da una persona onesta.\n\nGli agenti inattivi sono semplicemente pigri, o nascondono qualcosa di più sinistro? Cosa hanno portato via con sé coloro che se ne sono andati? Correnti complesse erodono i confini dell'ordine, proprio come la pioggia sfuma i contorni di una città. Eppure, la sua determinazione resta incrollabile. All'interno dello spazio ancora sotto il suo controllo, preserverà quell'ordine che non deve essere infranto.",
       "tags": [
         "corruption",
         "rex"
       ],
-      "link": "https://www.youtube.com/watch?v=w_ozRoQ4tDQ",
+      "links": [
+        "https://www.youtube.com/watch?v=w_ozRoQ4tDQ"
+      ],
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Motives/The Ordinance Mystery.md"
     },
     {
-      "term": "The Scaled Sojourner Mystery",
+      "id": "motivo-the-scaled-sojourner-mystery",
+      "title": "The Scaled Sojourner Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero del viandante dalle scaglie\n\nDopo lunghi anni di fuga e esilio, il nobile che un tempo era stato, aveva cessato di esistere. Non restava che un mostro, rivestito di scaglie nuove, che emergeva a fatica dall'ombra della morte. Vergogna o gloria: che tutto svanisca come un miraggio, perduto tra le sabbie. Il capriccioso destino lo aveva condotto fin qui. E qui, dunque, egli sarebbe tornato a indossare abiti sontuosi, per ordire la sua prossima mossa.",
-      "def_en": "After long years of flight and exile, the noble he once was had perished. All that remained was a monster clad in fresh scales, stumbling free of death's shadow. Shame or glory, let it all linger like a mirage, lost in the sands. The little ball of fate had rolled his way and brought him here. Here, then, he would dress himself in finery once more and plot his next strike.",
+      "folder": "Motives",
+      "raw_en": "After long years of flight and exile, the noble he once was had perished. All that remained was a monster clad in fresh scales, stumbling free of death's shadow. Shame or glory, let it all linger like a mirage, lost in the sands. The little ball of fate had rolled his way and brought him here. Here, then, he would dress himself in finery once more and plot his next strike.",
+      "raw_it": "Il mistero del viandante dalle scaglie\n\nDopo lunghi anni di fuga e esilio, il nobile che un tempo era stato, aveva cessato di esistere. Non restava che un mostro, rivestito di scaglie nuove, che emergeva a fatica dall'ombra della morte. Vergogna o gloria: che tutto svanisca come un miraggio, perduto tra le sabbie. Il capriccioso destino lo aveva condotto fin qui. E qui, dunque, egli sarebbe tornato a indossare abiti sontuosi, per ordire la sua prossima mossa.",
       "tags": [
         "skink"
       ],
-      "link": "https://youtu.be/m3u_pNMr9-I?si=qNFodiCneawVDPe9",
+      "links": [
+        "https://youtu.be/m3u_pNMr9-I?si=qNFodiCneawVDPe9"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Scaled Sojourner Mystery.md"
     },
     {
-      "term": "The Silent Rain Mystery",
+      "id": "motivo-the-silent-rain-mystery",
+      "title": "The Silent Rain Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero della pioggia silenziosa\n\nGocce di pioggia, una brezza, il rintocco che annuncia l'arrivo di un autobus... Silvernia era inondata di suoni. Non cessavano mai, non si attenuavano mai. Solo lei si era abituata al silenzio. Tra una consegna e l'altra, Susan si ritrovò bloccata all'angolo di una strada da un improvviso acquazzone. Quel picchiettio incessante le richiamò alla mente il fruscio dei remi che fendono l'acqua... No. Non di nuovo. Non doveva pensarci più. Abbassò lo sguardo, tenendo il mondo a distanza grazie al silenzio.",
-      "def_en": "Raindrops, a breeze, the chime announcing a bus's arrival... Silvernia was awash with sound. It never ceased, never softened. She alone had grown accustomed to silence. Between deliveries, Susan found herself stranded on a street corner by a sudden downpour. The relentless patter brought to mind the splash of oars cutting through a waterway... No. Not again. She mustn't think of it again. She lowered her eyes, holding the world at bay with silence.",
+      "folder": "Motives",
+      "raw_en": "Raindrops, a breeze, the chime announcing a bus's arrival... Silvernia was awash with sound. It never ceased, never softened. She alone had grown accustomed to silence. Between deliveries, Susan found herself stranded on a street corner by a sudden downpour. The relentless patter brought to mind the splash of oars cutting through a waterway... No. Not again. She mustn't think of it again. She lowered her eyes, holding the world at bay with silence.",
+      "raw_it": "Il mistero della pioggia silenziosa\n\nGocce di pioggia, una brezza, il rintocco che annuncia l'arrivo di un autobus... Silvernia era inondata di suoni. Non cessavano mai, non si attenuavano mai. Solo lei si era abituata al silenzio. Tra una consegna e l'altra, Susan si ritrovò bloccata all'angolo di una strada da un improvviso acquazzone. Quel picchiettio incessante le richiamò alla mente il fruscio dei remi che fendono l'acqua... No. Non di nuovo. Non doveva pensarci più. Abbassò lo sguardo, tenendo il mondo a distanza grazie al silenzio.",
       "tags": [
         "silvernia",
         "susan"
       ],
-      "link": "https://www.youtube.com/watch?v=dq6IOKZw6nE",
+      "links": [
+        "https://www.youtube.com/watch?v=dq6IOKZw6nE"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Silent Rain Mystery.md"
     },
     {
-      "term": "The Unrecognised Gear Mystery",
+      "id": "motivo-the-unrecognised-gear-mystery",
+      "title": "The Unrecognised Gear Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero dell'ingranaggio sconosciuto\n\nI progetti diventavano sempre più complessi, le richieste sempre più rigorose. Ogni rotazione doveva essere precisa, ogni ingranaggio incastrarsi alla perfezione, senza il minimo margine di scarto. Doveva essere un genio; nulla di meno avrebbe potuto soddisfare aspettative così elevate. Una folata di vento scompigliò le cime degli alberi, spalancò la finestra e si riversò oltre la parete, verso il vasto disordine che si celava dall'altra parte. Il cuore le accelerò il battito. «Se un ingranaggio dovesse finire fuori posto, dove potrebbe andare a finire?»",
-      "def_en": "The blueprints grew ever more intricate, the demands ever more exacting. Every turn precise, every cog meshing without a hair's breadth to spare. She had to be a genius. Nothing less would fulfil those great expectations. A gust of wind tousled the treetops, pushed the window open, and swept over the wall into the vast disorder beyond. Her heart quickened. \"If a cog strayed out of line, where might it end up?\"",
+      "folder": "Motives",
+      "raw_en": "The blueprints grew ever more intricate, the demands ever more exacting. Every turn precise, every cog meshing without a hair's breadth to spare. She had to be a genius. Nothing less would fulfil those great expectations. A gust of wind tousled the treetops, pushed the window open, and swept over the wall into the vast disorder beyond. Her heart quickened. \"If a cog strayed out of line, where might it end up?\"",
+      "raw_it": "Il mistero dell'ingranaggio sconosciuto\n\nI progetti diventavano sempre più complessi, le richieste sempre più rigorose. Ogni rotazione doveva essere precisa, ogni ingranaggio incastrarsi alla perfezione, senza il minimo margine di scarto. Doveva essere un genio; nulla di meno avrebbe potuto soddisfare aspettative così elevate. Una folata di vento scompigliò le cime degli alberi, spalancò la finestra e si riversò oltre la parete, verso il vasto disordine che si celava dall'altra parte. Il cuore le accelerò il battito. «Se un ingranaggio dovesse finire fuori posto, dove potrebbe andare a finire?»",
       "tags": [
         "tinsley"
       ],
-      "link": "https://www.youtube.com/watch?v=r7Ek-isivuk",
+      "links": [
+        "https://www.youtube.com/watch?v=r7Ek-isivuk"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Unrecognised Gear Mystery.md"
     },
     {
-      "term": "The Would-Be Adult Mystery",
+      "id": "motivo-the-would-be-adult-mystery",
+      "title": "The Would-Be Adult Mystery",
       "category": "Misteri",
-      "def_it": "Il mistero di chi vorrebbe essere un bambino\n\nCapitan Kaboom è feroce come una tigre e veloce come un passero; è così leggera da poter scalare qualsiasi altezza e abbastanza coraggiosa da tuffarsi in un fiume per trarre in salvo un piccolo Kaboom che sta annegando. Ogni membro del Team Kaboom lo sa bene. Eppure, di tanto in tanto, il Capitano si chiede come sarebbe vivere un’infanzia come quella di tutti gli altri bambini: dondolarsi al parco, scivolare giù dalla torre a forma di giraffa, infilarsi in un tubo di scarico per giocare a nascondino... Basterebbe anche solo una serata. Ma, non appena termina quel raro momento di riposo, lei torna subito a essere la capace e affidabile Capitan Kaboom.",
-      "def_en": "Captain Kaboom is fierce as a tiger and swift as a sparrow, light enough to scale any height, and brave enough to dive into a river and pull a drowning little Kaboom to safety. Every member of the Kaboom Team knows it. Every so often, though, the Captain wonders what it might feel like to have a childhood like any other kid's: swinging in the park, sliding down the giraffe tower, squeezing into a drainpipe for a game of hide-and-seek... Just one evening would do. When the rare moment of rest is over, she snaps straight back into being the capable, dependable Captain Kaboom.",
+      "folder": "Motives",
+      "raw_en": "Captain Kaboom is fierce as a tiger and swift as a sparrow, light enough to scale any height, and brave enough to dive into a river and pull a drowning little Kaboom to safety. Every member of the Kaboom Team knows it. Every so often, though, the Captain wonders what it might feel like to have a childhood like any other kid's: swinging in the park, sliding down the giraffe tower, squeezing into a drainpipe for a game of hide-and-seek... Just one evening would do. When the rare moment of rest is over, she snaps straight back into being the capable, dependable Captain Kaboom.",
+      "raw_it": "Il mistero di chi vorrebbe essere un bambino\n\nCapitan Kaboom è feroce come una tigre e veloce come un passero; è così leggera da poter scalare qualsiasi altezza e abbastanza coraggiosa da tuffarsi in un fiume per trarre in salvo un piccolo Kaboom che sta annegando. Ogni membro del Team Kaboom lo sa bene. Eppure, di tanto in tanto, il Capitano si chiede come sarebbe vivere un’infanzia come quella di tutti gli altri bambini: dondolarsi al parco, scivolare giù dalla torre a forma di giraffa, infilarsi in un tubo di scarico per giocare a nascondino... Basterebbe anche solo una serata. Ma, non appena termina quel raro momento di riposo, lei torna subito a essere la capace e affidabile Capitan Kaboom.",
       "tags": [
         "captainkaboom",
         "teamkaboom"
       ],
-      "link": "https://www.youtube.com/watch?v=aPdFyArmMUE",
+      "links": [
+        "https://www.youtube.com/watch?v=aPdFyArmMUE",
+        "https://x.com/SilverPalace_EN/status/2118546413600862716"
+      ],
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Motives/The Would-Be Adult Mystery.md"
     },
     {
-      "term": "Assassinio di Auguria",
-      "category": "Eventi Importanti",
-      "def_it": "Queen Auguria viene assassinata durante il banchetto fatto in collaborazione con UMI sulla Evermore\n\nI detective trovano un Reactor modificato pianificato per far cadere il lampadario\n\nScopriamo chi è il primo assassino della regina, un nobile molto vicino alla corona, e la proteggiamo in tempo\n\nMentre viene arrestato dice \"Only the Purists can protect the Founts\".\nMa dal suo corpo esce del Silverium, che corrompe l'Evermore, da cui escono 2 creature che si affrontano tra loro, nel processo, la regina muore.\n\nDopo aver affrontato l'evermore corrotto, un'entità fatta di Silverium spara con un proiettile con un Marchio speciale al detective, e suo fratello/sorella muore per proteggerci prendendo il colpo al suo posto",
-      "def_en": "",
+      "id": "racconto-assassinio-di-auguria",
+      "title": "Assassinio di Auguria",
+      "category": "Eventi importanti",
+      "folder": "Eventi Importanti",
+      "raw_en": "[[Queen Auguria]] viene assassinata durante il banchetto fatto in collaborazione con [[UMI]] sulla [[Evermore]]\n\n![[Assassinio di Auguria-1797327462389.webp|493]]\n\n\nI detective trovano un Reactor modificato pianificato per far cadere il lampadario\n\n![[Assassinio di Auguria-1797328056939.webp|249]]![[Assassinio di Auguria-1797328056938.webp|247x143]]\n\n![[Assassinio di Auguria-1797328122997.webp|240]]\n\nScopriamo chi è il primo assassino della regina, un nobile molto vicino alla corona, e la proteggiamo in tempo\n\n![[Assassinio di Auguria-1797328155010.webp|260]]![[Assassinio di Auguria-1797328155011.webp|261]]\n\nMentre viene arrestato dice \"Only the [[Purists]] can protect the Founts\".\nMa dal suo corpo esce del Silverium, che corrompe l'Evermore, da cui escono 2 creature che si affrontano tra loro, nel processo, la regina muore.\n\n![[Assassinio di Auguria-1797328232881.webp|268]]![[Assassinio di Auguria-1797328232880.webp|266]]![[Assassinio di Auguria-1797328242749.webp|271]]![[Assassinio di Auguria-1797328255365.webp|267]]\n\nDopo aver affrontato l'evermore corrotto, un'entità fatta di Silverium spara con un proiettile con un [[Marchio]] speciale al detective, e suo fratello/sorella muore per proteggerci prendendo il colpo al suo posto\n\n![[Assassinio di Auguria-1797328622826.webp|270]]![[Assassinio di Auguria-1797328626023.webp|267]]\n![[Assassinio di Auguria-1797328639222.webp|270]]",
+      "raw_it": "",
       "tags": [
         "queenauguria",
         "queenassassination",
@@ -2163,8 +2259,7 @@
         "marchio",
         "umi"
       ],
-      "image": "_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.webp",
-      "thumb": "_thumbs/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.jpg",
+      "links": [],
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Eventi Importanti/Assassinio di Auguria.md"
@@ -7924,134 +8019,6 @@
         "ufficiale"
       ],
       "changed_at": "2026-12-11"
-    }
-  ],
-  "guides": [
-    {
-      "id": "caratteristiche-personaggi",
-      "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
-      "tappa": 1,
-      "published_at": "2026-12-12",
-      "youtube_id": "khvqXj-OpKU"
-    },
-    {
-      "id": "struttura-dei-team",
-      "title": "Guide a Silver Palace: Struttura dei Team",
-      "tappa": 2,
-      "published_at": "2026-12-12",
-      "youtube_id": "Q7FWuDDGkEE"
-    },
-    {
-      "id": "guardiamo-i-nuovi-trailer-e-demo-di-cinderella-silver-palace",
-      "title": "Guardiamo i nuovi Trailer e Demo di CINDERELLA - Silver Palace",
-      "tappa": 3,
-      "published_at": "2026-12-12",
-      "youtube_id": "80Jd9Msf-Hk"
-    },
-    {
-      "id": "guide-a-silver-palace-5-stelle-standard-una-sintesi-di-cosa-",
-      "title": "Guide a Silver Palace: 5 Stelle Standard - Una sintesi di cosa fanno",
-      "tappa": 4,
-      "published_at": "2026-12-13",
-      "youtube_id": "M4N4kOFM4Fk"
-    },
-    {
-      "id": "guide-a-silver-palace-danni-da-resonance-e-resonance-dps",
-      "title": "Guide a Silver Palace: Danni da Resonance e Resonance DPS",
-      "tappa": 5,
-      "published_at": "2026-12-13",
-      "youtube_id": "mC-KA8lYR5g"
-    },
-    {
-      "id": "silver-palace-beginner-banner-prime-pull-dell-account",
-      "title": "Silver Palace: BEGINNER BANNER! Prime Pull dell'account!",
-      "tappa": 6,
-      "published_at": "2026-12-14",
-      "youtube_id": "TVAUX6jQan0"
-    },
-    {
-      "id": "guide-a-silver-palace-cinderella",
-      "title": "Guide a Silver Palace: Cinderella",
-      "tappa": 7,
-      "published_at": "2026-12-14",
-      "youtube_id": "nUeRG0hpSmU"
-    },
-    {
-      "id": "silver-palace-quante-gratia-endgame-sbloccato",
-      "title": "Silver Palace: Quante Gratia? Endgame Sbloccato!",
-      "tappa": 8,
-      "published_at": "2026-12-16",
-      "youtube_id": "QBTaVizbjhY"
-    },
-    {
-      "id": "silver-palace-storia-playthrough-parte-1-patch-1-0",
-      "title": "Silver Palace:  Storia Playthrough (Parte 1) [Patch 1.0]",
-      "tappa": 9,
-      "published_at": "2026-12-16",
-      "youtube_id": "5uWLKR2_I0w"
-    },
-    {
-      "id": "silver-palace-prima-volta-nell-hilbert-hotel",
-      "title": "Silver Palace: Prima volta nell'Hilbert Hotel!",
-      "tappa": 10,
-      "published_at": "2026-12-16",
-      "youtube_id": "eK4l-NWJNVQ"
-    },
-    {
-      "id": "silver-palace-dubbi-sui-vari-shop-e-banner-quattro-chiaccher",
-      "title": "Silver Palace: Dubbi sui vari Shop e Banner! Quattro chiacchere su cosa faccio",
-      "tappa": 11,
-      "published_at": "2026-12-16",
-      "youtube_id": "KwVEPQI_NoA"
-    },
-    {
-      "id": "silver-palace-storia-playthrough-parte-2-patch-1-0",
-      "title": "Silver Palace:  Storia Playthrough (Parte 2) [Patch 1.0]",
-      "tappa": 12,
-      "published_at": "2026-12-17",
-      "youtube_id": "gj_Wk07g6Os"
-    },
-    {
-      "id": "silver-palace-quest-di-gratia-playthrough-patch-1-0",
-      "title": "Silver Palace:  Quest di Gratia Playthrough [Patch 1.0]",
-      "tappa": 13,
-      "published_at": "2026-12-17",
-      "youtube_id": "wSFsAXjI3qI"
-    },
-    {
-      "id": "silver-palace-storia-playthrough-parte-3-finale-patch-1-0",
-      "title": "Silver Palace:  Storia Playthrough (Parte 3 - Finale) [Patch 1.0]",
-      "tappa": 14,
-      "published_at": "2026-12-18",
-      "youtube_id": "UbtfQ69lWtA"
-    },
-    {
-      "id": "silver-palace-le-mie-pull-per-cinderella",
-      "title": "Silver Palace: Le mie pull per Cinderella!",
-      "tappa": 15,
-      "published_at": "2026-12-18",
-      "youtube_id": "oVzoyAw7-cc"
-    },
-    {
-      "id": "silver-palace-cosa-prendo-dai-nuovi-selettori",
-      "title": "Silver Palace: Cosa Prendo dai nuovi SELETTORI",
-      "tappa": 16,
-      "published_at": "2026-12-19",
-      "youtube_id": "AuvE1GP_BnM"
-    },
-    {
-      "id": "silver-palace-nuovi-aggiornamenti-fix-e-selettori-in-regalo",
-      "title": "Silver Palace: Nuovi aggiornamenti/fix e Selettori in regalo!",
-      "tappa": 17,
-      "published_at": "2026-12-19",
-      "youtube_id": "7cqWB5nViYY"
-    },
-    {
-      "id": "silver-palace-quest-di-cynthia-playthrough-patch-1-0",
-      "title": "Silver Palace:  Quest di Cynthia Playthrough [Patch 1.0]",
-      "tappa": 18,
-      "published_at": "2026-12-19",
-      "youtube_id": "WqrHuaznZuo"
     }
   ]
 }

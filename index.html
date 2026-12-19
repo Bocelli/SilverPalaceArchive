@@ -231,11 +231,105 @@
     }
 
   </style>
+<style id="wiki-css">
+#wiki-shell{
+  --canvas:#090B10; --surface:#11141D; --raised:#171B26; --hover:#1F2433;
+  --line:#23293A; --line-soft:#1A202D; --line-strong:#3E485E;
+  --ink:#EEF1F6; --text:#D5DCE8; --muted:#96A0B2; --faint:#7E889B;
+  --gold:#D4AF37; --gold-ink:#E8CB72; --gold-dim:rgba(212,175,55,.10); --gold-line:rgba(212,175,55,.38);
+  --serif:"Playfair Display",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}#wiki-shell *{box-sizing:border-box}#wiki-shell{scroll-behavior:smooth}#wiki-shell{margin:0;background:var(--canvas);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}#wiki-shell a{color:inherit;text-decoration:none}#wiki-shell button{font-family:inherit;cursor:pointer}#wiki-shell img{display:block;max-width:100%}#wiki-shell .hidden{display:none !important}#wiki-shell .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}#wiki-shell mark{background:transparent;color:var(--gold-ink);font-weight:600}#wiki-shell ::selection{background:rgba(212,175,55,.28);color:#fff}#wiki-shell ::-webkit-scrollbar{width:7px;height:7px}#wiki-shell ::-webkit-scrollbar-track{background:var(--canvas)}#wiki-shell ::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}#wiki-shell :focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}#wiki-shell .topbar{position:sticky;top:0;z-index:40;background:rgba(9,11,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}#wiki-shell .topbar-in{max-width:1240px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;gap:24px}#wiki-shell .brand{display:flex;flex-direction:column;gap:1px;flex-shrink:0}#wiki-shell .brand .eyebrow{font-size:11.5px;color:var(--gold);line-height:1.2}#wiki-shell .brand .name{font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:-.01em;color:#fff;line-height:1.15;white-space:nowrap}#wiki-shell .brand .name em{font-style:italic;font-weight:500;color:var(--gold)}#wiki-shell .nav{display:flex;align-items:center;gap:4px;margin-left:8px}#wiki-shell .nav a{padding:7px 10px;font-size:13.5px;color:var(--muted);border-bottom:1px solid transparent;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .nav a:hover{color:var(--ink)}#wiki-shell .nav a.on{color:var(--ink);border-bottom-color:var(--gold)}#wiki-shell .top-actions{margin-left:auto;display:flex;align-items:center;gap:8px}#wiki-shell .search-trigger{display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:13px;transition:border-color .16s var(--ease),color .16s var(--ease)}#wiki-shell .search-trigger:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .search-trigger svg{width:16px;height:16px;flex-shrink:0}#wiki-shell .search-trigger .label{min-width:144px;text-align:left}#wiki-shell kbd{font-family:var(--sans);font-size:11px;font-weight:500;padding:1px 6px;border-radius:4px;border:1px solid var(--line);background:var(--raised);color:var(--muted)}#wiki-shell .icon-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:38px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:13px;transition:border-color .16s var(--ease),color .16s var(--ease);white-space:nowrap}#wiki-shell .icon-btn:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .icon-btn svg{width:16px;height:16px}#wiki-shell .icon-btn:active,#wiki-shell .btn:active,#wiki-shell .chip:active{transform:translateY(1px)}#wiki-shell .wrap{max-width:1240px;margin:0 auto;padding:0 24px}#wiki-shell .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 18px;border-radius:8px;font-size:13.5px;font-weight:600;border:1px solid transparent;transition:background-color .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease);white-space:nowrap}#wiki-shell .btn svg{width:16px;height:16px}#wiki-shell .btn-gold{background:var(--gold);color:#15130b;border-color:var(--gold)}#wiki-shell .btn-gold:hover{background:#dfbb4b}#wiki-shell .btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}#wiki-shell .btn-ghost:hover{border-color:var(--line-strong)}#wiki-shell .section{padding:44px 0 0}#wiki-shell .sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 16px}#wiki-shell .sec-head h2{font-family:var(--serif);font-size:26px;font-weight:600;margin:0;color:#fff;letter-spacing:-.01em}#wiki-shell .sec-head .rule{flex:1;height:1px;background:var(--line);align-self:center}#wiki-shell .sec-head .more{font-size:13px;color:var(--gold);white-space:nowrap}#wiki-shell .sec-head .more:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .sec-head .count{font-size:12px;color:var(--faint);font-family:ui-monospace,monospace;white-space:nowrap}#wiki-shell .crumbs{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--faint);padding:20px 0 0;flex-wrap:wrap}#wiki-shell .crumbs a:hover{color:var(--gold)}#wiki-shell .crumbs .sep{opacity:.55}#wiki-shell .crumbs .here{color:var(--muted)}#wiki-shell .page-head{padding:16px 0 20px;border-bottom:1px solid var(--line)}#wiki-shell .page-head h1{font-family:var(--serif);font-size:clamp(32px,4vw,44px);margin:0 0 6px;line-height:1.1;color:#fff;font-weight:600;letter-spacing:-.015em}#wiki-shell .page-head p{margin:0;color:var(--muted);max-width:660px;font-size:14.5px}#wiki-shell .hero{padding:52px 0 52px;border-bottom:1px solid var(--line)}#wiki-shell .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;align-items:center}#wiki-shell .hero h1{font-family:var(--serif);font-size:clamp(40px,5.2vw,60px);line-height:1.05;font-weight:600;margin:0 0 16px;letter-spacing:-.022em;color:#fff}#wiki-shell .hero h1 span{color:var(--gold);white-space:nowrap}#wiki-shell .hero .lead{max-width:48ch;color:var(--muted);font-size:16.5px;line-height:1.6;margin:0 0 26px}#wiki-shell .hero-actions{display:flex;gap:10px;flex-wrap:wrap}#wiki-shell .hero-search{flex:1;min-width:240px;display:flex;align-items:center;gap:10px;height:46px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:14px;text-align:left;transition:border-color .16s var(--ease),color .16s var(--ease)}#wiki-shell .hero-search:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .hero-search svg{width:16px;height:16px;flex-shrink:0}#wiki-shell .hero-search .hs-text{flex:1}#wiki-shell .hero-stats{display:flex;gap:0;margin-top:30px;flex-wrap:wrap}#wiki-shell .hero-stats .st{padding:0 24px;border-left:1px solid var(--line);font-size:12px;color:var(--muted)}#wiki-shell .hero-stats .st:first-child{padding-left:0;border-left:0}#wiki-shell .hero-stats .st b{display:block;font-family:var(--serif);font-size:26px;color:#fff;line-height:1.2;font-weight:500;font-variant-numeric:tabular-nums}#wiki-shell .hero-stats .st b.gold{color:var(--gold)}#wiki-shell .plate{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;transition:border-color .16s var(--ease)}#wiki-shell .plate:hover{border-color:var(--line-strong)}#wiki-shell .plate .plate-art{position:relative;background:var(--raised);overflow:hidden}#wiki-shell .plate .plate-art img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}#wiki-shell .plate .plate-cap{display:flex;align-items:flex-start;gap:14px;padding:14px 16px 16px}#wiki-shell .plate .plate-code{font-size:12px;color:var(--gold);padding-top:4px;white-space:nowrap}#wiki-shell .plate .plate-text{flex:1;min-width:0}#wiki-shell .plate .plate-kicker{font-size:12.5px;color:var(--muted);margin-bottom:2px}#wiki-shell .plate .plate-title{font-family:var(--serif);font-size:23px;font-weight:600;color:#fff;line-height:1.15;letter-spacing:-.01em}#wiki-shell .plate:hover .plate-title{color:var(--gold)}#wiki-shell .plate .plate-quote{font-size:13px;color:var(--muted);line-height:1.5;margin:5px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .plate .plate-go{font-size:12.5px;color:var(--gold);white-space:nowrap;padding-top:5px;display:inline-flex;align-items:center;gap:5px}#wiki-shell .portal-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:1px solid var(--line)}#wiki-shell .portal-row{display:flex;align-items:baseline;gap:14px;min-width:0;padding:14px 0;border-bottom:1px solid var(--line-soft);transition:background-color .16s var(--ease)}#wiki-shell .portal-row:hover .p-name{color:var(--gold)}#wiki-shell .portal-row .p-vol{font-size:12px;color:var(--faint);width:22px;flex-shrink:0}#wiki-shell .portal-row .p-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}#wiki-shell .portal-row .p-name{font-family:var(--serif);font-size:20px;font-weight:600;color:#fff;line-height:1.25;transition:color .16s var(--ease)}#wiki-shell .portal-row .p-desc{font-size:13px;color:var(--muted)}#wiki-shell .portal-row .p-samples{font-size:12px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}#wiki-shell .portal-row .p-count{font-size:12px;color:var(--faint);white-space:nowrap;flex-shrink:0}#wiki-shell .home-cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:52px;align-items:start;margin-top:40px}#wiki-shell .home-cols > *{min-width:0}#wiki-shell .feat-wide{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;transition:border-color .16s var(--ease)}#wiki-shell .feat-wide:hover{border-color:var(--line-strong)}#wiki-shell .feat-wide .fw-art{background:var(--raised);overflow:hidden}#wiki-shell .feat-wide .fw-art img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 35%}#wiki-shell .feat-wide .fw-cap{padding:14px 16px 16px}#wiki-shell .feat-wide .fw-kicker{font-size:12.5px;color:var(--muted);margin-bottom:2px}#wiki-shell .feat-wide .fw-title{font-family:var(--serif);font-size:23px;font-weight:600;color:#fff;line-height:1.2}#wiki-shell .feat-wide:hover .fw-title{color:var(--gold)}#wiki-shell .feat-wide .fw-text{font-size:13px;color:var(--muted);line-height:1.55;margin:6px 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .feat-wide .fw-go{font-size:12.5px;color:var(--gold)}#wiki-shell .feat-list{margin-top:8px}#wiki-shell .feat-list a{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:15px}#wiki-shell .feat-list a:first-child{border-top:1px solid var(--line-soft)}#wiki-shell .feat-list .code{font-size:12px;color:var(--faint);width:38px;flex-shrink:0}#wiki-shell .feat-list .t{font-family:var(--serif);font-size:17px;font-weight:500;color:var(--ink);flex:1;min-width:0;transition:color .16s var(--ease)}#wiki-shell .feat-list a:hover .t{color:var(--gold)}#wiki-shell .feat-list .k{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .recent-list{border-top:1px solid var(--line)}#wiki-shell .recent-row{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .recent-row .date{font-size:12px;color:var(--faint);width:88px;flex-shrink:0;white-space:nowrap}#wiki-shell .recent-row .t{font-size:14px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text);transition:color .16s var(--ease)}#wiki-shell .recent-row:hover .t{color:var(--gold)}#wiki-shell .recent-row .k{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .recent-more{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;color:var(--gold)}#wiki-shell .recent-more:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .index-card{margin-top:34px;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:20px 22px}#wiki-shell .index-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}#wiki-shell .index-head h3{font-family:var(--serif);font-size:21px;margin:0;color:#fff;font-weight:600}#wiki-shell .index-head a{margin-left:auto;font-size:13px;color:var(--gold)}#wiki-shell .index-head a:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .index-card p{margin:4px 0 14px;font-size:13px;color:var(--muted)}#wiki-shell .letters{display:flex;flex-wrap:wrap;gap:2px}#wiki-shell .letters a{min-width:32px;height:32px;padding:0 6px;display:inline-flex;align-items:center;justify-content:center;border-radius:6px;color:var(--muted);font-size:13px;font-weight:500;transition:color .16s var(--ease),background-color .16s var(--ease)}#wiki-shell .letters a:hover{color:var(--gold);background:var(--raised)}#wiki-shell .letters a.dis{opacity:.25;pointer-events:none}#wiki-shell .list-tools{display:flex;flex-wrap:wrap;align-items:center;gap:2px;padding:16px 0 18px}#wiki-shell .letter-btn{min-width:34px;height:34px;padding:0 8px;display:inline-flex;align-items:center;justify-content:center;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);font-size:13px;font-weight:500;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .letter-btn:hover{color:var(--ink)}#wiki-shell .letter-btn.on{color:var(--gold);border-bottom-color:var(--gold)}#wiki-shell .letter-btn:disabled{opacity:.28;cursor:default}#wiki-shell .letter-btn .n{display:none}#wiki-shell .entry-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:1px solid var(--line);padding-bottom:56px;align-content:start}#wiki-shell .entry-row{display:flex;align-items:center;gap:14px;min-width:0;padding:12px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .entry-row .ec-code{font-size:12px;color:var(--faint);width:38px;flex-shrink:0}#wiki-shell .entry-row .ec-body{flex:1;min-width:0}#wiki-shell .entry-row .ec-title{display:block;font-family:var(--serif);font-size:17.5px;font-weight:500;color:var(--ink);line-height:1.3;transition:color .16s var(--ease)}#wiki-shell .entry-row:hover .ec-title{color:var(--gold)}#wiki-shell .entry-row .ec-meta{display:block;font-size:12.5px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}#wiki-shell .entry-row .ec-thumb{width:36px;height:46px;border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--raised);flex-shrink:0}#wiki-shell .entry-row .ec-thumb.wide{width:64px;height:40px}#wiki-shell .entry-row .ec-thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .empty{padding:48px 0;text-align:center;color:var(--muted);font-size:14px}#wiki-shell .media-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:56px}#wiki-shell .media-tile{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:pointer;transition:border-color .16s var(--ease)}#wiki-shell .media-tile:hover{border-color:var(--line-strong)}#wiki-shell .media-tile:focus-visible{outline-offset:2px}#wiki-shell .media-tile img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--raised)}#wiki-shell .media-tile .mt-label{padding:8px 10px;font-size:12.5px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1px solid var(--line-soft)}#wiki-shell .media-tile:hover .mt-label{color:var(--gold)}#wiki-shell .entry-hero{padding:18px 0 0}#wiki-shell .entry-hero .ref{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);margin-bottom:8px;flex-wrap:wrap}#wiki-shell .entry-hero .ref .code{color:var(--gold)}#wiki-shell .entry-hero .ref .dot{width:3px;height:3px;border-radius:50%;background:var(--faint)}#wiki-shell .entry-hero h1{font-family:var(--serif);font-size:clamp(38px,4.8vw,56px);line-height:1.05;margin:0 0 8px;color:#fff;letter-spacing:-.02em;font-weight:600}#wiki-shell .entry-hero .sub{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap}#wiki-shell .entry-hero .sub .dot{width:3px;height:3px;border-radius:50%;background:var(--faint)}#wiki-shell .entry-rule{height:4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:20px}#wiki-shell .wiki-grid{display:grid;grid-template-columns:160px minmax(0,1fr) 300px;grid-template-areas:"toc main info";gap:40px;align-items:start;padding:30px 0 64px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr) 300px;grid-template-areas:"main info"}#wiki-shell .article.story{max-width:none}#wiki-shell .toc{grid-area:toc;position:sticky;top:92px}#wiki-shell .toc .toc-title{font-size:12px;color:var(--faint);margin-bottom:8px;padding-left:12px}#wiki-shell .toc a{display:block;padding:6px 12px;font-size:13px;color:var(--muted);border-left:1px solid var(--line);transition:color .16s var(--ease),border-color .16s var(--ease),background-color .16s var(--ease);line-height:1.4}#wiki-shell .toc a:hover{color:var(--ink)}#wiki-shell .toc a.on{color:var(--gold);border-left-color:var(--gold);background:var(--surface)}#wiki-shell .article{grid-area:main;min-width:0;max-width:70ch}#wiki-shell .article section{margin-bottom:36px;scroll-margin-top:92px}#wiki-shell .article h2{font-family:var(--serif);font-size:23px;color:#fff;font-weight:600;margin:0 0 12px;letter-spacing:-.01em;display:flex;align-items:center;gap:12px}#wiki-shell .article h2::after{content:"";flex:1;height:1px;background:var(--line)}#wiki-shell .article p{margin:0 0 14px;color:var(--text);font-size:16px;line-height:1.75;white-space:pre-line}#wiki-shell .article .lead{font-size:17px;color:var(--ink);line-height:1.7}#wiki-shell .article a.wl{color:var(--gold);border-bottom:1px solid var(--gold-line)}#wiki-shell .quote-box{margin:0;padding:18px 0 16px;border-top:1px solid var(--gold-line);border-bottom:1px solid var(--line)}#wiki-shell .quote-box p{font-family:var(--serif);font-size:20px;line-height:1.55;color:var(--ink);margin:0;white-space:pre-line}#wiki-shell .quote-box .who{margin-top:10px;font-family:var(--sans);font-size:12.5px;color:var(--faint)}#wiki-shell .placeholder-box{padding:16px 18px;border:1px dashed var(--line-strong);border-radius:8px;color:var(--muted);font-size:14px;line-height:1.65}#wiki-shell .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}#wiki-shell .gallery-item{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:zoom-in;transition:border-color .16s var(--ease)}#wiki-shell .gallery-item:hover{border-color:var(--line-strong)}#wiki-shell .gallery-item img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;background:var(--raised)}#wiki-shell .gallery-item.wide{grid-column:1 / -1}#wiki-shell .gallery-item.wide img{aspect-ratio:21/9}#wiki-shell .gallery-item figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line-soft)}#wiki-shell .gallery-item figcaption .zoom{color:var(--faint);font-size:12px;white-space:nowrap}#wiki-shell .gallery-item:hover figcaption .zoom{color:var(--gold)}#wiki-shell .rel-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}#wiki-shell .rel-card{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .rel-card .thumb{width:36px;height:36px;border-radius:4px;overflow:hidden;background:var(--raised);border:1px solid var(--line);flex-shrink:0;display:grid;place-items:center;color:var(--faint);font-family:var(--serif);font-size:15px}#wiki-shell .rel-card .thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .rel-card .rt{display:block;font-family:var(--serif);font-size:16px;font-weight:500;color:var(--ink);line-height:1.3;transition:color .16s var(--ease)}#wiki-shell .rel-card:hover .rt{color:var(--gold)}#wiki-shell .rel-card .rs{display:block;font-size:12.5px;color:var(--faint);margin-top:1px}#wiki-shell .backlink-list{display:flex;flex-wrap:wrap;gap:4px 18px}#wiki-shell .backlink-list a{font-size:14px;color:var(--text);border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .backlink-list a:hover{color:var(--gold);border-bottom-color:var(--gold-line)}#wiki-shell .backlink-list a .k{font-size:12px;color:var(--faint);margin-left:6px}#wiki-shell .muted-line{color:var(--faint);font-size:13.5px;font-style:normal;margin:0}#wiki-shell .story-body{margin-bottom:36px}#wiki-shell .story-body > p{max-width:68ch;margin:0 0 20px;font-size:17px;line-height:1.8;color:var(--text);white-space:pre-line}#wiki-shell .story-body > p:first-child{font-size:18px;color:var(--ink);line-height:1.72}#wiki-shell .story-body h3.story-h{font-family:var(--serif);font-size:23px;color:#fff;font-weight:600;margin:28px 0 12px}#wiki-shell .story-strip{display:grid;gap:10px;margin:0 0 24px;align-items:start}#wiki-shell .story-strip.count-1{grid-template-columns:minmax(0,1fr)}#wiki-shell .story-strip.count-2{grid-template-columns:repeat(2,minmax(0,1fr))}#wiki-shell .story-strip.count-3{grid-template-columns:repeat(3,minmax(0,1fr))}#wiki-shell .story-strip.count-4{grid-template-columns:repeat(4,minmax(0,1fr))}#wiki-shell .story-figure{position:relative;margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:zoom-in;transition:border-color .16s var(--ease)}#wiki-shell .story-figure:hover{border-color:var(--line-strong)}#wiki-shell .story-figure img{display:block;width:100%;height:auto}#wiki-shell .story-figure .sf-zoom{position:absolute;right:8px;bottom:8px;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;background:rgba(9,11,16,.84);border:1px solid var(--line);color:var(--text);opacity:0;transition:opacity .16s var(--ease)}#wiki-shell .story-figure:hover .sf-zoom,#wiki-shell .story-figure:focus-visible .sf-zoom{opacity:1}#wiki-shell .article span.wl.missing{color:var(--text);border-bottom:1px dotted var(--line-strong)}#wiki-shell .rail-block{padding:12px 16px 8px;border-bottom:1px solid var(--line-soft)}#wiki-shell .rail-title{font-size:12px;color:var(--faint);margin-bottom:4px}#wiki-shell .rail-link{display:flex;align-items:baseline;gap:8px;padding:7px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px;color:var(--text);transition:color .16s var(--ease)}#wiki-shell .rail-link:last-child{border-bottom:0}#wiki-shell .rail-link:hover{color:var(--gold)}#wiki-shell .rail-link .rail-code{font-size:12px;color:var(--faint);width:36px;flex-shrink:0}#wiki-shell .rail-link .rail-name{font-family:var(--serif);font-size:15px;font-weight:500;flex:1;min-width:0}#wiki-shell .rail-link .rail-type{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .article-footer{border-top:1px solid var(--line);padding-top:14px;margin-top:4px;display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--faint)}#wiki-shell .article-footer b{color:var(--muted);font-weight:500}#wiki-shell .infobox{grid-area:info;position:sticky;top:92px;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}#wiki-shell .ib-art{position:relative;background:var(--raised);border-bottom:1px solid var(--line);cursor:zoom-in}#wiki-shell .ib-art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 18%}#wiki-shell .ib-art .zoom-hint{position:absolute;right:10px;bottom:10px;font-size:11.5px;padding:3px 8px;border-radius:4px;background:rgba(9,11,16,.86);border:1px solid var(--line);color:var(--text);display:flex;align-items:center;gap:5px}#wiki-shell .ib-art .zoom-hint svg{width:12px;height:12px;color:var(--muted)}#wiki-shell .ib-head{padding:14px 16px 12px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-head .k{font-size:12px;color:var(--muted);margin-bottom:3px}#wiki-shell .ib-head h3{font-family:var(--serif);font-size:21px;margin:0;color:#fff;line-height:1.2;font-weight:600}#wiki-shell .ib-head .s{font-size:13px;color:var(--muted);margin-top:2px}#wiki-shell .ib-facts{padding:4px 16px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-fact{display:flex;justify-content:space-between;gap:12px;padding:8px 0;font-size:13px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-fact:last-child{border-bottom:0}#wiki-shell .ib-fact .fk{color:var(--faint);flex-shrink:0}#wiki-shell .ib-fact .fv{color:var(--ink);text-align:right;font-weight:500}#wiki-shell .ib-tags{padding:10px 16px 12px;display:flex;flex-wrap:wrap;gap:4px 12px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-tags a{font-size:12.5px;color:var(--muted);transition:color .16s var(--ease)}#wiki-shell .ib-tags a:hover{color:var(--gold)}#wiki-shell .ib-cta{padding:12px 16px 14px;display:flex;flex-direction:column;gap:8px}#wiki-shell .ib-btn{display:flex;align-items:center;justify-content:center;gap:8px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--raised);color:var(--ink);font-size:13px;font-weight:500;transition:border-color .16s var(--ease),color .16s var(--ease),background-color .16s var(--ease);width:100%}#wiki-shell .ib-btn:hover{border-color:var(--line-strong)}#wiki-shell .ib-btn.gold{background:var(--gold);border-color:var(--gold);color:#15130b;font-weight:600}#wiki-shell .ib-btn.gold:hover{background:#dfbb4b}#wiki-shell .ib-btn svg{width:14px;height:14px}#wiki-shell .search-overlay{position:fixed;inset:0;z-index:120;display:flex;justify-content:center;align-items:flex-start;padding:8vh 18px 24px;background:rgba(5,7,11,.8);backdrop-filter:blur(6px)}#wiki-shell .search-panel{width:min(760px,100%);max-height:84vh;display:flex;flex-direction:column;border-radius:12px;border:1px solid var(--line);background:var(--canvas);box-shadow:0 32px 70px -18px rgba(0,0,0,.9);overflow:hidden}#wiki-shell .search-top{display:flex;align-items:center;gap:12px;padding:0 16px;height:60px;border-bottom:1px solid var(--line);background:var(--surface)}#wiki-shell .search-top svg.s-ico{width:17px;height:17px;color:var(--muted);flex-shrink:0}#wiki-shell .search-top input{flex:1;background:none;border:0;outline:0;color:#fff;font-size:16px;font-family:inherit}#wiki-shell .search-top input::placeholder{color:var(--faint)}#wiki-shell .search-close{display:inline-flex;align-items:center;gap:5px;background:none;border:0;color:var(--faint);font-size:12px;padding:4px}#wiki-shell .search-close:hover{color:var(--ink)}#wiki-shell .search-chips{display:flex;gap:4px;padding:10px 14px;border-bottom:1px solid var(--line-soft);overflow-x:auto;flex-shrink:0}#wiki-shell .search-chips::-webkit-scrollbar{display:none}#wiki-shell .chip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 10px;border-radius:6px;border:1px solid transparent;background:transparent;color:var(--muted);font-size:12.5px;white-space:nowrap;transition:color .16s var(--ease),background-color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .chip:hover{color:var(--ink);background:var(--surface)}#wiki-shell .chip.on{color:var(--ink);background:var(--raised);border-color:var(--line)}#wiki-shell .chip .n{color:var(--faint);font-size:12px;font-variant-numeric:tabular-nums}#wiki-shell .search-results{overflow-y:auto;padding:6px 8px 8px;flex:1;min-height:120px}#wiki-shell .sr-group-label{font-size:12px;color:var(--faint);padding:12px 10px 4px;display:flex;justify-content:space-between;gap:12px}#wiki-shell .sr-item{display:flex;gap:12px;padding:10px;border-radius:8px;border:1px solid transparent;cursor:pointer;transition:background-color .12s var(--ease),border-color .12s var(--ease)}#wiki-shell .sr-item:hover,#wiki-shell .sr-item.active{background:var(--surface);border-color:var(--line)}#wiki-shell .sr-thumb{width:44px;height:44px;border-radius:6px;overflow:hidden;background:var(--raised);border:1px solid var(--line);flex-shrink:0;display:grid;place-items:center;color:var(--faint);font-family:var(--serif);font-size:17px}#wiki-shell .sr-thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .sr-body{flex:1;min-width:0}#wiki-shell .sr-line{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}#wiki-shell .sr-title{font-family:var(--serif);font-size:17px;color:var(--ink);font-weight:600;line-height:1.25}#wiki-shell .sr-item:hover .sr-title,#wiki-shell .sr-item.active .sr-title{color:var(--gold)}#wiki-shell .sr-type{font-size:12px;color:var(--faint)}#wiki-shell .sr-sub{font-size:12.5px;color:var(--faint);margin-top:1px}#wiki-shell .sr-snippet{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .sr-tags{display:flex;gap:8px;margin-top:4px;flex-wrap:wrap}#wiki-shell .sr-tags span{font-size:12px;color:var(--faint)}#wiki-shell .sr-enter{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap;opacity:0;transition:opacity .12s var(--ease)}#wiki-shell .sr-item.active .sr-enter{opacity:1;color:var(--gold)}#wiki-shell .search-empty{padding:36px 16px;text-align:center}#wiki-shell .search-empty h4{font-family:var(--serif);font-size:21px;color:#fff;margin:0 0 6px;font-weight:600}#wiki-shell .search-empty p{font-size:13.5px;color:var(--muted);margin:0 0 14px}#wiki-shell .search-empty .sug{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}#wiki-shell .search-foot{display:flex;align-items:center;gap:16px;padding:8px 14px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--faint);flex-shrink:0;background:var(--surface);flex-wrap:wrap}#wiki-shell .search-foot span{display:inline-flex;align-items:center;gap:5px}#wiki-shell .lightbox{position:fixed;inset:0;z-index:200;background:rgba(4,6,10,.95);backdrop-filter:blur(5px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px}#wiki-shell .lightbox img{max-width:min(1100px,92vw);max-height:80vh;object-fit:contain;border-radius:6px;border:1px solid var(--line)}#wiki-shell .lightbox .lb-cap{margin-top:14px;font-size:13px;color:var(--muted);text-align:center;max-width:700px}#wiki-shell .lightbox .lb-x{position:absolute;top:18px;right:20px;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;line-height:1}#wiki-shell .lightbox .lb-x:hover{border-color:var(--line-strong);color:var(--gold)}#wiki-shell footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--faint);font-size:12.5px}#wiki-shell footer .foot-in{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}#wiki-shell footer b{color:var(--muted);font-weight:500}@media (max-width:1080px){#wiki-shell .nav{display:none}#wiki-shell .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:36px}#wiki-shell .wiki-grid{grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"main info" "toc toc";gap:28px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"main info"}#wiki-shell .toc{position:static;display:flex;flex-wrap:wrap;gap:4px;order:3}#wiki-shell .toc .toc-title{display:none}#wiki-shell .toc a{border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:12.5px}#wiki-shell .toc a:hover{border-color:var(--line-strong)}#wiki-shell .toc a.on{border-color:var(--gold-line);background:var(--surface)}#wiki-shell .infobox{position:static}#wiki-shell .article{max-width:none}#wiki-shell .media-grid{grid-template-columns:repeat(3,1fr)}}@media (max-width:860px){#wiki-shell .hero-grid{grid-template-columns:1fr;gap:32px}#wiki-shell .hero{padding:36px 0 36px}#wiki-shell .plate{max-width:460px}#wiki-shell .home-cols{grid-template-columns:minmax(0,1fr);gap:36px}#wiki-shell .portal-list{column-gap:32px}#wiki-shell .entry-list{column-gap:32px}#wiki-shell .fw-cap,#wiki-shell .feat-wide,#wiki-shell .feat-list,#wiki-shell .feat-list a{min-width:0}#wiki-shell .search-trigger .label{min-width:0}}@media (max-width:680px){#wiki-shell .wrap{padding:0 16px}#wiki-shell .topbar-in{padding:0 16px;gap:10px;height:62px}#wiki-shell .brand .name{font-size:18px}#wiki-shell .search-trigger{width:40px;padding:0;justify-content:center}#wiki-shell .search-trigger .label,#wiki-shell .search-trigger kbd{display:none}#wiki-shell .icon-btn{width:40px;padding:0;justify-content:center}#wiki-shell .icon-btn span{display:none}#wiki-shell .hero h1{font-size:38px}#wiki-shell .hero .lead{font-size:15.5px}#wiki-shell .hero-actions{flex-direction:column;align-items:stretch}#wiki-shell .hero-search{min-width:0}#wiki-shell .hero-stats{gap:0}#wiki-shell .hero-stats .st{padding:0 16px}#wiki-shell .hero-stats .st b{font-size:22px}#wiki-shell .portal-list{grid-template-columns:minmax(0,1fr)}#wiki-shell .portal-row{padding:14px 0}#wiki-shell .portal-row .p-vol{width:20px}#wiki-shell .entry-list{grid-template-columns:minmax(0,1fr)}#wiki-shell .media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#wiki-shell .wiki-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"info" "toc" "main";gap:22px;padding-top:20px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "info"}#wiki-shell .ib-art img{aspect-ratio:16/10;object-position:center 20%}#wiki-shell .story-body > p{font-size:16px}#wiki-shell .story-body > p:first-child{font-size:16.5px}#wiki-shell .story-strip.count-3,#wiki-shell .story-strip.count-4{grid-template-columns:repeat(2,minmax(0,1fr))}#wiki-shell .gallery-grid,#wiki-shell .rel-grid{grid-template-columns:1fr}#wiki-shell .article p{font-size:15.5px}#wiki-shell .letters a{min-width:44px;height:44px}#wiki-shell .letter-btn{min-width:44px;height:44px}#wiki-shell .chip{min-height:44px}#wiki-shell .search-overlay{padding:0;align-items:stretch}#wiki-shell .search-panel{max-height:100vh;height:100%;width:100%;border-radius:0;border-left:0;border-right:0;border-top:0;border-bottom:0}#wiki-shell .sr-enter{display:none}#wiki-shell .recent-row{flex-wrap:wrap;row-gap:0}#wiki-shell .recent-row .date{width:80px}#wiki-shell .recent-row .k{margin-left:92px}}@media (prefers-reduced-motion:reduce){#wiki-shell{scroll-behavior:auto}#wiki-shell *,#wiki-shell *::before,#wiki-shell *::after{transition:none !important;animation:none !important}}
+</style>
+<style id="wiki-fix">
+#wiki-shell .topbar-in{max-width:1440px;padding:0 20px;gap:14px}
+#wiki-shell .brand{min-width:0}
+#wiki-shell .nav{margin-left:0;gap:0;min-width:0}
+#wiki-shell .nav a{padding:7px 7px;font-size:13px;white-space:nowrap}
+#wiki-shell .search-trigger .label{min-width:88px}
+#wiki-shell .icon-btn{padding:0 9px}
+#wiki-shell .top-actions{gap:6px;flex-shrink:0}
+#wiki-shell .lang-switch{display:flex;height:38px;border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden;flex-shrink:0}
+#wiki-shell .lang-switch button{border:0;background:transparent;color:var(--muted);font-size:12px;font-weight:600;padding:0 8px}
+#wiki-shell .lang-switch button.on{background:var(--raised);color:var(--gold)}
+@media (max-width:1180px){#wiki-shell #randomBtn{display:none}#wiki-shell .search-trigger .label{min-width:0}}
+@media (max-width:1080px){#wiki-shell .nav{display:flex;order:3;flex:0 0 100%;overflow-x:auto;scrollbar-width:none;padding-top:4px;border-top:1px solid var(--line-soft)}#wiki-shell .topbar-in{flex-wrap:wrap;height:auto;row-gap:6px;padding-top:6px;padding-bottom:6px}#wiki-shell .brand{order:1}#wiki-shell .top-actions{order:2;margin-left:auto}}@media (max-width:900px){#wiki-shell .nav{display:flex;overflow-x:auto;scrollbar-width:none}#wiki-shell .nav::-webkit-scrollbar{display:none}#wiki-shell .topbar-in{flex-wrap:wrap;height:auto;row-gap:6px;padding-top:6px;padding-bottom:6px}#wiki-shell .brand{order:1}#wiki-shell .top-actions{order:2;margin-left:auto}#wiki-shell .nav{order:3;flex:0 0 100%;padding-top:4px;border-top:1px solid var(--line-soft)}#wiki-shell .nav a{padding:7px 8px;font-size:12.5px}#wiki-shell .search-trigger .label,#wiki-shell .search-trigger kbd{display:none}#wiki-shell .search-trigger{width:40px;padding:0;justify-content:center}}
+@media (max-width:680px){#wiki-shell .topbar-in{padding:0 14px;gap:8px}#wiki-shell .brand .name{font-size:17px}#wiki-shell .brand .eyebrow{font-size:10px}#wiki-shell .top-actions{gap:4px}#wiki-shell .top-actions .icon-btn[href="status.html"]{display:none}#wiki-shell .icon-btn{width:38px;height:38px;padding:0;justify-content:center}#wiki-shell .icon-btn span{display:none}#wiki-shell .lang-switch{height:38px}#wiki-shell .lang-switch button{padding:0 6px}}
+</style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-gold/20 selection:text-gold">
+<div id="wiki-shell">
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="#/" aria-label="Silver Palace Archive, home">
+      <span class="eyebrow" data-i18n="header.eyebrow">Archivio ufficiale</span>
+      <span class="name">Silver Palace <em>Archive</em></span>
+    </a>
+    <nav class="nav" id="mainNav" aria-label="Portali"></nav>
+    <div class="top-actions">
+      <button type="button" class="search-trigger" id="searchTrigger" aria-label="Cerca in tutto l'archivio">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+        <span class="label">Cerca</span><kbd>/</kbd>
+      </button>
+      <button type="button" class="icon-btn" id="randomBtn" title="Voce casuale" aria-label="Voce casuale">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>
+        <span>Voce casuale</span>
+      </button>
+      <div class="lang-switch" role="group" aria-label="Lingua">
+        <button type="button" id="w-lang-it" data-w-lang="it" aria-pressed="true">IT</button>
+        <button type="button" id="w-lang-en" data-w-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <button type="button" class="icon-btn" id="wiki-whatsnew" title="Novità" aria-label="Novità">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3L4 14h7l-1 7 9-11h-7l1-7z"/></svg>
+        <span>Novità</span>
+      </button>
+      <a class="icon-btn" href="status.html" title="Stato archivio e drift del vault" aria-label="Stato archivio">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 100-18 9 9 0 000 18zM8.5 12.5l2.5 2.5 4.5-5"/></svg>
+        <span>Stato</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="app"></main>
+
+<footer id="wikiFooter">
+  <div class="wrap foot-in">
+    <span><b>Silver Palace Archive</b> — archivio wiki del vault SPVault.</span>
+    <span>Dati dal vault SPVault · sito statico, nessuna scrittura sul vault</span>
+  </div>
+</footer>
+
+<!-- ricerca globale -->
+<div class="search-overlay hidden" id="searchOverlay" role="dialog" aria-modal="true" aria-label="Ricerca globale">
+  <div class="search-panel">
+    <div class="search-top">
+      <svg class="s-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+      <input id="searchInput" type="text" autocomplete="off" spellcheck="false" placeholder="Cerca nell'archivio" aria-label="Cerca nell'archivio">
+      <button type="button" class="search-close" id="searchClose" aria-label="Chiudi ricerca"><kbd>Esc</kbd></button>
+    </div>
+    <div class="search-chips" id="searchChips"></div>
+    <div class="search-results" id="searchResults" role="listbox" aria-label="Risultati della ricerca"></div>
+    <div class="search-foot">
+      <span><kbd>↑</kbd><kbd>↓</kbd> scorri</span>
+      <span><kbd>Invio</kbd> apri</span>
+      <span><kbd>Esc</kbd> chiudi</span>
+      <span style="margin-left:auto">Indice locale generato dal vault</span>
+    </div>
+  </div>
+</div>
+
+<!-- lightbox -->
+<div class="lightbox hidden" id="wLightbox" role="dialog" aria-modal="true" aria-label="Immagine ingrandita">
+  <button type="button" class="lb-x" id="lbClose" aria-label="Chiudi">×</button>
+  <img id="lbImg" src="" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+</div>
+
 
   <!-- ================= TOP NAVIGATION (CENTERED LUXURY NOIR HEADER) ================= -->
-  <header class="border-b border-border bg-canvas sticky top-0 z-30">
+  <header id="legacy-header" class="hidden border-b border-border bg-canvas sticky top-0 z-30">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 pt-3 pb-2 sm:pt-4 sm:pb-3">
 
       <!-- Primo schermo: brand e registro a sinistra, utility in fondo a destra -->
@@ -297,7 +391,7 @@
   </header>
 
   <!-- ================= MAIN CONTENT ================= -->
-  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+  <main id="legacy-main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
 
     <!-- ================= VIEW 1: CHARACTERS (PROFESSIONAL GACHA ROSTER) ================= -->
     <section id="view-characters" class="space-y-6">
@@ -2799,308 +2893,6 @@
     "date": "2026-12-09",
     "changed_at": "2026-12-09",
     "source_file": "Concetti Chiave/Silverium.md"
-  },
-  {
-    "term": "The Adolescence Mystery",
-    "category": "Misteri",
-    "def_it": "Abiti pieni di balze, unghie dipinte in un tripudio di colori. Di giorno, l'adolescente sfoggia la propria spigolosità con sconsiderato abbandono, posando uno sguardo altezzoso su tutto ciò che la circonda a scuola, come se il mondo intero le stesse sotto i piedi.\nCala la notte e la piccola ribelle, indomita, stringe a sé una bambola silenziosa nel vuoto della sua stanza. Mamma e papà non sono in casa. E allora? Coniglietti, orsacchiotti e rose le fanno compagnia nel silenzio.\nNon ha paura. Non si sente sola. E domani, al risveglio, terrà la testa alta e continuerà la sua sfida aperta contro il mondo.",
-    "def_en": "Frilly dresses, nails painted in a riot of colours. By day, the adolescent girl flaunts her sharp edges with reckless abandon, casting a haughty gaze upon everything in the school, as though the whole world lies beneath her. Night falls, and the lawless little rebel clutches a silent doll in the emptiness of her room. Mummy and Daddy aren't home. So what? Little bunnies, teddy bears, and roses gather around her in the stillness. She isn't afraid. She isn't lonely. And when she wakes tomorrow, she'll hold her head high and continue her defiant war against the world.",
-    "tags": [
-      "cordelia"
-    ],
-    "link": "https://www.youtube.com/watch?v=RkB5i6PvwJ4",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Adolescence Mystery.md"
-  },
-  {
-    "term": "The Bloodbath Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero del bagno di sangue\n\nIl colore degli abiti indossati dai membri di Casata Flora è dettato rigorosamente dalla gerarchia. I bambini vestono di bianco, le fanciulle di rosa, mentre l'età adulta è contrassegnata da un rosso vivace. Eppure, esiste un segreto noto solo alla cerchia più ristretta: oltre al prestigioso rosso si cela un livello nascosto, quello del nero. Il nero rappresenta i loro peccati: è il colore del sangue ormai secco e sbiadito. Red Rose ha atteso e si è preparata per quel giorno per tutta la vita.",
-    "def_en": "The colour of the dresses worn by members of House Flora is strictly dictated by hierarchy. Children wear white, young maidens wear pink, and adulthood is marked in vibrant red. Yet there remains a secret known only to its innermost circles: beyond the esteemed red there lies a hidden echelon, that of black. Black represents their sins—the colour of dried, faded blood. Red Rose has waited and prepared for that day her entire life.",
-    "tags": [
-      "redrose",
-      "houseflora"
-    ],
-    "link": "https://www.youtube.com/watch?v=w66RUZvAPgM",
-    "date": "2026-12-18",
-    "changed_at": "2026-12-18",
-    "source_file": "Motives/The Bloodbath Mystery.md"
-  },
-  {
-    "term": "The Burning Stone Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero della pietra ardente\nIl peso di vivere una menzogna, il senso di colpa per essere sopravvissuti, il rimorso per un passo falso... Un cuore bruciato dall'odio si trasforma in pietra silenziosa. Impugna arma e spada, monta in sella a un destriero esausto e immergi il tuo corpo immortale nella lava dal calore rovente. Semi di conoscenza giacciono sopiti all'interno della pietra; dopo un incendio, l'erba torna a germogliare. Lascia che si apra un'ulteriore crepa, e la luce vi filtrerà attraverso.",
-    "def_en": "The strain of living a lie, the guilt of surviving, the remorse of one false step... A heart seared by hatred turns to silent stone. Take up gun and sword, mount a broken-down steed, and plunge your undying body into the lava of searing heat. Seeds of knowledge sleep within the stone; spring grass returns after wildfire. Let one more crack open, and light spills through.",
-    "tags": [
-      "cinderella"
-    ],
-    "link": "https://www.youtube.com/watch?v=CvIycOsxBM8",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Burning Stone Mystery.md"
-  },
-  {
-    "term": "The Chivalry Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero della cavalleria\n\nLa cavalleria, celebrata nei poemi epici, è ormai sbiadita; la reputazione dei cavalieri, d’altro canto, non si è ancora ripresa dopo l’incidente del dirigibile.\nProteggere i deboli: è forse un torto verso qualcuno? Servire la nobiltà: che ne è, allora, del popolo? La cavaliera dalle orecchie di coniglio affronta i pericoli che le si parano davanti, gestisce le crisi alla sua portata e non compie mai nulla che vada contro la propria coscienza.\n\nUn cuore puro... si rivela essere, a sorpresa, una forma di forza. La giovane donna che detiene il potere ha sentenziato: che sia lei a farsi portavoce degli ideali cavallereschi, finché non torneremo a credere, ancora una volta, nelle virtù dell’onestà, della gentilezza e del coraggio.",
-    "def_en": "The chivalry sung of in epics has grown faint, and the Knights' reputation has yet to recover since the airship incident. To protect the weak—does that do injustice to anyone? To serve the nobility—what then of the people? The knight with rabbit ears handles the dangers within her sight, confronts the crises within her reach, and does nothing that goes against her conscience. A guileless heart... turns out to be a strength as well. The young woman in a position of power said: let her become the representative of chivalric ideals, until we once again believe in the virtues of honesty, kindness, and courage.",
-    "tags": [
-      "gratia",
-      "queenassassination"
-    ],
-    "link": "https://www.youtube.com/watch?v=aR_OE6R1_gA",
-    "date": "2026-12-18",
-    "changed_at": "2026-12-18",
-    "source_file": "Motives/The Chivalry Mystery.md"
-  },
-  {
-    "term": "The Clever Tricks Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero dei trucchi ingegnosi\n\nLe faccende domestiche? Una ventata di fresca fragranza! I fiori di carta profumati sono molto più facili da curare di quelli veri. Le scartoffie? Tutto in perfetto ordine! Tieni a portata di mano l'essenziale per la settimana e riponi il resto in un armadio. Il tè del pomeriggio? Ogni giorno una novità! Fatti amica la pasticcera del quartiere: sarai la prima a poter assaggiare, gratuitamente, le sue ultime creazioni. Una brava domestica ottiene di più in meno tempo. E se ancora non dovesse bastare, il sorriso di Feys è il tocco finale.",
-    "def_en": "Housekeeping? A breath of fresh fragrance! Scented paper flowers are far easier to tend than real ones. Paperwork? All in perfect order! Keep this week's essentials to hand and tuck the rest away in a cupboard. Afternoon tea? Something new every day! Befriend the local confectioner and be first to sample their latest creations, free of charge. A good maid achieves more in less time. And if that still isn't quite enough, Feys's smile provides the finishing touch.",
-    "tags": [
-      "feys"
-    ],
-    "link": "https://www.youtube.com/watch?v=Ef-XmdduWok",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Clever Tricks Mystery.md"
-  },
-  {
-    "term": "The Curiosity Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero della curiosità\n\nPerché dopo la pioggia appare l’arcobaleno? Perché il cielo è azzurro? Perché il focolare scoppietta?\nI gattini circondano la fanciulla e miagolano. Hanno fame, oppure considerano Alf una creatura della loro stessa specie?\nIl sole splende e la fanciulla è indaffarata. La luce solare illumina ogni sorta di novità che lei desidera scoprire e imparare insieme al suo maestro.",
-    "def_en": "Why is there a rainbow after rain? Why is the sky blue? Why does the hearth roar? The kittens surround the maid and mew. Are they hungry, or are they treating Alf as their own kind? The sun is shining, and the maid is busy. The sun shines upon all sorts of novelties that the maid wants to experience and learn with her master.",
-    "tags": [
-      "alf"
-    ],
-    "link": "https://www.youtube.com/watch?v=_jgw-zHYyTw",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Curiosity Mystery.md"
-  },
-  {
-    "term": "The Daydream Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero del sogno a occhi aperti\n\nCynthia fece un sogno che riguardava sua cugina. Il Duca le disse che si trattava di un magnifico sogno di potere. La Contessa le disse che era un incantevole sogno legato ai vincoli di parentela. Un servitore stava accanto a sua cugina, stringendole il braccio. Un mantello la avvolgeva, attorcigliandosi attorno al suo collo.\n\nNel sogno, Cynthia radunò una legione di giocattoli e invocò cavalieri — incapaci anche solo di concepire il tradimento — affinché salvassero sua cugina... Poi si svegliò. Si scoprì che sua cugina era, in realtà, la porta d'accesso per tornare alla realtà.",
-    "def_en": "Cynthia had a dream about her cousin. The Duke told her it was a beautiful dream of power. The Countess told her it was a lovely dream of kinship. A servant stood beside her cousin, gripping her arm. A cape draped over her, coiling around her neck. In the dream, Cynthia rallied the toy legion and called upon knights who would never think of betrayal to save her cousin... She then awoke. It turned out her cousin was the very gateway back to reality.",
-    "tags": [
-      "queen",
-      "cynthia"
-    ],
-    "link": "https://www.youtube.com/watch?v=ooik-NFEYRY",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Daydream Mystery.md"
-  },
-  {
-    "term": "The Doppelganger Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero del sosia\n\nI fratelli detective formano una squadra perfetta. Basta uno sguardo o un gesto perché si scambino informazioni: marinare la scuola, lanciarsi in avventure, giocare a fare gli investigatori.\n\nUn tempo credevano che il legame di fiducia che li univa potesse durare per sempre, finché non è arrivato il giorno in cui lo specchio è diventato l'unico modo per vedere il volto dell'altro. Sui due lati del vetro, il riflesso e la sua fonte diventano, l'uno per l'altro, assistente, investigatore, causa ed effetto.",
-    "def_en": "The Detective siblings make a perfect team. A glance or a gesture is enough for them to exchange information—skipping class, going on adventures, playing detective games together. They once believed that their blood-bound trust could last forever, until the day came when the mirror became the only way to see the other's face. On either side of the glass, the reflection and its source each become the other's assistant, detective, cause, and effect.",
-    "tags": [
-      "detective",
-      "doppelganger"
-    ],
-    "link": "https://www.youtube.com/watch?v=X613mQHuQaA",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Doppelganger Mystery.md"
-  },
-  {
-    "term": "The Duplicity Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero della doppiezza\n\nUn bravo barista stringe amicizie, o è sulla buona strada per farlo.\nUn cocktail speciale, con i suoi 30 millilitri di alcol, è capace di sciogliere in fretta qualsiasi lingua; poi, non resta che stare a sentire: che si tratti di un miscuglio di verità e sciocchezze, o di un groviglio di inganni e onestà.\nIl barista non è un esperto nel distinguere le une dagli altri, ma conosce qualcuno che lo è. L'enigma è già sotto gli occhi, e Argos attende chi sarà in grado di risolverlo.",
-    "def_en": "A good bartender is either making friends, or on his way to making them. A special with 30 millilitres of alcohol can quickly loosen any tongue, then it's just a matter of listening afterwards, may it be a potpourri of truths and nonsense, or a jumble of deceit and honesty. The bartender is no expert at telling them apart, but he knows someone who is. The puzzle is already in sight, and Argos is waiting for the one who can solve it.",
-    "tags": [
-      "argos"
-    ],
-    "link": "https://www.youtube.com/watch?v=mmvOmNaBZAc",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Duplicity Mystery.md"
-  },
-  {
-    "term": "The Final Journey Mystery",
-    "category": "Misteri",
-    "def_it": "Il Mistero dell'ultimo viaggio\n\nEsprimi un desiderio. Desidera che le stelle non posino più il loro sguardo sulla terra con dolore.\nEsprimi un desiderio. Desidera che la lunga notte non inchiodi più gli eroi, uno dopo l’altro, alle loro lapidi.\nEsprimi un desiderio. Desidera che il fiume azzurro scorra all’indietro, che quei bambini continuino a credere in speranze, tanto vicine da poter essere afferrate quanto lontane, oltre ogni loro portata.\n\nTutto questo è il tuo compito.\nMa lo hai portato a termine?",
-    "def_en": "Make a wish. Wish that the stars no longer gaze upon the earth in sorrow. Make a wish. Wish that the long night no longer nails heroes, one by one, to their gravestones. Make a wish. Wish that the blue river flows backwards, that those children still believe in hopes both close at hand and far beyond their reach. All this is your charge. But have you fulfilled it?",
-    "tags": [
-      "bunsen"
-    ],
-    "link": "https://www.youtube.com/watch?v=8LuWP3_1xC4",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Final Journey Mystery.md"
-  },
-  {
-    "term": "The Flashbulb Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero del flash\nFotografa le prove.\nFotografa la scena del crimine. Fotografa le figure al centro della storia e le ombre sensazionali che proiettano. Le solite strade, l’ordinario e l’inaspettato, e tutti noi qui riuniti. E, naturalmente, fotografa la tua stessa espressione. Appare più felice di quanto avresti mai immaginato. Documenta tutto ciò che è reale. Usa le fotografie per opporti all’inesorabile scorrere del tempo. Quando il passato sarà svanito, portato via dal vento, il lampo del flash rimarrà: un faro di ricordi che brilla attraverso la distanza.",
-    "def_en": "Photograph the evidence.\nPhotograph the crime scene. Photograph the figures at the centre of the story, and the sensational shadows they cast. The same old streets, the ordinary and the unexpected, and all of us who are gathered here together. And, of course, photograph your own expression. It looks happier than you ever imagined. Document all that is real. Use photographs to stand against the relentless tide of time. When the past has drifted away on the wind, the camera's flash will remain—a lighthouse of memories, shining across the distance.",
-    "tags": [
-      "grimm"
-    ],
-    "link": "https://www.youtube.com/watch?v=d9UavBwEqYw",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Flashbulb Mystery.md"
-  },
-  {
-    "term": "The Formalism Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero del formalismo\n\nRapporti investigativi, verbali di interrogatorio, appunti sui casi. Un lavoro logorante e senza fine, al confronto del quale sradicare la criminalità dalle strade sembra quasi una passeggiata. Rendiconti finanziari, resoconti mensili, valutazioni per i bonus: un ciclo incessante, sostenuto da regole inflessibili e procedure puramente formali. Ma chi diavolo ha inventato tutto questo? È un enigma fatto di burocrazia che metterebbe in difficoltà persino l'ispettore più navigato.",
-    "def_en": "Investigation reports, interrogation logs, case notes. An endless drudgery that makes stamping out crime in the streets look easy by comparison. Financial statements, monthly reports, bonus evaluations produced in a ceaseless cycle, upheld by steadfast rules and superficial processes. Honestly, who on earth came up with it all? It's a riddle of red tape that could stump even the most seasoned of inspectors.",
-    "tags": [
-      "lorin"
-    ],
-    "link": "https://www.youtube.com/watch?v=qk5pR5im4cU",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Formalism Mystery.md"
-  },
-  {
-    "term": "The Heart Rate Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero del battito cardiaco\n\nRapido. Lento. Un battito mancato, o uno che martella con sempre maggiore intensità.\nUn battito accelerato era segno di pericolo; uno troppo lento, presagio di morte.\n\nLa ragazza, da sempre perseguitata dalla Morte in persona, aveva imparato fin dall'infanzia a scandire la propria esistenza al ritmo del suo battito cardiaco.\nEppure, dopo il ritorno di una certa persona, il suo cuore sembrava accelerare ogni volta che le era accanto. Ma perché? Dopotutto, il suo cuore non era nemmeno reale.",
-    "def_en": "Rapid. Slow. Skipping a beat, or pounding ever harder. A fast heartbeat signaled danger; too slow, and it meant death. The girl, long haunted by the Grim Reaper, had learned to live by the rhythm of her pulse since childhood. Yet after a certain someone returned, her heart seemed to quicken somehow in their presence. But why? After all, her heart wasn't even real.",
-    "tags": [
-      "firtho"
-    ],
-    "link": "https://www.youtube.com/watch?v=8jLgmoY1Z_A",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Heart Rate Mystery.md"
-  },
-  {
-    "term": "The Ivory Tower Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero della Ivory Tower\n\nGucia non si era mai interessata alle dinamiche di potere o alle sottili battaglie che si consumano negli ambienti di lavoro, né era mai riuscita a padroneggiare l'arte della retorica tipica del mondo degli affari. No, gli interessi di Gucia risiedevano altrove: nella vita non umana.\nUna forma di vita che non aveva bisogno né di denaro né di amici. Decise di raccogliere ulteriori informazioni, di documentare altri fenomeni di questo tipo, finché un giorno non Cfosse riuscita a comprendere la sofferenza umana attraverso ciò che umano non era.",
-    "def_en": "Gucia had never cared for office politics or the subtle battles of the workplace, nor could she master the silver tongues of businesspeople. No, Gucia's interests lay elsewhere: in non-human life. Life that needed neither money nor friends. She decided to collect more information, document more such phenomena, until the day she could come to understand human suffering through what was not human.",
-    "tags": [
-      "gucia",
-      "ivorytower"
-    ],
-    "link": "https://www.youtube.com/watch?v=poJFBBF8rnY&pp=0gcJCcgHAYcqIYzv",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Ivory Tower Mystery.md"
-  },
-  {
-    "term": "The Love and Death Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero dell'amore e della morte\n\nIl corvo parla: come sempre, devi affrontare la morte da solo. La tomba canta: non c'è ritorno. Dona tutto ciò che hai al presente. Lapidi senza nome, sepolcri vuoti, attendono chi torna troppo tardi: che luogo è mai questo? La strega nei boschi predice: la luce del giorno ucciderà la notte; quando accadrà? E l'amore è un egoista Trismegisto, fatto di ragione e di anima: chi può distinguerle?",
-    "def_en": "The raven speaks: as ever, you must face death alone. The grave sings: there is no return. Give everything you have to the present. Nameless headstones, empty tombs, await those who return too late—where is this place? The witch in the woods foretells: daylight shall slay the night—when will it be? And love is a selfish Trismegistus, of reason and of soul—who can tell them apart?",
-    "tags": [
-      "raven",
-      "morgane"
-    ],
-    "link": "https://www.youtube.com/watch?v=LCe_aloqHbM",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Love and Death Mystery.md"
-  },
-  {
-    "term": "The Office Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero dell'ufficio.\n\nDopo essere uscita vittoriosa dalla spietata arena della UMI, Bentham ha finalmente ottenuto un ufficio tutto suo. Solo lì può lasciar cadere, almeno per un po', la maschera che indossa: quella di un membro impeccabile dell'élite aziendale. Cosa sceglierà oggi? Una tazza di caffè macinato al momento? Un po' di musica pop? O magari un meritato riposo? Con il carico di lavoro che deve gestire, non ha né il tempo né le energie per preoccuparsi se la sua postura sia abbastanza «da signora» oppure no. Perciò, se hai finito di fare rapporto, esci pure e lasciala godersi la sua pausa.",
-    "def_en": "Having emerged victorious from the ruthless arena of UMI, Bentham finally secured her own private office. Only there could she temporarily drop her mask, that of a flawless corporate elite. What will it be today: a cup of hand-ground coffee? A little pop music? Or perhaps a well-needed nap? With a workload like hers, there's no time nor energy to fret over whether her posture is ladylike enough, or not. So if you've finished reporting, get out and let her take her break",
-    "tags": [
-      "bentham",
-      "umi",
-      "arena"
-    ],
-    "link": "https://www.youtube.com/watch?v=b8KzcX_peqs",
-    "date": "2026-12-18",
-    "changed_at": "2026-12-18",
-    "source_file": "Motives/The Office Mystery.md"
-  },
-  {
-    "term": "The Ordinance Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero dell'ordinamento\n\nIl primo obiettivo: estirpare la corruzione tra le fila delle forze dell'ordine. Le regole scritte sui manuali si deformano sempre al contatto con la realtà, e persino l'istinto più acuto non riesce sempre a distinguere un bugiardo da una persona onesta.\n\nGli agenti inattivi sono semplicemente pigri, o nascondono qualcosa di più sinistro? Cosa hanno portato via con sé coloro che se ne sono andati? Correnti complesse erodono i confini dell'ordine, proprio come la pioggia sfuma i contorni di una città. Eppure, la sua determinazione resta incrollabile. All'interno dello spazio ancora sotto il suo controllo, preserverà quell'ordine che non deve essere infranto.",
-    "def_en": "The first order: root out the corrupt within the force. The rules written in textbooks always warp when they meet the real world, and even the sharpest instincts cannot always distinguish a liar from an honest man. Are idle constables merely lazy, or hiding something more sinister? What did those who left take with them? Complex currents erode the edges of order, like rain blurring the outline of a city. Yet his resolve remains unshaken. Within the space still under his control, he will preserve the order that must not be broken.",
-    "tags": [
-      "corruption",
-      "rex"
-    ],
-    "link": "https://www.youtube.com/watch?v=w_ozRoQ4tDQ",
-    "date": "2026-12-18",
-    "changed_at": "2026-12-18",
-    "source_file": "Motives/The Ordinance Mystery.md"
-  },
-  {
-    "term": "The Scaled Sojourner Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero del viandante dalle scaglie\n\nDopo lunghi anni di fuga e esilio, il nobile che un tempo era stato, aveva cessato di esistere. Non restava che un mostro, rivestito di scaglie nuove, che emergeva a fatica dall'ombra della morte. Vergogna o gloria: che tutto svanisca come un miraggio, perduto tra le sabbie. Il capriccioso destino lo aveva condotto fin qui. E qui, dunque, egli sarebbe tornato a indossare abiti sontuosi, per ordire la sua prossima mossa.",
-    "def_en": "After long years of flight and exile, the noble he once was had perished. All that remained was a monster clad in fresh scales, stumbling free of death's shadow. Shame or glory, let it all linger like a mirage, lost in the sands. The little ball of fate had rolled his way and brought him here. Here, then, he would dress himself in finery once more and plot his next strike.",
-    "tags": [
-      "skink"
-    ],
-    "link": "https://youtu.be/m3u_pNMr9-I?si=qNFodiCneawVDPe9",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Scaled Sojourner Mystery.md"
-  },
-  {
-    "term": "The Silent Rain Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero della pioggia silenziosa\n\nGocce di pioggia, una brezza, il rintocco che annuncia l'arrivo di un autobus... Silvernia era inondata di suoni. Non cessavano mai, non si attenuavano mai. Solo lei si era abituata al silenzio. Tra una consegna e l'altra, Susan si ritrovò bloccata all'angolo di una strada da un improvviso acquazzone. Quel picchiettio incessante le richiamò alla mente il fruscio dei remi che fendono l'acqua... No. Non di nuovo. Non doveva pensarci più. Abbassò lo sguardo, tenendo il mondo a distanza grazie al silenzio.",
-    "def_en": "Raindrops, a breeze, the chime announcing a bus's arrival... Silvernia was awash with sound. It never ceased, never softened. She alone had grown accustomed to silence. Between deliveries, Susan found herself stranded on a street corner by a sudden downpour. The relentless patter brought to mind the splash of oars cutting through a waterway... No. Not again. She mustn't think of it again. She lowered her eyes, holding the world at bay with silence.",
-    "tags": [
-      "silvernia",
-      "susan"
-    ],
-    "link": "https://www.youtube.com/watch?v=dq6IOKZw6nE",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Silent Rain Mystery.md"
-  },
-  {
-    "term": "The Unrecognised Gear Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero dell'ingranaggio sconosciuto\n\nI progetti diventavano sempre più complessi, le richieste sempre più rigorose. Ogni rotazione doveva essere precisa, ogni ingranaggio incastrarsi alla perfezione, senza il minimo margine di scarto. Doveva essere un genio; nulla di meno avrebbe potuto soddisfare aspettative così elevate. Una folata di vento scompigliò le cime degli alberi, spalancò la finestra e si riversò oltre la parete, verso il vasto disordine che si celava dall'altra parte. Il cuore le accelerò il battito. «Se un ingranaggio dovesse finire fuori posto, dove potrebbe andare a finire?»",
-    "def_en": "The blueprints grew ever more intricate, the demands ever more exacting. Every turn precise, every cog meshing without a hair's breadth to spare. She had to be a genius. Nothing less would fulfil those great expectations. A gust of wind tousled the treetops, pushed the window open, and swept over the wall into the vast disorder beyond. Her heart quickened. \"If a cog strayed out of line, where might it end up?\"",
-    "tags": [
-      "tinsley"
-    ],
-    "link": "https://www.youtube.com/watch?v=r7Ek-isivuk",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Unrecognised Gear Mystery.md"
-  },
-  {
-    "term": "The Would-Be Adult Mystery",
-    "category": "Misteri",
-    "def_it": "Il mistero di chi vorrebbe essere un bambino\n\nCapitan Kaboom è feroce come una tigre e veloce come un passero; è così leggera da poter scalare qualsiasi altezza e abbastanza coraggiosa da tuffarsi in un fiume per trarre in salvo un piccolo Kaboom che sta annegando. Ogni membro del Team Kaboom lo sa bene. Eppure, di tanto in tanto, il Capitano si chiede come sarebbe vivere un’infanzia come quella di tutti gli altri bambini: dondolarsi al parco, scivolare giù dalla torre a forma di giraffa, infilarsi in un tubo di scarico per giocare a nascondino... Basterebbe anche solo una serata. Ma, non appena termina quel raro momento di riposo, lei torna subito a essere la capace e affidabile Capitan Kaboom.",
-    "def_en": "Captain Kaboom is fierce as a tiger and swift as a sparrow, light enough to scale any height, and brave enough to dive into a river and pull a drowning little Kaboom to safety. Every member of the Kaboom Team knows it. Every so often, though, the Captain wonders what it might feel like to have a childhood like any other kid's: swinging in the park, sliding down the giraffe tower, squeezing into a drainpipe for a game of hide-and-seek... Just one evening would do. When the rare moment of rest is over, she snaps straight back into being the capable, dependable Captain Kaboom.",
-    "tags": [
-      "captainkaboom",
-      "teamkaboom"
-    ],
-    "link": "https://www.youtube.com/watch?v=aPdFyArmMUE",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Motives/The Would-Be Adult Mystery.md"
-  },
-  {
-    "term": "Assassinio di Auguria",
-    "category": "Eventi Importanti",
-    "def_it": "Queen Auguria viene assassinata durante il banchetto fatto in collaborazione con UMI sulla Evermore\n\nI detective trovano un Reactor modificato pianificato per far cadere il lampadario\n\nScopriamo chi è il primo assassino della regina, un nobile molto vicino alla corona, e la proteggiamo in tempo\n\nMentre viene arrestato dice \"Only the Purists can protect the Founts\".\nMa dal suo corpo esce del Silverium, che corrompe l'Evermore, da cui escono 2 creature che si affrontano tra loro, nel processo, la regina muore.\n\nDopo aver affrontato l'evermore corrotto, un'entità fatta di Silverium spara con un proiettile con un Marchio speciale al detective, e suo fratello/sorella muore per proteggerci prendendo il colpo al suo posto",
-    "def_en": "",
-    "tags": [
-      "queenauguria",
-      "queenassassination",
-      "bullet",
-      "marchio",
-      "umi"
-    ],
-    "image": "_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.webp",
-    "thumb": "_thumbs/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.jpg",
-    "date": "2026-12-18",
-    "changed_at": "2026-12-18",
-    "source_file": "Eventi Importanti/Assassinio di Auguria.md"
   }
 ];
 
@@ -8940,9 +8732,407 @@
   }
 ];
 
+    const DEFAULT_STORIES = [
+  {
+    "id": "motivo-the-adolescence-mystery",
+    "title": "The Adolescence Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Frilly dresses, nails painted in a riot of colours. By day, the adolescent girl flaunts her sharp edges with reckless abandon, casting a haughty gaze upon everything in the school, as though the whole world lies beneath her. Night falls, and the lawless little rebel clutches a silent doll in the emptiness of her room. Mummy and Daddy aren't home. So what? Little bunnies, teddy bears, and roses gather around her in the stillness. She isn't afraid. She isn't lonely. And when she wakes tomorrow, she'll hold her head high and continue her defiant war against the world.",
+    "raw_it": "Abiti pieni di balze, unghie dipinte in un tripudio di colori. Di giorno, l'adolescente sfoggia la propria spigolosità con sconsiderato abbandono, posando uno sguardo altezzoso su tutto ciò che la circonda a scuola, come se il mondo intero le stesse sotto i piedi.\nCala la notte e la piccola ribelle, indomita, stringe a sé una bambola silenziosa nel vuoto della sua stanza. Mamma e papà non sono in casa. E allora? Coniglietti, orsacchiotti e rose le fanno compagnia nel silenzio.\nNon ha paura. Non si sente sola. E domani, al risveglio, terrà la testa alta e continuerà la sua sfida aperta contro il mondo.",
+    "tags": [
+      "cordelia"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=RkB5i6PvwJ4"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Adolescence Mystery.md"
+  },
+  {
+    "id": "motivo-the-bloodbath-mystery",
+    "title": "The Bloodbath Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "The colour of the dresses worn by members of [[House Flora]] is strictly dictated by hierarchy. **Children wear white, young maidens wear pink, and adulthood is marked in vibrant red**. Yet there remains a secret known only to its innermost circles: beyond the esteemed red there lies a hidden echelon, that of black. Black represents their sins—the colour of dried, faded blood. Red Rose has waited and prepared for that day her entire life.",
+    "raw_it": "Il mistero del bagno di sangue\n\nIl colore degli abiti indossati dai membri di Casata Flora è dettato rigorosamente dalla gerarchia. **I bambini vestono di bianco, le fanciulle di rosa, mentre l'età adulta è contrassegnata da un rosso vivace**. Eppure, esiste un segreto noto solo alla cerchia più ristretta: oltre al prestigioso rosso si cela un livello nascosto, quello del nero. Il nero rappresenta i loro peccati: è il colore del sangue ormai secco e sbiadito. Red Rose ha atteso e si è preparata per quel giorno per tutta la vita.",
+    "tags": [
+      "redrose",
+      "houseflora"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=w66RUZvAPgM"
+    ],
+    "date": "2026-12-18",
+    "changed_at": "2026-12-18",
+    "source_file": "Motives/The Bloodbath Mystery.md"
+  },
+  {
+    "id": "motivo-the-burning-stone-mystery",
+    "title": "The Burning Stone Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "The strain of living a lie, the guilt of surviving, the remorse of one false step... A heart seared by hatred turns to silent stone. Take up gun and sword, mount a broken-down steed, and plunge your undying body into the lava of searing heat. Seeds of knowledge sleep within the stone; spring grass returns after wildfire. Let one more crack open, and light spills through.",
+    "raw_it": "Il mistero della pietra ardente\nIl peso di vivere una menzogna, il senso di colpa per essere sopravvissuti, il rimorso per un passo falso... Un cuore bruciato dall'odio si trasforma in pietra silenziosa. Impugna arma e spada, monta in sella a un destriero esausto e immergi il tuo corpo immortale nella lava dal calore rovente. Semi di conoscenza giacciono sopiti all'interno della pietra; dopo un incendio, l'erba torna a germogliare. Lascia che si apra un'ulteriore crepa, e la luce vi filtrerà attraverso.",
+    "tags": [
+      "cinderella"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=CvIycOsxBM8"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Burning Stone Mystery.md"
+  },
+  {
+    "id": "motivo-the-chivalry-mystery",
+    "title": "The Chivalry Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "The chivalry sung of in epics has grown faint, and the Knights' reputation has yet to recover since the airship incident. To protect the weak—does that do injustice to anyone? To serve the nobility—what then of the people? The knight with rabbit ears handles the dangers within her sight, confronts the crises within her reach, and does nothing that goes against her conscience. A guileless heart... turns out to be a strength as well. The young woman in a position of power said: let her become the representative of chivalric ideals, until we once again believe in the virtues of honesty, kindness, and courage.",
+    "raw_it": "Il mistero della cavalleria\n\nLa cavalleria, celebrata nei poemi epici, è ormai sbiadita; la reputazione dei cavalieri, d’altro canto, non si è ancora ripresa dopo l’incidente del dirigibile. \nProteggere i deboli: è forse un torto verso qualcuno? Servire la nobiltà: che ne è, allora, del popolo? La cavaliera dalle orecchie di coniglio affronta i pericoli che le si parano davanti, gestisce le crisi alla sua portata e non compie mai nulla che vada contro la propria coscienza. \n\nUn cuore puro... si rivela essere, a sorpresa, una forma di forza. La giovane donna che detiene il potere ha sentenziato: che sia lei a farsi portavoce degli ideali cavallereschi, finché non torneremo a credere, ancora una volta, nelle virtù dell’onestà, della gentilezza e del coraggio.",
+    "tags": [
+      "gratia",
+      "queenassassination"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=aR_OE6R1_gA",
+      "https://x.com/SilverPalace_EN/status/2116017248725086680"
+    ],
+    "date": "2026-12-18",
+    "changed_at": "2026-12-18",
+    "source_file": "Motives/The Chivalry Mystery.md"
+  },
+  {
+    "id": "motivo-the-clever-tricks-mystery",
+    "title": "The Clever Tricks Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Housekeeping? A breath of fresh fragrance! Scented paper flowers are far easier to tend than real ones. Paperwork? All in perfect order! Keep this week's essentials to hand and tuck the rest away in a cupboard. Afternoon tea? Something new every day! Befriend the local confectioner and be first to sample their latest creations, free of charge. A good maid achieves more in less time. And if that still isn't quite enough, Feys's smile provides the finishing touch.",
+    "raw_it": "Il mistero dei trucchi ingegnosi\n\nLe faccende domestiche? Una ventata di fresca fragranza! I fiori di carta profumati sono molto più facili da curare di quelli veri. Le scartoffie? Tutto in perfetto ordine! Tieni a portata di mano l'essenziale per la settimana e riponi il resto in un armadio. Il tè del pomeriggio? Ogni giorno una novità! Fatti amica la pasticcera del quartiere: sarai la prima a poter assaggiare, gratuitamente, le sue ultime creazioni. Una brava domestica ottiene di più in meno tempo. E se ancora non dovesse bastare, il sorriso di Feys è il tocco finale.",
+    "tags": [
+      "feys"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=Ef-XmdduWok"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Clever Tricks Mystery.md"
+  },
+  {
+    "id": "motivo-the-curiosity-mystery",
+    "title": "The Curiosity Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Why is there a rainbow after rain? Why is the sky blue? Why does the hearth roar? The kittens surround the maid and mew. Are they hungry, or are they treating Alf as their own kind? The sun is shining, and the maid is busy. The sun shines upon all sorts of novelties that the maid wants to experience and learn with her master.",
+    "raw_it": "Il mistero della curiosità\n\nPerché dopo la pioggia appare l’arcobaleno? Perché il cielo è azzurro? Perché il focolare scoppietta?\nI gattini circondano la fanciulla e miagolano. Hanno fame, oppure considerano Alf una creatura della loro stessa specie?\nIl sole splende e la fanciulla è indaffarata. La luce solare illumina ogni sorta di novità che lei desidera scoprire e imparare insieme al suo maestro.",
+    "tags": [
+      "alf"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=_jgw-zHYyTw",
+      "https://x.com/SilverPalace_EN/status/2116734476298674523"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Curiosity Mystery.md"
+  },
+  {
+    "id": "motivo-the-daydream-mystery",
+    "title": "The Daydream Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Cynthia had a dream about her cousin. The Duke told her it was a beautiful dream of power. The Countess told her it was a lovely dream of kinship. A servant stood beside her cousin, gripping her arm. A cape draped over her, coiling around her neck. In the dream, Cynthia rallied the toy legion and called upon knights who would never think of betrayal to save her cousin... She then awoke. It turned out her cousin was the very gateway back to reality.",
+    "raw_it": "Il mistero del sogno a occhi aperti\n\nCynthia fece un sogno che riguardava sua cugina. Il Duca le disse che si trattava di un magnifico sogno di potere. La Contessa le disse che era un incantevole sogno legato ai vincoli di parentela. Un servitore stava accanto a sua cugina, stringendole il braccio. Un mantello la avvolgeva, attorcigliandosi attorno al suo collo.\n\nNel sogno, Cynthia radunò una legione di giocattoli e invocò cavalieri — incapaci anche solo di concepire il tradimento — affinché salvassero sua cugina... Poi si svegliò. Si scoprì che sua cugina era, in realtà, la porta d'accesso per tornare alla realtà.",
+    "tags": [
+      "queen",
+      "cynthia"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=ooik-NFEYRY"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Daydream Mystery.md"
+  },
+  {
+    "id": "motivo-the-doppelganger-mystery",
+    "title": "The Doppelganger Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "The Detective siblings make a perfect team. A glance or a gesture is enough for them to exchange information—skipping class, going on adventures, playing detective games together. They once believed that their blood-bound trust could last forever, until the day came when the mirror became the only way to see the other's face. On either side of the glass, the reflection and its source each become the other's assistant, detective, cause, and effect.",
+    "raw_it": "Il mistero del sosia\n\nI fratelli detective formano una squadra perfetta. Basta uno sguardo o un gesto perché si scambino informazioni: marinare la scuola, lanciarsi in avventure, giocare a fare gli investigatori.\n\nUn tempo credevano che il legame di fiducia che li univa potesse durare per sempre, finché non è arrivato il giorno in cui lo specchio è diventato l'unico modo per vedere il volto dell'altro. Sui due lati del vetro, il riflesso e la sua fonte diventano, l'uno per l'altro, assistente, investigatore, causa ed effetto.",
+    "tags": [
+      "detective",
+      "doppelganger"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=X613mQHuQaA",
+      "https://x.com/SilverPalace_EN/status/2115775664725049627"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Doppelganger Mystery.md"
+  },
+  {
+    "id": "motivo-the-duplicity-mystery",
+    "title": "The Duplicity Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "A good bartender is either making friends, or on his way to making them. A special with 30 millilitres of alcohol can quickly loosen any tongue, then it's just a matter of listening afterwards, may it be a potpourri of truths and nonsense, or a jumble of deceit and honesty. The bartender is no expert at telling them apart, but he knows someone who is. The puzzle is already in sight, and Argos is waiting for the one who can solve it.",
+    "raw_it": "Il mistero della doppiezza\n\nUn bravo barista stringe amicizie, o è sulla buona strada per farlo.\nUn cocktail speciale, con i suoi 30 millilitri di alcol, è capace di sciogliere in fretta qualsiasi lingua; poi, non resta che stare a sentire: che si tratti di un miscuglio di verità e sciocchezze, o di un groviglio di inganni e onestà.\nIl barista non è un esperto nel distinguere le une dagli altri, ma conosce qualcuno che lo è. L'enigma è già sotto gli occhi, e Argos attende chi sarà in grado di risolverlo.",
+    "tags": [
+      "argos"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=mmvOmNaBZAc",
+      "https://x.com/SilverPalace_EN/status/2117459251991888125"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Duplicity Mystery.md"
+  },
+  {
+    "id": "motivo-the-final-journey-mystery",
+    "title": "The Final Journey Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Make a wish. Wish that the stars no longer gaze upon the earth in sorrow. Make a wish. Wish that the long night no longer nails heroes, one by one, to their gravestones. Make a wish. Wish that the blue river flows backwards, that those children still believe in hopes both close at hand and far beyond their reach. All this is your charge. But have you fulfilled it?",
+    "raw_it": "Il Mistero dell'ultimo viaggio\n\nEsprimi un desiderio. Desidera che le stelle non posino più il loro sguardo sulla terra con dolore.\nEsprimi un desiderio. Desidera che la lunga notte non inchiodi più gli eroi, uno dopo l’altro, alle loro lapidi.\nEsprimi un desiderio. Desidera che il fiume azzurro scorra all’indietro, che quei bambini continuino a credere in speranze, tanto vicine da poter essere afferrate quanto lontane, oltre ogni loro portata.\n\nTutto questo è il tuo compito.\nMa lo hai portato a termine?",
+    "tags": [
+      "bunsen"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=8LuWP3_1xC4"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Final Journey Mystery.md"
+  },
+  {
+    "id": "motivo-the-flashbulb-mystery",
+    "title": "The Flashbulb Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Photograph the evidence. \nPhotograph the crime scene. Photograph the figures at the centre of the story, and the sensational shadows they cast. The same old streets, the ordinary and the unexpected, and all of us who are gathered here together. And, of course, photograph your own expression. It looks happier than you ever imagined. Document all that is real. Use photographs to stand against the relentless tide of time. When the past has drifted away on the wind, the camera's flash will remain—a lighthouse of memories, shining across the distance.",
+    "raw_it": "Il mistero del flash\nFotografa le prove.\nFotografa la scena del crimine. Fotografa le figure al centro della storia e le ombre sensazionali che proiettano. Le solite strade, l’ordinario e l’inaspettato, e tutti noi qui riuniti. E, naturalmente, fotografa la tua stessa espressione. Appare più felice di quanto avresti mai immaginato. Documenta tutto ciò che è reale. Usa le fotografie per opporti all’inesorabile scorrere del tempo. Quando il passato sarà svanito, portato via dal vento, il lampo del flash rimarrà: un faro di ricordi che brilla attraverso la distanza.",
+    "tags": [
+      "grimm"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=d9UavBwEqYw"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Flashbulb Mystery.md"
+  },
+  {
+    "id": "motivo-the-formalism-mystery",
+    "title": "The Formalism Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Investigation reports, interrogation logs, case notes. An endless drudgery that makes stamping out crime in the streets look easy by comparison. Financial statements, monthly reports, bonus evaluations produced in a ceaseless cycle, upheld by steadfast rules and superficial processes. Honestly, who on earth came up with it all? It's a riddle of red tape that could stump even the most seasoned of inspectors.",
+    "raw_it": "Il mistero del formalismo\n\nRapporti investigativi, verbali di interrogatorio, appunti sui casi. Un lavoro logorante e senza fine, al confronto del quale sradicare la criminalità dalle strade sembra quasi una passeggiata. Rendiconti finanziari, resoconti mensili, valutazioni per i bonus: un ciclo incessante, sostenuto da regole inflessibili e procedure puramente formali. Ma chi diavolo ha inventato tutto questo? È un enigma fatto di burocrazia che metterebbe in difficoltà persino l'ispettore più navigato.",
+    "tags": [
+      "lorin"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=qk5pR5im4cU",
+      "https://x.com/SilverPalace_EN/status/2117821641837498553"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Formalism Mystery.md"
+  },
+  {
+    "id": "motivo-the-heart-rate-mystery",
+    "title": "The Heart Rate Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Rapid. Slow. Skipping a beat, or pounding ever harder. A fast heartbeat signaled danger; too slow, and it meant death. The girl, long haunted by the Grim Reaper, had learned to live by the rhythm of her pulse since childhood. Yet after a certain someone returned, her heart seemed to quicken somehow in their presence. But why? After all, her heart wasn't even real.",
+    "raw_it": "Il mistero del battito cardiaco\n\nRapido. Lento. Un battito mancato, o uno che martella con sempre maggiore intensità.\nUn battito accelerato era segno di pericolo; uno troppo lento, presagio di morte.\n\nLa ragazza, da sempre perseguitata dalla Morte in persona, aveva imparato fin dall'infanzia a scandire la propria esistenza al ritmo del suo battito cardiaco.\nEppure, dopo il ritorno di una certa persona, il suo cuore sembrava accelerare ogni volta che le era accanto. Ma perché? Dopotutto, il suo cuore non era nemmeno reale.",
+    "tags": [
+      "firtho"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=8jLgmoY1Z_A",
+      "https://x.com/SilverPalace_EN/status/2118184030931747274"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Heart Rate Mystery.md"
+  },
+  {
+    "id": "motivo-the-ivory-tower-mystery",
+    "title": "The Ivory Tower Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Gucia had never cared for office politics or the subtle battles of the workplace, nor could she master the silver tongues of businesspeople. No, Gucia's interests lay elsewhere: in non-human life. Life that needed neither money nor friends. She decided to collect more information, document more such phenomena, until the day she could come to understand human suffering through what was not human.",
+    "raw_it": "Il mistero della Ivory Tower\n\nGucia non si era mai interessata alle dinamiche di potere o alle sottili battaglie che si consumano negli ambienti di lavoro, né era mai riuscita a padroneggiare l'arte della retorica tipica del mondo degli affari. No, gli interessi di Gucia risiedevano altrove: nella vita non umana.\nUna forma di vita che non aveva bisogno né di denaro né di amici. Decise di raccogliere ulteriori informazioni, di documentare altri fenomeni di questo tipo, finché un giorno non Cfosse riuscita a comprendere la sofferenza umana attraverso ciò che umano non era.",
+    "tags": [
+      "gucia",
+      "ivorytower"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=poJFBBF8rnY&pp=0gcJCcgHAYcqIYzv",
+      "https://x.com/SilverPalace_EN/status/2118908805274857564"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Ivory Tower Mystery.md"
+  },
+  {
+    "id": "motivo-the-love-and-death-mystery",
+    "title": "The Love and Death Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "The raven speaks: as ever, you must face death alone. The grave sings: there is no return. Give everything you have to the present. Nameless headstones, empty tombs, await those who return too late—where is this place? The witch in the woods foretells: daylight shall slay the night—when will it be? And love is a selfish Trismegistus, of reason and of soul—who can tell them apart?",
+    "raw_it": "Il mistero dell'amore e della morte\n\nIl corvo parla: come sempre, devi affrontare la morte da solo. La tomba canta: non c'è ritorno. Dona tutto ciò che hai al presente. Lapidi senza nome, sepolcri vuoti, attendono chi torna troppo tardi: che luogo è mai questo? La strega nei boschi predice: la luce del giorno ucciderà la notte; quando accadrà? E l'amore è un egoista Trismegisto, fatto di ragione e di anima: chi può distinguerle?",
+    "tags": [
+      "raven",
+      "morgane"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=LCe_aloqHbM"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Love and Death Mystery.md"
+  },
+  {
+    "id": "motivo-the-office-mystery",
+    "title": "The Office Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Having emerged victorious from the ruthless arena of [[UMI]], Bentham finally secured her own private office. Only there could she temporarily drop her mask, that of a flawless corporate elite. What will it be today: a cup of hand-ground coffee? A little pop music? Or perhaps a well-needed nap? With a workload like hers, there's no time nor energy to fret over whether her posture is ladylike enough, or not. So if you've finished reporting, get out and let her take her break",
+    "raw_it": "Il mistero dell'ufficio.\n\nDopo essere uscita vittoriosa dalla spietata arena della UMI, Bentham ha finalmente ottenuto un ufficio tutto suo. Solo lì può lasciar cadere, almeno per un po', la maschera che indossa: quella di un membro impeccabile dell'élite aziendale. Cosa sceglierà oggi? Una tazza di caffè macinato al momento? Un po' di musica pop? O magari un meritato riposo? Con il carico di lavoro che deve gestire, non ha né il tempo né le energie per preoccuparsi se la sua postura sia abbastanza «da signora» oppure no. Perciò, se hai finito di fare rapporto, esci pure e lasciala godersi la sua pausa.",
+    "tags": [
+      "bentham",
+      "umi",
+      "arena"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=b8KzcX_peqs"
+    ],
+    "date": "2026-12-18",
+    "changed_at": "2026-12-18",
+    "source_file": "Motives/The Office Mystery.md"
+  },
+  {
+    "id": "motivo-the-ordinance-mystery",
+    "title": "The Ordinance Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "The first order: root out the corrupt within the force. The rules written in textbooks always warp when they meet the real world, and even the sharpest instincts cannot always distinguish a liar from an honest man. Are idle constables merely lazy, or hiding something more sinister? What did those who left take with them? Complex currents erode the edges of order, like rain blurring the outline of a city. Yet his resolve remains unshaken. Within the space still under his control, he will preserve the order that must not be broken.",
+    "raw_it": "Il mistero dell'ordinamento\n\nIl primo obiettivo: estirpare la corruzione tra le fila delle forze dell'ordine. Le regole scritte sui manuali si deformano sempre al contatto con la realtà, e persino l'istinto più acuto non riesce sempre a distinguere un bugiardo da una persona onesta.\n\nGli agenti inattivi sono semplicemente pigri, o nascondono qualcosa di più sinistro? Cosa hanno portato via con sé coloro che se ne sono andati? Correnti complesse erodono i confini dell'ordine, proprio come la pioggia sfuma i contorni di una città. Eppure, la sua determinazione resta incrollabile. All'interno dello spazio ancora sotto il suo controllo, preserverà quell'ordine che non deve essere infranto.",
+    "tags": [
+      "corruption",
+      "rex"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=w_ozRoQ4tDQ"
+    ],
+    "date": "2026-12-18",
+    "changed_at": "2026-12-18",
+    "source_file": "Motives/The Ordinance Mystery.md"
+  },
+  {
+    "id": "motivo-the-scaled-sojourner-mystery",
+    "title": "The Scaled Sojourner Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "After long years of flight and exile, the noble he once was had perished. All that remained was a monster clad in fresh scales, stumbling free of death's shadow. Shame or glory, let it all linger like a mirage, lost in the sands. The little ball of fate had rolled his way and brought him here. Here, then, he would dress himself in finery once more and plot his next strike.",
+    "raw_it": "Il mistero del viandante dalle scaglie\n\nDopo lunghi anni di fuga e esilio, il nobile che un tempo era stato, aveva cessato di esistere. Non restava che un mostro, rivestito di scaglie nuove, che emergeva a fatica dall'ombra della morte. Vergogna o gloria: che tutto svanisca come un miraggio, perduto tra le sabbie. Il capriccioso destino lo aveva condotto fin qui. E qui, dunque, egli sarebbe tornato a indossare abiti sontuosi, per ordire la sua prossima mossa.",
+    "tags": [
+      "skink"
+    ],
+    "links": [
+      "https://youtu.be/m3u_pNMr9-I?si=qNFodiCneawVDPe9"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Scaled Sojourner Mystery.md"
+  },
+  {
+    "id": "motivo-the-silent-rain-mystery",
+    "title": "The Silent Rain Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Raindrops, a breeze, the chime announcing a bus's arrival... Silvernia was awash with sound. It never ceased, never softened. She alone had grown accustomed to silence. Between deliveries, Susan found herself stranded on a street corner by a sudden downpour. The relentless patter brought to mind the splash of oars cutting through a waterway... No. Not again. She mustn't think of it again. She lowered her eyes, holding the world at bay with silence.",
+    "raw_it": "Il mistero della pioggia silenziosa\n\nGocce di pioggia, una brezza, il rintocco che annuncia l'arrivo di un autobus... Silvernia era inondata di suoni. Non cessavano mai, non si attenuavano mai. Solo lei si era abituata al silenzio. Tra una consegna e l'altra, Susan si ritrovò bloccata all'angolo di una strada da un improvviso acquazzone. Quel picchiettio incessante le richiamò alla mente il fruscio dei remi che fendono l'acqua... No. Non di nuovo. Non doveva pensarci più. Abbassò lo sguardo, tenendo il mondo a distanza grazie al silenzio.",
+    "tags": [
+      "silvernia",
+      "susan"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=dq6IOKZw6nE"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Silent Rain Mystery.md"
+  },
+  {
+    "id": "motivo-the-unrecognised-gear-mystery",
+    "title": "The Unrecognised Gear Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "The blueprints grew ever more intricate, the demands ever more exacting. Every turn precise, every cog meshing without a hair's breadth to spare. She had to be a genius. Nothing less would fulfil those great expectations. A gust of wind tousled the treetops, pushed the window open, and swept over the wall into the vast disorder beyond. Her heart quickened. \"If a cog strayed out of line, where might it end up?\"",
+    "raw_it": "Il mistero dell'ingranaggio sconosciuto\n\nI progetti diventavano sempre più complessi, le richieste sempre più rigorose. Ogni rotazione doveva essere precisa, ogni ingranaggio incastrarsi alla perfezione, senza il minimo margine di scarto. Doveva essere un genio; nulla di meno avrebbe potuto soddisfare aspettative così elevate. Una folata di vento scompigliò le cime degli alberi, spalancò la finestra e si riversò oltre la parete, verso il vasto disordine che si celava dall'altra parte. Il cuore le accelerò il battito. «Se un ingranaggio dovesse finire fuori posto, dove potrebbe andare a finire?»",
+    "tags": [
+      "tinsley"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=r7Ek-isivuk"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Unrecognised Gear Mystery.md"
+  },
+  {
+    "id": "motivo-the-would-be-adult-mystery",
+    "title": "The Would-Be Adult Mystery",
+    "category": "Misteri",
+    "folder": "Motives",
+    "raw_en": "Captain Kaboom is fierce as a tiger and swift as a sparrow, light enough to scale any height, and brave enough to dive into a river and pull a drowning little Kaboom to safety. Every member of the Kaboom Team knows it. Every so often, though, the Captain wonders what it might feel like to have a childhood like any other kid's: swinging in the park, sliding down the giraffe tower, squeezing into a drainpipe for a game of hide-and-seek... Just one evening would do. When the rare moment of rest is over, she snaps straight back into being the capable, dependable Captain Kaboom.",
+    "raw_it": "Il mistero di chi vorrebbe essere un bambino\n\nCapitan Kaboom è feroce come una tigre e veloce come un passero; è così leggera da poter scalare qualsiasi altezza e abbastanza coraggiosa da tuffarsi in un fiume per trarre in salvo un piccolo Kaboom che sta annegando. Ogni membro del Team Kaboom lo sa bene. Eppure, di tanto in tanto, il Capitano si chiede come sarebbe vivere un’infanzia come quella di tutti gli altri bambini: dondolarsi al parco, scivolare giù dalla torre a forma di giraffa, infilarsi in un tubo di scarico per giocare a nascondino... Basterebbe anche solo una serata. Ma, non appena termina quel raro momento di riposo, lei torna subito a essere la capace e affidabile Capitan Kaboom.",
+    "tags": [
+      "captainkaboom",
+      "teamkaboom"
+    ],
+    "links": [
+      "https://www.youtube.com/watch?v=aPdFyArmMUE",
+      "https://x.com/SilverPalace_EN/status/2118546413600862716"
+    ],
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Motives/The Would-Be Adult Mystery.md"
+  },
+  {
+    "id": "racconto-assassinio-di-auguria",
+    "title": "Assassinio di Auguria",
+    "category": "Eventi importanti",
+    "folder": "Eventi Importanti",
+    "raw_en": "[[Queen Auguria]] viene assassinata durante il banchetto fatto in collaborazione con [[UMI]] sulla [[Evermore]]\n\n![[Assassinio di Auguria-1797327462389.webp|493]]\n\n\nI detective trovano un Reactor modificato pianificato per far cadere il lampadario\n\n![[Assassinio di Auguria-1797328056939.webp|249]]![[Assassinio di Auguria-1797328056938.webp|247x143]]\n\n![[Assassinio di Auguria-1797328122997.webp|240]]\n\nScopriamo chi è il primo assassino della regina, un nobile molto vicino alla corona, e la proteggiamo in tempo\n\n![[Assassinio di Auguria-1797328155010.webp|260]]![[Assassinio di Auguria-1797328155011.webp|261]]\n\nMentre viene arrestato dice \"Only the [[Purists]] can protect the Founts\".\nMa dal suo corpo esce del Silverium, che corrompe l'Evermore, da cui escono 2 creature che si affrontano tra loro, nel processo, la regina muore.\n\n![[Assassinio di Auguria-1797328232881.webp|268]]![[Assassinio di Auguria-1797328232880.webp|266]]![[Assassinio di Auguria-1797328242749.webp|271]]![[Assassinio di Auguria-1797328255365.webp|267]]\n\nDopo aver affrontato l'evermore corrotto, un'entità fatta di Silverium spara con un proiettile con un [[Marchio]] speciale al detective, e suo fratello/sorella muore per proteggerci prendendo il colpo al suo posto\n\n![[Assassinio di Auguria-1797328622826.webp|270]]![[Assassinio di Auguria-1797328626023.webp|267]]\n![[Assassinio di Auguria-1797328639222.webp|270]]",
+    "raw_it": "",
+    "tags": [
+      "queenauguria",
+      "queenassassination",
+      "bullet",
+      "marchio",
+      "umi"
+    ],
+    "links": [],
+    "date": "2026-12-18",
+    "changed_at": "2026-12-18",
+    "source_file": "Eventi Importanti/Assassinio di Auguria.md"
+  }
+];
+
     // Auto-sync with SPVault DB Version
-    const SDB_VERSION = "spvault_sync_24d873c4e81f";
-    const SDB_DRIFT_COUNT = 12;
+    const SDB_VERSION = "spvault_sync_534edce9d4a9";
+    const SDB_DRIFT_COUNT = 10;
     const cases = DEFAULT_CASES;
     const dispatches = DEFAULT_DISPATCHES;
     const factions = DEFAULT_FACTIONS;
@@ -9325,7 +9515,7 @@
       route();
     }
 
-    function route() {
+    function legacyRoute() {
       const raw = decodeURIComponent((location.hash || '').replace(/^#\/?/, ''));
       const parts = raw.split('/').filter(Boolean);
       if (parts[0] === 'art' && parts[1]) {
@@ -9372,6 +9562,8 @@
       if (view === 'sintesi' && parts[1]) focusSintesi(parts[1]);
       routeSilent = false;
     }
+
+    function route() { if (window.WikiRouter) window.WikiRouter.route(); else legacyRoute(); }
 
     function setLanguage(lang) {
       currentLocale = lang === 'en' ? 'en' : 'it';
@@ -11871,5 +12063,1062 @@
     }
 
   </script>
+
+<script id="wiki-script">
+(function(){
+'use strict';
+
+
+const slugify = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '') || 'voce';
+const L = () => (typeof currentLocale !== 'undefined' && currentLocale === 'en') ? 'en' : 'it';
+const pick = (it, en) => L() === 'en' ? (en || it || '') : (it || en || '');
+
+function parseStory(raw, mediaByBase) {
+  let body = String(raw || '').replace(/^---[\s\S]*?---\s*/, '');
+  const blocks = [], images = [];
+  const embedRe = /!\[\[([^\]|]+)(?:\|([^\]]*))?\]\]/g;
+  let paraBuf = [], imgBuf = [];
+  const flushPara = () => { const text = paraBuf.join('\n').trim(); if (text) blocks.push({ type: 'p', text }); paraBuf = []; };
+  const flushImgs = () => { if (imgBuf.length) { blocks.push({ type: 'images', items: imgBuf }); imgBuf = []; } };
+  body.split('\n').forEach(rawLine => {
+    const line = rawLine.trim();
+    if (!line) { flushPara(); flushImgs(); return; }
+    if (/^#{1,5}\s+/.test(line)) { flushPara(); flushImgs(); blocks.push({ type: 'heading', text: line.replace(/^#+\s+/, '') }); return; }
+    embedRe.lastIndex = 0;
+    const isImageOnly = /!\[\[/.test(line) && line.replace(embedRe, '').trim() === '';
+    if (isImageOnly) {
+      flushPara();
+      let m; embedRe.lastIndex = 0;
+      while ((m = embedRe.exec(line))) {
+        const name = m[1].trim();
+        const src = mediaByBase[name] || '';
+        if (src) { const item = { src, alt: name.replace(/\.[a-z0-9]+$/i, '') }; imgBuf.push(item); images.push(item); }
+      }
+      return;
+    }
+    flushImgs(); paraBuf.push(line);
+  });
+  flushPara(); flushImgs();
+  const plain = blocks.filter(b => b.type === 'p' || b.type === 'heading')
+    .map(b => b.text.replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, target, label) => label || target)).join(' ');
+  return { blocks, images, plain };
+}
+
+function buildData() {
+  const a = {
+    cases: (typeof DEFAULT_CASES !== 'undefined' ? DEFAULT_CASES : []),
+    npcs: (typeof DEFAULT_NPCS !== 'undefined' ? DEFAULT_NPCS : []),
+    factions: (typeof DEFAULT_FACTIONS !== 'undefined' ? DEFAULT_FACTIONS : []),
+    lexicon: (typeof DEFAULT_LEXICON !== 'undefined' ? DEFAULT_LEXICON : []),
+    dispatches: (typeof DEFAULT_DISPATCHES !== 'undefined' ? DEFAULT_DISPATCHES : []),
+    guides: (typeof GUIDES !== 'undefined' ? GUIDES : []),
+    stories: (typeof DEFAULT_STORIES !== 'undefined' ? DEFAULT_STORIES : []),
+    multimedia: (typeof DEFAULT_MULTIMEDIA !== 'undefined' ? DEFAULT_MULTIMEDIA : [])
+  };
+  const entries = [];
+  const add = (e) => entries.push(e);
+  const uniq = (arr) => [...new Set(arr.filter(Boolean))];
+  const mediaByBase = {};
+  a.multimedia.forEach(m => { if (m.src) mediaByBase[m.src.split('/').pop()] = m.src; });
+
+  a.cases.forEach(c => {
+    const gallery = [];
+    if (c.drip_img) gallery.push({ src: c.drip_img, label: 'Drip Marketing Art' });
+    if (c.profile_img && c.profile_img !== c.drip_img) gallery.push({ src: c.profile_img, label: 'Profile Art' });
+    if (c.official_art) gallery.push({ src: c.official_art, label: 'Official Art' });
+    uniq([...(c.hidden_imgs || []), c.hidden_img]).forEach(s => gallery.push({ src: s, label: 'Illustrazione pagina nascosta' }));
+    (c.intel_imgs || []).forEach(s => gallery.push({ src: s, label: 'Acquaintance Intel Art' }));
+    add({
+      key: 'p-' + slugify(c.name), type: 'personaggio', typeLabel: 'Personaggio', portal: 'personaggi', slug: slugify(c.name), caseId: c.id,
+      title: c.name, sub: [pick(c.title_it, c.title_en), c.faction].filter(Boolean).join(' · '), text: pick(c.bio_it, c.bio_en),
+      quote: pick(c.quote_it, c.quote_en), tags: c.tags || [], date: c.changed_at || '',
+      img: c.profile_img || c.drip_img || c.thumb || '', gallery,
+      extra: { role: c.role || '', faction: c.faction || '', links: [], hiddenStory: pick(c.hidden_story_it, c.hidden_story_en), notes: pick(c.creator_notes_it, c.creator_notes_en) }
+    });
+  });
+  a.npcs.forEach(n => add({
+    key: 'n-' + slugify(n.name), type: 'npc', typeLabel: 'NPC', portal: 'npc', slug: slugify(n.name),
+    title: n.name, sub: 'Personaggio non giocante', text: pick(n.bio_it, n.bio_en), quote: '', tags: n.tags || [],
+    date: n.changed_at || '', img: '', gallery: [], extra: { links: n.links || [] }
+  }));
+  a.factions.forEach(f => add({
+    key: 'f-' + slugify(f.name), type: 'fazione', typeLabel: 'Fazione', portal: 'fazioni', slug: slugify(f.name),
+    title: f.name, sub: f.alias || 'Fazione', text: pick(f.desc_it, f.desc_en), quote: '', tags: f.tags || [],
+    date: f.changed_at || '', img: f.banner || f.thumb || '', gallery: [], extra: { alias: f.alias || '' }
+  }));
+  // Eventi Importanti e Motives ora sono Racconti: restano fuori dal glossario.
+  a.lexicon.filter(l => l.category !== 'Eventi Importanti' && l.category !== 'Misteri').forEach(l => {
+    const gallery = [];
+    if (l.image) gallery.push({ src: l.image, label: l.term });
+    add({
+      key: 'l-' + slugify(l.term), type: 'termine', typeLabel: 'Termine', portal: 'glossario', slug: slugify(l.term),
+      title: l.term, sub: l.category || 'Glossario', text: pick(l.def_it, l.def_en), quote: '', tags: l.tags || [],
+      date: l.changed_at || '', img: l.image || l.thumb || '', gallery,
+      extra: { category: l.category || '', link: l.link || '' }
+    });
+  });
+  a.dispatches.forEach(d => {
+    const gallery = [];
+    if (d.cover_img) gallery.push({ src: d.cover_img, label: d.title });
+    add({
+      key: 'd-' + slugify(d.id || d.title), type: 'dispaccio', typeLabel: 'Dispaccio', portal: 'dispacci', slug: slugify(d.id || d.title),
+      title: d.title, sub: [d.type, d.date].filter(Boolean).join(' · '), text: pick(d.desc_it, d.desc_en), quote: '',
+      tags: d.tags || [], date: d.changed_at || d.date || '', img: d.cover_img || d.thumb || '', gallery,
+      extra: { kind: d.type || '', link: d.link || '' }
+    });
+  });
+  a.guides.forEach(g => add({
+    key: 'g-' + slugify(g.id || g.title), type: 'guida', typeLabel: 'Guida', portal: 'guide', slug: slugify(g.id || g.title),
+    title: g.title, sub: 'Tappa ' + (g.tappa || '—'), text: '', quote: '', tags: [], date: g.published_at || '',
+    img: g.youtube_id ? 'https://i.ytimg.com/vi/' + g.youtube_id + '/hqdefault.jpg' : '', gallery: [],
+    extra: { youtube_id: g.youtube_id || '', tappa: g.tappa || 0 }
+  }));
+
+  // Racconti: Motives + Eventi Importanti, testo in blocchi e immagini in sequenza.
+  a.stories.slice().sort((x, y) => String(x.title).localeCompare(String(y.title), 'it')).forEach(s => {
+    const pIt = parseStory(s.raw_it || '', mediaByBase);
+    const pEn = parseStory(s.raw_en || '', mediaByBase);
+    const main = L() === 'en' ? pEn : pIt;
+    const use = main.blocks.length ? main : (L() === 'en' ? pIt : pEn);
+    const images = [];
+    [pIt, pEn].forEach(p => p.images.forEach(it => { if (!images.some(x => x.src === it.src)) images.push(it); }));
+    // se i blocchi scelti non hanno immagini ma l'altra lingua sì, usa i blocchi con le immagini
+    const blocks = (use.blocks.some(b => b.type === 'images') || !images.length) ? use.blocks : (pIt.blocks.length ? pIt.blocks : pEn.blocks);
+    const sSlug = slugify(s.title);
+    const words = (use.plain || '').split(/\s+/).filter(Boolean).length;
+    add({
+      key: 'r-' + sSlug, type: 'racconto', typeLabel: 'Racconto', portal: 'racconti', slug: sSlug,
+      title: s.title, sub: s.category || 'Racconto', text: use.plain || '', quote: '', tags: s.tags || [],
+      date: s.changed_at || s.date || '', img: images[0] ? images[0].src : '',
+      gallery: images.map(it => ({ src: it.src, label: it.alt })),
+      blocks, extra: { category: s.category || 'Racconto', imageCount: images.length, readingMin: Math.max(1, Math.round(words / 180)), links: s.links || [] }
+    });
+  });
+
+  const media = a.multimedia.map(m => ({
+    key: 'm-' + slugify(m.id || m.title), type: 'media', typeLabel: 'Media', portal: 'media', slug: slugify(m.id || m.title),
+    title: m.title, sub: L() === 'en' ? (m.category_label_en || m.category || '') : (m.category_label_it || m.category || ''), text: '', tags: m.tags || [], date: m.changed_at || '',
+    img: m.thumb || m.src || '', src: m.src || m.thumb || '', format: m.format || '', mediaType: m.type || 'image',
+    extra: { category: m.category || '', label: m.category_label_it || m.category || '' }
+  }));
+
+  const PREFIX = { personaggio: 'P', npc: 'N', fazione: 'F', termine: 'T', dispaccio: 'D', guida: 'G', racconto: 'R' };
+  Object.keys(PREFIX).forEach(t => {
+    entries.filter(e => e.type === t).sort((x, y) => x.title.localeCompare(y.title, 'it')).forEach((e, i) => { e.code = PREFIX[t] + '-' + String(i + 1).padStart(2, '0'); });
+  });
+
+  const linkMap = {};
+  const addLink = (alias, e) => { const k = normKey(alias); if (k && !linkMap[k]) linkMap[k] = e.type + '/' + e.slug; };
+  entries.forEach(e => { addLink(e.title, e); if (e.extra && e.extra.alias) addLink(e.extra.alias, e); addLink(e.slug.replace(/-/g, ' '), e); });
+  entries.forEach(e => (e.tags || []).forEach(t => addLink(t, e)));
+
+  return {
+    entries, media, linkMap,
+    heroKey: 'p-' + slugify('Captain Kaboom'),
+    featured: ['l-' + slugify("The Incinerator's Abyss")].map(k => entries.find(e => e.key === k)).filter(Boolean).map(e => e.key),
+    featuredText: ['l-' + slugify('Mind Palace'), 'f-' + slugify('UMI'), 'n-' + slugify('Baron Barton')],
+    portals: [
+      { id: 'personaggi', label: 'Personaggi', desc: 'Dossier dei personaggi giocanti' },
+      { id: 'npc', label: 'NPC', desc: 'Volti e nomi citati nel lore' },
+      { id: 'fazioni', label: 'Fazioni', desc: 'Schieramenti e poteri di Silvernia' },
+      { id: 'racconti', label: 'Racconti', desc: 'Eventi e misteri del vault, con testo e immagini in sequenza' },
+      { id: 'glossario', label: 'Glossario', desc: 'Termini, concetti e misteri' },
+      { id: 'luoghi', label: 'Luoghi', desc: 'Distretti, mappe e aree notabili' },
+      { id: 'dispacci', label: 'Dispacci', desc: 'Annunci e post ufficiali' },
+      { id: 'guide', label: 'Guide', desc: 'Video e approfondimenti' },
+      { id: 'media', label: 'Media', desc: 'Art, wallpaper e tarocchi' },
+    ]
+  };
+}
+let DATA = buildData();
+const IMG_BASE = '';
+const TYPES = [
+  { id: 'all', label: 'Tutti' },
+  { id: 'personaggio', label: 'Personaggi' },
+  { id: 'npc', label: 'NPC' },
+  { id: 'fazione', label: 'Fazioni' },
+  { id: 'racconto', label: 'Racconti' },
+  { id: 'termine', label: 'Glossario' },
+  { id: 'dispaccio', label: 'Dispacci' },
+  { id: 'guida', label: 'Guide' },
+  { id: 'media', label: 'Media' },
+];
+const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+const MONTHS = ['gen', 'feb', 'mar', 'apr', 'mag', 'giu', 'lug', 'ago', 'set', 'ott', 'nov', 'dic'];
+
+
+const imgUrl = (p) => !p ? '' : (/^(https?:)?\/\//.test(p) ? p : IMG_BASE + String(p).split('/').map(encodeURIComponent).join('/'));
+const entryHash = (e) => '#/voce/' + e.type + '/' + e.slug;
+const fmtDate = (d) => {
+  if (!d) return '—';
+  const p = String(d).split('-');
+  if (p.length !== 3) return d;
+  const m = Number(p[1]);
+  return Number(p[2]) + ' ' + (MONTHS[m - 1] || p[1]) + ' ' + p[0];
+};
+
+function portalEntries(pid) {
+  if (pid === 'media') return DATA.media;
+  if (pid === 'luoghi') return DATA.entries.filter(e => e.type === 'termine' && /^(Distretti|Mappe)/.test(e.extra.category || ''));
+  return DATA.entries.filter(e => e.portal === pid);
+}
+function portalCount(pid) { return portalEntries(pid).length; }
+function allEntries() { return DATA.entries; }
+
+// icone: un solo set, 16px, tratto 1.5
+const I = {
+  search: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>',
+  arrow: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
+  zoom: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="12" height="12"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/></svg>',
+  external: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M14 4h6v6M20 4l-9 9M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4"/></svg>',
+  random: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" width="14" height="14"><path d="M16 3h5v5M4 20L21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>',
+};
+
+// ---------- nav ----------
+function renderNav(active) {
+  const nav = document.getElementById('mainNav');
+  if (!nav) return;
+  const items = [
+    ['personaggi', 'Personaggi', '#/portale/personaggi'],
+    ['fazioni', 'Fazioni', '#/portale/fazioni'],
+    ['racconti', 'Racconti', '#/portale/racconti'],
+    ['glossario', 'Glossario', '#/portale/glossario'],
+    ['timeline', 'Timeline', '#/timeline'],
+    ['guide', 'Guide', '#/guida'],
+    ['sintesi', 'Sintesi', '#/sintesi'],
+    ['media', 'Media', '#/portale/media'],
+  ];
+  nav.innerHTML = items.map(([id, label, href]) => '<a href="' + href + '" class="' + (active === id ? 'on' : '') + '"' + (active === id ? ' aria-current="page"' : '') + '>' + label + '</a>').join('');
+}
+
+// ---------- home ----------
+function renderHome() {
+  renderNav('');
+  const total = allEntries().length;
+  const recent = [...allEntries()].filter(e => e.date).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 8);
+  const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  const present = new Set(allEntries().map(e => (e.title[0] || '').toUpperCase().normalize('NFD').replace(/[^A-Z]/g, '')));
+  const hero = DATA.entries.find(e => e.key === DATA.heroKey);
+
+  const heroPlate = hero ? `
+    <a class="plate" href="${entryHash(hero)}" aria-label="Voce in evidenza: ${esc(hero.title)}">
+      <div class="plate-art"><img src="${esc(imgUrl(hero.img))}" alt="${esc(hero.title)} Profile Art"></div>
+      <div class="plate-cap">
+        <span class="plate-code mono">${esc(hero.code)}</span>
+        <span class="plate-text">
+          <span class="plate-kicker" style="display:block">In evidenza · ${esc(hero.typeLabel)}</span>
+          <span class="plate-title" style="display:block">${esc(hero.title)}</span>
+          <span class="plate-quote" style="display:block">${esc(hero.quote || hero.sub || '')}</span>
+        </span>
+        <span class="plate-go">Leggi ${I.arrow}</span>
+      </div>
+    </a>` : '';
+
+  const portalRows = DATA.portals.map((p, i) => {
+    const list = portalEntries(p.id);
+    const samples = list.slice(0, 3).map(e => e.title).join(' · ');
+    return `<a class="portal-row" href="#/portale/${p.id}">
+      <span class="p-vol mono">${ROMAN[i] || i + 1}</span>
+      <span class="p-main">
+        <span class="p-name">${esc(p.label)}</span>
+        <span class="p-desc">${esc(p.desc)}</span>
+        <span class="p-samples">${esc(samples)}</span>
+      </span>
+      <span class="p-count mono">${vociLabel(list.length)}</span>
+    </a>`;
+  }).join('');
+
+  const featuredCards = DATA.featured.map(k => DATA.entries.find(e => e.key === k)).filter(Boolean);
+  const featuredWide = featuredCards.map(e => `
+    <a class="feat-wide" href="${entryHash(e)}">
+      <div class="fw-art"><img src="${esc(imgUrl(e.img))}" alt="${esc(e.title)}" loading="lazy"></div>
+      <div class="fw-cap">
+        <div class="fw-kicker">${esc(e.typeLabel)} · ${esc(e.sub || '')} · <span class="mono">${esc(e.code)}</span></div>
+        <div class="fw-title">${esc(e.title)}</div>
+        <p class="fw-text">${esc(e.text || e.quote || '')}</p>
+        <span class="fw-go">Leggi la voce ${I.arrow}</span>
+      </div>
+    </a>`).join('');
+  const featText = DATA.featuredText.map(k => DATA.entries.find(e => e.key === k)).filter(Boolean).map(e => `
+    <a href="${entryHash(e)}"><span class="code mono">${esc(e.code)}</span><span class="t">${esc(e.title)}</span><span class="k">${esc(e.typeLabel)}</span></a>`).join('');
+
+  const recentRows = recent.map(e => `
+    <a class="recent-row" href="${entryHash(e)}">
+      <span class="date mono">${esc(fmtDate(e.date))}</span>
+      <span class="t">${esc(e.title)}</span>
+      <span class="k">${esc(e.typeLabel)}</span>
+    </a>`).join('');
+
+  document.getElementById('app').innerHTML = `
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1>L'archivio di <span>Silver Palace</span></h1>
+          <p class="lead">Le voci del vault di Silver Palace: personaggi, fazioni, luoghi, termini e dispacci, collegati tra loro.</p>
+          <div class="hero-actions">
+            <button type="button" class="hero-search" id="heroSearchBtn">
+              ${I.search}
+              <span class="hs-text">Cerca nell'archivio</span>
+              <kbd>/</kbd>
+            </button>
+            <button type="button" class="btn btn-ghost" id="heroRandom">${I.random} Voce casuale</button>
+          </div>
+          <div class="hero-stats">
+            <div class="st"><b>${total}</b>voci</div>
+            <div class="st"><b>${DATA.media.length}</b>media</div>
+            <div class="st"><b>${portalCount('glossario')}</b>termini</div>
+            <div class="st"><b>${portalCount('fazioni')}</b>fazioni</div>
+          </div>
+        </div>
+        ${heroPlate}
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="sec-head"><h2>Portali</h2><span class="rule"></span><span class="count">${DATA.portals.length} sezioni</span></div>
+        <div class="portal-list">${portalRows}</div>
+
+        <div class="home-cols">
+          <div>
+            <div class="sec-head"><h2>In evidenza</h2><span class="rule"></span></div>
+            ${featuredWide}
+            <div class="feat-list">${featText}</div>
+          </div>
+          <div>
+            <div class="sec-head"><h2>Ultime modifiche</h2><span class="rule"></span></div>
+            <div class="recent-list">${recentRows}</div>
+            <a class="recent-more" href="#/modifiche">Tutte le modifiche ${I.arrow}</a>
+          </div>
+        </div>
+
+        <div class="index-card">
+          <div class="index-head">
+            <h3>Indice generale</h3>
+            <a href="#/tutte">Sfoglia tutte le ${total} voci ${I.arrow}</a>
+          </div>
+          <p>Scegli una lettera per filtrare l'elenco alfabetico di tutte le voci.</p>
+          <div class="letters">${letters.map(l => `<a href="#/tutte?l=${l}" class="${present.has(l) ? '' : 'dis'}" ${present.has(l) ? '' : 'tabindex="-1" aria-disabled="true"'}>${l}</a>`).join('')}</div>
+        </div>
+      </div>
+    </section>`;
+
+  document.getElementById('heroSearchBtn').addEventListener('click', () => openSearch(''));
+  document.getElementById('heroRandom').addEventListener('click', goRandom);
+}
+
+// ---------- portal / list views ----------
+function vociLabel(n) { return n === 1 ? '1 voce' : n + ' voci'; }
+function entryRowHtml(e) {
+  const thumb = e.img ? `<span class="ec-thumb${e.type === 'racconto' ? ' wide' : ''}"><img src="${esc(imgUrl(e.img))}" alt="" loading="lazy"></span>` : '';
+  const meta = [e.typeLabel, e.sub && e.sub !== e.typeLabel ? e.sub : '', e.date ? fmtDate(e.date) : ''].filter(Boolean).join(' · ');
+  return `<a class="entry-row" href="${entryHash(e)}">
+    <span class="ec-code mono">${esc(e.code || '')}</span>
+    <span class="ec-body"><span class="ec-title">${esc(e.title)}</span><span class="ec-meta">${esc(meta)}</span></span>
+    ${thumb}
+  </a>`;
+}
+
+function mediaTileHtml(m, idx) {
+  return `<div class="media-tile" data-mi="${idx}" role="button" tabindex="0" aria-label="Apri ${esc(m.title)}">
+    <img src="${esc(imgUrl(m.img))}" alt="${esc(m.title)}" loading="lazy">
+    <div class="mt-label">${esc(m.title)}</div>
+  </div>`;
+}
+
+function renderPortal(pid) {
+  renderNav(['personaggi', 'fazioni', 'racconti', 'glossario', 'media'].includes(pid) ? pid : '');
+  const portal = DATA.portals.find(p => p.id === pid);
+  if (!portal) { location.hash = '#/'; return; }
+  const list = portalEntries(pid);
+  const isMedia = pid === 'media';
+
+  if (isMedia) {
+    document.getElementById('app').innerHTML = `
+      ${crumbs([['#/', 'Home'], [null, portal.label]])}
+      <div class="wrap">
+        <div class="page-head"><h1>${esc(portal.label)}</h1><p>${esc(portal.desc)} · ${list.length} asset</p></div>
+        <div class="list-tools" id="letterBar"></div>
+        <div class="media-grid" id="mediaGrid">${list.map((m, i) => mediaTileHtml(m, i)).join('')}</div>
+      </div>`;
+    bindMediaGrid(list);
+    bindLetterBar(list, (filtered) => {
+      document.getElementById('mediaGrid').innerHTML = filtered.map(m => mediaTileHtml(m, list.indexOf(m))).join('') || '<div class="empty">Nessun asset per questa lettera.</div>';
+    });
+    return;
+  }
+
+  const sorted = list.slice().sort((a, b) => a.title.localeCompare(b.title, 'it'));
+  document.getElementById('app').innerHTML = `
+    ${crumbs([['#/', 'Home'], [null, portal.label]])}
+    <div class="wrap">
+      <div class="page-head"><h1>${esc(portal.label)}</h1><p>${esc(portal.desc)} · ${vociLabel(list.length)} in ordine alfabetico</p></div>
+      <div class="list-tools" id="letterBar"></div>
+      <div class="entry-list" id="entryList">${sorted.map(entryRowHtml).join('')}</div>
+    </div>`;
+  bindLetterBar(sorted, (filtered) => {
+    document.getElementById('entryList').innerHTML = filtered.map(entryRowHtml).join('') || '<div class="empty">Nessuna voce per questa lettera.</div>';
+  });
+}
+
+function letterOf(e) { return (e.title[0] || '').toUpperCase().normalize('NFD').replace(/[^A-Z]/g, ''); }
+
+function bindLetterBar(list, onFilter) {
+  const bar = document.getElementById('letterBar');
+  if (!bar) return;
+  const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  const present = new Set(list.map(letterOf));
+  bar.innerHTML = `<button type="button" class="letter-btn on" data-l="">Tutte</button>` +
+    letters.map(l => `<button type="button" class="letter-btn" data-l="${l}" ${present.has(l) ? '' : 'disabled'}>${l}</button>`).join('');
+  bar.addEventListener('click', ev => {
+    const b = ev.target.closest('button[data-l]'); if (!b || b.disabled) return;
+    bar.querySelectorAll('.letter-btn').forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    const l = b.dataset.l;
+    onFilter(l ? list.filter(e => letterOf(e) === l) : list);
+  });
+}
+
+function bindMediaGrid(list) {
+  const grid = document.getElementById('mediaGrid');
+  if (!grid) return;
+  const open = (el) => { const m = list[Number(el.dataset.mi)]; if (m) openLightbox(m.src || m.img, m.title + (m.sub ? ' · ' + m.sub : '')); };
+  grid.addEventListener('click', ev => { const t = ev.target.closest('[data-mi]'); if (t) open(t); });
+  grid.addEventListener('keydown', ev => {
+    if (ev.key !== 'Enter' && ev.key !== ' ') return;
+    const t = ev.target.closest('[data-mi]'); if (!t) return;
+    ev.preventDefault(); open(t);
+  });
+}
+
+function renderAllEntries() {
+  renderNav('');
+  const params = new URLSearchParams((location.hash.split('?')[1] || ''));
+  const initial = (params.get('l') || '').toUpperCase();
+  const sorted = allEntries().slice().sort((a, b) => a.title.localeCompare(b.title, 'it'));
+  const letters = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+  const present = new Set(sorted.map(letterOf));
+  document.getElementById('app').innerHTML = `
+    ${crumbs([['#/', 'Home'], [null, 'Indice generale']])}
+    <div class="wrap">
+      <div class="page-head"><h1>Indice generale</h1><p>Tutte le ${sorted.length} voci dell'archivio, in ordine alfabetico.</p></div>
+      <div class="list-tools" id="letterBar">
+        <button type="button" class="letter-btn ${initial ? '' : 'on'}" data-l="">Tutte</button>
+        ${letters.map(l => `<button type="button" class="letter-btn ${initial === l ? 'on' : ''}" data-l="${l}" ${present.has(l) ? '' : 'disabled'}>${l}</button>`).join('')}
+      </div>
+      <div class="entry-list" id="entryList"></div>
+    </div>`;
+  const grid = document.getElementById('entryList');
+  const draw = (items) => { grid.innerHTML = items.map(entryRowHtml).join('') || '<div class="empty">Nessuna voce per questa lettera.</div>'; };
+  document.getElementById('letterBar').addEventListener('click', ev => {
+    const b = ev.target.closest('button[data-l]'); if (!b || b.disabled) return;
+    document.querySelectorAll('#letterBar .letter-btn').forEach(x => x.classList.remove('on')); b.classList.add('on');
+    const l = b.dataset.l; draw(l ? sorted.filter(e => letterOf(e) === l) : sorted);
+  });
+  draw(initial ? sorted.filter(e => letterOf(e) === initial) : sorted);
+}
+
+function renderChanges() {
+  renderNav('');
+  const list = allEntries().filter(e => e.date).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+  document.getElementById('app').innerHTML = `
+    ${crumbs([['#/', 'Home'], [null, 'Modifiche recenti']])}
+    <div class="wrap">
+      <div class="page-head"><h1>Modifiche recenti</h1><p>Le voci aggiornate per ultime, in ordine di data.</p></div>
+      <div class="entry-list" style="padding-top:20px">${list.map(entryRowHtml).join('')}</div>
+    </div>`;
+}
+
+// ---------- wiki entry ----------
+function relatedEntries(e, limit) {
+  const tags = new Set(e.tags || []);
+  if (!tags.size) return [];
+  return allEntries().filter(o => o.key !== e.key && (o.tags || []).some(t => tags.has(t)))
+    .map(o => ({ o, n: (o.tags || []).filter(t => tags.has(t)).length }))
+    .sort((a, b) => b.n - a.n).slice(0, limit || 6).map(x => x.o);
+}
+function backlinksOf(e) {
+  const t = e.title.toLowerCase();
+  return allEntries().filter(o => o.key !== e.key && o.text && o.text.toLowerCase().includes(t)).slice(0, 8);
+}
+function norm(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+
+function renderEntry(type, slug) {
+  const e = DATA.entries.find(x => x.type === type && x.slug === slug);
+  if (!e) { location.hash = '#/'; return; }
+  const portal = DATA.portals.find(p => p.id === e.portal);
+  const isStory = e.type === 'racconto';
+  renderNav(['personaggi', 'fazioni', 'racconti', 'glossario', 'media'].includes(e.portal) ? e.portal : '');
+
+  const sections = [];
+  const addSec = (id, label, html) => sections.push({ id, label, html });
+  const bodyText = e.text || '';
+  let lead = '', rest = bodyText;
+  if (bodyText) {
+    const cut = bodyText.indexOf('\n');
+    if (cut > 60 && cut < 280) { lead = bodyText.slice(0, cut); rest = bodyText.slice(cut + 1); }
+    else if (bodyText.length > 260) {
+      const p = bodyText.indexOf('. ', 140);
+      if (p > 0 && p < 320) { lead = bodyText.slice(0, p + 1); rest = bodyText.slice(p + 2); }
+      else { lead = bodyText; rest = ''; }
+    } else { lead = bodyText; rest = ''; }
+  }
+
+  if (!isStory) {
+    const sectionNames = { personaggio: 'Descrizione', npc: 'Descrizione', fazione: 'Storia e ruolo', termine: 'Definizione', dispaccio: 'Dettagli', guida: 'Video' };
+    if (e.type === 'guida') {
+      addSec('descrizione', 'Video', `<div class="gallery-grid" style="grid-template-columns:1fr">${galleryHtml(e, true)}</div>
+        <p style="margin-top:14px">Guida pubblicata il ${esc(fmtDate(e.date))}. Il video si apre su YouTube in una nuova scheda.</p>`);
+    } else if (bodyText) {
+      addSec('descrizione', sectionNames[e.type] || 'Descrizione',
+        `${lead ? `<p class="lead">${esc(lead)}</p>` : ''}${rest ? `<p>${esc(rest)}</p>` : ''}`);
+    } else if (e.type === 'fazione') {
+      addSec('descrizione', 'Storia e ruolo', `<div class="placeholder-box">Il vault non ha ancora una descrizione per ${esc(e.title)}. La voce esiste ed è già collegata a tag e voci correlate: appena il vault si arricchisce, il testo compare qui.</div>`);
+    }
+    if (e.quote) addSec('citazione', 'Citazione', `<blockquote class="quote-box"><p>${esc(e.quote)}</p><div class="who">— ${esc(e.title)}</div></blockquote>`);
+    if (e.type !== 'guida' && e.gallery && e.gallery.length && (e.gallery.length > 1 || e.type === 'dispaccio' || e.type === 'termine')) {
+      addSec('galleria', 'Galleria', `<div class="gallery-grid">${galleryHtml(e, false)}</div>`);
+    }
+    if (e.extra && e.extra.notes) addSec('note', 'Note del creatore', `<p>${esc(e.extra.notes)}</p>`);
+    if (e.extra && e.extra.hiddenStory) addSec('storia-nascosta', 'Pagina nascosta', `<p>${esc(e.extra.hiddenStory)}</p>`);
+    if (e.extra && e.extra.links && e.extra.links.length) {
+      addSec('collegamenti', 'Collegamenti', `<div class="backlink-list">${e.extra.links.map(l => {
+        const target = DATA.entries.find(x => (x.type === 'personaggio') && (norm(x.title) === norm(l.label) || (x.tags || []).some(t => (l.tags || []).includes(t))));
+        return target ? `<a href="${entryHash(target)}">${esc(l.label)}</a>` : `<span class="muted-line">${esc(l.label)}</span>`;
+      }).join('')}</div>`);
+    }
+    if (e.type === 'fazione') {
+      const members = DATA.entries.filter(x => x.type === 'personaggio' && (norm(x.extra.faction) === norm(e.title) || (x.tags || []).some(t => (e.tags || []).includes(t))));
+      if (members.length) addSec('membri', 'Membri e affiliati', `<div class="rel-grid">${members.map(relCardHtml).join('')}</div>`);
+    }
+    const rel = relatedEntries(e, 6);
+    if (rel.length) addSec('correlati', 'Voci correlate', `<div class="rel-grid">${rel.map(relCardHtml).join('')}</div>`);
+  }
+  const bl = backlinksOf(e);
+  addSec('backlink', 'Pagine che citano questa voce', bl.length
+    ? `<div class="backlink-list">${bl.map(o => `<a href="${entryHash(o)}">${esc(o.title)}<span class="k">${esc(o.typeLabel)}</span></a>`).join('')}</div>`
+    : `<p class="muted-line">Nessun'altra voce cita ancora «${esc(e.title)}». I backlink compaiono automaticamente quando i wikilink del vault puntano qui.</p>`);
+
+  const facts = [];
+  if (e.type === 'personaggio') { if (e.extra.role) facts.push(['Ruolo', e.extra.role]); if (e.extra.faction) facts.push(['Fazione', e.extra.faction]); facts.push(['Art', String(e.gallery.length)]); }
+  if (e.type === 'fazione' && e.extra.alias) facts.push(['Alias', e.extra.alias]);
+  if (e.type === 'termine' && e.extra.category) facts.push(['Categoria', e.extra.category]);
+  if (e.type === 'dispaccio' && e.extra.kind) facts.push(['Tipo', e.extra.kind]);
+  if (e.type === 'guida') facts.push(['Tappa', String(e.extra.tappa || '—')]);
+  if (e.type === 'npc') facts.push(['Tipo', 'NPC']);
+  if (isStory) { facts.push(['Immagini', String(e.extra.imageCount)]); facts.push(['Lettura', e.extra.readingMin + ' min']); }
+  if (e.tags && e.tags.length) facts.push(['Tag', String(e.tags.length)]);
+  facts.push(['Aggiornato', fmtDate(e.date)]);
+
+  const ibArt = e.img ? `
+    <div class="ib-art" data-zoom="${esc(imgUrl(e.img))}" data-cap="${esc(e.title)}">
+      <img src="${esc(imgUrl(e.img))}" alt="${esc(e.title)}">
+      <span class="zoom-hint">${I.zoom} Ingrandisci</span>
+    </div>` : '';
+  const ibVideo = e.type === 'guida' && e.extra.youtube_id
+    ? `<div class="ib-cta"><a class="ib-btn gold" href="https://www.youtube.com/watch?v=${esc(e.extra.youtube_id)}" target="_blank" rel="noopener">${I.external} Guarda su YouTube</a></div>` : '';
+  const storyLinks = isStory ? storyLinkedEntries(e) : [];
+  const infobox = isStory ? `
+    <aside class="infobox story-aside" aria-label="Dati del racconto">
+      <div class="ib-head">
+        <div class="k">${esc(e.typeLabel)} · <span class="mono">${esc(e.code || '')}</span></div>
+        <h3>${esc(e.title)}</h3>
+        ${e.sub ? `<div class="s">${esc(e.sub)}</div>` : ''}
+      </div>
+      ${storyLinks.length ? `<div class="rail-block"><div class="rail-title">In questo racconto</div>${storyLinks.map(o => `<a class="rail-link" href="${entryHash(o)}"><span class="rail-code mono">${esc(o.code || '')}</span><span class="rail-name">${esc(o.title)}</span><span class="rail-type">${esc(o.typeLabel)}</span></a>`).join('')}</div>` : ''}
+      <div class="ib-facts">${facts.map(([k, v]) => `<div class="ib-fact"><span class="fk">${esc(k)}</span><span class="fv">${esc(v)}</span></div>`).join('')}</div>
+      ${e.tags && e.tags.length ? `<div class="ib-tags">${e.tags.map(t => `<a href="#/cerca?q=${encodeURIComponent(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
+      <div class="ib-cta">
+        <button type="button" class="ib-btn" id="ibRandom">${I.random} Voce casuale</button>
+      </div>
+    </aside>` : `
+    <aside class="infobox" aria-label="Scheda della voce">
+      ${ibArt}
+      <div class="ib-head">
+        <div class="k">${esc(e.typeLabel)}${e.type === 'termine' ? ' · Glossario' : ''} · <span class="mono">${esc(e.code || '')}</span></div>
+        <h3>${esc(e.title)}</h3>
+        ${e.sub ? `<div class="s">${esc(e.sub)}</div>` : ''}
+      </div>
+      <div class="ib-facts">${facts.map(([k, v]) => `<div class="ib-fact"><span class="fk">${esc(k)}</span><span class="fv">${esc(v)}</span></div>`).join('')}</div>
+      ${e.tags && e.tags.length ? `<div class="ib-tags">${e.tags.map(t => `<a href="#/cerca?q=${encodeURIComponent(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
+      ${ibVideo}
+      <div class="ib-cta">
+        <button type="button" class="ib-btn" id="ibRandom">${I.random} Voce casuale</button>
+      </div>
+    </aside>`;
+
+  const toc = isStory ? '' : sections.map((s, i) => `<a href="#${s.id}" data-toc="${s.id}" class="${i === 0 ? 'on' : ''}">${esc(s.label)}</a>`).join('');
+  const refMeta = [e.typeLabel, isStory && e.extra.readingMin ? e.extra.readingMin + ' min di lettura' : '', 'Ultima modifica ' + fmtDate(e.date)].filter(Boolean).map(esc).join(' · ');
+
+  document.getElementById('app').innerHTML = `
+    ${crumbs([['#/', 'Home'], ['#/portale/' + e.portal, portal ? portal.label : e.typeLabel], [null, e.title]])}
+    <div class="wrap">
+      <div class="entry-hero">
+        <div class="ref"><span class="code mono">Scheda ${esc(e.code || '')}</span><span class="dot"></span><span>${esc(refMeta)}</span></div>
+        <h1>${esc(e.title)}</h1>
+        <div class="sub">
+          ${e.type === 'personaggio' ? `<span>${esc(e.extra.role || 'Personaggio')}</span><span class="dot"></span><span>${esc(e.extra.faction || 'Fazione sconosciuta')}</span>` : (e.sub && e.sub !== e.typeLabel ? `<span>${esc(e.sub)}</span>` : '')}
+        </div>
+        <div class="entry-rule"></div>
+      </div>
+      <div class="wiki-grid${isStory ? ' no-toc' : ''}">
+        ${isStory ? '' : `<nav class="toc" aria-label="In questa pagina"><div class="toc-title">In questa pagina</div>${toc}</nav>`}
+        <article class="article${isStory ? ' story' : ''}">
+          ${isStory ? `<div class="story-body">${storyBlocksHtml(e)}</div>` : ''}
+          ${sections.map(s => `<section id="${s.id}"><h2>${esc(s.label)}</h2>${s.html}</section>`).join('')}
+          <div class="article-footer">
+            <span><b>Fonte</b> vault SPVault</span>
+            <span><b>Tipo voce</b> ${esc(e.typeLabel)}</span>
+            <span><b>Ultimo aggiornamento</b> ${esc(fmtDate(e.date))}</span>
+            <span><b>Riferimento</b> ${esc(e.code || '')}</span>
+          </div>
+        </article>
+        ${infobox}
+      </div>
+    </div>`;
+
+  document.querySelectorAll('[data-zoom]').forEach(el => el.addEventListener('click', () => openLightbox(el.dataset.zoom, el.dataset.cap)));
+  document.querySelectorAll('.gallery-item').forEach(el => {
+    if (!el.dataset.src) return;
+    el.addEventListener('click', () => openLightbox(el.dataset.src, el.dataset.cap));
+  });
+  document.querySelectorAll('.story-figure').forEach(el => {
+    const open = () => openLightbox(el.dataset.src, el.dataset.cap);
+    el.addEventListener('click', open);
+    el.addEventListener('keydown', ev => { if (ev.key === 'Enter' || ev.key === ' ') { ev.preventDefault(); open(); } });
+  });
+  const rb = document.getElementById('ibRandom'); if (rb) rb.addEventListener('click', goRandom);
+  const tocLinks = [...document.querySelectorAll('[data-toc]')];
+  if (tocLinks.length && 'IntersectionObserver' in window) {
+    const obs = new IntersectionObserver(entries => {
+      entries.forEach(en => { if (en.isIntersecting) tocLinks.forEach(a => a.classList.toggle('on', a.dataset.toc === en.target.id)); });
+    }, { rootMargin: '-92px 0px -65% 0px' });
+    sections.forEach(s => { const el = document.getElementById(s.id); if (el) obs.observe(el); });
+  }
+}
+
+function normKey(s) { return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim(); }
+function resolveWikiLink(label) {
+  const ref = DATA.linkMap && DATA.linkMap[normKey(label)];
+  if (!ref) return null;
+  const i = ref.indexOf('/');
+  const type = ref.slice(0, i), slug = ref.slice(i + 1);
+  return DATA.entries.find(x => x.type === type && x.slug === slug) || null;
+}
+function renderRich(text) {
+  const raw = String(text || '');
+  const re = /\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g;
+  let out = '', last = 0, m;
+  while ((m = re.exec(raw))) {
+    out += esc(raw.slice(last, m.index));
+    const label = (m[2] || m[1]).trim();
+    const target = resolveWikiLink(m[1].trim());
+    out += target ? `<a class="wl" href="${entryHash(target)}">${esc(label)}</a>` : `<span class="wl missing">${esc(label)}</span>`;
+    last = m.index + m[0].length;
+  }
+  out += esc(raw.slice(last));
+  return out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+}
+function storyLinkedEntries(e) {
+  const seen = new Set(), out = [];
+  (e.blocks || []).filter(b => b.type === 'p').forEach(b => {
+    const re = /\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g; let m;
+    while ((m = re.exec(b.text))) {
+      const target = resolveWikiLink(m[1].trim());
+      if (target && !seen.has(target.key)) { seen.add(target.key); out.push(target); }
+    }
+  });
+  return out;
+}
+function storyBlocksHtml(e) {
+  let imgNo = 0;
+  const total = e.extra.imageCount || 0;
+  return (e.blocks || []).map(b => {
+    if (b.type === 'p') return `<p>${renderRich(b.text)}</p>`;
+    if (b.type === 'heading') return `<h3 class="story-h">${esc(b.text)}</h3>`;
+    if (b.type === 'images') {
+      const count = Math.min(b.items.length, 4);
+      return `<div class="story-strip count-${count}">` + b.items.map(it => {
+        imgNo++;
+        const cap = `${e.title} · immagine ${imgNo} di ${total}`;
+        return `<figure class="story-figure" tabindex="0" role="button" aria-label="Ingrandisci immagine ${imgNo} di ${total}" data-src="${esc(imgUrl(it.src))}" data-cap="${esc(cap)}">
+          <img src="${esc(imgUrl(it.src))}" alt="${esc(it.alt || (e.title + ' immagine ' + imgNo))}" loading="lazy">
+          <span class="sf-zoom" aria-hidden="true">${I.zoom}</span>
+        </figure>`;
+      }).join('') + `</div>`;
+    }
+    return '';
+  }).join('');
+}
+
+function relCardHtml(o) {
+  const thumb = o.img ? `<img src="${esc(imgUrl(o.img))}" alt="" loading="lazy">` : esc((o.title[0] || '?').toUpperCase());
+  return `<a class="rel-card" href="${entryHash(o)}"><span class="thumb">${thumb}</span><span><span class="rt">${esc(o.title)}</span><span class="rs">${esc(o.sub || o.typeLabel)}</span></span></a>`;
+}
+
+function galleryHtml(e, single) {
+  if (e.type === 'guida' && e.extra.youtube_id) {
+    return `<figure class="gallery-item" style="cursor:default">
+      <img src="${esc(imgUrl(e.img))}" alt="${esc(e.title)}">
+      <figcaption><span>${esc(e.title)}</span><a class="zoom" href="https://www.youtube.com/watch?v=${esc(e.extra.youtube_id)}" target="_blank" rel="noopener">Apri su YouTube ${I.external}</a></figcaption>
+    </figure>`;
+  }
+  return e.gallery.map((g, i) => `
+    <figure class="gallery-item ${(!single && e.gallery.length === 3 && i === 0) ? 'wide' : ''}" data-src="${esc(imgUrl(g.src))}" data-cap="${esc(g.label || e.title)}">
+      <img src="${esc(imgUrl(g.src))}" alt="${esc(g.label || e.title)}">
+      <figcaption><span>${esc(g.label || e.title)}</span><span class="zoom">Ingrandisci</span></figcaption>
+    </figure>`).join('');
+}
+
+function crumbs(items) {
+  return `<div class="wrap"><div class="crumbs">${items.map((it, i) => {
+    const last = i === items.length - 1;
+    return (i ? '<span class="sep">›</span>' : '') + (last || !it[0] ? `<span class="${last ? 'here' : ''}">${esc(it[1])}</span>` : `<a href="${it[0]}">${esc(it[1])}</a>`);
+  }).join('')}</div></div>`;
+}
+
+// ---------- random ----------
+function goRandom() {
+  const pool = allEntries();
+  const e = pool[Math.floor(Math.random() * pool.length)];
+  closeSearchToBase();
+  location.hash = entryHash(e);
+}
+
+// ---------- global search ----------
+let searchOpen = false, searchBase = '#/', searchQuery = '', searchFilter = 'all', searchResultsList = [], searchActive = 0;
+let SEARCH_INDEX = [];
+function rebuildSearchIndex() {
+  SEARCH_INDEX = [
+    ...DATA.entries.map(e => ({ ...e, _all: norm([e.title, e.sub, e.text, e.quote, (e.tags || []).join(' '), e.typeLabel, e.code || ''].join(' ')) })),
+    ...DATA.media.map(m => ({ ...m, _all: norm([m.title, m.sub, (m.tags || []).join(' '), 'media'].join(' ')) }))
+  ];
+}
+
+function scoreItem(it, q, tokens) {
+  const nt = norm(it.title), nsub = norm(it.sub), ntags = norm((it.tags || []).join(' ')), ntext = norm(it.text || '');
+  let score = 0;
+  if (nt === q) score += 140; else if (nt.startsWith(q)) score += 95; else if (nt.includes(q)) score += 65;
+  for (const t of tokens) {
+    if (nt.includes(t)) score += 18;
+    if (ntags.includes(t)) score += 10;
+    if (nsub.includes(t)) score += 7;
+    if (ntext.includes(t)) score += 4;
+  }
+  if (it.type === 'personaggio') score += 2;
+  return score;
+}
+function highlight(text, tokens) {
+  let out = esc(text || '');
+  const uniq = [...new Set(tokens.filter(t => t.length > 1))].sort((a, b) => b.length - a.length);
+  for (const t of uniq) {
+    const re = new RegExp('(' + t.replace(/[.*+?^${}()|[\]\\]/g, '\\</body>') + ')', 'gi');
+    out = out.replace(re, '<mark>$1</mark>');
+  }
+  return out;
+}
+function snippetFor(it, tokens) {
+  const raw = it.text || (it.type === 'guida' ? 'Guida video del canale ufficiale · Tappa ' + (it.extra.tappa || '') : '') || (it.type === 'media' ? (it.sub || 'Asset multimediale') : '');
+  if (!raw) return '';
+  const nr = norm(raw);
+  let pos = -1;
+  for (const t of tokens) { const p = nr.indexOf(norm(t)); if (p >= 0 && (pos < 0 || p < pos)) pos = p; }
+  let start = Math.max(0, pos - 55);
+  let snip = raw.slice(start, start + 170);
+  if (start > 0) snip = '… ' + snip;
+  if (start + 170 < raw.length) snip += ' …';
+  return highlight(snip.replace(/\s+/g, ' '), tokens);
+}
+
+function openSearch(q) {
+  if (!searchOpen) {
+    const h = location.hash || '#/';
+    if (!h.startsWith('#/cerca')) searchBase = h;
+    searchQuery = q || '';
+    searchFilter = 'all';
+    searchActive = 0;
+  } else if (q != null) {
+    searchQuery = q;
+  }
+  const target = '#/cerca' + (searchQuery ? '?q=' + encodeURIComponent(searchQuery) : '');
+  if (location.hash !== target) history.replaceState(null, '', target);
+  const overlay = document.getElementById('searchOverlay');
+  overlay.classList.remove('hidden');
+  searchOpen = true;
+  const inp = document.getElementById('searchInput');
+  if (inp.value !== searchQuery) inp.value = searchQuery;
+  renderSearch();
+  setTimeout(() => inp.focus(), 20);
+}
+function closeSearchToBase() {
+  const overlay = document.getElementById('searchOverlay');
+  if (overlay) overlay.classList.add('hidden');
+  searchOpen = false;
+  if (location.hash.startsWith('#/cerca')) {
+    history.replaceState(null, '', searchBase && !searchBase.startsWith('#/cerca') ? searchBase : '#/');
+  }
+  if (window.WikiRouter) window.WikiRouter.route(); else renderBaseRoute(searchBase || '#/');
+}
+function closeSearch() { closeSearchToBase(); }
+
+function renderSearch() {
+  const q = norm(searchQuery.trim());
+  const tokens = q.split(/\s+/).filter(Boolean);
+  const matched = tokens.length
+    ? SEARCH_INDEX.map(it => ({ it, s: scoreItem(it, q, tokens) })).filter(x => x.s > 0).sort((a, b) => b.s - a.s).map(x => x.it)
+    : [];
+  const chipsEl = document.getElementById('searchChips');
+  const counts = { all: matched.length };
+  TYPES.slice(1).forEach(t => counts[t.id] = matched.filter(it => it.type === t.id).length);
+  chipsEl.innerHTML = TYPES.map(t => `<button type="button" class="chip ${searchFilter === t.id ? 'on' : ''}" data-tf="${t.id}" aria-pressed="${searchFilter === t.id}">${t.label} <span class="n">${t.id === 'all' ? matched.length : counts[t.id]}</span></button>`).join('');
+  chipsEl.querySelectorAll('[data-tf]').forEach(b => b.addEventListener('click', () => { searchFilter = b.dataset.tf; searchActive = 0; renderSearch(); }));
+
+  const resEl = document.getElementById('searchResults');
+  const showSuggestions = (title, text) => {
+    const suggestions = ['Kaboom', 'spinotrode', 'Mind Palace', 'UMI', 'Baron Barton', 'Silvernia'];
+    resEl.innerHTML = `<div class="search-empty">
+      <h4>${esc(title)}</h4>
+      <p>${esc(text)}</p>
+      <div class="sug">${suggestions.map(s => `<button type="button" class="chip" data-sug="${esc(s)}">${esc(s)}</button>`).join('')}</div>
+    </div>`;
+    resEl.querySelectorAll('[data-sug]').forEach(b => b.addEventListener('click', () => {
+      searchQuery = b.dataset.sug; document.getElementById('searchInput').value = searchQuery;
+      history.replaceState(null, '', '#/cerca?q=' + encodeURIComponent(searchQuery)); renderSearch();
+    }));
+  };
+  if (!tokens.length) {
+    showSuggestions('Cerca in tutto l\'archivio', `${SEARCH_INDEX.length} elementi indicizzati tra voci, termini, luoghi, fazioni, dispacci, guide e media.`);
+    return;
+  }
+  let list = matched;
+  if (searchFilter !== 'all') list = list.filter(it => it.type === searchFilter);
+  searchResultsList = list;
+  if (searchActive >= list.length) searchActive = 0;
+  if (!list.length) {
+    showSuggestions(`Nessun risultato per «${searchQuery}»`, 'Prova con un termine più breve, un tag o una categoria diversa.');
+    return;
+  }
+  const rowHtml = (it, idx) => {
+    const thumb = it.img ? `<img src="${esc(imgUrl(it.img))}" alt="" loading="lazy">` : esc((it.title[0] || '?').toUpperCase());
+    const snip = snippetFor(it, tokens);
+    const tags = (it.tags || []).slice(0, 4).map(tg => `<span>#${esc(tg)}</span>`).join('');
+    return `<div class="sr-item ${idx === searchActive ? 'active' : ''}" data-si="${idx}" role="option" aria-selected="${idx === searchActive}">
+      <span class="sr-thumb">${thumb}</span>
+      <span class="sr-body">
+        <span class="sr-line"><span class="sr-type">${esc(it.typeLabel)}</span><span class="sr-title">${highlight(it.title, tokens)}</span><span class="sr-enter">Invio ↵</span></span>
+        <div class="sr-sub">${esc(it.sub || '')}${it.date ? ' · ' + esc(fmtDate(it.date)) : ''}${it.code ? ' · ' + esc(it.code) : ''}</div>
+        ${snip ? `<div class="sr-snippet">${snip}</div>` : ''}
+        ${tags ? `<div class="sr-tags">${tags}</div>` : ''}
+      </span>
+    </div>`;
+  };
+  let html = '';
+  if (searchFilter === 'all') {
+    let idx = 0;
+    const groups = [['personaggio', 'Personaggi'], ['npc', 'NPC'], ['fazione', 'Fazioni'], ['racconto', 'Racconti'], ['termine', 'Glossario e luoghi'], ['dispaccio', 'Dispacci'], ['guida', 'Guide'], ['media', 'Media']];
+    for (const [tid, label] of groups) {
+      const items = list.filter(it => it.type === tid);
+      if (!items.length) continue;
+      html += `<div class="sr-group-label"><span>${label}</span><span class="mono">${items.length}</span></div>`;
+      items.forEach(it => { html += rowHtml(it, idx); idx++; });
+    }
+  } else {
+    html = list.map((it, idx) => rowHtml(it, idx)).join('');
+  }
+  resEl.innerHTML = html;
+  resEl.querySelectorAll('[data-si]').forEach(el => {
+    el.addEventListener('mouseenter', () => { searchActive = Number(el.dataset.si); resEl.querySelectorAll('.sr-item').forEach(x => { x.classList.toggle('active', x === el); x.setAttribute('aria-selected', x === el ? 'true' : 'false'); }); });
+    el.addEventListener('click', () => selectSearchResult(Number(el.dataset.si)));
+  });
+  const activeEl = resEl.querySelector('.sr-item.active');
+  if (activeEl) activeEl.scrollIntoView({ block: 'nearest' });
+}
+
+function selectSearchResult(i) {
+  const it = searchResultsList[i]; if (!it) return;
+  if (it.type === 'media') { openLightbox(it.src || it.img, it.title + (it.sub ? ' · ' + it.sub : '')); return; }
+  closeSearchToBase();
+  location.hash = entryHash(it);
+}
+
+// ---------- lightbox ----------
+function openLightbox(src, cap) {
+  const lb = document.getElementById('wLightbox');
+  document.getElementById('lbImg').src = imgUrl(src);
+  document.getElementById('lbImg').alt = cap || '';
+  document.getElementById('lbCap').textContent = cap || '';
+  lb.classList.remove('hidden');
+  document.getElementById('lbClose').focus();
+}
+function closeLightbox() {
+  document.getElementById('wLightbox').classList.add('hidden');
+  document.getElementById('lbImg').src = '';
+}
+
+// ---------- routing ----------
+function renderBaseRoute(hash) {
+  const h = hash || '#/';
+  const mEntry = h.match(/^#\/voce\/([a-z]+)\/([^/?#]+)/);
+  if (mEntry) { renderEntry(mEntry[1], decodeURIComponent(mEntry[2])); window.scrollTo(0, 0); return; }
+  const mPortal = h.match(/^#\/portale\/([a-z]+)/);
+  if (mPortal) { renderPortal(mPortal[1]); window.scrollTo(0, 0); return; }
+  if (h.startsWith('#/tutte')) { renderAllEntries(); window.scrollTo(0, 0); return; }
+  if (h.startsWith('#/modifiche')) { renderChanges(); window.scrollTo(0, 0); return; }
+  renderHome(); window.scrollTo(0, 0);
+}
+function route() {
+  const h = location.hash || '#/';
+  if (h.startsWith('#/cerca')) {
+    const qi = h.indexOf('?q=');
+    const q = qi >= 0 ? decodeURIComponent(h.slice(qi + 3)) : '';
+    if (!searchOpen) {
+      renderBaseRoute(searchBase);
+      openSearch(q);
+    } else {
+      if (document.getElementById('searchInput').value !== q) {
+        searchQuery = q; document.getElementById('searchInput').value = q;
+      }
+      renderSearch();
+    }
+    return;
+  }
+  if (searchOpen) {
+    document.getElementById('searchOverlay').classList.add('hidden');
+    searchOpen = false;
+  }
+  searchBase = h;
+  renderBaseRoute(h);
+}
+
+
+// ---------- eventi globali ----------
+rebuildSearchIndex();
+document.getElementById('searchTrigger').addEventListener('click', () => openSearch(''));
+document.getElementById('randomBtn').addEventListener('click', goRandom);
+document.getElementById('searchClose').addEventListener('click', closeSearch);
+document.getElementById('searchOverlay').addEventListener('mousedown', ev => { if (ev.target.id === 'searchOverlay') closeSearch(); });
+document.getElementById('searchInput').addEventListener('input', ev => {
+  searchQuery = ev.target.value;
+  searchActive = 0;
+  history.replaceState(null, '', '#/cerca' + (searchQuery ? '?q=' + encodeURIComponent(searchQuery) : ''));
+  renderSearch();
+});
+document.getElementById('lbClose').addEventListener('click', closeLightbox);
+document.getElementById('wLightbox').addEventListener('click', ev => { if (ev.target.id === 'wLightbox') closeLightbox(); });
+
+document.addEventListener('keydown', ev => {
+  const lbOpen = !document.getElementById('wLightbox').classList.contains('hidden');
+  if (ev.key === 'Escape') {
+    if (lbOpen) { closeLightbox(); return; }
+    if (searchOpen) { closeSearch(); return; }
+  }
+  const tag = (document.activeElement && document.activeElement.tagName) || '';
+  const typing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+  if (!searchOpen && !lbOpen && (ev.key === '/' || ((ev.ctrlKey || ev.metaKey) && ev.key.toLowerCase() === 'k')) && !typing) {
+    ev.preventDefault(); openSearch(''); return;
+  }
+  if (searchOpen) {
+    if (ev.key === 'ArrowDown') { ev.preventDefault(); if (searchResultsList.length) { searchActive = (searchActive + 1) % searchResultsList.length; renderSearch(); } }
+    if (ev.key === 'ArrowUp') { ev.preventDefault(); if (searchResultsList.length) { searchActive = (searchActive - 1 + searchResultsList.length) % searchResultsList.length; renderSearch(); } }
+    if (ev.key === 'Enter' && searchResultsList.length) { ev.preventDefault(); selectSearchResult(searchActive); }
+  }
+});
+
+// ---------- routing: wiki + viste legacy ----------
+function showLegacy() {
+  const app = document.getElementById('app'), foot = document.getElementById('wikiFooter'), leg = document.getElementById('legacy-main');
+  if (app) app.classList.add('hidden');
+  if (foot) foot.classList.add('hidden');
+  if (leg) leg.classList.remove('hidden');
+}
+function showWiki() {
+  const app = document.getElementById('app'), foot = document.getElementById('wikiFooter'), leg = document.getElementById('legacy-main');
+  if (app) app.classList.remove('hidden');
+  if (foot) foot.classList.remove('hidden');
+  if (leg) leg.classList.add('hidden');
+  if (typeof closeCharacterDrawer === 'function') closeCharacterDrawer(true);
+  if (typeof closeTagDrawer === 'function') closeTagDrawer({ silent: true });
+  if (typeof closeLightbox === 'function') closeLightbox({ silent: true });
+}
+function legacyRedirect(h) {
+  if (h === '#/personaggi' || h.startsWith('#/personaggi?') || h === '#/home') return '#/portale/personaggi';
+  if (h.startsWith('#/personaggi/npc')) return '#/portale/npc';
+  let m = h.match(/^#\/personaggi\/([^/?#]+)/);
+  if (m) {
+    const id = decodeURIComponent(m[1]);
+    const e = DATA.entries.find(x => x.type === 'personaggio' && x.caseId === id);
+    return e ? entryHash(e) : '#/portale/personaggi';
+  }
+  if (h === '#/fazioni' || h.startsWith('#/fazioni/')) return '#/portale/fazioni';
+  if (h === '#/lessico' || h.startsWith('#/lessico/')) return '#/portale/glossario';
+  if (h.startsWith('#/multimedia')) return '#/portale/media';
+  return null;
+}
+const LEGACY_VIEWS = { '#/timeline': 'timeline', '#/guida': 'guide', '#/sintesi': 'sintesi' };
+function syncLangButtons() {
+  document.querySelectorAll('[data-w-lang]').forEach(b => {
+    const on = b.getAttribute('data-w-lang') === L();
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    b.classList.toggle('on', on);
+  });
+}
+function route() {
+  let h = location.hash || '#/';
+  const red = legacyRedirect(h);
+  if (red) { history.replaceState(null, '', red); h = red; }
+  syncLangButtons();
+  // overlay legacy (lightbox arte, tag, novita): restano sopra la vista corrente
+  if (h.startsWith('#/art/') || h.startsWith('#/tag/') || h === '#/novita' || h.startsWith('#/novita/')) {
+    legacyRoute();
+    return;
+  }
+  // viste legacy mantenute: Timeline, CataZone, Sintesi
+  const legView = Object.keys(LEGACY_VIEWS).find(k => h === k || h.startsWith(k + '/'));
+  if (legView) {
+    showLegacy();
+    renderNav(LEGACY_VIEWS[legView]);
+    legacyRoute();
+    window.scrollTo(0, 0);
+    return;
+  }
+  showWiki();
+  renderWikiRoute();
+}
+function renderWikiRoute() {
+  const h = location.hash || '#/';
+  if (h.startsWith('#/cerca')) {
+    const qi = h.indexOf('?q=');
+    const q = qi >= 0 ? decodeURIComponent(h.slice(qi + 3)) : '';
+    if (!searchOpen) { renderBaseRoute(searchBase); openSearch(q); }
+    else {
+      if (document.getElementById('searchInput').value !== q) { searchQuery = q; document.getElementById('searchInput').value = q; }
+      renderSearch();
+    }
+    return;
+  }
+  if (searchOpen) { document.getElementById('searchOverlay').classList.add('hidden'); searchOpen = false; }
+  searchBase = h;
+  renderBaseRoute(h);
+}
+window.WikiRouter = { route, showLegacy, showWiki, rebuild() { DATA = buildData(); rebuildSearchIndex(); } };
+
+// lingua: il toggle legacy aggiorna anche i contenuti wiki
+const legacySetLanguage = window.setLanguage;
+window.setLanguage = function (lang) {
+  if (typeof legacySetLanguage === 'function') legacySetLanguage(lang);
+  DATA = buildData(); rebuildSearchIndex();
+  syncLangButtons();
+  const h = location.hash || '#/';
+  if (LEGACY_VIEWS[h] || Object.keys(LEGACY_VIEWS).some(k => h.startsWith(k + '/')) || h.startsWith('#/art/') || h.startsWith('#/tag/') || h.startsWith('#/novita')) return;
+  route();
+};
+document.getElementById('wiki-whatsnew').addEventListener('click', () => { if (typeof openWhatsNew === 'function') openWhatsNew(); });
+window.addEventListener('hashchange', route);
+window.addEventListener('popstate', route);
+if (typeof refreshWhatsNewBadge === 'function') refreshWhatsNewBadge();
+route();
+
+})();
+</script>
 </body>
 </html>
