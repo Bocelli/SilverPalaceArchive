@@ -393,58 +393,6 @@
   <!-- ================= MAIN CONTENT ================= -->
   <main id="legacy-main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
 
-    <!-- ================= VIEW 1: CHARACTERS (PROFESSIONAL GACHA ROSTER) ================= -->
-    <section id="view-characters" class="space-y-6">
-
-      
-      <!-- Toolbar: filtro fazione e ricerca, una riga sola -->
-      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-3 border-b border-border">
-
-        <!-- Tab roster/NPC + filtro fazione: una riga sola, niente colonna vuota -->
-        <div class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-3 min-w-0 w-full sm:w-auto">
-          <div id="roster-tabs" class="inline-flex max-w-full items-center gap-1 p-1 rounded-lg bg-surface border border-border overflow-x-auto" role="tablist" aria-label="Personaggi e NPC">
-            <button id="roster-tab-characters" type="button" role="tab" aria-selected="true" aria-controls="roster-grid" onclick="setRosterTab('characters')" class="px-3.5 py-1.5 rounded-md text-xs whitespace-nowrap transition-colors bg-gold text-canvas font-semibold border border-gold shadow-sm"><span data-i18n="roster.tab.characters">Personaggi</span> (<span id="tab-count-characters">0</span>)</button>
-            <button id="roster-tab-npcs" type="button" role="tab" aria-selected="false" aria-controls="npcs-grid" onclick="setRosterTab('npcs')" class="hidden px-3.5 py-1.5 rounded-md text-xs whitespace-nowrap transition-colors text-muted hover:text-white border border-transparent"><span data-i18n="roster.tab.npcs">NPC &amp; Menzionati</span> (<span id="tab-count-npcs">0</span>)</button>
-          </div>
-          <div class="flex items-center gap-2 min-w-0 sm:flex-shrink-0">
-            <label for="faction-filter" class="hidden sm:block text-xs text-muted whitespace-nowrap" data-i18n="roster.faction">Fazione</label>
-            <select id="faction-filter" onchange="setFactionFilter(this.value)" aria-label="Filtra per fazione"
-                    class="w-full sm:w-52 px-3 py-2 bg-surface border border-border rounded-lg text-xs text-white focus:outline-none focus:border-gold transition-colors"></select>
-          </div>
-        </div>
-
-        <!-- Ricerca: prende lo spazio che resta, non si incastra più con i filtri -->
-        <div class="relative w-full sm:w-80 lg:w-96">
-          <input
-            type="search"
-            id="char-search"
-            oninput="filterRosterInput()"
-            aria-label="Cerca nome, fazione, titolo, lore e note"
-            data-i18n-ph="view.characters.search"
-            placeholder="Cerca"
-            class="w-full min-h-[44px] sm:min-h-0 pl-9 pr-11 sm:pr-9 py-2.5 sm:py-2 bg-surface border border-border rounded-lg text-base sm:text-sm text-white placeholder-slate-400 focus:outline-none focus:border-gold transition-colors"
-          >
-          <svg class="w-4 h-4 text-muted absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-          <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute inset-y-0 right-0 w-11 sm:w-9 justify-center flex items-center rounded text-muted hover:text-white transition-colors" aria-label="Cancella ricerca" title="Cancella ricerca">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-          </button>
-        </div>
-      </div>
-
-      <!-- Conteggio risultati: visibile solo con ricerca o fazione attive -->
-      <p id="roster-result-count" class="hidden text-xs text-slate-400 font-sans px-1" aria-live="polite"></p>
-
-      <!-- Character Cards Grid (Authentic Gacha Aesthetic) -->
-      <div id="roster-grid" role="tabpanel" aria-labelledby="roster-tab-characters" class="cards-3d grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-        <!-- Rendered by JS -->
-      </div>
-
-      <div id="npcs-grid" role="tabpanel" aria-labelledby="roster-tab-npcs" class="hidden space-y-3">
-        <!-- Rendered by JS -->
-      </div>
-
-    </section>
-
     <!-- ================= VIEW 2: TIMELINE & NEWS ================= -->
     <section id="view-timeline" class="hidden space-y-6">
       <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-4 border-b border-border w-full max-w-3xl mx-auto">
@@ -459,48 +407,6 @@
         <!-- Rendered by JS -->
       </div>
     </section>
-
-    <!-- ================= VIEW 3: FACTIONS DIRECTORY ================= -->
-    <section id="view-factions" class="hidden space-y-6">
-      <div class="flex items-center justify-between pb-4 border-b border-border">
-        <div>
-          <h2 class="font-serif text-2xl font-semibold text-white" data-i18n="view.factions.title">Le Fazioni di Silvernia</h2>
-          <p class="text-xs text-muted mt-1" data-i18n="view.factions.subtitle">Organizzazioni, casate nobiliari e forze dell'ordine del mondo di gioco.</p>
-        </div>
-      </div>
-
-      <div id="factions-grid" class="directory-2">
-        <!-- Rendered by JS -->
-      </div>
-    </section>
-
-    <!-- ================= VIEW 4: LEXICON (LORE DICTIONARY) ================= -->
-    <section id="view-lexicon" class="hidden space-y-6">
-      <div class="flex items-center justify-between pb-4 border-b border-border">
-        <div>
-          <h2 class="font-serif text-2xl font-semibold text-white" data-i18n="view.lexicon.title">Glossario Lore</h2>
-          <p class="text-xs text-muted mt-1" data-i18n="view.lexicon.subtitle">Termini chiave, tecnologie a vapore e concetti filosofici di Silver Palace.</p>
-        </div>
-      </div>
-
-      <div class="flex flex-col gap-3">
-        <div class="relative w-full sm:max-w-md">
-          <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-500">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
-          </span>
-          <input type="text" id="lexicon-search" oninput="onLexiconSearch(this.value)" aria-label="Cerca nel Glossario" data-i18n-aria="view.lexicon.searchAria" data-i18n-ph="view.lexicon.searchPh" placeholder="Cerca termini, definizioni, tag..." class="w-full min-h-[44px] sm:min-h-0 pl-9 pr-11 sm:pr-9 py-2.5 sm:py-2 rounded-lg bg-surface border border-border text-base sm:text-xs text-white placeholder-slate-500 focus:outline-none focus:border-gold transition-colors">
-          <button type="button" id="lexicon-search-clear" onclick="clearLexiconSearch()" aria-label="Cancella ricerca" data-i18n-aria="view.lexicon.clear" class="hidden absolute inset-y-0 right-0 w-11 sm:w-9 justify-center flex items-center text-slate-500 hover:text-white">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-          </button>
-        </div>
-        <div id="lexicon-filter-pills" class="flex sm:flex-wrap items-center gap-2 overflow-x-auto sm:overflow-visible no-scrollbar py-1 text-xs pr-4 sm:pr-0" style="-webkit-overflow-scrolling: touch;"></div>
-      </div>
-
-      <div id="lexicon-grid" class="space-y-4">
-        <!-- Rendered by JS -->
-      </div>
-    </section>
-
 
     <!-- ================= VIEW: GUIDE VIDEO (LE PISTE DI CATALYST) ================= -->
     <section id="view-guide" class="hidden space-y-6">
@@ -535,51 +441,6 @@
       <div id="sintesi-list" class="max-w-4xl mx-auto w-full space-y-14"></div>
     </section>
 
-    <!-- ================= MULTIMEDIA ARCHIVE VIEW ================= -->
-    <section id="view-multimedia" class="hidden space-y-6">
-      
-      <!-- Section Header with Search Bar and Counter -->
-      <div class="flex flex-col md:flex-row md:items-center justify-between pb-4 border-b border-border gap-4">
-        <div>
-          <h2 id="mm-header-title" class="font-serif text-2xl font-semibold text-white tracking-tight">Archivio Multimediale</h2>
-          <p id="mm-header-subtitle" class="text-xs text-muted mt-1">Collezione ufficiale di illustrazioni, carte collezionabili, wallpaper, concept art e trailer di Silver Palace.</p>
-        </div>
-        <div class="flex flex-wrap items-center gap-3 flex-shrink-0">
-          <!-- Search Bar -->
-          <div class="relative w-full sm:w-64">
-            <span class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-slate-500">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-            </span>
-            <input 
-              type="text" 
-              id="mm-search" 
-              oninput="filterMultimedia()" 
-              aria-label="Cerca archivio" data-i18n-ph="view.multimedia.search" placeholder="Cerca per titolo, evento, tag..." 
-              class="w-full min-h-[44px] sm:min-h-0 pl-9 pr-11 sm:pr-8 py-2.5 sm:py-2 rounded-lg bg-surface border border-border text-base sm:text-xs text-white placeholder-slate-500 focus:outline-none focus:border-gold transition-colors"
-            >
-            <button id="mm-search-clear" onclick="clearMultimediaSearch()" class="hidden absolute inset-y-0 right-0 w-11 sm:w-9 justify-center flex items-center text-slate-500 hover:text-white">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-            </button>
-          </div>
-          <!-- Counter Badge -->
-          <span id="mm-counter-badge" class="px-3 py-2 rounded-lg bg-surface-raised border border-border text-xs text-gold font-medium shadow-sm whitespace-nowrap">
-            75 di 75 Asset
-          </span>
-        </div>
-      </div>
-
-      <!-- Controls: Category Filter Pills (Full Width, Wrapped on Desktop & Touch-Scroll on Mobile) -->
-      <div class="w-full">
-        <div id="mm-filter-pills" data-scrollfade class="flex sm:flex-wrap items-center gap-2 overflow-x-auto sm:overflow-visible no-scrollbar py-1 text-xs pr-4 sm:pr-0" style="-webkit-overflow-scrolling: touch;">
-          <!-- Rendered by JS -->
-        </div>
-      </div>
-
-      <!-- Grid of Media Assets -->
-      <div id="mm-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
-        <!-- Rendered by JS -->
-      </div>
-    </section>
   </main>
 
   <!-- ================= CHARACTER DETAIL DRAWER / OVERLAY ================= -->
@@ -9142,8 +9003,6 @@
     const npcs = DEFAULT_NPCS;
 
     let currentLocale = 'it';
-    let rosterTab = 'characters';
-    let currentFaction = 'ALL';
     let activeChar = cases[0];
     // Ogni stringa che arriva dal vault passa da qui prima di finire in HTML.
     const esc = (v) => String(v ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
@@ -9850,8 +9709,8 @@
     }
 
     // --- ROUTER (deep link: #/personaggi/case_alf) ---
-    const VIEW_SLUG = { characters: 'personaggi', timeline: 'timeline', factions: 'fazioni', lexicon: 'lessico', guide: 'guida', sintesi: 'sintesi', multimedia: 'multimedia' };
-    const SLUG_VIEW = { personaggi: 'characters', timeline: 'timeline', fazioni: 'factions', lessico: 'lexicon', guida: 'guide', sintesi: 'sintesi', multimedia: 'multimedia' };
+    const VIEW_SLUG = { timeline: 'timeline', guide: 'guida', sintesi: 'sintesi' };
+    const SLUG_VIEW = { timeline: 'timeline', guida: 'guide', sintesi: 'sintesi' };
     let routeSilent = false;
     let drawerOpen = false;
     let lastFocused = null;
@@ -9898,21 +9757,10 @@
         return;
       }
       if (tagDrawerOpen) closeTagDrawer({ silent: true });
-      const view = SLUG_VIEW[parts[0]] || 'characters';
+      const view = SLUG_VIEW[parts[0]] || 'timeline';
       routeSilent = true;
       setView(view);
-      if (view === 'characters') {
-        if (parts[1] === 'npc') {
-          setRosterTab('npcs');
-          closeCharacterDrawer(true);
-        } else {
-          if (rosterTab === 'npcs') setRosterTab('characters');
-          if (parts[1]) openCharacterDrawer(parts[1]);
-          else closeCharacterDrawer(true);
-        }
-      } else {
-        closeCharacterDrawer(true);
-      }
+      closeCharacterDrawer(true);
       // #/timeline/<id> e #/guida/<id>: scorrono alla voce indicata.
       if (view === 'timeline' && parts[1]) focusPost(parts[1]);
       if (view === 'guide' && parts[1]) focusGuideStep(parts[1]);
@@ -9927,14 +9775,7 @@
       try { localStorage.setItem('sdb_lang', currentLocale); } catch (_) {}
       applyChrome();
       renderHeaderRegister();
-      populateFactionFilter();
-      renderRoster();
-      renderRosterTabs();
-      renderNpcs();
       renderTimeline();
-      renderFactions();
-      renderLexicon();
-      renderMultimedia();
       renderGuides();
       renderSintesi();
       // I titoli cambiano lingua: l'indice di ricerca va rifatto al primo uso.
@@ -9953,14 +9794,7 @@
     document.addEventListener('DOMContentLoaded', () => {
       try { currentLocale = localStorage.getItem('sdb_lang') === 'en' ? 'en' : 'it'; } catch (_) {}
 
-      populateFactionFilter();
-      renderRoster();
-      renderRosterTabs();
-      renderNpcs();
       renderTimeline();
-      renderFactions();
-      renderLexicon();
-      renderMultimedia();
       renderGuides();
       renderSintesi();
       applyChrome();
@@ -10069,14 +9903,14 @@
 
     function whatsNewEntries() {
       const rows = [];
-      const put = (kind, name, subText, date, act) => { if (date) rows.push({ kind, name, sub: subText, date, act }); };
-      cases.forEach(c => put('character', c.name, titleOf(c), c.changed_at, () => openCharacterDrawer(c.id)));
-      npcs.forEach(n => put('npc', n.name, (n.tags || []).slice(0, 3).map(x => '#' + x).join(' '), n.changed_at, () => openLinkedNpc(n.id)));
-      factions.forEach(f => put('faction', f.name, f.alias || '', f.changed_at, () => openLinkedFaction(slugifyClient(f.name))));
+      const put = (kind, name, subText, date, act, hash) => { if (date) rows.push({ kind, name, sub: subText, date, act, hash }); };
+      cases.forEach(c => put('character', c.name, titleOf(c), c.changed_at, null, '#/voce/personaggio/' + slugifyClient(c.name)));
+      npcs.forEach(n => put('npc', n.name, (n.tags || []).slice(0, 3).map(x => '#' + x).join(' '), n.changed_at, null, '#/voce/npc/' + slugifyClient(n.name)));
+      factions.forEach(f => put('faction', f.name, f.alias || '', f.changed_at, null, '#/voce/fazione/' + slugifyClient(f.name)));
       dispatches.forEach(d => put('post', d.title, d.type || '', d.changed_at, () => focusInView('timeline', 'post-' + d.id)));
-      lexicon.forEach(l => put('term', l.term, categoryLabel(l.category), l.changed_at, () => focusInView('lexicon', 'lex-' + slugifyClient(l.term))));
+      lexicon.forEach(l => put('term', l.term, categoryLabel(l.category), l.changed_at, null, '#/voce/termine/' + slugifyClient(l.term)));
       (typeof GUIDES !== 'undefined' ? GUIDES : []).forEach(g => put('guide', g.title, g.author || '', g.published_at, () => openGuideCard(g.id)));
-      (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => put('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), m.changed_at, () => openMultimediaCard(m.id)));
+      (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => put('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), m.changed_at, null, '#/portale/media'));
       const rank = k => WHATSNEW_ORDER.indexOf(k);
       return rows.sort((a, b) => b.date.localeCompare(a.date)
         || rank(a.kind) - rank(b.kind)
@@ -10124,7 +9958,6 @@
       const seen = seenWhatsNew();
       rows.forEach(r => seen.add(whatsNewKey(r)));
       try { localStorage.setItem(WHATSNEW_SEEN_KEY, JSON.stringify([...seen])); } catch (_) {}
-      document.querySelectorAll('#roster-grid article.is-new').forEach(el => fadeCardGlow(el));
       refreshWhatsNewBadge();
       if (whatsNewOpen) renderWhatsNew();
       const closeBtn = document.getElementById('whatsnew-close');
@@ -10228,9 +10061,14 @@
         closeWhatsNew({ silent: true });
         if (!row) return;
         markSeenKey(row.kind, row.name, row.date);
-        const dest = { character: 'personaggi', npc: 'personaggi', faction: 'fazioni', post: 'timeline', term: 'lessico', guide: 'guida', multimedia: 'multimedia' }[row.kind];
+        if (row.hash) {
+          if (location.hash === row.hash) { if (window.WikiRouter) window.WikiRouter.route(); else route(); }
+          else location.hash = row.hash;
+          return;
+        }
+        const dest = { post: 'timeline', guide: 'guida' }[row.kind];
         if (dest) history.replaceState(null, '', '#/' + dest);
-        row.act();
+        if (typeof row.act === 'function') row.act();
       }));
     }
 
@@ -10268,7 +10106,7 @@
       const state = history.state || {};
       if (state.whatsNew && location.hash === '#/novita') { history.back(); return; }
       if (location.hash.indexOf('#/novita') === 0) {
-        history.replaceState(null, '', '#/personaggi');
+        history.replaceState(null, '', '#/');
         route();
       }
     }
@@ -10276,21 +10114,14 @@
     function openMultimediaCard(id) {
       const m = (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).find(x => String(x.id) === String(id));
       if (m) markSeenKey('multimedia', m.title, m.changed_at);
-      setView('multimedia');
-      const input = document.getElementById('mm-search');
-      if (input) input.value = '';
-      mmSearchQuery = '';
-      currentMultimediaCategory = 'ALL';
-      populateMultimediaFilters();
-      renderMultimediaGrid();
-      focusInView('multimedia', 'media-' + id);
+      location.hash = '#/portale/media';
     }
 
     function focusInView(view, targetId) {
+      if (!['timeline', 'guide', 'sintesi'].includes(view)) { location.hash = '#/'; return; }
       routeSilent = true;
       setView(view);
       routeSilent = false;
-      if (view === 'lexicon') revealLexiconTerm(targetId);
       const el = document.getElementById(targetId);
       if (!el) return;
       el.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -10474,8 +10305,9 @@
 
     // --- VIEW SWITCHING ---
     function setView(view) {
-      const views = ['characters', 'timeline', 'factions', 'lexicon', 'guide', 'sintesi', 'multimedia'];
-      if (!views.includes(view)) view = 'characters';
+      if (window.WikiRouter && window.WikiRouter.showLegacy) window.WikiRouter.showLegacy();
+      const views = ['timeline', 'guide', 'sintesi'];
+      if (!views.includes(view)) view = 'timeline';
       closeTagDrawer({ silent: true });
       closeCharacterDrawer(true);
       closeLightbox({ silent: true });
@@ -10496,7 +10328,6 @@
           }
         }
       });
-      if (view === 'multimedia') renderMultimedia();
       if (view === 'guide') renderGuides();
       if (view === 'sintesi') renderSintesi();
       if (!routeSilent) {
@@ -10506,317 +10337,6 @@
       updateSintesiProgress();
       syncScrollFades();
     }
-    // --- ROSTER RENDERING (GACHA CARDS) ---
-    function renderRoster() {
-      const grid = document.getElementById('roster-grid');
-      if (!grid) return;
-      const searchInput = document.getElementById('char-search');
-      const term = ((searchInput && searchInput.value) || '').trim();
-      const search = normalizeSearch(term);
-
-      const filtered = cases.filter(c => {
-        if (currentFaction !== 'ALL' && c.faction !== currentFaction) return false;
-        if (!search) return true;
-        return searchableText(c).includes(search);
-      });
-
-      updateRosterCount(filtered.length, cases.length, term);
-
-      if (filtered.length === 0) {
-        const termLine = term
-          ? '<p class="text-xs text-slate-400 mt-1">' + esc(t('empty.roster.term')) + ' «' + esc(term) + '»</p>'
-          : '';
-        grid.innerHTML = `
-          <div class="col-span-full py-16 text-center space-y-3">
-            <div class="w-12 h-12 rounded-full bg-surface-raised border border-border flex items-center justify-center mx-auto text-slate-400">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-            </div>
-            <p class="font-serif text-lg text-white">${esc(t('empty.roster.title'))}</p>
-            <p class="text-xs text-slate-400">${esc(t('empty.roster.text'))}</p>
-            ${termLine}
-            <button onclick="clearSearch(); setFactionFilter('ALL');" class="mt-2 px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-gold hover:border-gold transition-colors font-medium">
-              ${esc(t('empty.roster.reset'))}
-            </button>
-          </div>`;
-        return;
-      }
-
-      const seenNow = seenWhatsNew();
-      grid.innerHTML = filtered.map(c => {
-        const title = titleOf(c);
-        const src = c.thumb || c.profile_img || c.drip_img;
-        const imgAlt = c.profile_img || c.drip_img || '';
-        const isNew = !seenNow.has('character|' + c.name + '|' + c.changed_at);
-        return `
-          <article data-open-char="${esc(c.id)}" role="button" tabindex="0"
-            data-base-label="${esc(c.name)} — ${esc(title)}"
-            aria-label="${esc(c.name)} — ${esc(title)}${isNew ? ', ' + esc(t('roster.new')) : ''}"
-            onclick="openCharacterDrawer('${esc(c.id)}')"
-            class="group cursor-pointer rounded-xl bg-surface border border-border card-hover-glow hover:border-gold/60 hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5${isNew ? ' is-new' : ''}">
-            <div class="media-frame aspect-[1/2] w-full rounded-lg overflow-hidden relative shadow-inner">
-              <img src="${esc(src)}" alt="${esc(c.name)}" decoding="async"${imgAlt && imgAlt !== src ? ` data-fallback="${esc(imgAlt)}" onerror="imgFallback(this)"` : ''} class="w-full h-full object-cover transition-opacity">
-            </div>
-            <div class="space-y-1 px-1 pb-0.5">
-              <div class="flex items-center justify-between gap-1">
-                <h3 class="font-serif font-semibold text-base text-white group-hover:text-gold transition-colors truncate">${esc(c.name)}</h3>
-                <span class="text-xs font-medium text-muted truncate max-w-[48%] text-right font-sans">${esc(c.faction)}</span>
-              </div>
-              <p class="text-xs text-slate-300 font-sans truncate font-medium">${esc(title)}</p>
-            </div>
-          </article>`;
-      }).join('');
-    }
-    // --- TAB PERSONAGGI / NPC & MENZIONATI ---
-    // Gli NPC sono note brevi su personaggi secondari: card compatta, nessuna art né drawer.
-    function npcFaction(n) {
-      const f = (n.links || []).find(l => l.kind === 'faction');
-      return f ? f.label : '';
-    }
-
-    const npcSearchIndex = new Map();
-    function npcSearchableText(n) {
-      if (!npcSearchIndex.has(n.id)) {
-        const fields = [n.name, n.bio_it, n.bio_en, (n.tags || []).join(' '),
-          (n.links || []).map(l => l.label).join(' ')].filter(Boolean).join(' ');
-        npcSearchIndex.set(n.id, normalizeSearch(fields));
-      }
-      return npcSearchIndex.get(n.id);
-    }
-
-    function renderRosterTabs() {
-      const tabs = document.getElementById('roster-tabs');
-      const npcBtn = document.getElementById('roster-tab-npcs');
-      if (!tabs || !npcBtn) return;
-      const charCount = document.getElementById('tab-count-characters');
-      const npcCount = document.getElementById('tab-count-npcs');
-      if (charCount) charCount.textContent = cases.length;
-      if (npcCount) npcCount.textContent = npcs.length;
-      const hasNpcs = npcs.length > 0;
-      tabs.classList.toggle('hidden', !hasNpcs);
-      const on = 'px-3.5 py-1.5 rounded-md text-xs whitespace-nowrap transition-colors bg-gold text-canvas font-semibold border border-gold shadow-sm';
-      const off = 'px-3.5 py-1.5 rounded-md text-xs whitespace-nowrap transition-colors text-muted hover:text-white border border-transparent';
-      ['characters', 'npcs'].forEach(tab => {
-        const btn = document.getElementById('roster-tab-' + tab);
-        if (!btn) return;
-        const active = rosterTab === tab;
-        btn.className = (tab === 'npcs' && !hasNpcs) ? (off + ' hidden') : (active ? on : off);
-        btn.setAttribute('aria-selected', String(active));
-        btn.setAttribute('tabindex', active ? '0' : '-1');
-      });
-      const input = document.getElementById('char-search');
-      if (input) {
-        input.dataset.i18nPh = rosterTab === 'npcs' ? 'view.npcs.search' : 'view.characters.search';
-        input.placeholder = t(input.dataset.i18nPh);
-        input.setAttribute('aria-label', t(rosterTab === 'npcs' ? 'search.npcs.aria' : 'search.characters.aria'));
-      }
-      const label = document.querySelector('label[for="faction-filter"]');
-      if (label) {
-        label.dataset.i18n = 'roster.faction';
-        label.textContent = t(label.dataset.i18n);
-      }
-    }
-
-    function renderActiveTab() {
-      if (rosterTab === 'npcs') renderNpcs();
-      else renderRoster();
-    }
-
-    function setRosterTab(tab) {
-      rosterTab = (tab === 'npcs' && npcs.length > 0) ? 'npcs' : 'characters';
-      const chars = document.getElementById('roster-grid');
-      const npcGrid = document.getElementById('npcs-grid');
-      if (chars) chars.classList.toggle('hidden', rosterTab !== 'characters');
-      if (npcGrid) npcGrid.classList.toggle('hidden', rosterTab !== 'npcs');
-      renderRosterTabs();
-      populateFactionFilter();
-      renderActiveTab();
-      if (!routeSilent) setHash(rosterTab === 'npcs' ? '#/personaggi/npc' : '#/personaggi');
-    }
-
-    function renderNpcs() {
-      const grid = document.getElementById('npcs-grid');
-      if (!grid) return;
-      const searchInput = document.getElementById('char-search');
-      const term = ((searchInput && searchInput.value) || '').trim();
-      const search = normalizeSearch(term);
-      const filtered = npcs.filter(n => {
-        if (currentFaction !== 'ALL' && npcFaction(n) !== currentFaction) return false;
-        if (!search) return true;
-        return npcSearchableText(n).includes(search);
-      });
-      updateRosterCount(filtered.length, npcs.length, term);
-
-      if (filtered.length === 0) {
-        grid.innerHTML = '<div class="py-12 text-center space-y-3">'
-          + '<p class="font-serif text-lg text-white">' + esc(t('empty.npcs.title')) + '</p>'
-          + '<p class="text-xs text-slate-400">' + esc(t('empty.npcs.text')) + '</p>'
-          + '<button onclick="clearSearch(); setFactionFilter(\'ALL\');" class="mt-2 px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-gold hover:border-gold transition-colors font-medium">'
-          + esc(t('empty.roster.reset')) + '</button>'
-          + '</div>';
-        return;
-      }
-
-      grid.innerHTML = filtered.map(n => {
-        const bio = bilingualText(n.bio_it || '', n.bio_en || '');
-        const bioLabel = bio.label
-          ? '<p class="text-[11px] uppercase tracking-wider text-muted font-semibold">' + esc(bio.label) + '</p>'
-          : '';
-        const faction = npcFaction(n);
-        const chips = (n.links || []).map(l => {
-          const title = t(l.kind === 'character' ? 'link.character' : 'link.faction');
-          const target = l.kind === 'character'
-            ? "openLinkedCharacter('" + esc((cases.find(c => c.name === l.label) || {}).id || '') + "')"
-            : "openLinkedFaction('" + esc(slugifyClient(l.label)) + "')";
-          return '<button type="button" title="' + esc(title) + '" onclick="' + target + '" class="px-2 py-0.5 rounded-full border border-gold/30 bg-gold-dim text-gold text-[11px] whitespace-nowrap hover:border-gold hover:bg-gold/20 transition-colors">' + esc(l.label) + '</button>';
-        }).join('');
-        const consumed = new Set([].concat(...(n.links || []).map(l => l.tags || [])));
-        const loose = (n.tags || []).filter(tag => !consumed.has(String(tag).toLowerCase()));
-        const looseRow = loose.length
-          ? '<div class="flex flex-wrap items-center gap-2 pt-1"><span class="text-[10px] uppercase tracking-wide text-muted">' + esc(t('roster.tags')) + '</span>'
-            + loose.map(tag => '<button type="button" onclick="openTagDrawer(\'' + esc(tag) + '\')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted text-[11px] whitespace-nowrap hover:text-gold hover:border-gold/60 transition-colors">#' + esc(tag) + '</button>').join('')
-            + '</div>'
-          : '';
-        const chipsRow = chips
-          ? '<div class="flex flex-wrap items-center gap-2 pt-1"><span class="text-[10px] uppercase tracking-wide text-muted">' + esc(t('roster.legami')) + '</span>' + chips + '</div>'
-          : '';
-        return '<article class="p-5 rounded-xl bg-surface border border-border space-y-2">'
-          + '<div class="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">'
-          + '<h3 class="font-serif font-semibold text-lg text-white">' + esc(n.name) + '</h3>'
-          + '<span class="text-[11px] text-muted">' + esc(faction ? 'NPC · ' + faction : 'NPC') + '</span>'
-          + '</div>'
-          + bioLabel
-          + '<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line">' + esc(bio.text) + '</p>'
-          + chipsRow
-          + looseRow
-          + '</article>';
-      }).join('');
-    }
-
-    function populateFactionFilter() {
-      const sel = document.getElementById('faction-filter');
-      if (!sel) return;
-      const isNpc = rosterTab === 'npcs';
-      const pool = isNpc ? npcs : cases;
-      const facOf = (item) => isNpc ? npcFaction(item) : item.faction;
-      // Personaggi: fazioni censite + quelle presenti solo nei tag. NPC: solo le fazioni citate.
-      const names = isNpc
-        ? [...new Set(pool.map(facOf).filter(Boolean))]
-        : [...new Set([...factions.map(f => f.name), ...cases.map(c => c.faction).filter(Boolean)])];
-      const countOf = (name) => pool.filter(x => name === 'ALL' || facOf(x) === name).length;
-
-      const allLabel = isNpc
-        ? (currentLocale === 'it' ? 'Tutti gli NPC' : 'All NPCs')
-        : (currentLocale === 'it' ? 'Tutti i personaggi' : 'All characters');
-      sel.innerHTML = `<option value="ALL">${esc(allLabel)} (${countOf('ALL')})</option>` +
-        names.map(n => `<option value="${esc(n)}">${esc(n)} (${countOf(n)})</option>`).join('');
-
-      const hasCurrent = currentFaction === 'ALL' || names.includes(currentFaction);
-      if (!hasCurrent) currentFaction = 'ALL';
-      sel.value = currentFaction;
-
-      // Filtro attivo: la tendina si accende d'oro, così si vede che c'è un filtro
-      sel.classList.toggle('border-gold/60', currentFaction !== 'ALL');
-      sel.classList.toggle('text-gold', currentFaction !== 'ALL');
-    }
-    function setFactionFilter(fac) {
-      currentFaction = fac;
-      populateFactionFilter();
-      renderActiveTab();
-    }
-
-    // --- RICERCA ROSTER: indice di testo normalizzato ---
-    // La lore bilingue vive in più campi del vault: la ricerca deve attraversarli tutti.
-    const SEARCH_FIELDS = ['name', 'faction', 'title_it', 'title_en', 'role',
-      'bio_it', 'bio_en', 'hidden_title_it', 'hidden_title_en',
-      'hidden_story_it', 'hidden_story_en', 'creator_notes_it', 'creator_notes_en'];
-
-    // Senza accenti né maiuscole: "perche" trova "perché".
-    const normalizeSearch = (s) => String(s || '')
-      .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase().trim();
-
-    // Indice costruito una volta per fascicolo: a ogni tasto si confronta una sola stringa.
-    const searchIndex = new Map();
-    function searchableText(c) {
-      if (!searchIndex.has(c.id)) {
-        const fields = SEARCH_FIELDS.map(f => c[f]).filter(Boolean).join(' ');
-        searchIndex.set(c.id, normalizeSearch(fields + ' ' + (c.tags || []).join(' ')));
-      }
-      return searchIndex.get(c.id);
-    }
-
-    function updateRosterCount(shown, total, term) {
-      const el = document.getElementById('roster-result-count');
-      if (!el) return;
-      if (shown === total && currentFaction === 'ALL' && !term) {
-        el.classList.add('hidden');
-        el.textContent = '';
-        return;
-      }
-      el.classList.remove('hidden');
-      el.textContent = shown + ' ' + t(shown === 1 ? 'roster.result' : 'roster.results') + ' / ' + total + (term ? ' · «' + term + '»' : '');
-    }
-
-    let rosterSearchTimer = null;
-    function filterRosterInput() {
-      clearTimeout(rosterSearchTimer);
-      rosterSearchTimer = setTimeout(filterRoster, 180);
-    }
-
-    function filterRoster() {
-      clearTimeout(rosterSearchTimer);
-      const search = (document.getElementById('char-search')?.value || '').trim();
-      const clearBtn = document.getElementById('clear-search-btn');
-      if (clearBtn) {
-        if (search.length > 0) clearBtn.classList.remove('hidden');
-        else clearBtn.classList.add('hidden');
-      }
-      renderActiveTab();
-    }
-
-    function clearSearch() {
-      clearTimeout(rosterSearchTimer);
-      const input = document.getElementById('char-search');
-      if (input) {
-        input.value = '';
-        document.getElementById('clear-search-btn')?.classList.add('hidden');
-        renderActiveTab();
-      }
-    }
-
-    // --- CARDS 3D: inclinazione leggera che segue il puntatore (solo mouse) ---
-    (function initCards3D() {
-      const grid = document.getElementById('roster-grid');
-      if (!grid) return;
-      if (!window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
-      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-
-      const MAX_DEG = 6;
-      let hovered = null;
-
-      grid.addEventListener('pointermove', (e) => {
-        const card = e.target instanceof Element ? e.target.closest('article[data-open-char]') : null;
-        if (!card) return;
-        const r = card.getBoundingClientRect();
-        if (!r.width || !r.height) return;
-        const px = (e.clientX - r.left) / r.width;
-        const py = (e.clientY - r.top) / r.height;
-        hovered = card;
-        card.style.setProperty('--ry', ((px - 0.5) * 2 * MAX_DEG).toFixed(2));
-        card.style.setProperty('--rx', ((0.5 - py) * 2 * MAX_DEG).toFixed(2));
-        card.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
-        card.style.setProperty('--my', (py * 100).toFixed(1) + '%');
-      });
-
-      grid.addEventListener('pointerleave', () => {
-        if (!hovered) return;
-        hovered.style.removeProperty('--rx');
-        hovered.style.removeProperty('--ry');
-        hovered = null;
-      });
-    })();
-
-
     // --- CHARACTER DETAIL DRAWER ---
     // Il drawer chiude con un ritardo di 320ms per l'animazione: se nel frattempo
     // se ne apre un altro, il timer va annullato o richiude quello appena aperto.
@@ -11257,79 +10777,6 @@
           </div>`;
       }).join('');
     }
-    // --- FACTIONS RENDERING ---
-    function renderFactions() {
-      const container = document.getElementById('factions-grid');
-      const factionCards = factions.slice();
-      cases.forEach(c => {
-        if (c.faction && !factionCards.some(f => f.name.toLowerCase() === c.faction.toLowerCase())) {
-          factionCards.push({ name: c.faction, alias: '', desc_it: '', desc_en: '', banner: '' });
-        }
-      });
-      container.innerHTML = factionCards.filter(factionHasText).map(f => {
-        const hasBanner = !!f.banner;
-        const about = bilingualText(f.desc_it || f.desc || '', f.desc_en || '');
-        const members = cases.filter(c => c.faction && c.faction.toLowerCase().trim() === f.name.toLowerCase().trim());
-        // Quando manca la descrizione il fallback inglese a volte e' solo l'alias: niente doppioni.
-        const aboutText = (about.text || '').trim();
-        const repeats = aboutText !== '' && [f.name, f.alias].some(x => x && aboutText.toLowerCase() === String(x).trim().toLowerCase());
-        const showAbout = aboutText !== '' && !repeats;
-
-        return `
-          <div id="faction-${esc(slugifyClient(f.name))}" class="p-6 rounded-xl bg-surface border border-border hover:border-border-active transition-colors flex flex-col space-y-4">
-            <div class="space-y-4">
-              ${hasBanner ? `
-                <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[21/9] cursor-pointer group relative shadow-inner" data-src="${esc(f.banner)}" onclick="openLightbox(this.dataset.src)">
-                  <img src="${esc(f.banner)}" alt="${esc(f.name)}" class="w-full h-full object-cover transition-opacity" loading="lazy">
-                  <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-70 group-hover:opacity-40 transition-opacity"></div>
-                  <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-xs text-slate-300 border border-border flex items-center gap-1">
-                    <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
-                    Ingrandisci Banner
-                  </span>
-                </div>
-              ` : ''}
-
-              <div class="flex flex-wrap items-center justify-between gap-2 pt-1">
-                <div>
-                  <h3 class="font-serif font-semibold text-xl text-white">${esc(f.name)}</h3>
-                  ${f.alias && f.alias.trim().toLowerCase() !== f.name.trim().toLowerCase() ? `<p class="text-xs text-gold font-serif italic">${esc(f.alias)}</p>` : ''}
-                </div>
-                <button onclick="setFactionFilter('${esc(f.name)}'); setView('characters');" class="px-3 py-1.5 rounded-lg bg-surface-raised border border-border hover:border-gold hover:text-gold text-xs text-slate-300 transition-colors flex items-center gap-1 font-medium shadow-sm">
-                  <span>Vedi Membri</span>
-                  <span>→</span>
-                </button>
-              </div>
-
-              ${showAbout && about.label ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold pt-1">${esc(about.label)}</p>` : ''}
-              ${showAbout ? `<p class="text-sm text-slate-300 leading-relaxed font-sans pt-1 whitespace-pre-line">${esc(about.text)}</p>` : ''}
-            </div>
-
-            <div class="space-y-2 pt-2">
-              ${members.length > 0 ? `
-                <div class="pt-3 border-t border-border flex items-center justify-between text-xs">
-                  <span class="text-slate-400 font-medium">Operativi Noti:</span>
-                  <div class="flex flex-wrap gap-1 justify-end max-w-[70%]">
-                    ${members.map(m => `
-                      <span onclick="event.stopPropagation(); setFactionFilter('${esc(f.name)}'); setView('characters'); openCharacterDrawer('${esc(m.id)}');" class="px-2 py-0.5 rounded bg-surface-raised border border-border/80 hover:border-gold hover:text-gold text-xs text-slate-300 cursor-pointer transition-colors" title="Apri fascicolo di ${esc(m.name)}">
-                        ${esc(m.name)}
-                      </span>
-                    `).join('')}
-                  </div>
-                </div>
-              ` : ''}
-
-              ${f.leader ? `
-                <div class="pt-2 border-t border-border/60 flex items-center justify-between text-xs">
-                  <span class="text-slate-400 font-medium">Figure Chiave / Leader:</span>
-                  <strong class="text-white font-semibold text-right max-w-[65%] truncate">${esc(f.leader)}</strong>
-                </div>
-              ` : ''}
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
     // --- SOMMARIO TAG: dove rientra un tag e le sue diramazioni ---
     function slugifyClient(s) {
       return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -11443,34 +10890,30 @@
       }
     }
 
+    function goWikiEntry(type, name) {
+      closeTagDrawer({ silent: true });
+      const target = '#/voce/' + type + '/' + slugifyClient(name);
+      if (location.hash === target) { if (window.WikiRouter) window.WikiRouter.route(); else route(); }
+      else location.hash = target;
+    }
+
     function openLinkedConcept(term) {
-      focusInView('lexicon', 'lex-' + slugifyClient(term));
+      goWikiEntry('termine', term);
     }
 
     function openLinkedCharacter(id) {
-      if (!cases.some(c => c.id === id)) return;
-      closeTagDrawer({ silent: true });
-      openCharacterDrawer(id);
+      const c = cases.find(x => x.id === id);
+      if (c) goWikiEntry('personaggio', c.name);
     }
 
     function openLinkedFaction(slug) {
       const f = factions.find(x => slugifyClient(x.name) === slug);
-      if (f) markSeenKey('faction', f.name, f.changed_at);
-      setView('factions');
-      const el = document.getElementById('faction-' + slug);
-      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (f) { markSeenKey('faction', f.name, f.changed_at); goWikiEntry('fazione', f.name); }
     }
 
     function openLinkedNpc(id) {
       const n = npcs.find(x => x.id === id);
-      if (n) markSeenKey('npc', n.name, n.changed_at);
-      routeSilent = true;
-      setView('characters');
-      setRosterTab('npcs');
-      routeSilent = false;
-      setHash('#/personaggi/npc');
-      const input = document.getElementById('char-search');
-      if (input && n) { input.value = n.name; filterRoster(); }
+      if (n) { markSeenKey('npc', n.name, n.changed_at); goWikiEntry('npc', n.name); }
     }
 
     function openMediaFromTag(index) {
@@ -11479,7 +10922,7 @@
       // l'immagine si apre sopra il sommario: lui resta aperto, così il back
       // non lo ricrea da capo (niente dissolvenza) e torna esattamente dov'era
       if (item && item.type === 'image' && item.src) { openLightbox(item.src); return; }
-      setView('multimedia');
+      location.hash = '#/portale/media';
     }
 
     // --- LEXICON RENDERING ---
@@ -11500,202 +10943,6 @@
       return currentLocale === 'it' ? m.it : m.en;
     }
 
-    // Stato della UI del Glossario (ricerca, filtro, gruppi aperti e limite per gruppo)
-    let lexiconQuery = '';
-    let lexiconCategory = 'ALL';
-    const lexiconOpen = {};
-    let lexiconShown = {};
-    const LEXICON_PAGE_SIZE = 6;
-    const LEXICON_CLOSED_DEFAULT = new Set(['Misteri']);
-
-    function lexFold(s) {
-      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    }
-
-    function lexiconMatches(l, query) {
-      if (!query) return true;
-      const tags = Array.isArray(l.tags) ? l.tags : [];
-      const hay = lexFold([l.term, l.def_it, l.def_en, categoryLabel(l.category)].concat(tags).join(' '));
-      return query.split(/\s+/).filter(Boolean).every(w => hay.indexOf(w) !== -1);
-    }
-
-    function onLexiconSearch(value) {
-      lexiconQuery = String(value || '');
-      const inp = document.getElementById('lexicon-search');
-      if (inp && inp.value !== lexiconQuery) inp.value = lexiconQuery;
-      // una nuova ricerca riparte dallo stato di default: i gruppi con risultati si aprono
-      for (const key in lexiconOpen) delete lexiconOpen[key];
-      lexiconShown = {};
-      renderLexicon();
-    }
-
-    function clearLexiconSearch() {
-      const inp = document.getElementById('lexicon-search');
-      if (inp) inp.value = '';
-      onLexiconSearch('');
-      if (inp) inp.focus();
-    }
-
-    function setLexiconCategory(cat) {
-      lexiconCategory = cat || 'ALL';
-      if (lexiconCategory !== 'ALL') lexiconOpen[lexiconCategory] = true;
-      lexiconShown = {};
-      renderLexicon();
-    }
-
-    function resetLexiconFilters() {
-      lexiconQuery = '';
-      lexiconCategory = 'ALL';
-      lexiconShown = {};
-      const inp = document.getElementById('lexicon-search');
-      if (inp) inp.value = '';
-      renderLexicon();
-    }
-
-    function isLexiconCatOpen(cat, searching) {
-      if (typeof lexiconOpen[cat] === 'boolean') return lexiconOpen[cat];
-      if (searching || lexiconCategory === cat) return true;
-      return !LEXICON_CLOSED_DEFAULT.has(cat);
-    }
-
-    function toggleLexiconCategory(cat) {
-      lexiconOpen[cat] = !isLexiconCatOpen(cat, !!lexiconQuery.trim());
-      renderLexicon();
-    }
-
-    function showMoreLexicon(cat) {
-      lexiconShown[cat] = (lexiconShown[cat] || LEXICON_PAGE_SIZE) + LEXICON_PAGE_SIZE;
-      renderLexicon();
-    }
-
-    // Apre il termine richiesto da un link/tag: azzera cio' che lo nasconde
-    function revealLexiconTerm(targetId) {
-      const item = lexicon.find(l => 'lex-' + slugifyClient(l.term) === targetId);
-      if (!item) return;
-      let changed = false;
-      if (lexiconQuery) {
-        lexiconQuery = '';
-        const inp = document.getElementById('lexicon-search');
-        if (inp) inp.value = '';
-        changed = true;
-      }
-      if (lexiconCategory !== 'ALL' && lexiconCategory !== item.category) {
-        lexiconCategory = 'ALL';
-        changed = true;
-      }
-      if (!isLexiconCatOpen(item.category, false)) {
-        lexiconOpen[item.category] = true;
-        changed = true;
-      }
-      if ((lexiconShown[item.category] || LEXICON_PAGE_SIZE) < lexicon.length) {
-        lexiconShown[item.category] = lexicon.length;
-        changed = true;
-      }
-      if (changed) renderLexicon();
-    }
-
-    function renderLexicon() {
-      const container = document.getElementById('lexicon-grid');
-      if (!container) return;
-      const pills = document.getElementById('lexicon-filter-pills');
-      const clearBtn = document.getElementById('lexicon-search-clear');
-      if (clearBtn) clearBtn.classList.toggle('hidden', !lexiconQuery);
-
-      const query = lexFold(lexiconQuery.trim());
-      const searching = !!query;
-      const catOrder = [];
-      lexicon.forEach(l => { if (!catOrder.includes(l.category)) catOrder.push(l.category); });
-      const searched = lexicon.filter(l => lexiconMatches(l, query));
-
-      if (pills) {
-        const activeClass = 'bg-gold text-canvas font-semibold border-gold shadow-sm';
-        const inactiveClass = 'bg-surface text-slate-400 hover:text-white hover:border-border-active border-border';
-        const pill = (id, label, count) => {
-          const active = lexiconCategory === id;
-          return `<button type="button" onclick="setLexiconCategory('${esc(id)}')" aria-pressed="${active}" class="min-h-[44px] sm:min-h-0 inline-flex items-center px-3.5 py-1.5 rounded-lg border text-xs whitespace-nowrap flex-shrink-0 sm:flex-shrink transition-colors ${active ? activeClass : inactiveClass}"><span>${esc(label)}</span><span class="ml-1 opacity-70 text-xs">(${count})</span></button>`;
-        };
-        pills.innerHTML = pill('ALL', t('view.lexicon.all'), searched.length)
-          + catOrder.map(cat => pill(cat, categoryLabel(cat), searched.filter(l => l.category === cat).length)).join('');
-      }
-
-      const emptyHtml = `<div class="py-12 text-center space-y-3">
-        <p class="text-sm text-slate-400">${esc(t('view.lexicon.empty'))}</p>
-        <button type="button" onclick="resetLexiconFilters()" class="inline-flex items-center min-h-[44px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.reset'))}</button>
-      </div>`;
-      if (!searched.length) {
-        container.innerHTML = emptyHtml;
-        return;
-      }
-
-      const groups = catOrder
-        .filter(cat => lexiconCategory === 'ALL' || cat === lexiconCategory)
-        .map(cat => ({
-          cat: cat,
-          items: searched.filter(l => l.category === cat).sort((a, b) => String(a.term).localeCompare(String(b.term)))
-        }))
-        .filter(g => g.items.length);
-      if (!groups.length) {
-        container.innerHTML = emptyHtml;
-        return;
-      }
-
-      container.innerHTML = groups.map(g => {
-        const cat = g.cat;
-        const isOpen = isLexiconCatOpen(cat, searching);
-        const shown = isOpen ? (searching ? g.items.length : Math.min(g.items.length, lexiconShown[cat] || LEXICON_PAGE_SIZE)) : g.items.length;
-        const visible = g.items.slice(0, shown);
-        const remaining = g.items.length - shown;
-        const countLabel = isOpen && shown < g.items.length ? shown + ' / ' + g.items.length : String(g.items.length);
-        const cards = visible.map(l => {
-          const def = bilingualText(l.def_it || '', l.def_en || '');
-          const defLabel = def.label
-            ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold">${esc(def.label)}</p>`
-            : '';
-          // una nota di soli tag non ha prosa: la card resta e mostra i tag
-          const tags = Array.isArray(l.tags) ? l.tags : [];
-          return `
-            <div id="lex-${esc(slugifyClient(l.term))}" class="p-5 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3 flex flex-col justify-between shadow-sm">
-              <div class="space-y-2">
-                ${l.image ? `
-                  <div class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[16/9] mb-3 cursor-pointer group relative shadow-inner" data-src="${esc(l.image)}" onclick="openLightbox(this.dataset.src)">
-                    <img src="${esc(l.image)}" alt="${esc(l.term)}" class="w-full h-full object-cover transition-opacity">
-                    <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity"></div>
-                    <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-xs text-slate-300 border border-border flex items-center gap-1">
-                      <svg class="w-3 h-3 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
-                      Art
-                    </span>
-                  </div>
-                ` : ''}
-                <span class="text-xs font-medium text-muted inline-block">${esc(categoryLabel(l.category))}</span>
-                <h4 class="font-serif font-semibold text-lg text-white pt-0.5">${esc(l.term)}</h4>
-                ${defLabel}
-                ${def.text ? `<p class="text-sm text-slate-300 leading-relaxed whitespace-pre-line font-sans">${esc(def.text)}</p>` : ''}
-                ${l.link ? `<a href="${esc(l.link)}" target="_blank" rel="noopener" class="text-xs text-gold hover:underline">${t('lexicon.watch')}</a>` : ''}
-                ${tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${tags.map(tag => `<button type="button" onclick="openTagDrawer('${esc(tag)}')" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
-              </div>
-            </div>
-          `;
-        }).join('');
-
-        return `
-          <section class="rounded-2xl border border-border bg-surface/40 overflow-hidden">
-            <button type="button" onclick="toggleLexiconCategory('${esc(cat)}')" aria-expanded="${isOpen}" class="w-full flex items-center justify-between gap-3 px-4 sm:px-5 py-3.5 text-left hover:bg-surface-raised/50 transition-colors">
-              <span class="flex items-center gap-2 min-w-0">
-                <svg class="w-4 h-4 text-gold flex-shrink-0 transition-transform ${isOpen ? 'rotate-90' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
-                <span class="font-serif text-lg font-semibold text-white truncate">${esc(categoryLabel(cat))}</span>
-              </span>
-              <span class="text-xs text-muted font-mono flex-shrink-0">${countLabel}</span>
-            </button>
-            ${isOpen ? `<div class="px-3 sm:px-4 pt-4 pb-4 border-t border-border/60">
-              <div class="directory-3">${cards}</div>
-              ${remaining > 0 ? `<div class="flex justify-center mt-4">
-                <button type="button" onclick="showMoreLexicon('${esc(cat)}')" class="min-h-[44px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.showMore'))} <span class="opacity-70">(${remaining})</span></button>
-              </div>` : ''}
-            </div>` : ''}
-          </section>`;
-      }).join('');
-    }
-
     // --- LANGUAGE TOGGLE ---
     function extractYouTubeId(url) {
       if (!url) return 'ZcDBkBs7J6g';
@@ -11705,212 +10952,6 @@
     }
 
     
-    // --- MULTIMEDIA ARCHIVE MODULE ---
-    let currentMultimediaCategory = 'ALL';
-    let mmSearchQuery = '';
-
-    const MM_CATEGORIES = [
-      { id: 'ALL', label_it: 'Tutti', label_en: 'All' },
-      { id: 'eventi', label_it: 'Eventi & Festività', label_en: 'Events & Holidays', matches: ['eventi', 'festivita'] },
-      { id: 'personaggi_profile', label_it: 'Profile Art (Tarocchi)', label_en: 'Profile Art (Tarot)', matches: ['personaggi_profile'] },
-      { id: 'personaggi_drip', label_it: 'Drip Marketing', label_en: 'Drip Marketing', matches: ['personaggi_drip'] },
-      { id: 'webevent', label_it: 'Web Event', label_en: 'Web Event', matches: ['webevent'] },
-      { id: 'personaggi_hidden', label_it: 'Pagine Segrete & Art', label_en: 'Secret Pages & Art', matches: ['personaggi_hidden', 'personaggi_official'] },
-      { id: 'fazioni_mappe', label_it: 'Fazioni & Mappe', label_en: 'Factions & Maps', matches: ['fazioni_mappe'] },
-      { id: 'concetti', label_it: 'Concetti', label_en: 'Concepts', matches: ['concetti'] },
-      { id: 'personaggi_extra', label_it: 'Concept & Outfit', label_en: 'Concept & Outfit', matches: ['personaggi_concept', 'personaggi_outfit'] },
-      { id: 'personaggi_npc', label_it: 'Personaggi NPC', label_en: 'NPC Characters', matches: ['personaggi_npc'] },
-      { id: 'quest', label_it: 'Quest', label_en: 'Quest', matches: ['quest'] },
-      { id: 'battlepass', label_it: 'Battlepass', label_en: 'Battle Pass', matches: ['battlepass'] },
-      { id: 'altro', label_it: 'Altro', label_en: 'Other', matches: ['altro'] },
-      { id: 'trailers', label_it: 'Trailer & Video', label_en: 'Official Trailers', matches: ['trailers'] }
-    ];
-
-    function populateMultimediaFilters() {
-      const container = document.getElementById('mm-filter-pills');
-      if (!container) return;
-
-      const items = (typeof DEFAULT_MULTIMEDIA !== 'undefined') ? DEFAULT_MULTIMEDIA : [];
-
-      // una categoria senza asset non mostra una pill vuota (es. "Altro")
-      container.innerHTML = MM_CATEGORIES.filter(cat => cat.id === 'ALL'
-        || items.some(it => cat.matches.includes(it.category))).map(cat => {
-        let count = 0;
-        if (cat.id === 'ALL') {
-          count = items.length;
-        } else {
-          count = items.filter(it => cat.matches.includes(it.category)).length;
-        }
-
-        const isActive = currentMultimediaCategory === cat.id;
-        const activeClass = "bg-gold text-canvas font-semibold border-gold shadow-sm";
-        const inactiveClass = "bg-surface text-slate-400 hover:text-white hover:border-border-active border-border";
-        const label = currentLocale === 'it' ? cat.label_it : cat.label_en;
-
-        return `
-          <button 
-            onclick="setMultimediaCategory('${esc(cat.id)}')" 
-            class="min-h-[44px] sm:min-h-0 inline-flex items-center px-3.5 py-1.5 rounded-lg border text-xs whitespace-nowrap flex-shrink-0 sm:flex-shrink transition-colors ${isActive ? activeClass : inactiveClass}"
-          >
-            <span>${label}</span>
-            <span class="ml-1 opacity-70 text-xs">(${count})</span>
-          </button>
-        `;
-      }).join('');
-      syncScrollFades();
-    }
-
-    function setMultimediaCategory(catId) {
-      currentMultimediaCategory = catId;
-      populateMultimediaFilters();
-      renderMultimediaGrid();
-    }
-
-    function filterMultimedia() {
-      const input = document.getElementById('mm-search');
-      mmSearchQuery = (input?.value || '').toLowerCase().trim();
-      
-      const clearBtn = document.getElementById('mm-search-clear');
-      if (clearBtn) {
-        if (mmSearchQuery) clearBtn.classList.remove('hidden');
-        else clearBtn.classList.add('hidden');
-      }
-
-      renderMultimediaGrid();
-    }
-
-    function clearMultimediaSearch() {
-      const input = document.getElementById('mm-search');
-      if (input) input.value = '';
-      mmSearchQuery = '';
-      const clearBtn = document.getElementById('mm-search-clear');
-      if (clearBtn) clearBtn.classList.add('hidden');
-      renderMultimediaGrid();
-    }
-
-    function renderMultimediaGrid() {
-      const grid = document.getElementById('mm-grid');
-      const counterBadge = document.getElementById('mm-counter-badge');
-      if (!grid) return;
-
-      const items = (typeof DEFAULT_MULTIMEDIA !== 'undefined') ? DEFAULT_MULTIMEDIA : [];
-      const activeCat = MM_CATEGORIES.find(c => c.id === currentMultimediaCategory);
-
-      const filtered = items.filter(it => {
-        // Category filter
-        if (currentMultimediaCategory !== 'ALL' && activeCat) {
-          if (!activeCat.matches.includes(it.category)) return false;
-        }
-        // Search filter
-        if (mmSearchQuery) {
-          const matchTitle = (it.title || '').toLowerCase().includes(mmSearchQuery);
-          const matchCat = (it.category_label_it + ' ' + it.category_label_en).toLowerCase().includes(mmSearchQuery);
-          const matchTags = (it.tags || []).some(t => t.toLowerCase().includes(mmSearchQuery));
-          if (!matchTitle && !matchCat && !matchTags) return false;
-        }
-        return true;
-      });
-
-      if (counterBadge) {
-        counterBadge.innerText = currentLocale === 'it' 
-          ? `${esc(filtered.length)} di ${esc(items.length)} Asset`
-          : `${esc(filtered.length)} of ${esc(items.length)} Assets`;
-      }
-
-      if (filtered.length === 0) {
-        grid.innerHTML = `
-          <div class="col-span-full py-16 text-center space-y-3">
-            <div class="w-12 h-12 rounded-full bg-surface-raised border border-border flex items-center justify-center mx-auto text-slate-400">
-              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
-            </div>
-            <p class="font-serif text-lg text-white">${currentLocale === 'it' ? 'Nessun asset multimediale trovato.' : 'No multimedia assets found.'}</p>
-            <p class="text-xs text-slate-400">${currentLocale === 'it' ? 'Prova a modificare il termine di ricerca o la categoria selezionata.' : 'Try changing your search query or selected category.'}</p>
-            <button onclick="clearMultimediaSearch(); setMultimediaCategory('ALL');" class="mt-2 px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-gold hover:border-gold transition-colors font-medium">
-              ${currentLocale === 'it' ? 'Mostra Tutti gli Asset' : 'Show All Assets'}
-            </button>
-          </div>
-        `;
-        return;
-      }
-
-      grid.innerHTML = filtered.map(it => {
-        const catLabel = currentLocale === 'it' ? it.category_label_it : it.category_label_en;
-        
-        // Dynamic aspect ratio based on asset nature
-        let aspectClass = 'aspect-[16/10]';
-        if (it.category === 'personaggi_profile') {
-          aspectClass = 'aspect-[1/2]';
-        } else if (it.category === 'webevent' && !it.src.includes('background')) {
-          aspectClass = 'aspect-[3/4]';
-        } else if (it.type === 'video') {
-          aspectClass = 'aspect-video';
-        }
-
-        const isVideo = it.type === 'video';
-        const isPortrait = it.category === 'personaggi_profile';
-        const mediaSrc = it.thumb || it.src;
-        const mediaAlt = it.src && it.src !== mediaSrc ? it.src : '';
-
-        return `
-          <div id="media-${esc(it.id)}" role="button" tabindex="0" onclick="openMultimediaItem('${esc(it.id)}')" class="group cursor-pointer rounded-xl bg-surface border border-border hover:border-gold/60 card-hover-glow hover:-translate-y-1 transition-[transform,box-shadow,border-color] duration-200 p-2.5 flex flex-col space-y-2.5">
-            
-            <!-- Media Frame -->
-            <div class="${aspectClass} w-full rounded-lg overflow-hidden bg-canvas relative shadow-inner">
-              <img src="${esc(mediaSrc)}" alt="${esc(it.title)}"${isPortrait ? '' : ' loading="lazy"'} decoding="async"${mediaAlt ? ` data-fallback="${esc(mediaAlt)}" onerror="imgFallback(this)"` : ''} class="w-full h-full object-cover transition-opacity">
-              
-              
-
-              <!-- Video Play Overlay / Image Zoom Overlay -->
-              ${isVideo ? `
-                <div class="absolute inset-0 bg-black/30 flex items-center justify-center group-hover:bg-black/10 transition-colors">
-                  <div class="w-10 h-10 rounded-full bg-canvas/90 border border-border text-white flex items-center justify-center">
-                    <svg class="w-4 h-4 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                  </div>
-                </div>
-              ` : `
-                <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity text-xs text-white gap-1 font-medium">
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
-                  <span>Ingrandisci</span>
-                </div>
-              `}
-            </div>
-
-            <!-- Identity Info -->
-            <div class="space-y-1 px-1 pb-0.5">
-              <div class="flex items-center justify-between gap-1">
-                <span class="text-xs font-medium text-muted truncate">
-                  ${catLabel}
-                </span>
-                <span class="text-xs text-muted">${esc(it.format)}</span>
-              </div>
-              <h3 class="font-serif font-semibold text-xs sm:text-sm text-white group-hover:text-gold transition-colors truncate" title="${esc(it.title)}">
-                ${esc(it.title)}
-              </h3>
-            </div>
-          </div>
-        `;
-      }).join('');
-    }
-
-    function renderMultimedia() {
-      // La vista multimedia pesa 70 immagini: la disegniamo solo quando è visibile.
-      const mmView = document.getElementById('view-multimedia');
-      if (mmView && mmView.classList.contains('hidden')) return;
-      // Localize headers
-      const titleEl = document.getElementById('mm-header-title');
-      const subtitleEl = document.getElementById('mm-header-subtitle');
-      const searchInput = document.getElementById('mm-search');
-
-      if (titleEl) titleEl.innerText = currentLocale === 'it' ? 'Archivio Multimediale' : 'Multimedia Archive';
-      if (subtitleEl) subtitleEl.innerText = currentLocale === 'it' 
-        ? 'Collezione ufficiale di illustrazioni, carte collezionabili, wallpaper, concept art e trailer di Silver Palace.'
-        : 'Official collection of illustrations, collectible cards, wallpapers, concept art, and trailers for Silver Palace.';
-      if (searchInput) searchInput.placeholder = currentLocale === 'it' ? 'Cerca per titolo, evento, tag...' : 'Search by title, event, tag...';
-
-      populateMultimediaFilters();
-      renderMultimediaGrid();
-    }
-
     // --- GUIDE VIDEO: la pista, una tappa per video ---
     function renderGuides() {
       const trail = document.getElementById('guide-trail');
