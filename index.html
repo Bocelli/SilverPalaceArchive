@@ -62,28 +62,6 @@
        nuova lo dice anche il testo per gli screen reader dentro la riga. */
     #whatsnew-body button.is-fresh { border-left-color: #d4af37; box-shadow: inset 3px 0 0 #d4af37; }
 
-    /* Hide scrollbars for touch-scrolling tab bars */
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
-
-    /* Sfumatura sul bordo destro delle strisce che scorrono: dice che c'e'
-       altro senza mandare niente a capo. Si attiva solo se resta roba da vedere. */
-    .scroll-fade {
-      -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
-      mask-image: linear-gradient(to right, #000 calc(100% - 32px), transparent);
-    }
-
-    /* La X del campo di ricerca la disegniamo noi (#clear-search-btn):
-       quella nativa del browser comparirebbe doppia (e bluastra). */
-    input[type="search"]::-webkit-search-cancel-button,
-    input[type="search"]::-webkit-search-decoration,
-    input[type="search"]::-webkit-search-results-button,
-    input[type="search"]::-webkit-search-results-decoration {
-      -webkit-appearance: none;
-      appearance: none;
-      display: none;
-    }
-
     /* Ultra-clean scrollbar */
     ::-webkit-scrollbar { width: 6px; height: 6px; }
     ::-webkit-scrollbar-track { background: #090B10; }
@@ -111,21 +89,6 @@
       box-shadow: 0 10px 24px -14px rgba(0, 0, 0, .85);
     }
 
-    /* Direttori a colonne: una card corta non lascia più un buco sotto di sé */
-    .directory-2, .directory-3 { columns: 1; column-gap: 16px; }
-    .directory-2 > *, .directory-3 > * { break-inside: avoid; margin-bottom: 16px; }
-    @media (min-width: 768px) { .directory-2 { columns: 2; } }
-    @media (min-width: 640px) { .directory-3 { columns: 2; } }
-    @media (min-width: 1024px) { .directory-3 { columns: 3; } }
-
-    /* Studio-grade drawer slide-over animation */
-    #character-drawer {
-      transition: opacity 220ms cubic-bezier(.22, 1, .36, 1);
-    }
-    #character-drawer-panel {
-      transition: transform 320ms cubic-bezier(.22, 1, .36, 1);
-      will-change: transform;
-    }
     /* Focus visibile: la tastiera deve sempre sapere dov'è */
     :focus-visible {
       outline: 2px solid #D4AF37;
@@ -141,95 +104,6 @@
       .media-frame img { animation: none; }
       html { scroll-behavior: auto; }
     }
-    /* --- CARDS 3D (opt-in: basta togliere .cards-3d dalla griglia) ---
-       A riposo la griglia resta piatta e leggibile; la profondità compare
-       solo su hover/focus, così anche con 80 schede non perdi la scansione. */
-    #roster-grid.cards-3d { perspective: 1400px; }
-    #roster-grid.cards-3d article {
-      transform-style: preserve-3d;
-      transform: rotateX(0deg) rotateY(0deg);
-      transition: transform .2s cubic-bezier(.22, 1, .36, 1), box-shadow .35s ease, border-color .35s ease;
-      box-shadow: 0 1px 0 rgba(255, 255, 255, .035) inset, 0 8px 20px -18px rgba(0, 0, 0, .9);
-    }
-    #roster-grid.cards-3d article:hover,
-    #roster-grid.cards-3d article:focus-visible {
-      z-index: 5;
-      transform: rotateX(calc(var(--rx, 0) * 1deg)) rotateY(calc(var(--ry, 0) * 1deg)) translateY(-5px) scale(1.02);
-      border-color: rgba(212, 175, 55, .5);
-      box-shadow: 0 22px 48px -26px rgba(0, 0, 0, .95), 0 0 0 1px rgba(212, 175, 55, .28), 0 1px 0 rgba(255, 255, 255, .05) inset;
-    }
-    /* i piani: la thumbnail viene avanti, la didascalia resta indietro */
-    #roster-grid.cards-3d article .media-frame {
-      transform: translateZ(0);
-      transition: transform .2s cubic-bezier(.22, 1, .36, 1);
-    }
-    #roster-grid.cards-3d article:hover .media-frame,
-    #roster-grid.cards-3d article:focus-visible .media-frame { transform: translateZ(26px); }
-    #roster-grid.cards-3d article > div:last-child {
-      transition: transform .2s cubic-bezier(.22, 1, .36, 1);
-    }
-    #roster-grid.cards-3d article:hover > div:last-child,
-    #roster-grid.cards-3d article:focus-visible > div:last-child { transform: translateZ(14px); }
-    /* riflesso che segue il puntatore */
-    #roster-grid.cards-3d article .media-frame::after {
-      content: "";
-      position: absolute;
-      inset: 0;
-      border-radius: inherit;
-      pointer-events: none;
-      background: radial-gradient(120% 90% at var(--mx, 50%) var(--my, 0%), rgba(255, 255, 255, .22), rgba(255, 255, 255, 0) 55%);
-      opacity: 0;
-      transition: opacity .3s ease;
-    }
-    #roster-grid.cards-3d article:hover .media-frame::after { opacity: 1; }
-    @media (hover: none), (prefers-reduced-motion: reduce) {
-      #roster-grid.cards-3d article,
-      #roster-grid.cards-3d article:hover,
-      #roster-grid.cards-3d article .media-frame,
-      #roster-grid.cards-3d article > div:last-child { transform: none !important; transition: none !important; }
-      #roster-grid.cards-3d article .media-frame::after { display: none; }
-    }
-
-    /* --- NOVITA': alone dorato sulle schede non ancora aperte ---
-       Un anello morbido, non un bordo: si nota di lato senza rubare la lettura.
-       Sparisce quando la scheda viene aperta (classe .is-seen, in dissolvenza). */
-    #roster-grid article.is-new { position: relative; }
-    #roster-grid article.is-new::after {
-      content: "";
-      position: absolute;
-      inset: -1px;
-      border-radius: inherit;
-      pointer-events: none;
-      box-shadow: 0 0 0 1px rgba(212, 175, 55, .30), 0 0 16px 1px rgba(212, 175, 55, .18);
-      opacity: .55;
-      animation: newCardGlow 3.2s ease-in-out infinite;
-      transition: opacity .4s ease;
-    }
-    @keyframes newCardGlow {
-      0%, 100% { opacity: .32; }
-      50% { opacity: .82; }
-    }
-    #roster-grid article.is-seen::after { animation: none; opacity: 0; }
-    @media (prefers-reduced-motion: reduce) {
-      #roster-grid article.is-new::after { animation: none; opacity: .68; transition: none; }
-    }
-
-    /* --- TAB DEL DRAWER (generate dai dati) --- */
-    #drawer-section-nav [data-tab] {
-      padding: 12px 14px;
-      border-bottom: 2px solid transparent;
-      color: #8592A6;
-      white-space: nowrap;
-      font-weight: 500;
-      transition: color .2s, border-color .2s;
-    }
-    #drawer-section-nav [data-tab]:hover { color: #fff; }
-    #drawer-section-nav [data-tab].is-active {
-      color: #fff;
-      font-weight: 600;
-      border-bottom-color: #D4AF37;
-    }
-
   </style>
 <style id="wiki-css">
 #wiki-shell{
@@ -239,22 +113,12 @@
   --gold:#D4AF37; --gold-ink:#E8CB72; --gold-dim:rgba(212,175,55,.10); --gold-line:rgba(212,175,55,.38);
   --serif:"Playfair Display",Georgia,serif; --sans:"Inter",system-ui,sans-serif;
   --ease:cubic-bezier(.22,1,.36,1);
-}#wiki-shell *{box-sizing:border-box}#wiki-shell{scroll-behavior:smooth}#wiki-shell{margin:0;background:var(--canvas);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}#wiki-shell a{color:inherit;text-decoration:none}#wiki-shell button{font-family:inherit;cursor:pointer}#wiki-shell img{display:block;max-width:100%}#wiki-shell .hidden{display:none !important}#wiki-shell .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}#wiki-shell mark{background:transparent;color:var(--gold-ink);font-weight:600}#wiki-shell ::selection{background:rgba(212,175,55,.28);color:#fff}#wiki-shell ::-webkit-scrollbar{width:7px;height:7px}#wiki-shell ::-webkit-scrollbar-track{background:var(--canvas)}#wiki-shell ::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}#wiki-shell :focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}#wiki-shell .topbar{position:sticky;top:0;z-index:40;background:rgba(9,11,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}#wiki-shell .topbar-in{max-width:1240px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;gap:24px}#wiki-shell .brand{display:flex;flex-direction:column;gap:1px;flex-shrink:0}#wiki-shell .brand .eyebrow{font-size:11.5px;color:var(--gold);line-height:1.2}#wiki-shell .brand .name{font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:-.01em;color:#fff;line-height:1.15;white-space:nowrap}#wiki-shell .brand .name em{font-style:italic;font-weight:500;color:var(--gold)}#wiki-shell .nav{display:flex;align-items:center;gap:4px;margin-left:8px}#wiki-shell .nav a{padding:7px 10px;font-size:13.5px;color:var(--muted);border-bottom:1px solid transparent;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .nav a:hover{color:var(--ink)}#wiki-shell .nav a.on{color:var(--ink);border-bottom-color:var(--gold)}#wiki-shell .top-actions{margin-left:auto;display:flex;align-items:center;gap:8px}#wiki-shell .search-trigger{display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:13px;transition:border-color .16s var(--ease),color .16s var(--ease)}#wiki-shell .search-trigger:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .search-trigger svg{width:16px;height:16px;flex-shrink:0}#wiki-shell .search-trigger .label{min-width:144px;text-align:left}#wiki-shell kbd{font-family:var(--sans);font-size:11px;font-weight:500;padding:1px 6px;border-radius:4px;border:1px solid var(--line);background:var(--raised);color:var(--muted)}#wiki-shell .icon-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:38px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:13px;transition:border-color .16s var(--ease),color .16s var(--ease);white-space:nowrap}#wiki-shell .icon-btn:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .icon-btn svg{width:16px;height:16px}#wiki-shell .icon-btn:active,#wiki-shell .btn:active,#wiki-shell .chip:active{transform:translateY(1px)}#wiki-shell .wrap{max-width:1240px;margin:0 auto;padding:0 24px}#wiki-shell .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 18px;border-radius:8px;font-size:13.5px;font-weight:600;border:1px solid transparent;transition:background-color .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease);white-space:nowrap}#wiki-shell .btn svg{width:16px;height:16px}#wiki-shell .btn-gold{background:var(--gold);color:#15130b;border-color:var(--gold)}#wiki-shell .btn-gold:hover{background:#dfbb4b}#wiki-shell .btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}#wiki-shell .btn-ghost:hover{border-color:var(--line-strong)}#wiki-shell .section{padding:44px 0 0}#wiki-shell .sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 16px}#wiki-shell .sec-head h2{font-family:var(--serif);font-size:26px;font-weight:600;margin:0;color:#fff;letter-spacing:-.01em}#wiki-shell .sec-head .rule{flex:1;height:1px;background:var(--line);align-self:center}#wiki-shell .sec-head .more{font-size:13px;color:var(--gold);white-space:nowrap}#wiki-shell .sec-head .more:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .sec-head .count{font-size:12px;color:var(--faint);font-family:ui-monospace,monospace;white-space:nowrap}#wiki-shell .crumbs{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--faint);padding:20px 0 0;flex-wrap:wrap}#wiki-shell .crumbs a:hover{color:var(--gold)}#wiki-shell .crumbs .sep{opacity:.55}#wiki-shell .crumbs .here{color:var(--muted)}#wiki-shell .page-head{padding:16px 0 20px;border-bottom:1px solid var(--line)}#wiki-shell .page-head h1{font-family:var(--serif);font-size:clamp(32px,4vw,44px);margin:0 0 6px;line-height:1.1;color:#fff;font-weight:600;letter-spacing:-.015em}#wiki-shell .page-head p{margin:0;color:var(--muted);max-width:660px;font-size:14.5px}#wiki-shell .hero{padding:52px 0 52px;border-bottom:1px solid var(--line)}#wiki-shell .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;align-items:center}#wiki-shell .hero h1{font-family:var(--serif);font-size:clamp(40px,5.2vw,60px);line-height:1.05;font-weight:600;margin:0 0 16px;letter-spacing:-.022em;color:#fff}#wiki-shell .hero h1 span{color:var(--gold);white-space:nowrap}#wiki-shell .hero .lead{max-width:48ch;color:var(--muted);font-size:16.5px;line-height:1.6;margin:0 0 26px}#wiki-shell .hero-actions{display:flex;gap:10px;flex-wrap:wrap}#wiki-shell .hero-search{flex:1;min-width:240px;display:flex;align-items:center;gap:10px;height:46px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:14px;text-align:left;transition:border-color .16s var(--ease),color .16s var(--ease)}#wiki-shell .hero-search:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .hero-search svg{width:16px;height:16px;flex-shrink:0}#wiki-shell .hero-search .hs-text{flex:1}#wiki-shell .hero-stats{display:flex;gap:0;margin-top:30px;flex-wrap:wrap}#wiki-shell .hero-stats .st{padding:0 24px;border-left:1px solid var(--line);font-size:12px;color:var(--muted)}#wiki-shell .hero-stats .st:first-child{padding-left:0;border-left:0}#wiki-shell .hero-stats .st b{display:block;font-family:var(--serif);font-size:26px;color:#fff;line-height:1.2;font-weight:500;font-variant-numeric:tabular-nums}#wiki-shell .hero-stats .st b.gold{color:var(--gold)}#wiki-shell .plate{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;transition:border-color .16s var(--ease)}#wiki-shell .plate:hover{border-color:var(--line-strong)}#wiki-shell .plate .plate-art{position:relative;background:var(--raised);overflow:hidden}#wiki-shell .plate .plate-art img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}#wiki-shell .plate .plate-cap{display:flex;align-items:flex-start;gap:14px;padding:14px 16px 16px}#wiki-shell .plate .plate-code{font-size:12px;color:var(--gold);padding-top:4px;white-space:nowrap}#wiki-shell .plate .plate-text{flex:1;min-width:0}#wiki-shell .plate .plate-kicker{font-size:12.5px;color:var(--muted);margin-bottom:2px}#wiki-shell .plate .plate-title{font-family:var(--serif);font-size:23px;font-weight:600;color:#fff;line-height:1.15;letter-spacing:-.01em}#wiki-shell .plate:hover .plate-title{color:var(--gold)}#wiki-shell .plate .plate-quote{font-size:13px;color:var(--muted);line-height:1.5;margin:5px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .plate .plate-go{font-size:12.5px;color:var(--gold);white-space:nowrap;padding-top:5px;display:inline-flex;align-items:center;gap:5px}#wiki-shell .portal-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:1px solid var(--line)}#wiki-shell .portal-row{display:flex;align-items:baseline;gap:14px;min-width:0;padding:14px 0;border-bottom:1px solid var(--line-soft);transition:background-color .16s var(--ease)}#wiki-shell .portal-row:hover .p-name{color:var(--gold)}#wiki-shell .portal-row .p-vol{font-size:12px;color:var(--faint);width:22px;flex-shrink:0}#wiki-shell .portal-row .p-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}#wiki-shell .portal-row .p-name{font-family:var(--serif);font-size:20px;font-weight:600;color:#fff;line-height:1.25;transition:color .16s var(--ease)}#wiki-shell .portal-row .p-desc{font-size:13px;color:var(--muted)}#wiki-shell .portal-row .p-samples{font-size:12px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}#wiki-shell .portal-row .p-count{font-size:12px;color:var(--faint);white-space:nowrap;flex-shrink:0}#wiki-shell .home-cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:52px;align-items:start;margin-top:40px}#wiki-shell .home-cols > *{min-width:0}#wiki-shell .feat-wide{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;transition:border-color .16s var(--ease)}#wiki-shell .feat-wide:hover{border-color:var(--line-strong)}#wiki-shell .feat-wide .fw-art{background:var(--raised);overflow:hidden}#wiki-shell .feat-wide .fw-art img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 35%}#wiki-shell .feat-wide .fw-cap{padding:14px 16px 16px}#wiki-shell .feat-wide .fw-kicker{font-size:12.5px;color:var(--muted);margin-bottom:2px}#wiki-shell .feat-wide .fw-title{font-family:var(--serif);font-size:23px;font-weight:600;color:#fff;line-height:1.2}#wiki-shell .feat-wide:hover .fw-title{color:var(--gold)}#wiki-shell .feat-wide .fw-text{font-size:13px;color:var(--muted);line-height:1.55;margin:6px 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .feat-wide .fw-go{font-size:12.5px;color:var(--gold)}#wiki-shell .feat-list{margin-top:8px}#wiki-shell .feat-list a{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:15px}#wiki-shell .feat-list a:first-child{border-top:1px solid var(--line-soft)}#wiki-shell .feat-list .code{font-size:12px;color:var(--faint);width:38px;flex-shrink:0}#wiki-shell .feat-list .t{font-family:var(--serif);font-size:17px;font-weight:500;color:var(--ink);flex:1;min-width:0;transition:color .16s var(--ease)}#wiki-shell .feat-list a:hover .t{color:var(--gold)}#wiki-shell .feat-list .k{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .recent-list{border-top:1px solid var(--line)}#wiki-shell .recent-row{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .recent-row .date{font-size:12px;color:var(--faint);width:88px;flex-shrink:0;white-space:nowrap}#wiki-shell .recent-row .t{font-size:14px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text);transition:color .16s var(--ease)}#wiki-shell .recent-row:hover .t{color:var(--gold)}#wiki-shell .recent-row .k{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .recent-more{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;color:var(--gold)}#wiki-shell .recent-more:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .index-card{margin-top:34px;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:20px 22px}#wiki-shell .index-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}#wiki-shell .index-head h3{font-family:var(--serif);font-size:21px;margin:0;color:#fff;font-weight:600}#wiki-shell .index-head a{margin-left:auto;font-size:13px;color:var(--gold)}#wiki-shell .index-head a:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .index-card p{margin:4px 0 14px;font-size:13px;color:var(--muted)}#wiki-shell .letters{display:flex;flex-wrap:wrap;gap:2px}#wiki-shell .letters a{min-width:32px;height:32px;padding:0 6px;display:inline-flex;align-items:center;justify-content:center;border-radius:6px;color:var(--muted);font-size:13px;font-weight:500;transition:color .16s var(--ease),background-color .16s var(--ease)}#wiki-shell .letters a:hover{color:var(--gold);background:var(--raised)}#wiki-shell .letters a.dis{opacity:.25;pointer-events:none}#wiki-shell .list-tools{display:flex;flex-wrap:wrap;align-items:center;gap:2px;padding:16px 0 18px}#wiki-shell .letter-btn{min-width:34px;height:34px;padding:0 8px;display:inline-flex;align-items:center;justify-content:center;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);font-size:13px;font-weight:500;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .letter-btn:hover{color:var(--ink)}#wiki-shell .letter-btn.on{color:var(--gold);border-bottom-color:var(--gold)}#wiki-shell .letter-btn:disabled{opacity:.28;cursor:default}#wiki-shell .letter-btn .n{display:none}#wiki-shell .entry-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:1px solid var(--line);padding-bottom:56px;align-content:start}#wiki-shell .entry-row{display:flex;align-items:center;gap:14px;min-width:0;padding:12px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .entry-row .ec-code{font-size:12px;color:var(--faint);width:38px;flex-shrink:0}#wiki-shell .entry-row .ec-body{flex:1;min-width:0}#wiki-shell .entry-row .ec-title{display:block;font-family:var(--serif);font-size:17.5px;font-weight:500;color:var(--ink);line-height:1.3;transition:color .16s var(--ease)}#wiki-shell .entry-row:hover .ec-title{color:var(--gold)}#wiki-shell .entry-row .ec-meta{display:block;font-size:12.5px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}#wiki-shell .entry-row .ec-thumb{width:36px;height:46px;border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--raised);flex-shrink:0}#wiki-shell .entry-row .ec-thumb.wide{width:64px;height:40px}#wiki-shell .entry-row .ec-thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .empty{padding:48px 0;text-align:center;color:var(--muted);font-size:14px}#wiki-shell .media-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:56px}#wiki-shell .media-tile{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:pointer;transition:border-color .16s var(--ease)}#wiki-shell .media-tile:hover{border-color:var(--line-strong)}#wiki-shell .media-tile:focus-visible{outline-offset:2px}#wiki-shell .media-tile img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--raised)}#wiki-shell .media-tile .mt-label{padding:8px 10px;font-size:12.5px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1px solid var(--line-soft)}#wiki-shell .media-tile:hover .mt-label{color:var(--gold)}#wiki-shell .entry-hero{padding:18px 0 0}#wiki-shell .entry-hero .ref{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);margin-bottom:8px;flex-wrap:wrap}#wiki-shell .entry-hero .ref .code{color:var(--gold)}#wiki-shell .entry-hero .ref .dot{width:3px;height:3px;border-radius:50%;background:var(--faint)}#wiki-shell .entry-hero h1{font-family:var(--serif);font-size:clamp(38px,4.8vw,56px);line-height:1.05;margin:0 0 8px;color:#fff;letter-spacing:-.02em;font-weight:600}#wiki-shell .entry-hero .sub{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap}#wiki-shell .entry-hero .sub .dot{width:3px;height:3px;border-radius:50%;background:var(--faint)}#wiki-shell .entry-rule{height:4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:20px}#wiki-shell .wiki-grid{display:grid;grid-template-columns:160px minmax(0,1fr) 300px;grid-template-areas:"toc main info";gap:40px;align-items:start;padding:30px 0 64px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr) 300px;grid-template-areas:"main info"}#wiki-shell .article.story{max-width:none}#wiki-shell .toc{grid-area:toc;position:sticky;top:92px}#wiki-shell .toc .toc-title{font-size:12px;color:var(--faint);margin-bottom:8px;padding-left:12px}#wiki-shell .toc a{display:block;padding:6px 12px;font-size:13px;color:var(--muted);border-left:1px solid var(--line);transition:color .16s var(--ease),border-color .16s var(--ease),background-color .16s var(--ease);line-height:1.4}#wiki-shell .toc a:hover{color:var(--ink)}#wiki-shell .toc a.on{color:var(--gold);border-left-color:var(--gold);background:var(--surface)}#wiki-shell .article{grid-area:main;min-width:0;max-width:70ch}#wiki-shell .article section{margin-bottom:36px;scroll-margin-top:92px}#wiki-shell .article h2{font-family:var(--serif);font-size:23px;color:#fff;font-weight:600;margin:0 0 12px;letter-spacing:-.01em;display:flex;align-items:center;gap:12px}#wiki-shell .article h2::after{content:"";flex:1;height:1px;background:var(--line)}#wiki-shell .article p{margin:0 0 14px;color:var(--text);font-size:16px;line-height:1.75;white-space:pre-line}#wiki-shell .article .lead{font-size:17px;color:var(--ink);line-height:1.7}#wiki-shell .article a.wl{color:var(--gold);border-bottom:1px solid var(--gold-line)}#wiki-shell .quote-box{margin:0;padding:18px 0 16px;border-top:1px solid var(--gold-line);border-bottom:1px solid var(--line)}#wiki-shell .quote-box p{font-family:var(--serif);font-size:20px;line-height:1.55;color:var(--ink);margin:0;white-space:pre-line}#wiki-shell .quote-box .who{margin-top:10px;font-family:var(--sans);font-size:12.5px;color:var(--faint)}#wiki-shell .placeholder-box{padding:16px 18px;border:1px dashed var(--line-strong);border-radius:8px;color:var(--muted);font-size:14px;line-height:1.65}#wiki-shell .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}#wiki-shell .gallery-item{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:zoom-in;transition:border-color .16s var(--ease)}#wiki-shell .gallery-item:hover{border-color:var(--line-strong)}#wiki-shell .gallery-item img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;background:var(--raised)}#wiki-shell .gallery-item.wide{grid-column:1 / -1}#wiki-shell .gallery-item.wide img{aspect-ratio:21/9}#wiki-shell .gallery-item figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line-soft)}#wiki-shell .gallery-item figcaption .zoom{color:var(--faint);font-size:12px;white-space:nowrap}#wiki-shell .gallery-item:hover figcaption .zoom{color:var(--gold)}#wiki-shell .rel-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}#wiki-shell .rel-card{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .rel-card .thumb{width:36px;height:36px;border-radius:4px;overflow:hidden;background:var(--raised);border:1px solid var(--line);flex-shrink:0;display:grid;place-items:center;color:var(--faint);font-family:var(--serif);font-size:15px}#wiki-shell .rel-card .thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .rel-card .rt{display:block;font-family:var(--serif);font-size:16px;font-weight:500;color:var(--ink);line-height:1.3;transition:color .16s var(--ease)}#wiki-shell .rel-card:hover .rt{color:var(--gold)}#wiki-shell .rel-card .rs{display:block;font-size:12.5px;color:var(--faint);margin-top:1px}#wiki-shell .backlink-list{display:flex;flex-wrap:wrap;gap:4px 18px}#wiki-shell .backlink-list a{font-size:14px;color:var(--text);border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .backlink-list a:hover{color:var(--gold);border-bottom-color:var(--gold-line)}#wiki-shell .backlink-list a .k{font-size:12px;color:var(--faint);margin-left:6px}#wiki-shell .muted-line{color:var(--faint);font-size:13.5px;font-style:normal;margin:0}#wiki-shell .story-body{margin-bottom:36px}#wiki-shell .story-body > p{max-width:68ch;margin:0 0 20px;font-size:17px;line-height:1.8;color:var(--text);white-space:pre-line}#wiki-shell .story-body > p:first-child{font-size:18px;color:var(--ink);line-height:1.72}#wiki-shell .story-body h3.story-h{font-family:var(--serif);font-size:23px;color:#fff;font-weight:600;margin:28px 0 12px}#wiki-shell .story-strip{display:grid;gap:10px;margin:0 0 24px;align-items:start}#wiki-shell .story-strip.count-1{grid-template-columns:minmax(0,1fr)}#wiki-shell .story-strip.count-2{grid-template-columns:repeat(2,minmax(0,1fr))}#wiki-shell .story-strip.count-3{grid-template-columns:repeat(3,minmax(0,1fr))}#wiki-shell .story-strip.count-4{grid-template-columns:repeat(4,minmax(0,1fr))}#wiki-shell .story-figure{position:relative;margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:zoom-in;transition:border-color .16s var(--ease)}#wiki-shell .story-figure:hover{border-color:var(--line-strong)}#wiki-shell .story-figure img{display:block;width:100%;height:auto}#wiki-shell .story-figure .sf-zoom{position:absolute;right:8px;bottom:8px;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;background:rgba(9,11,16,.84);border:1px solid var(--line);color:var(--text);opacity:0;transition:opacity .16s var(--ease)}#wiki-shell .story-figure:hover .sf-zoom,#wiki-shell .story-figure:focus-visible .sf-zoom{opacity:1}#wiki-shell .article span.wl.missing{color:var(--text);border-bottom:1px dotted var(--line-strong)}#wiki-shell .rail-block{padding:12px 16px 8px;border-bottom:1px solid var(--line-soft)}#wiki-shell .rail-title{font-size:12px;color:var(--faint);margin-bottom:4px}#wiki-shell .rail-link{display:flex;align-items:baseline;gap:8px;padding:7px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px;color:var(--text);transition:color .16s var(--ease)}#wiki-shell .rail-link:last-child{border-bottom:0}#wiki-shell .rail-link:hover{color:var(--gold)}#wiki-shell .rail-link .rail-code{font-size:12px;color:var(--faint);width:36px;flex-shrink:0}#wiki-shell .rail-link .rail-name{font-family:var(--serif);font-size:15px;font-weight:500;flex:1;min-width:0}#wiki-shell .rail-link .rail-type{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .article-footer{border-top:1px solid var(--line);padding-top:14px;margin-top:4px;display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--faint)}#wiki-shell .article-footer b{color:var(--muted);font-weight:500}#wiki-shell .infobox{grid-area:info;position:sticky;top:92px;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}#wiki-shell .ib-art{position:relative;background:var(--raised);border-bottom:1px solid var(--line);cursor:zoom-in}#wiki-shell .ib-art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 18%}#wiki-shell .ib-art .zoom-hint{position:absolute;right:10px;bottom:10px;font-size:11.5px;padding:3px 8px;border-radius:4px;background:rgba(9,11,16,.86);border:1px solid var(--line);color:var(--text);display:flex;align-items:center;gap:5px}#wiki-shell .ib-art .zoom-hint svg{width:12px;height:12px;color:var(--muted)}#wiki-shell .ib-head{padding:14px 16px 12px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-head .k{font-size:12px;color:var(--muted);margin-bottom:3px}#wiki-shell .ib-head h3{font-family:var(--serif);font-size:21px;margin:0;color:#fff;line-height:1.2;font-weight:600}#wiki-shell .ib-head .s{font-size:13px;color:var(--muted);margin-top:2px}#wiki-shell .ib-facts{padding:4px 16px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-fact{display:flex;justify-content:space-between;gap:12px;padding:8px 0;font-size:13px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-fact:last-child{border-bottom:0}#wiki-shell .ib-fact .fk{color:var(--faint);flex-shrink:0}#wiki-shell .ib-fact .fv{color:var(--ink);text-align:right;font-weight:500}#wiki-shell .ib-tags{padding:10px 16px 12px;display:flex;flex-wrap:wrap;gap:4px 12px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-tags a{font-size:12.5px;color:var(--muted);transition:color .16s var(--ease)}#wiki-shell .ib-tags a:hover{color:var(--gold)}#wiki-shell .ib-cta{padding:12px 16px 14px;display:flex;flex-direction:column;gap:8px}#wiki-shell .ib-btn{display:flex;align-items:center;justify-content:center;gap:8px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--raised);color:var(--ink);font-size:13px;font-weight:500;transition:border-color .16s var(--ease),color .16s var(--ease),background-color .16s var(--ease);width:100%}#wiki-shell .ib-btn:hover{border-color:var(--line-strong)}#wiki-shell .ib-btn.gold{background:var(--gold);border-color:var(--gold);color:#15130b;font-weight:600}#wiki-shell .ib-btn.gold:hover{background:#dfbb4b}#wiki-shell .ib-btn svg{width:14px;height:14px}#wiki-shell .search-overlay{position:fixed;inset:0;z-index:120;display:flex;justify-content:center;align-items:flex-start;padding:8vh 18px 24px;background:rgba(5,7,11,.8);backdrop-filter:blur(6px)}#wiki-shell .search-panel{width:min(760px,100%);max-height:84vh;display:flex;flex-direction:column;border-radius:12px;border:1px solid var(--line);background:var(--canvas);box-shadow:0 32px 70px -18px rgba(0,0,0,.9);overflow:hidden}#wiki-shell .search-top{display:flex;align-items:center;gap:12px;padding:0 16px;height:60px;border-bottom:1px solid var(--line);background:var(--surface)}#wiki-shell .search-top svg.s-ico{width:17px;height:17px;color:var(--muted);flex-shrink:0}#wiki-shell .search-top input{flex:1;background:none;border:0;outline:0;color:#fff;font-size:16px;font-family:inherit}#wiki-shell .search-top input::placeholder{color:var(--faint)}#wiki-shell .search-close{display:inline-flex;align-items:center;gap:5px;background:none;border:0;color:var(--faint);font-size:12px;padding:4px}#wiki-shell .search-close:hover{color:var(--ink)}#wiki-shell .search-chips{display:flex;gap:4px;padding:10px 14px;border-bottom:1px solid var(--line-soft);overflow-x:auto;flex-shrink:0}#wiki-shell .search-chips::-webkit-scrollbar{display:none}#wiki-shell .chip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 10px;border-radius:6px;border:1px solid transparent;background:transparent;color:var(--muted);font-size:12.5px;white-space:nowrap;transition:color .16s var(--ease),background-color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .chip:hover{color:var(--ink);background:var(--surface)}#wiki-shell .chip.on{color:var(--ink);background:var(--raised);border-color:var(--line)}#wiki-shell .chip .n{color:var(--faint);font-size:12px;font-variant-numeric:tabular-nums}#wiki-shell .search-results{overflow-y:auto;padding:6px 8px 8px;flex:1;min-height:120px}#wiki-shell .sr-group-label{font-size:12px;color:var(--faint);padding:12px 10px 4px;display:flex;justify-content:space-between;gap:12px}#wiki-shell .sr-item{display:flex;gap:12px;padding:10px;border-radius:8px;border:1px solid transparent;cursor:pointer;transition:background-color .12s var(--ease),border-color .12s var(--ease)}#wiki-shell .sr-item:hover,#wiki-shell .sr-item.active{background:var(--surface);border-color:var(--line)}#wiki-shell .sr-thumb{width:44px;height:44px;border-radius:6px;overflow:hidden;background:var(--raised);border:1px solid var(--line);flex-shrink:0;display:grid;place-items:center;color:var(--faint);font-family:var(--serif);font-size:17px}#wiki-shell .sr-thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .sr-body{flex:1;min-width:0}#wiki-shell .sr-line{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}#wiki-shell .sr-title{font-family:var(--serif);font-size:17px;color:var(--ink);font-weight:600;line-height:1.25}#wiki-shell .sr-item:hover .sr-title,#wiki-shell .sr-item.active .sr-title{color:var(--gold)}#wiki-shell .sr-type{font-size:12px;color:var(--faint)}#wiki-shell .sr-sub{font-size:12.5px;color:var(--faint);margin-top:1px}#wiki-shell .sr-snippet{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .sr-tags{display:flex;gap:8px;margin-top:4px;flex-wrap:wrap}#wiki-shell .sr-tags span{font-size:12px;color:var(--faint)}#wiki-shell .sr-enter{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap;opacity:0;transition:opacity .12s var(--ease)}#wiki-shell .sr-item.active .sr-enter{opacity:1;color:var(--gold)}#wiki-shell .search-empty{padding:36px 16px;text-align:center}#wiki-shell .search-empty h4{font-family:var(--serif);font-size:21px;color:#fff;margin:0 0 6px;font-weight:600}#wiki-shell .search-empty p{font-size:13.5px;color:var(--muted);margin:0 0 14px}#wiki-shell .search-empty .sug{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}#wiki-shell .search-foot{display:flex;align-items:center;gap:16px;padding:8px 14px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--faint);flex-shrink:0;background:var(--surface);flex-wrap:wrap}#wiki-shell .search-foot span{display:inline-flex;align-items:center;gap:5px}#wiki-shell .lightbox{position:fixed;inset:0;z-index:200;background:rgba(4,6,10,.95);backdrop-filter:blur(5px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px}#wiki-shell .lightbox img{max-width:min(1100px,92vw);max-height:80vh;object-fit:contain;border-radius:6px;border:1px solid var(--line)}#wiki-shell .lightbox .lb-cap{margin-top:14px;font-size:13px;color:var(--muted);text-align:center;max-width:700px}#wiki-shell .lightbox .lb-x{position:absolute;top:18px;right:20px;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;line-height:1}#wiki-shell .lightbox .lb-x:hover{border-color:var(--line-strong);color:var(--gold)}#wiki-shell footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--faint);font-size:12.5px}#wiki-shell footer .foot-in{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}#wiki-shell footer b{color:var(--muted);font-weight:500}@media (max-width:1080px){#wiki-shell .nav{display:none}#wiki-shell .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:36px}#wiki-shell .wiki-grid{grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"main info" "toc toc";gap:28px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"main info"}#wiki-shell .toc{position:static;display:flex;flex-wrap:wrap;gap:4px;order:3}#wiki-shell .toc .toc-title{display:none}#wiki-shell .toc a{border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:12.5px}#wiki-shell .toc a:hover{border-color:var(--line-strong)}#wiki-shell .toc a.on{border-color:var(--gold-line);background:var(--surface)}#wiki-shell .infobox{position:static}#wiki-shell .article{max-width:none}#wiki-shell .media-grid{grid-template-columns:repeat(3,1fr)}}@media (max-width:860px){#wiki-shell .hero-grid{grid-template-columns:1fr;gap:32px}#wiki-shell .hero{padding:36px 0 36px}#wiki-shell .plate{max-width:460px}#wiki-shell .home-cols{grid-template-columns:minmax(0,1fr);gap:36px}#wiki-shell .portal-list{column-gap:32px}#wiki-shell .entry-list{column-gap:32px}#wiki-shell .fw-cap,#wiki-shell .feat-wide,#wiki-shell .feat-list,#wiki-shell .feat-list a{min-width:0}#wiki-shell .search-trigger .label{min-width:0}}@media (max-width:680px){#wiki-shell .wrap{padding:0 16px}#wiki-shell .topbar-in{padding:0 16px;gap:10px;height:62px}#wiki-shell .brand .name{font-size:18px}#wiki-shell .search-trigger{width:40px;padding:0;justify-content:center}#wiki-shell .search-trigger .label,#wiki-shell .search-trigger kbd{display:none}#wiki-shell .icon-btn{width:40px;padding:0;justify-content:center}#wiki-shell .icon-btn span{display:none}#wiki-shell .hero h1{font-size:38px}#wiki-shell .hero .lead{font-size:15.5px}#wiki-shell .hero-actions{flex-direction:column;align-items:stretch}#wiki-shell .hero-search{min-width:0}#wiki-shell .hero-stats{gap:0}#wiki-shell .hero-stats .st{padding:0 16px}#wiki-shell .hero-stats .st b{font-size:22px}#wiki-shell .portal-list{grid-template-columns:minmax(0,1fr)}#wiki-shell .portal-row{padding:14px 0}#wiki-shell .portal-row .p-vol{width:20px}#wiki-shell .entry-list{grid-template-columns:minmax(0,1fr)}#wiki-shell .media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#wiki-shell .wiki-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"info" "toc" "main";gap:22px;padding-top:20px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "info"}#wiki-shell .ib-art img{aspect-ratio:16/10;object-position:center 20%}#wiki-shell .story-body > p{font-size:16px}#wiki-shell .story-body > p:first-child{font-size:16.5px}#wiki-shell .story-strip.count-3,#wiki-shell .story-strip.count-4{grid-template-columns:repeat(2,minmax(0,1fr))}#wiki-shell .gallery-grid,#wiki-shell .rel-grid{grid-template-columns:1fr}#wiki-shell .article p{font-size:15.5px}#wiki-shell .letters a{min-width:44px;height:44px}#wiki-shell .letter-btn{min-width:44px;height:44px}#wiki-shell .chip{min-height:44px}#wiki-shell .search-overlay{padding:0;align-items:stretch}#wiki-shell .search-panel{max-height:100vh;height:100%;width:100%;border-radius:0;border-left:0;border-right:0;border-top:0;border-bottom:0}#wiki-shell .sr-enter{display:none}#wiki-shell .recent-row{flex-wrap:wrap;row-gap:0}#wiki-shell .recent-row .date{width:80px}#wiki-shell .recent-row .k{margin-left:92px}}@media (prefers-reduced-motion:reduce){#wiki-shell{scroll-behavior:auto}#wiki-shell *,#wiki-shell *::before,#wiki-shell *::after{transition:none !important;animation:none !important}}
-</style>
-<style id="wiki-fix">
-#wiki-shell .topbar-in{max-width:1440px;padding:0 20px;gap:14px}
-#wiki-shell .brand{min-width:0}
-#wiki-shell .nav{margin-left:0;gap:0;min-width:0}
-#wiki-shell .nav a{padding:7px 7px;font-size:13px;white-space:nowrap}
-#wiki-shell .search-trigger .label{min-width:88px}
-#wiki-shell .icon-btn{padding:0 9px}
-#wiki-shell .top-actions{gap:6px;flex-shrink:0}
-#wiki-shell .lang-switch{display:flex;height:38px;border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden;flex-shrink:0}
+}#wiki-shell *{box-sizing:border-box}#wiki-shell{scroll-behavior:smooth}#wiki-shell{margin:0;background:var(--canvas);color:var(--text);font-family:var(--sans);font-size:15px;line-height:1.6;-webkit-font-smoothing:antialiased}#wiki-shell a{color:inherit;text-decoration:none}#wiki-shell button{font-family:inherit;cursor:pointer}#wiki-shell img{display:block;max-width:100%}#wiki-shell .hidden{display:none !important}#wiki-shell .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}#wiki-shell mark{background:transparent;color:var(--gold-ink);font-weight:600}#wiki-shell ::selection{background:rgba(212,175,55,.28);color:#fff}#wiki-shell ::-webkit-scrollbar{width:7px;height:7px}#wiki-shell ::-webkit-scrollbar-track{background:var(--canvas)}#wiki-shell ::-webkit-scrollbar-thumb{background:var(--line);border-radius:4px}#wiki-shell :focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:4px}#wiki-shell .topbar{position:sticky;top:0;z-index:40;background:rgba(9,11,16,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}#wiki-shell .topbar-in{max-width:1440px;margin:0 auto;padding:0 20px;height:68px;display:flex;align-items:center;gap:14px}#wiki-shell .brand{display:flex;flex-direction:column;gap:1px;flex-shrink:0;min-width:0}#wiki-shell .brand .eyebrow{font-size:11.5px;color:var(--gold);line-height:1.2}#wiki-shell .brand .name{font-family:var(--serif);font-weight:600;font-size:20px;letter-spacing:-.01em;color:#fff;line-height:1.15;white-space:nowrap}#wiki-shell .brand .name em{font-style:italic;font-weight:500;color:var(--gold)}#wiki-shell .nav{display:flex;align-items:center;gap:0;min-width:0;margin-left:0}#wiki-shell .nav a{padding:7px 7px;font-size:13px;white-space:nowrap;color:var(--muted);border-bottom:1px solid transparent;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .nav a:hover{color:var(--ink)}#wiki-shell .nav a.on{color:var(--ink);border-bottom-color:var(--gold)}#wiki-shell .top-actions{margin-left:auto;display:flex;align-items:center;gap:6px;flex-shrink:0}#wiki-shell .search-trigger{display:flex;align-items:center;gap:8px;height:38px;padding:0 10px 0 12px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:13px;transition:border-color .16s var(--ease),color .16s var(--ease)}#wiki-shell .search-trigger:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .search-trigger svg{width:16px;height:16px;flex-shrink:0}#wiki-shell .search-trigger .label{min-width:88px;text-align:left}#wiki-shell .lang-switch{display:flex;height:38px;border:1px solid var(--line);border-radius:8px;background:var(--surface);overflow:hidden;flex-shrink:0}
 #wiki-shell .lang-switch button{border:0;background:transparent;color:var(--muted);font-size:12px;font-weight:600;padding:0 8px}
 #wiki-shell .lang-switch button.on{background:var(--raised);color:var(--gold)}
-@media (max-width:1180px){#wiki-shell #randomBtn{display:none}#wiki-shell .search-trigger .label{min-width:0}}
-@media (max-width:1080px){#wiki-shell .nav{display:flex;order:3;flex:0 0 100%;overflow-x:auto;scrollbar-width:none;padding-top:4px;border-top:1px solid var(--line-soft)}#wiki-shell .topbar-in{flex-wrap:wrap;height:auto;row-gap:6px;padding-top:6px;padding-bottom:6px}#wiki-shell .brand{order:1}#wiki-shell .top-actions{order:2;margin-left:auto}}@media (max-width:900px){#wiki-shell .nav{display:flex;overflow-x:auto;scrollbar-width:none}#wiki-shell .nav::-webkit-scrollbar{display:none}#wiki-shell .topbar-in{flex-wrap:wrap;height:auto;row-gap:6px;padding-top:6px;padding-bottom:6px}#wiki-shell .brand{order:1}#wiki-shell .top-actions{order:2;margin-left:auto}#wiki-shell .nav{order:3;flex:0 0 100%;padding-top:4px;border-top:1px solid var(--line-soft)}#wiki-shell .nav a{padding:7px 8px;font-size:12.5px}#wiki-shell .search-trigger .label,#wiki-shell .search-trigger kbd{display:none}#wiki-shell .search-trigger{width:40px;padding:0;justify-content:center}}
-@media (max-width:680px){#wiki-shell .topbar-in{padding:0 14px;gap:8px}#wiki-shell .brand .name{font-size:17px}#wiki-shell .brand .eyebrow{font-size:10px}#wiki-shell .top-actions{gap:4px}#wiki-shell .top-actions .icon-btn[href="status.html"]{display:none}#wiki-shell .icon-btn{width:38px;height:38px;padding:0;justify-content:center}#wiki-shell .icon-btn span{display:none}#wiki-shell .lang-switch{height:38px}#wiki-shell .lang-switch button{padding:0 6px}}
+#wiki-shell kbd{font-family:var(--sans);font-size:11px;font-weight:500;padding:1px 6px;border-radius:4px;border:1px solid var(--line);background:var(--raised);color:var(--muted)}#wiki-shell .icon-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:38px;padding:0 9px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:13px;transition:border-color .16s var(--ease),color .16s var(--ease);white-space:nowrap}#wiki-shell .icon-btn:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .icon-btn svg{width:16px;height:16px}#wiki-shell .icon-btn:active,#wiki-shell .btn:active,#wiki-shell .chip:active{transform:translateY(1px)}#wiki-shell .wrap{max-width:1240px;margin:0 auto;padding:0 24px}#wiki-shell .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:46px;padding:0 18px;border-radius:8px;font-size:13.5px;font-weight:600;border:1px solid transparent;transition:background-color .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease);white-space:nowrap}#wiki-shell .btn svg{width:16px;height:16px}#wiki-shell .btn-gold{background:var(--gold);color:#15130b;border-color:var(--gold)}#wiki-shell .btn-gold:hover{background:#dfbb4b}#wiki-shell .btn-ghost{background:var(--surface);color:var(--ink);border-color:var(--line)}#wiki-shell .btn-ghost:hover{border-color:var(--line-strong)}#wiki-shell .section{padding:44px 0 0}#wiki-shell .sec-head{display:flex;align-items:baseline;gap:14px;margin:0 0 16px}#wiki-shell .sec-head h2{font-family:var(--serif);font-size:26px;font-weight:600;margin:0;color:#fff;letter-spacing:-.01em}#wiki-shell .sec-head .rule{flex:1;height:1px;background:var(--line);align-self:center}#wiki-shell .sec-head .more{font-size:13px;color:var(--gold);white-space:nowrap}#wiki-shell .sec-head .more:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .sec-head .count{font-size:12px;color:var(--faint);font-family:ui-monospace,monospace;white-space:nowrap}#wiki-shell .crumbs{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--faint);padding:20px 0 0;flex-wrap:wrap}#wiki-shell .crumbs a:hover{color:var(--gold)}#wiki-shell .crumbs .sep{opacity:.55}#wiki-shell .crumbs .here{color:var(--muted)}#wiki-shell .page-head{padding:16px 0 20px;border-bottom:1px solid var(--line)}#wiki-shell .page-head h1{font-family:var(--serif);font-size:clamp(32px,4vw,44px);margin:0 0 6px;line-height:1.1;color:#fff;font-weight:600;letter-spacing:-.015em}#wiki-shell .page-head p{margin:0;color:var(--muted);max-width:660px;font-size:14.5px}#wiki-shell .hero{padding:52px 0 52px;border-bottom:1px solid var(--line)}#wiki-shell .hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:56px;align-items:center}#wiki-shell .hero h1{font-family:var(--serif);font-size:clamp(40px,5.2vw,60px);line-height:1.05;font-weight:600;margin:0 0 16px;letter-spacing:-.022em;color:#fff}#wiki-shell .hero h1 span{color:var(--gold);white-space:nowrap}#wiki-shell .hero .lead{max-width:48ch;color:var(--muted);font-size:16.5px;line-height:1.6;margin:0 0 26px}#wiki-shell .hero-actions{display:flex;gap:10px;flex-wrap:wrap}#wiki-shell .hero-search{flex:1;min-width:240px;display:flex;align-items:center;gap:10px;height:46px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font-size:14px;text-align:left;transition:border-color .16s var(--ease),color .16s var(--ease)}#wiki-shell .hero-search:hover{border-color:var(--line-strong);color:var(--ink)}#wiki-shell .hero-search svg{width:16px;height:16px;flex-shrink:0}#wiki-shell .hero-search .hs-text{flex:1}#wiki-shell .hero-stats{display:flex;gap:0;margin-top:30px;flex-wrap:wrap}#wiki-shell .hero-stats .st{padding:0 24px;border-left:1px solid var(--line);font-size:12px;color:var(--muted)}#wiki-shell .hero-stats .st:first-child{padding-left:0;border-left:0}#wiki-shell .hero-stats .st b{display:block;font-family:var(--serif);font-size:26px;color:#fff;line-height:1.2;font-weight:500;font-variant-numeric:tabular-nums}#wiki-shell .hero-stats .st b.gold{color:var(--gold)}#wiki-shell .plate{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;transition:border-color .16s var(--ease)}#wiki-shell .plate:hover{border-color:var(--line-strong)}#wiki-shell .plate .plate-art{position:relative;background:var(--raised);overflow:hidden}#wiki-shell .plate .plate-art img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%}#wiki-shell .plate .plate-cap{display:flex;align-items:flex-start;gap:14px;padding:14px 16px 16px}#wiki-shell .plate .plate-code{font-size:12px;color:var(--gold);padding-top:4px;white-space:nowrap}#wiki-shell .plate .plate-text{flex:1;min-width:0}#wiki-shell .plate .plate-kicker{font-size:12.5px;color:var(--muted);margin-bottom:2px}#wiki-shell .plate .plate-title{font-family:var(--serif);font-size:23px;font-weight:600;color:#fff;line-height:1.15;letter-spacing:-.01em}#wiki-shell .plate:hover .plate-title{color:var(--gold)}#wiki-shell .plate .plate-quote{font-size:13px;color:var(--muted);line-height:1.5;margin:5px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .plate .plate-go{font-size:12.5px;color:var(--gold);white-space:nowrap;padding-top:5px;display:inline-flex;align-items:center;gap:5px}#wiki-shell .portal-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:1px solid var(--line)}#wiki-shell .portal-row{display:flex;align-items:baseline;gap:14px;min-width:0;padding:14px 0;border-bottom:1px solid var(--line-soft);transition:background-color .16s var(--ease)}#wiki-shell .portal-row:hover .p-name{color:var(--gold)}#wiki-shell .portal-row .p-vol{font-size:12px;color:var(--faint);width:22px;flex-shrink:0}#wiki-shell .portal-row .p-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:1px}#wiki-shell .portal-row .p-name{font-family:var(--serif);font-size:20px;font-weight:600;color:#fff;line-height:1.25;transition:color .16s var(--ease)}#wiki-shell .portal-row .p-desc{font-size:13px;color:var(--muted)}#wiki-shell .portal-row .p-samples{font-size:12px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:2px}#wiki-shell .portal-row .p-count{font-size:12px;color:var(--faint);white-space:nowrap;flex-shrink:0}#wiki-shell .home-cols{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.85fr);gap:52px;align-items:start;margin-top:40px}#wiki-shell .home-cols > *{min-width:0}#wiki-shell .feat-wide{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;transition:border-color .16s var(--ease)}#wiki-shell .feat-wide:hover{border-color:var(--line-strong)}#wiki-shell .feat-wide .fw-art{background:var(--raised);overflow:hidden}#wiki-shell .feat-wide .fw-art img{width:100%;aspect-ratio:16/9;object-fit:cover;object-position:center 35%}#wiki-shell .feat-wide .fw-cap{padding:14px 16px 16px}#wiki-shell .feat-wide .fw-kicker{font-size:12.5px;color:var(--muted);margin-bottom:2px}#wiki-shell .feat-wide .fw-title{font-family:var(--serif);font-size:23px;font-weight:600;color:#fff;line-height:1.2}#wiki-shell .feat-wide:hover .fw-title{color:var(--gold)}#wiki-shell .feat-wide .fw-text{font-size:13px;color:var(--muted);line-height:1.55;margin:6px 0 10px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .feat-wide .fw-go{font-size:12.5px;color:var(--gold)}#wiki-shell .feat-list{margin-top:8px}#wiki-shell .feat-list a{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft);font-size:15px}#wiki-shell .feat-list a:first-child{border-top:1px solid var(--line-soft)}#wiki-shell .feat-list .code{font-size:12px;color:var(--faint);width:38px;flex-shrink:0}#wiki-shell .feat-list .t{font-family:var(--serif);font-size:17px;font-weight:500;color:var(--ink);flex:1;min-width:0;transition:color .16s var(--ease)}#wiki-shell .feat-list a:hover .t{color:var(--gold)}#wiki-shell .feat-list .k{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .recent-list{border-top:1px solid var(--line)}#wiki-shell .recent-row{display:flex;align-items:baseline;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .recent-row .date{font-size:12px;color:var(--faint);width:88px;flex-shrink:0;white-space:nowrap}#wiki-shell .recent-row .t{font-size:14px;flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--text);transition:color .16s var(--ease)}#wiki-shell .recent-row:hover .t{color:var(--gold)}#wiki-shell .recent-row .k{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .recent-more{display:inline-flex;align-items:center;gap:6px;margin-top:12px;font-size:13px;color:var(--gold)}#wiki-shell .recent-more:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .index-card{margin-top:34px;border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:20px 22px}#wiki-shell .index-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}#wiki-shell .index-head h3{font-family:var(--serif);font-size:21px;margin:0;color:#fff;font-weight:600}#wiki-shell .index-head a{margin-left:auto;font-size:13px;color:var(--gold)}#wiki-shell .index-head a:hover{text-decoration:underline;text-underline-offset:3px}#wiki-shell .index-card p{margin:4px 0 14px;font-size:13px;color:var(--muted)}#wiki-shell .letters{display:flex;flex-wrap:wrap;gap:2px}#wiki-shell .letters a{min-width:32px;height:32px;padding:0 6px;display:inline-flex;align-items:center;justify-content:center;border-radius:6px;color:var(--muted);font-size:13px;font-weight:500;transition:color .16s var(--ease),background-color .16s var(--ease)}#wiki-shell .letters a:hover{color:var(--gold);background:var(--raised)}#wiki-shell .letters a.dis{opacity:.25;pointer-events:none}#wiki-shell .list-tools{display:flex;flex-wrap:wrap;align-items:center;gap:2px;padding:16px 0 18px}#wiki-shell .letter-btn{min-width:34px;height:34px;padding:0 8px;display:inline-flex;align-items:center;justify-content:center;border:0;border-bottom:2px solid transparent;background:transparent;color:var(--muted);font-size:13px;font-weight:500;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .letter-btn:hover{color:var(--ink)}#wiki-shell .letter-btn.on{color:var(--gold);border-bottom-color:var(--gold)}#wiki-shell .letter-btn:disabled{opacity:.28;cursor:default}#wiki-shell .letter-btn .n{display:none}#wiki-shell .entry-list{display:grid;grid-template-columns:1fr 1fr;column-gap:48px;border-top:1px solid var(--line);padding-bottom:56px;align-content:start}#wiki-shell .entry-row{display:flex;align-items:center;gap:14px;min-width:0;padding:12px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .entry-row .ec-code{font-size:12px;color:var(--faint);width:38px;flex-shrink:0}#wiki-shell .entry-row .ec-body{flex:1;min-width:0}#wiki-shell .entry-row .ec-title{display:block;font-family:var(--serif);font-size:17.5px;font-weight:500;color:var(--ink);line-height:1.3;transition:color .16s var(--ease)}#wiki-shell .entry-row:hover .ec-title{color:var(--gold)}#wiki-shell .entry-row .ec-meta{display:block;font-size:12.5px;color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}#wiki-shell .entry-row .ec-thumb{width:36px;height:46px;border-radius:4px;overflow:hidden;border:1px solid var(--line);background:var(--raised);flex-shrink:0}#wiki-shell .entry-row .ec-thumb.wide{width:64px;height:40px}#wiki-shell .entry-row .ec-thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .empty{padding:48px 0;text-align:center;color:var(--muted);font-size:14px}#wiki-shell .media-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:56px}#wiki-shell .media-tile{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:pointer;transition:border-color .16s var(--ease)}#wiki-shell .media-tile:hover{border-color:var(--line-strong)}#wiki-shell .media-tile:focus-visible{outline-offset:2px}#wiki-shell .media-tile img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--raised)}#wiki-shell .media-tile .mt-label{padding:8px 10px;font-size:12.5px;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;border-top:1px solid var(--line-soft)}#wiki-shell .media-tile:hover .mt-label{color:var(--gold)}#wiki-shell .entry-hero{padding:18px 0 0}#wiki-shell .entry-hero .ref{display:flex;align-items:center;gap:10px;font-size:12.5px;color:var(--muted);margin-bottom:8px;flex-wrap:wrap}#wiki-shell .entry-hero .ref .code{color:var(--gold)}#wiki-shell .entry-hero .ref .dot{width:3px;height:3px;border-radius:50%;background:var(--faint)}#wiki-shell .entry-hero h1{font-family:var(--serif);font-size:clamp(38px,4.8vw,56px);line-height:1.05;margin:0 0 8px;color:#fff;letter-spacing:-.02em;font-weight:600}#wiki-shell .entry-hero .sub{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px;flex-wrap:wrap}#wiki-shell .entry-hero .sub .dot{width:3px;height:3px;border-radius:50%;background:var(--faint)}#wiki-shell .entry-rule{height:4px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:20px}#wiki-shell .wiki-grid{display:grid;grid-template-columns:160px minmax(0,1fr) 300px;grid-template-areas:"toc main info";gap:40px;align-items:start;padding:30px 0 64px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr) 300px;grid-template-areas:"main info"}#wiki-shell .article.story{max-width:none}#wiki-shell .toc{grid-area:toc;position:sticky;top:92px}#wiki-shell .toc .toc-title{font-size:12px;color:var(--faint);margin-bottom:8px;padding-left:12px}#wiki-shell .toc a{display:block;padding:6px 12px;font-size:13px;color:var(--muted);border-left:1px solid var(--line);transition:color .16s var(--ease),border-color .16s var(--ease),background-color .16s var(--ease);line-height:1.4}#wiki-shell .toc a:hover{color:var(--ink)}#wiki-shell .toc a.on{color:var(--gold);border-left-color:var(--gold);background:var(--surface)}#wiki-shell .article{grid-area:main;min-width:0;max-width:70ch}#wiki-shell .article section{margin-bottom:36px;scroll-margin-top:92px}#wiki-shell .article h2{font-family:var(--serif);font-size:23px;color:#fff;font-weight:600;margin:0 0 12px;letter-spacing:-.01em;display:flex;align-items:center;gap:12px}#wiki-shell .article h2::after{content:"";flex:1;height:1px;background:var(--line)}#wiki-shell .article p{margin:0 0 14px;color:var(--text);font-size:16px;line-height:1.75;white-space:pre-line}#wiki-shell .article .lead{font-size:17px;color:var(--ink);line-height:1.7}#wiki-shell .article a.wl{color:var(--gold);border-bottom:1px solid var(--gold-line)}#wiki-shell .quote-box{margin:0;padding:18px 0 16px;border-top:1px solid var(--gold-line);border-bottom:1px solid var(--line)}#wiki-shell .quote-box p{font-family:var(--serif);font-size:20px;line-height:1.55;color:var(--ink);margin:0;white-space:pre-line}#wiki-shell .quote-box .who{margin-top:10px;font-family:var(--sans);font-size:12.5px;color:var(--faint)}#wiki-shell .placeholder-box{padding:16px 18px;border:1px dashed var(--line-strong);border-radius:8px;color:var(--muted);font-size:14px;line-height:1.65}#wiki-shell .gallery-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}#wiki-shell .gallery-item{margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:zoom-in;transition:border-color .16s var(--ease)}#wiki-shell .gallery-item:hover{border-color:var(--line-strong)}#wiki-shell .gallery-item img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 22%;background:var(--raised)}#wiki-shell .gallery-item.wide{grid-column:1 / -1}#wiki-shell .gallery-item.wide img{aspect-ratio:21/9}#wiki-shell .gallery-item figcaption{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 12px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line-soft)}#wiki-shell .gallery-item figcaption .zoom{color:var(--faint);font-size:12px;white-space:nowrap}#wiki-shell .gallery-item:hover figcaption .zoom{color:var(--gold)}#wiki-shell .rel-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:32px}#wiki-shell .rel-card{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line-soft)}#wiki-shell .rel-card .thumb{width:36px;height:36px;border-radius:4px;overflow:hidden;background:var(--raised);border:1px solid var(--line);flex-shrink:0;display:grid;place-items:center;color:var(--faint);font-family:var(--serif);font-size:15px}#wiki-shell .rel-card .thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .rel-card .rt{display:block;font-family:var(--serif);font-size:16px;font-weight:500;color:var(--ink);line-height:1.3;transition:color .16s var(--ease)}#wiki-shell .rel-card:hover .rt{color:var(--gold)}#wiki-shell .rel-card .rs{display:block;font-size:12.5px;color:var(--faint);margin-top:1px}#wiki-shell .backlink-list{display:flex;flex-wrap:wrap;gap:4px 18px}#wiki-shell .backlink-list a{font-size:14px;color:var(--text);border-bottom:1px solid var(--line);padding-bottom:1px;transition:color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .backlink-list a:hover{color:var(--gold);border-bottom-color:var(--gold-line)}#wiki-shell .backlink-list a .k{font-size:12px;color:var(--faint);margin-left:6px}#wiki-shell .muted-line{color:var(--faint);font-size:13.5px;font-style:normal;margin:0}#wiki-shell .story-body{margin-bottom:36px}#wiki-shell .story-body > p{max-width:68ch;margin:0 0 20px;font-size:17px;line-height:1.8;color:var(--text);white-space:pre-line}#wiki-shell .story-body > p:first-child{font-size:18px;color:var(--ink);line-height:1.72}#wiki-shell .story-body h3.story-h{font-family:var(--serif);font-size:23px;color:#fff;font-weight:600;margin:28px 0 12px}#wiki-shell .story-strip{display:grid;gap:10px;margin:0 0 24px;align-items:start}#wiki-shell .story-strip.count-1{grid-template-columns:minmax(0,1fr)}#wiki-shell .story-strip.count-2{grid-template-columns:repeat(2,minmax(0,1fr))}#wiki-shell .story-strip.count-3{grid-template-columns:repeat(3,minmax(0,1fr))}#wiki-shell .story-strip.count-4{grid-template-columns:repeat(4,minmax(0,1fr))}#wiki-shell .story-figure{position:relative;margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--surface);cursor:zoom-in;transition:border-color .16s var(--ease)}#wiki-shell .story-figure:hover{border-color:var(--line-strong)}#wiki-shell .story-figure img{display:block;width:100%;height:auto}#wiki-shell .story-figure .sf-zoom{position:absolute;right:8px;bottom:8px;display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:4px;background:rgba(9,11,16,.84);border:1px solid var(--line);color:var(--text);opacity:0;transition:opacity .16s var(--ease)}#wiki-shell .story-figure:hover .sf-zoom,#wiki-shell .story-figure:focus-visible .sf-zoom{opacity:1}#wiki-shell .article span.wl.missing{color:var(--text);border-bottom:1px dotted var(--line-strong)}#wiki-shell .rail-block{padding:12px 16px 8px;border-bottom:1px solid var(--line-soft)}#wiki-shell .rail-title{font-size:12px;color:var(--faint);margin-bottom:4px}#wiki-shell .rail-link{display:flex;align-items:baseline;gap:8px;padding:7px 0;border-bottom:1px solid var(--line-soft);font-size:13.5px;color:var(--text);transition:color .16s var(--ease)}#wiki-shell .rail-link:last-child{border-bottom:0}#wiki-shell .rail-link:hover{color:var(--gold)}#wiki-shell .rail-link .rail-code{font-size:12px;color:var(--faint);width:36px;flex-shrink:0}#wiki-shell .rail-link .rail-name{font-family:var(--serif);font-size:15px;font-weight:500;flex:1;min-width:0}#wiki-shell .rail-link .rail-type{font-size:12px;color:var(--faint);white-space:nowrap}#wiki-shell .article-footer{border-top:1px solid var(--line);padding-top:14px;margin-top:4px;display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--faint)}#wiki-shell .article-footer b{color:var(--muted);font-weight:500}#wiki-shell .infobox{grid-area:info;position:sticky;top:92px;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}#wiki-shell .ib-art{position:relative;background:var(--raised);border-bottom:1px solid var(--line);cursor:zoom-in}#wiki-shell .ib-art img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 18%}#wiki-shell .ib-art .zoom-hint{position:absolute;right:10px;bottom:10px;font-size:11.5px;padding:3px 8px;border-radius:4px;background:rgba(9,11,16,.86);border:1px solid var(--line);color:var(--text);display:flex;align-items:center;gap:5px}#wiki-shell .ib-art .zoom-hint svg{width:12px;height:12px;color:var(--muted)}#wiki-shell .ib-head{padding:14px 16px 12px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-head .k{font-size:12px;color:var(--muted);margin-bottom:3px}#wiki-shell .ib-head h3{font-family:var(--serif);font-size:21px;margin:0;color:#fff;line-height:1.2;font-weight:600}#wiki-shell .ib-head .s{font-size:13px;color:var(--muted);margin-top:2px}#wiki-shell .ib-facts{padding:4px 16px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-fact{display:flex;justify-content:space-between;gap:12px;padding:8px 0;font-size:13px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-fact:last-child{border-bottom:0}#wiki-shell .ib-fact .fk{color:var(--faint);flex-shrink:0}#wiki-shell .ib-fact .fv{color:var(--ink);text-align:right;font-weight:500}#wiki-shell .ib-tags{padding:10px 16px 12px;display:flex;flex-wrap:wrap;gap:4px 12px;border-bottom:1px solid var(--line-soft)}#wiki-shell .ib-tags a{font-size:12.5px;color:var(--muted);transition:color .16s var(--ease)}#wiki-shell .ib-tags a:hover{color:var(--gold)}#wiki-shell .ib-cta{padding:12px 16px 14px;display:flex;flex-direction:column;gap:8px}#wiki-shell .ib-btn{display:flex;align-items:center;justify-content:center;gap:8px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--raised);color:var(--ink);font-size:13px;font-weight:500;transition:border-color .16s var(--ease),color .16s var(--ease),background-color .16s var(--ease);width:100%}#wiki-shell .ib-btn:hover{border-color:var(--line-strong)}#wiki-shell .ib-btn.gold{background:var(--gold);border-color:var(--gold);color:#15130b;font-weight:600}#wiki-shell .ib-btn.gold:hover{background:#dfbb4b}#wiki-shell .ib-btn svg{width:14px;height:14px}#wiki-shell .search-overlay{position:fixed;inset:0;z-index:120;display:flex;justify-content:center;align-items:flex-start;padding:8vh 18px 24px;background:rgba(5,7,11,.8);backdrop-filter:blur(6px)}#wiki-shell .search-panel{width:min(760px,100%);max-height:84vh;display:flex;flex-direction:column;border-radius:12px;border:1px solid var(--line);background:var(--canvas);box-shadow:0 32px 70px -18px rgba(0,0,0,.9);overflow:hidden}#wiki-shell .search-top{display:flex;align-items:center;gap:12px;padding:0 16px;height:60px;border-bottom:1px solid var(--line);background:var(--surface)}#wiki-shell .search-top svg.s-ico{width:17px;height:17px;color:var(--muted);flex-shrink:0}#wiki-shell .search-top input{flex:1;background:none;border:0;outline:0;color:#fff;font-size:16px;font-family:inherit}#wiki-shell .search-top input::placeholder{color:var(--faint)}#wiki-shell .search-close{display:inline-flex;align-items:center;gap:5px;background:none;border:0;color:var(--faint);font-size:12px;padding:4px}#wiki-shell .search-close:hover{color:var(--ink)}#wiki-shell .search-chips{display:flex;gap:4px;padding:10px 14px;border-bottom:1px solid var(--line-soft);overflow-x:auto;flex-shrink:0}#wiki-shell .search-chips::-webkit-scrollbar{display:none}#wiki-shell .chip{display:inline-flex;align-items:center;gap:6px;min-height:32px;padding:4px 10px;border-radius:6px;border:1px solid transparent;background:transparent;color:var(--muted);font-size:12.5px;white-space:nowrap;transition:color .16s var(--ease),background-color .16s var(--ease),border-color .16s var(--ease)}#wiki-shell .chip:hover{color:var(--ink);background:var(--surface)}#wiki-shell .chip.on{color:var(--ink);background:var(--raised);border-color:var(--line)}#wiki-shell .chip .n{color:var(--faint);font-size:12px;font-variant-numeric:tabular-nums}#wiki-shell .search-results{overflow-y:auto;padding:6px 8px 8px;flex:1;min-height:120px}#wiki-shell .sr-group-label{font-size:12px;color:var(--faint);padding:12px 10px 4px;display:flex;justify-content:space-between;gap:12px}#wiki-shell .sr-item{display:flex;gap:12px;padding:10px;border-radius:8px;border:1px solid transparent;cursor:pointer;transition:background-color .12s var(--ease),border-color .12s var(--ease)}#wiki-shell .sr-item:hover,#wiki-shell .sr-item.active{background:var(--surface);border-color:var(--line)}#wiki-shell .sr-thumb{width:44px;height:44px;border-radius:6px;overflow:hidden;background:var(--raised);border:1px solid var(--line);flex-shrink:0;display:grid;place-items:center;color:var(--faint);font-family:var(--serif);font-size:17px}#wiki-shell .sr-thumb img{width:100%;height:100%;object-fit:cover}#wiki-shell .sr-body{flex:1;min-width:0}#wiki-shell .sr-line{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}#wiki-shell .sr-title{font-family:var(--serif);font-size:17px;color:var(--ink);font-weight:600;line-height:1.25}#wiki-shell .sr-item:hover .sr-title,#wiki-shell .sr-item.active .sr-title{color:var(--gold)}#wiki-shell .sr-type{font-size:12px;color:var(--faint)}#wiki-shell .sr-sub{font-size:12.5px;color:var(--faint);margin-top:1px}#wiki-shell .sr-snippet{font-size:13px;color:var(--muted);margin-top:4px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}#wiki-shell .sr-tags{display:flex;gap:8px;margin-top:4px;flex-wrap:wrap}#wiki-shell .sr-tags span{font-size:12px;color:var(--faint)}#wiki-shell .sr-enter{margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap;opacity:0;transition:opacity .12s var(--ease)}#wiki-shell .sr-item.active .sr-enter{opacity:1;color:var(--gold)}#wiki-shell .search-empty{padding:36px 16px;text-align:center}#wiki-shell .search-empty h4{font-family:var(--serif);font-size:21px;color:#fff;margin:0 0 6px;font-weight:600}#wiki-shell .search-empty p{font-size:13.5px;color:var(--muted);margin:0 0 14px}#wiki-shell .search-empty .sug{display:flex;gap:4px;justify-content:center;flex-wrap:wrap}#wiki-shell .search-foot{display:flex;align-items:center;gap:16px;padding:8px 14px;border-top:1px solid var(--line-soft);font-size:12px;color:var(--faint);flex-shrink:0;background:var(--surface);flex-wrap:wrap}#wiki-shell .search-foot span{display:inline-flex;align-items:center;gap:5px}#wiki-shell .lightbox{position:fixed;inset:0;z-index:200;background:rgba(4,6,10,.95);backdrop-filter:blur(5px);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px}#wiki-shell .lightbox img{max-width:min(1100px,92vw);max-height:80vh;object-fit:contain;border-radius:6px;border:1px solid var(--line)}#wiki-shell .lightbox .lb-cap{margin-top:14px;font-size:13px;color:var(--muted);text-align:center;max-width:700px}#wiki-shell .lightbox .lb-x{position:absolute;top:18px;right:20px;width:40px;height:40px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-size:18px;line-height:1}#wiki-shell .lightbox .lb-x:hover{border-color:var(--line-strong);color:var(--gold)}#wiki-shell footer{border-top:1px solid var(--line);margin-top:56px;padding:24px 0 40px;color:var(--faint);font-size:12.5px}#wiki-shell footer .foot-in{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}#wiki-shell footer b{color:var(--muted);font-weight:500}@media (max-width:1180px){#wiki-shell #randomBtn{display:none}#wiki-shell .search-trigger .label{min-width:0}}
+@media (max-width:1080px){#wiki-shell .nav{display:flex;order:3;flex:0 0 100%;min-width:0;overflow-x:auto;scrollbar-width:none;padding-top:4px;border-top:1px solid var(--line-soft)}#wiki-shell .nav::-webkit-scrollbar{display:none}#wiki-shell .topbar-in{flex-wrap:wrap;height:auto;row-gap:6px;padding-top:6px;padding-bottom:6px}#wiki-shell .brand{order:1}#wiki-shell .top-actions{order:2;margin-left:auto}#wiki-shell .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:36px}#wiki-shell .wiki-grid{grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"main info" "toc toc";gap:28px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr) 280px;grid-template-areas:"main info"}#wiki-shell .toc{position:static;display:flex;flex-wrap:wrap;gap:4px;order:3}#wiki-shell .toc .toc-title{display:none}#wiki-shell .toc a{border:1px solid var(--line);border-radius:6px;padding:4px 10px;font-size:12.5px}#wiki-shell .toc a:hover{border-color:var(--line-strong)}#wiki-shell .toc a.on{border-color:var(--gold-line);background:var(--surface)}#wiki-shell .infobox{position:static}#wiki-shell .article{max-width:none}#wiki-shell .media-grid{grid-template-columns:repeat(3,1fr)}}@media (max-width:900px){#wiki-shell .nav a{padding:7px 8px;font-size:12.5px}#wiki-shell .search-trigger{width:40px;padding:0;justify-content:center}#wiki-shell .search-trigger .label,#wiki-shell .search-trigger kbd{display:none}}
+@media (max-width:860px){#wiki-shell .hero-grid{grid-template-columns:1fr;gap:32px}#wiki-shell .hero{padding:36px 0 36px}#wiki-shell .plate{max-width:460px}#wiki-shell .home-cols{grid-template-columns:minmax(0,1fr);gap:36px}#wiki-shell .portal-list{column-gap:32px}#wiki-shell .entry-list{column-gap:32px}#wiki-shell .fw-cap,#wiki-shell .feat-wide,#wiki-shell .feat-list,#wiki-shell .feat-list a{min-width:0}}@media (max-width:680px){#wiki-shell .wrap{padding:0 16px}#wiki-shell .topbar-in{padding:0 14px;gap:8px}#wiki-shell .brand .name{font-size:17px}#wiki-shell .brand .eyebrow{font-size:10px}#wiki-shell .top-actions{gap:4px}#wiki-shell .top-actions .icon-btn[href="status.html"]{display:none}#wiki-shell .icon-btn{width:38px;height:38px;padding:0;justify-content:center}#wiki-shell .icon-btn span{display:none}#wiki-shell .lang-switch{height:38px}#wiki-shell .lang-switch button{padding:0 6px}#wiki-shell .hero h1{font-size:38px}#wiki-shell .hero .lead{font-size:15.5px}#wiki-shell .hero-actions{flex-direction:column;align-items:stretch}#wiki-shell .hero-search{min-width:0}#wiki-shell .hero-stats{gap:0}#wiki-shell .hero-stats .st{padding:0 16px}#wiki-shell .hero-stats .st b{font-size:22px}#wiki-shell .portal-list{grid-template-columns:minmax(0,1fr)}#wiki-shell .portal-row{padding:14px 0}#wiki-shell .portal-row .p-vol{width:20px}#wiki-shell .entry-list{grid-template-columns:minmax(0,1fr)}#wiki-shell .media-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#wiki-shell .wiki-grid{grid-template-columns:minmax(0,1fr);grid-template-areas:"info" "toc" "main";gap:22px;padding-top:20px}#wiki-shell .wiki-grid.no-toc{grid-template-columns:minmax(0,1fr);grid-template-areas:"main" "info"}#wiki-shell .ib-art img{aspect-ratio:16/10;object-position:center 20%}#wiki-shell .story-body > p{font-size:16px}#wiki-shell .story-body > p:first-child{font-size:16.5px}#wiki-shell .story-strip.count-3,#wiki-shell .story-strip.count-4{grid-template-columns:repeat(2,minmax(0,1fr))}#wiki-shell .gallery-grid,#wiki-shell .rel-grid{grid-template-columns:1fr}#wiki-shell .article p{font-size:15.5px}#wiki-shell .letters a{min-width:44px;height:44px}#wiki-shell .letter-btn{min-width:44px;height:44px}#wiki-shell .chip{min-height:44px}#wiki-shell .search-overlay{padding:0;align-items:stretch}#wiki-shell .search-panel{max-height:100vh;height:100%;width:100%;border-radius:0;border-left:0;border-right:0;border-top:0;border-bottom:0}#wiki-shell .sr-enter{display:none}#wiki-shell .recent-row{flex-wrap:wrap;row-gap:0}#wiki-shell .recent-row .date{width:80px}#wiki-shell .recent-row .k{margin-left:92px}}@media (prefers-reduced-motion:reduce){#wiki-shell{scroll-behavior:auto}#wiki-shell *,#wiki-shell *::before,#wiki-shell *::after{transition:none !important;animation:none !important}}
 </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-gold/20 selection:text-gold">
@@ -338,7 +202,7 @@
           <h2 class="font-serif text-2xl font-semibold text-white" data-i18n="view.timeline.title">Timeline Ufficiale & Notizie</h2>
           <p class="text-xs text-muted mt-1" data-i18n="view.timeline.subtitle">Tutti gli annunci, trailer promozionali e traguardi di Silver Palace in ordine cronologico.</p>
         </div>
-        <select id="timeline-type-filter" onchange="renderTimeline()" aria-label="Filtra per tipo" class="px-3 py-1.5 bg-surface border border-border rounded-lg text-xs text-white focus:outline-none focus:border-gold"></select>
+        <select id="timeline-type-filter" onchange="renderTimeline()" data-i18n-aria="timeline.filterAria" aria-label="Filtra per tipo" class="px-3 py-1.5 bg-surface border border-border rounded-lg text-xs text-white focus:outline-none focus:border-gold"></select>
       </div>
 
       <div id="timeline-list" class="space-y-4 max-w-3xl mx-auto w-full">
@@ -353,7 +217,7 @@
           <h2 class="font-serif text-2xl font-semibold text-white" data-i18n="view.guide.title">Le Piste di Catalyst</h2>
           <p class="text-xs text-muted mt-1" data-i18n="view.guide.subtitle">Video di CatalystOnline, tappa dopo tappa.</p>
         </div>
-        <span id="guide-count" class="self-start px-3 py-1.5 rounded-lg bg-surface border border-border text-xs text-gold font-mono whitespace-nowrap">2 tappe</span>
+        <span id="guide-count" class="self-start px-3 py-1.5 rounded-lg bg-surface border border-border text-xs text-gold font-mono whitespace-nowrap"></span>
       </div>
 
       <div class="relative max-w-3xl mx-auto w-full">
@@ -372,7 +236,7 @@
           <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white mt-1" data-i18n="view.sintesi.title">La storia fino a ora</h2>
           <p class="text-xs sm:text-sm text-muted mt-1.5 max-w-xl leading-relaxed" data-i18n="view.sintesi.subtitle">I riassunti della storia di Silver Palace, scritti da Cata.</p>
         </div>
-        <span id="sintesi-count" class="self-start px-3 py-1.5 rounded-lg bg-surface border border-border text-xs text-gold font-mono whitespace-nowrap">1 sintesi</span>
+        <span id="sintesi-count" class="self-start px-3 py-1.5 rounded-lg bg-surface border border-border text-xs text-gold font-mono whitespace-nowrap"></span>
       </div>
 
       <div id="sintesi-index" class="max-w-4xl mx-auto w-full flex flex-wrap gap-2"></div>
@@ -403,7 +267,7 @@
     <div class="w-full max-w-xl h-full bg-surface border-l border-border shadow-2xl flex flex-col">
       <div class="flex-shrink-0 flex items-center justify-between gap-3 px-4 sm:px-6 py-3 border-b border-border bg-canvas/90 backdrop-blur-md">
         <div class="min-w-0">
-          <h2 id="whatsnew-title" class="font-serif text-xl font-semibold text-white truncate">Novità</h2>
+          <h2 id="whatsnew-title" class="font-serif text-xl font-semibold text-white truncate" data-i18n="whatsnew.title">Novità</h2>
           <p id="whatsnew-sub" class="text-[11px] text-muted mt-0.5"></p>
           <button id="whatsnew-markall" type="button" onclick="markAllWhatsNewSeen()" class="hidden mt-1.5 text-[11px] font-medium text-gold hover:text-white underline underline-offset-2 transition-colors" data-i18n="whatsnew.markall">Segna tutto come letto</button>
         </div>
@@ -418,7 +282,7 @@
   </div>
 
   <!-- ================= LIGHTBOX MODAL ================= -->
-  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Anteprima media" class="fixed inset-0 z-[70] hidden bg-black/95 flex flex-col items-center justify-center p-4 sm:p-6" onclick="handleLightboxBackdrop(event)">
+  <div id="lightbox" role="dialog" aria-modal="true" data-i18n-aria="lightbox.label" aria-label="Anteprima media" class="fixed inset-0 z-[70] hidden bg-black/95 flex flex-col items-center justify-center p-4 sm:p-6" onclick="handleLightboxBackdrop(event)">
     <!-- Top Bar with Back Button & Title -->
     <div class="absolute top-4 inset-x-4 sm:top-6 sm:inset-x-6 flex items-center justify-between z-50 pointer-events-none">
       <div id="lightbox-meta" class="pointer-events-auto bg-surface/85 backdrop-blur-md border border-border rounded-lg px-3.5 py-1.5 max-w-[70%] shadow-lg">
@@ -436,9 +300,6 @@
     <!-- Media Area (Image or Video) -->
     <div id="lightbox-media-container" class="relative max-w-full max-h-[75vh] flex items-center justify-center my-auto" onclick="event.stopPropagation()">
       <img id="lightbox-img" src="" class="max-w-full max-h-[75vh] object-contain rounded-lg shadow-2xl">
-      <div id="lightbox-video-container" class="hidden w-[90vw] max-w-4xl aspect-video rounded-xl overflow-hidden bg-black border border-border shadow-2xl">
-        <!-- YouTube iframe injected here -->
-      </div>
     </div>
 
     <!-- Bottom Action Bar (Download & Open Original) -->
@@ -8746,15 +8607,6 @@
     let currentLocale = 'it';
     // Ogni stringa che arriva dal vault passa da qui prima di finire in HTML.
     const esc = (v) => String(v ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-    // Se un'immagine non si carica, prova l'alternativa indicata in data-fallback (una sola volta).
-    function imgFallback(el) {
-      const next = el && el.getAttribute('data-fallback');
-      if (!next) { if (el) el.onerror = null; return; }
-      el.onerror = null;
-      el.removeAttribute('data-fallback');
-      el.src = next;
-    }
-
     // Un URL dentro la prosa va a capo e si puo aprire: senza questo, su telefono
     // esce dal riquadro della card e il testo a destra sparisce.
     function linkify(text) {
@@ -8775,14 +8627,7 @@
     const I18N = {
       it: {
         'doc.title': 'Silverium DB — Database Ufficiale Silver Palace',
-        'nav.characters': 'Personaggi',
-        'nav.timeline': 'Timeline & Notizie',
-        'nav.factions': 'Fazioni',
-        'nav.lexicon': 'Glossario Lore',
-        'nav.guide': 'CataZone',
-        'nav.multimedia': 'Multimedia',
         'nav.status': 'Stato',
-        'nav.sintesi': 'La storia fino a ora',
         'nav.whatsnew': 'Novità',
         'whatsnew.title': 'Novità',
         'whatsnew.count.one': 'voce',
@@ -8801,28 +8646,10 @@
         'whatsnew.filter.all': 'Tutti',
         'whatsnew.type.guide': 'Guida',
         'nav.search': 'Cerca',
-        'search.title': 'Cerca nell’archivio',
-        'search.placeholder': 'Cerca personaggi, post, termini, asset, guide…',
-        'search.hint': 'Scrivi un nome, un termine o un tag.',
-        'search.empty': 'Nessun risultato.',
-        'search.close': 'Chiudi ricerca',
         'post.copy': 'Copia link',
         'post.copied': 'Link copiato',
         'whatsnew.markall': 'Segna tutto come letto',
         'header.eyebrow': 'Archivio ufficiale',
-        'header.tagline': 'Dossier investigativi, cronache e lore del multiverso',
-        'register.cases': 'fascicoli',
-        'register.npcs': 'npc',
-        'register.factions': 'fazioni',
-        'register.dispatches': 'cronache',
-        'register.assets': 'asset',
-        'view.characters.search': 'Cerca',
-        'roster.faction': 'Fazione',
-        'roster.new': 'novità, scheda non ancora aperta',
-        'roster.tab.characters': 'Personaggi',
-        'roster.tab.npcs': 'NPC & Menzionati',
-        'roster.legami': 'Legami',
-        'roster.tags': 'Tag',
         'tag.eyebrow': 'Sommario tag',
         'tag.items': 'elementi collegati',
         'tag.section.cases': 'Personaggi',
@@ -8833,33 +8660,10 @@
         'tag.section.lexicon': 'Glossario',
         'tag.related': 'Diramazioni del tag',
         'tag.empty': 'Nessun contenuto porta questo tag.',
-        'link.character': 'Personaggio',
-        'link.faction': 'Fazione',
         'bilingual.original.it': 'Testo originale in italiano (non tradotto)',
         'bilingual.original.en': 'Testo originale in inglese (non tradotto)',
-        'hidden.title.fallback': 'Dossier Segreto',
-        'hidden.empty': 'Nessun estratto delle Pagine Nascoste disponibile al momento.',
-        'hidden.source.it': 'Traduzione Italiana (Catalyst)',
-        'hidden.source.en': 'Testo Originale Elementa (EN)',
-        'view.npcs.search': 'Cerca nome, bio, tag e legami',
-        'search.characters.aria': 'Cerca nome, fazione, titolo, lore e note',
-        'search.npcs.aria': 'Cerca nome, bio, tag e legami degli NPC',
-        'empty.npcs.title': 'Nessun NPC trovato con i filtri attuali.',
-        'empty.npcs.text': 'Prova a cambiare il termine di ricerca o la fazione selezionata.',
-        'view.multimedia.search': 'Cerca per titolo, evento, tag...',
         'view.timeline.title': 'Timeline Ufficiale & Notizie',
         'view.timeline.subtitle': 'Tutti gli annunci, trailer promozionali e traguardi di Silver Palace in ordine cronologico.',
-        'view.factions.title': 'Le Fazioni di Silvernia',
-        'view.factions.subtitle': "Organizzazioni, casate nobiliari e forze dell'ordine del mondo di gioco.",
-        'view.lexicon.title': 'Glossario Lore',
-        'view.lexicon.subtitle': 'Termini chiave, tecnologie a vapore e concetti filosofici di Silver Palace.',
-        'view.lexicon.searchPh': 'Cerca termini, definizioni, tag...',
-        'view.lexicon.searchAria': 'Cerca nel Glossario',
-        'view.lexicon.clear': 'Cancella ricerca',
-        'view.lexicon.all': 'Tutte',
-        'view.lexicon.empty': 'Nessun termine trovato con questa ricerca.',
-        'view.lexicon.reset': 'Azzera filtri',
-        'view.lexicon.showMore': 'Mostra altri',
         'view.guide.title': 'Le Piste di Catalyst',
         'view.guide.subtitle': 'Video di CatalystOnline, tappa dopo tappa.',
         'guide.step': 'Tappa',
@@ -8878,51 +8682,19 @@
         'view.sintesi.open': 'Apri originale',
         'view.sintesi.credit': 'Testo di Cata · disegno originale',
         'view.sintesi.hint': 'Trascina per spostarti · rotellina o doppio clic per lo zoom',
-        'view.sintesi.zoom': 'Ingrandisci',
         'view.sintesi.fit': 'Adatta',
         'view.sintesi.zoomIn': 'Zoom avanti',
         'view.sintesi.zoomOut': 'Zoom indietro',
-        'view.sintesi.viewerAria': 'Disegno della storia: trascina per spostarti, usa più e meno per lo zoom',
         'view.sintesi.empty': 'Nessuna sintesi pubblicata per ora.',
-        'lexicon.watch': 'Guarda il video su YouTube',
-        'drawer.breadcrumb': 'Archivio',
-        'drawer.role': 'Ruolo / Vocazione:',
-        'drawer.faction': 'Fazione Vault:',
-        'drawer.tab.short.bio': 'Panoramica',
-        'drawer.tab.short.hidden': 'Segrete',
-        'drawer.tab.short.gallery': 'Galleria',
-        'drawer.tab.short.media': 'Trailer',
-        'drawer.tab.short.notes': 'Note',
-        'drawer.media.heading': 'Filmati e trailer',
-        'drawer.media.official': 'Trailer Ufficiale',
-        'drawer.extra.title': 'Altri filmati',
-        'drawer.bio.it': 'Traduzione Italiana',
-        'drawer.bio.en': 'Testo Ufficiale Inglese',
-        'drawer.tags': 'Tag Lore:',
-        'drawer.gallery.hint': "Clicca su un'immagine per aprirla a schermo intero ad alta risoluzione.",
         'ui.back': 'Indietro',
         'lightbox.download': 'Scarica File Originale',
         'lightbox.open': 'Apri in nuova scheda',
-        'empty.roster.title': 'Nessun personaggio trovato con i filtri attuali.',
-        'empty.roster.text': 'Prova a modificare il termine di ricerca o la fazione selezionata.',
-        'empty.roster.reset': 'Reimposta Tutti i Filtri',
         'empty.timeline': 'Nessun contenuto per questo filtro.',
-        'filter.all': 'Tutti i Personaggi',
-        'roster.result': 'risultato',
-        'roster.results': 'risultati',
-        'empty.roster.term': 'Nessun risultato per',
         'timeline.all': 'Tutti i Contenuti'
       },
       en: {
         'doc.title': 'Silverium DB — Official Silver Palace Database',
-        'nav.characters': 'Characters',
-        'nav.timeline': 'Timeline & News',
-        'nav.factions': 'Factions',
-        'nav.lexicon': 'Lore Lexicon',
-        'nav.guide': 'CataZone',
-        'nav.multimedia': 'Multimedia',
         'nav.status': 'Status',
-        'nav.sintesi': 'The story so far',
         'nav.whatsnew': 'What’s new',
         'whatsnew.title': 'What’s new',
         'whatsnew.count.one': 'entry',
@@ -8941,28 +8713,10 @@
         'whatsnew.filter.all': 'All',
         'whatsnew.type.guide': 'Guide',
         'nav.search': 'Search',
-        'search.title': 'Search the archive',
-        'search.placeholder': 'Search characters, posts, terms, assets, guides…',
-        'search.hint': 'Type a name, a term or a tag.',
-        'search.empty': 'No results.',
-        'search.close': 'Close search',
         'post.copy': 'Copy link',
         'post.copied': 'Link copied',
         'whatsnew.markall': 'Mark all as read',
         'header.eyebrow': 'Official archive',
-        'header.tagline': 'Investigative dossiers, chronicles and multiverse lore',
-        'register.cases': 'files',
-        'register.npcs': 'npc',
-        'register.factions': 'factions',
-        'register.dispatches': 'chronicles',
-        'register.assets': 'assets',
-        'view.characters.search': 'Search',
-        'roster.faction': 'Faction',
-        'roster.new': 'new, case file not opened yet',
-        'roster.tab.characters': 'Characters',
-        'roster.tab.npcs': 'NPCs & Mentioned',
-        'roster.legami': 'Links',
-        'roster.tags': 'Tags',
         'tag.eyebrow': 'Tag summary',
         'tag.items': 'linked items',
         'tag.section.cases': 'Characters',
@@ -8973,33 +8727,10 @@
         'tag.section.lexicon': 'Glossary',
         'tag.related': 'Tag branches',
         'tag.empty': 'No content carries this tag.',
-        'link.character': 'Character',
-        'link.faction': 'Faction',
         'bilingual.original.it': 'Original text in Italian (not translated)',
         'bilingual.original.en': 'Original text in English (not translated)',
-        'hidden.title.fallback': 'Secret Dossier',
-        'hidden.empty': 'No Hidden Pages lore excerpt currently available.',
-        'hidden.source.it': 'Italian Translation (Catalyst)',
-        'hidden.source.en': 'Elementa Original Text (EN)',
-        'view.npcs.search': 'Search name, bio, tags and links',
-        'search.characters.aria': 'Search name, faction, title, lore and notes',
-        'search.npcs.aria': 'Search NPC name, bio, tags and links',
-        'empty.npcs.title': 'No NPC matches the current filters.',
-        'empty.npcs.text': 'Try changing the search term or the selected faction.',
-        'view.multimedia.search': 'Search by title, event, tag...',
         'view.timeline.title': 'Official Timeline & News',
         'view.timeline.subtitle': 'Every announcement, promo trailer and milestone of Silver Palace in chronological order.',
-        'view.factions.title': 'The Factions of Silvernia',
-        'view.factions.subtitle': 'Organizations, noble houses and law enforcement of the game world.',
-        'view.lexicon.title': 'Lore Lexicon',
-        'view.lexicon.subtitle': 'Key terms, steam technology and philosophical concepts of Silver Palace.',
-        'view.lexicon.searchPh': 'Search terms, definitions, tags...',
-        'view.lexicon.searchAria': 'Search the Lexicon',
-        'view.lexicon.clear': 'Clear search',
-        'view.lexicon.all': 'All',
-        'view.lexicon.empty': 'No terms match this search.',
-        'view.lexicon.reset': 'Reset filters',
-        'view.lexicon.showMore': 'Show more',
         'view.guide.title': "Catalyst's Trails",
         'view.guide.subtitle': 'CatalystOnline\u2019s videos, step by step.',
         'guide.step': 'Step',
@@ -9018,39 +8749,14 @@
         'view.sintesi.open': 'Open original',
         'view.sintesi.credit': 'Text by Cata · original drawing',
         'view.sintesi.hint': 'Drag to pan · wheel or double-click to zoom',
-        'view.sintesi.zoom': 'Zoom in',
         'view.sintesi.fit': 'Fit',
         'view.sintesi.zoomIn': 'Zoom in',
         'view.sintesi.zoomOut': 'Zoom out',
-        'view.sintesi.viewerAria': 'Story drawing: drag to pan, use plus and minus to zoom',
         'view.sintesi.empty': 'No summaries published yet.',
-        'lexicon.watch': 'Watch the video on YouTube',
-        'drawer.breadcrumb': 'Archive',
-        'drawer.role': 'Role / Vocation:',
-        'drawer.faction': 'Vault Faction:',
-        'drawer.tab.short.bio': 'Overview',
-        'drawer.tab.short.hidden': 'Hidden',
-        'drawer.tab.short.gallery': 'Gallery',
-        'drawer.tab.short.media': 'Trailer',
-        'drawer.tab.short.notes': 'Notes',
-        'drawer.media.heading': 'Videos and trailers',
-        'drawer.media.official': 'Official trailer',
-        'drawer.extra.title': 'More videos',
-        'drawer.bio.it': 'Italian Translation',
-        'drawer.bio.en': 'Official English Text',
-        'drawer.tags': 'Lore Tags:',
-        'drawer.gallery.hint': 'Click an image to open it full screen at full resolution.',
         'ui.back': 'Back',
         'lightbox.download': 'Download Original',
         'lightbox.open': 'Open in new tab',
-        'empty.roster.title': 'No characters match the current filters.',
-        'empty.roster.text': 'Try changing the search term or the selected faction.',
-        'empty.roster.reset': 'Reset All Filters',
         'empty.timeline': 'Nothing matches this filter yet.',
-        'filter.all': 'All Characters',
-        'roster.result': 'result',
-        'roster.results': 'results',
-        'empty.roster.term': 'No results for',
         'timeline.all': 'All Content'
       }
     };
@@ -9231,7 +8937,15 @@
   "wiki.search.noResultsHint": "Prova con un termine più breve, un tag o una categoria diversa.",
   "wiki.search.enter": "Invio ↵",
   "wiki.search.snippet.guide": "Guida video del canale ufficiale · Tappa {n}",
-  "wiki.search.snippet.media": "Asset multimediale"
+  "wiki.search.snippet.media": "Asset multimediale",
+  "lightbox.label": "Anteprima media",
+  "lightbox.fallbackTitle": "Illustrazione Ufficiale",
+  "lightbox.fallbackCategory": "Galleria Art",
+  "timeline.filterAria": "Filtra per tipo",
+  "timeline.watch": "Guarda Video",
+  "timeline.source": "Fonte Ufficiale",
+  "timeline.archiveOnly": "Solo archivio",
+  "timeline.noDate": "Data non registrata"
 });
     Object.assign(I18N.en, {
   "wiki.searchAria": "Search the whole archive",
@@ -9409,18 +9123,18 @@
   "wiki.search.noResultsHint": "Try a shorter term, a tag or a different category.",
   "wiki.search.enter": "Enter ↵",
   "wiki.search.snippet.guide": "Official channel video guide · Stage {n}",
-  "wiki.search.snippet.media": "Media asset"
+  "wiki.search.snippet.media": "Media asset",
+  "lightbox.label": "Media preview",
+  "lightbox.fallbackTitle": "Official Illustration",
+  "lightbox.fallbackCategory": "Art Gallery",
+  "timeline.filterAria": "Filter by type",
+  "timeline.watch": "Watch Video",
+  "timeline.source": "Official Source",
+  "timeline.archiveOnly": "Archive only",
+  "timeline.noDate": "Date not recorded"
 });
 
     const t = (key) => (I18N[currentLocale] && I18N[currentLocale][key]) || I18N.it[key] || key;
-
-    // La sfumatura compare solo quando la striscia ha ancora contenuto oltre il bordo.
-    function syncScrollFades() {
-      document.querySelectorAll('[data-scrollfade]').forEach(el => {
-        const more = el.scrollWidth - el.clientWidth - el.scrollLeft > 4;
-        el.classList.toggle('scroll-fade', more);
-      });
-    }
 
     function applyChrome() {
       document.documentElement.lang = currentLocale;
@@ -9428,14 +9142,7 @@
       document.querySelectorAll('[data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
       document.querySelectorAll('[data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
       document.querySelectorAll('[data-i18n-aria]').forEach(el => { el.setAttribute('aria-label', t(el.dataset.i18nAria)); });
-      const on = 'bg-surface-raised text-white shadow-sm';
-      const off = 'text-slate-400 hover:text-white';
-      const itBtn = document.getElementById('lang-it');
-      const enBtn = document.getElementById('lang-en');
-      const langClass = (code) => `px-2 py-1 sm:px-2.5 sm:py-1 rounded-md text-xs font-semibold ${currentLocale === code ? on : off} transition-colors`;
-      if (itBtn) { itBtn.className = langClass('it'); itBtn.setAttribute('aria-pressed', String(currentLocale === 'it')); }
-      if (enBtn) { enBtn.className = langClass('en'); enBtn.setAttribute('aria-pressed', String(currentLocale === 'en')); }
-      syncScrollFades();
+      document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.dataset.i18nTitle); });
     }
 
     // --- ROUTER (deep link: #/personaggi/case_alf) ---
@@ -9451,7 +9158,7 @@
 
     // Chiude un livello consumando la voce di storico solo se l'abbiamo spinta noi.
     // Se il tag/art arriva da un link incollato lo stato non è nostro: si sostituisce
-    // la voce con il roster, così Indietro non porta fuori dal sito.
+    // la voce con la home, così Indietro non porta fuori dal sito.
     function consumeHistoryEntry(kind, key) {
       const state = history.state || {};
       if (state[kind] === key) { history.back(); return; }
@@ -9517,12 +9224,7 @@
       applyChrome();
       route();
       refreshWhatsNewBadge();
-      refreshStatusDot();
-      syncScrollFades();
-      document.querySelectorAll('[data-scrollfade]').forEach(el => el.addEventListener('scroll', syncScrollFades, { passive: true }));
       window.addEventListener('scroll', updateSintesiProgress, { passive: true });
-      window.addEventListener('resize', syncScrollFades);
-      window.addEventListener('load', syncScrollFades);
 
       // Esc chiude un livello per volta: prima il lightbox, poi Novita', poi il sommario tag.
       document.addEventListener('keydown', (e) => {
@@ -9609,14 +9311,6 @@
       refreshWhatsNewBadge();
     }
 
-    // la scheda appena aperta perde l'alone con una dissolvenza, non con uno scatto
-    function fadeCardGlow(el) {
-      if (!el || !el.classList.contains('is-new')) return;
-      if (el.dataset.baseLabel) el.setAttribute('aria-label', el.dataset.baseLabel);
-      el.classList.add('is-seen');
-      setTimeout(() => el.classList.remove('is-new', 'is-seen'), 450);
-    }
-
     // "Segna tutto come letto": svuota il counter e toglie l'alone alle schede.
     function markAllWhatsNewSeen() {
       const rows = whatsNewEntries();
@@ -9631,21 +9325,8 @@
     }
 
     function refreshWhatsNewBadge() {
-      const badge = document.getElementById('whatsnew-count');
-      if (!badge) return;
-      const n = unreadWhatsNew().length;
-      badge.textContent = n > 99 ? '99+' : String(n);
-      badge.classList.toggle('hidden', n === 0);
       const markAll = document.getElementById('whatsnew-markall');
-      if (markAll) markAll.classList.toggle('hidden', n === 0);
-      const btn = document.getElementById('whatsnew-btn');
-      if (btn) btn.setAttribute('aria-label', n ? t('nav.whatsnew') + ' (' + n + ')' : t('nav.whatsnew'));
-    }
-
-    function refreshStatusDot() {
-      const dot = document.getElementById('status-dot');
-      if (!dot) return;
-      dot.classList.toggle('hidden', !(typeof SDB_DRIFT_COUNT === 'number' && SDB_DRIFT_COUNT > 0));
+      if (markAll) markAll.classList.toggle('hidden', unreadWhatsNew().length === 0);
     }
 
     // "1 dicembre 2026": la data sta sull'intestazione del gruppo, non su ogni riga
@@ -9777,12 +9458,6 @@
       }
     }
 
-    function openMultimediaCard(id) {
-      const m = (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).find(x => String(x.id) === String(id));
-      if (m) markSeenKey('multimedia', m.title, m.changed_at);
-      location.hash = '#/portale/media';
-    }
-
     function focusInView(view, targetId) {
       if (!['timeline', 'guide', 'sintesi'].includes(view)) { location.hash = '#/'; return; }
       routeSilent = true;
@@ -9814,14 +9489,6 @@
       el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
       setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
-    }
-
-    function openPost(id) {
-      routeSilent = true;
-      setView('timeline');
-      routeSilent = false;
-      history.replaceState(null, '', '#/timeline/' + encodeURIComponent(id));
-      focusPost(id);
     }
 
     function fallbackCopy(text, done) {
@@ -9856,7 +9523,6 @@
       }
     }
 
-    // --- RICERCA GLOBALE ---
     // --- VIEW SWITCHING ---
     function setView(view) {
       if (window.WikiRouter && window.WikiRouter.showLegacy) window.WikiRouter.showLegacy();
@@ -9866,20 +9532,7 @@
       closeLightbox({ silent: true });
       views.forEach(v => {
         const el = document.getElementById(`view-${v}`);
-        const btn = document.getElementById(`nav-${v}`);
-        if (v === view) {
-          el?.classList.remove('hidden');
-          if (btn) {
-            btn.className = "px-3.5 py-1.5 rounded-md text-white bg-surface-raised border border-border whitespace-nowrap flex-shrink-0 transition-colors";
-            btn.setAttribute('aria-current', 'page');
-          }
-        } else {
-          el?.classList.add('hidden');
-          if (btn) {
-            btn.className = "px-3.5 py-1.5 rounded-md text-muted hover:text-white whitespace-nowrap flex-shrink-0 border border-transparent transition-colors";
-            btn.removeAttribute('aria-current');
-          }
-        }
+        if (el) el.classList.toggle('hidden', v !== view);
       });
       if (view === 'guide') renderGuides();
       if (view === 'sintesi') renderSintesi();
@@ -9888,7 +9541,6 @@
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
       updateSintesiProgress();
-      syncScrollFades();
     }
     // --- HELPERS CONDIVISI ---
     // Testo bilingue con la lingua dichiarata: se il vault ha una sola versione,
@@ -9939,7 +9591,7 @@
         const monthKey = d.date ? d.date.slice(0, 7) : 'nd';
         const monthLabel = d.date
           ? new Date(d.date + 'T00:00:00').toLocaleDateString(currentLocale === 'it' ? 'it-IT' : 'en-GB', { month: 'long', year: 'numeric' })
-          : (currentLocale === 'it' ? 'Data non registrata' : 'Date not recorded');
+          : t('timeline.noDate');
         const heading = monthKey !== month
           ? `<div class="flex items-center gap-3 pt-6 first:pt-0"><span class="text-xs font-medium text-gold whitespace-nowrap">${esc(monthLabel.charAt(0).toUpperCase() + monthLabel.slice(1))}</span><span class="flex-1 h-px bg-border"></span></div>`
           : '';
@@ -9952,8 +9604,8 @@
         const isVideo = (d.type || '').includes('Trailer') || (d.type || '').includes('Video') || (d.link && d.link.includes('youtube'));
         const cover = d.thumb || d.cover_img;
         const sourceCta = d.link
-          ? `<a href="${esc(d.link)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md border border-border/80 bg-surface-raised hover:border-gold/60 text-slate-300 hover:text-gold flex items-center gap-1.5 font-medium transition-colors whitespace-nowrap"><span>${isVideo ? (currentLocale === 'it' ? 'Guarda Video' : 'Watch Video') : (currentLocale === 'it' ? 'Fonte Ufficiale' : 'Official Source')}</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>`
-          : `<span class="px-2.5 py-1 rounded-md border border-border/40 text-slate-500 font-medium">${currentLocale === 'it' ? 'Solo archivio' : 'Archive only'}</span>`;
+          ? `<a href="${esc(d.link)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md border border-border/80 bg-surface-raised hover:border-gold/60 text-slate-300 hover:text-gold flex items-center gap-1.5 font-medium transition-colors whitespace-nowrap"><span>${isVideo ? t('timeline.watch') : t('timeline.source')}</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>`
+          : `<span class="px-2.5 py-1 rounded-md border border-border/40 text-slate-500 font-medium">${t('timeline.archiveOnly')}</span>`;
 
         return `${heading}
           <div id="post-${esc(d.id)}" class="p-5 sm:p-6 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3.5 shadow-sm">
@@ -10013,10 +9665,10 @@
     }
 
     function mmCategoryLabel(id) {
-      const cats = (typeof MM_CATEGORIES !== 'undefined' ? MM_CATEGORIES : []);
-      const cat = cats.find(c => c.id === id || (c.matches || []).includes(id));
-      if (!cat) return id;
-      return currentLocale === 'it' ? cat.label_it : cat.label_en;
+      const list = (typeof DEFAULT_MULTIMEDIA !== 'undefined' ? DEFAULT_MULTIMEDIA : []);
+      const m = list.find(x => x.category === id);
+      if (!m) return '';
+      return (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || m.category_label_it || '';
     }
 
     function tagRow(label, sub, onclick) {
@@ -10133,7 +9785,7 @@
       location.hash = '#/portale/media';
     }
 
-    // --- LEXICON RENDERING ---
+    // --- ETICHETTE CATEGORIE ---
     // Le categorie arrivano dal vault in italiano: la UI le traduce, senza toccare i dati.
     const LEXICON_CATEGORY = {
       'Terminologia & Concetti': { it: 'Terminologia & Concetti', en: 'Terminology & Concepts' },
@@ -10151,15 +9803,6 @@
       return currentLocale === 'it' ? m.it : m.en;
     }
 
-    // --- LANGUAGE TOGGLE ---
-    function extractYouTubeId(url) {
-      if (!url) return 'ZcDBkBs7J6g';
-      const regExp = /^.*(youtu.be\/|v\/|u\/\w\/|embed\/|watch\?v=|\&v=)([^#\&\?]*).*/;
-      const match = url.match(regExp);
-      return (match && match[2].length === 11) ? match[2] : (url.length === 11 ? url : 'ZcDBkBs7J6g');
-    }
-
-    
     // --- GUIDE VIDEO: la pista, una tappa per video ---
     function renderGuides() {
       const trail = document.getElementById('guide-trail');
@@ -10548,25 +10191,9 @@
       bar.style.width = (p * 100).toFixed(1) + '%';
     }
 
-    function openMultimediaItem(id) {
-      const items = (typeof DEFAULT_MULTIMEDIA !== 'undefined') ? DEFAULT_MULTIMEDIA : [];
-      const it = items.find(item => item.id === id);
-      if (!it) return;
-
-      if (it.type === 'video') {
-        openVideoLightbox(it);
-      } else if (/^sintesi(\s|$)/i.test(String(it.title || '').trim())) {
-        setView('sintesi');
-        focusSintesi(it.id);
-      } else {
-        openImageLightbox(it);
-      }
-    }
-
     function openImageLightbox(it, opts) {
       const lb = document.getElementById('lightbox');
       const lbImg = document.getElementById('lightbox-img');
-      const lbVid = document.getElementById('lightbox-video-container');
       const titleEl = document.getElementById('lightbox-title');
       const catEl = document.getElementById('lightbox-category');
       const downloadBtn = document.getElementById('lightbox-download-btn');
@@ -10578,11 +10205,9 @@
       lbImg.src = it.src;
       lbImg.alt = it.title || '';
       lbImg.classList.remove('hidden');
-      lbVid.classList.add('hidden');
-      lbVid.innerHTML = '';
 
-      if (titleEl) titleEl.innerText = it.title;
-      if (catEl) catEl.innerText = currentLocale === 'it' ? it.category_label_it : it.category_label_en;
+      if (titleEl) titleEl.innerText = it.title || '';
+      if (catEl) catEl.innerText = (currentLocale === 'it' ? it.category_label_it : it.category_label_en) || '';
       
       if (actions) actions.classList.remove('hidden');
       if (downloadBtn) {
@@ -10600,44 +10225,10 @@
       }
     }
 
-    function openVideoLightbox(it) {
-      const lb = document.getElementById('lightbox');
-      const lbImg = document.getElementById('lightbox-img');
-      const lbVid = document.getElementById('lightbox-video-container');
-      const titleEl = document.getElementById('lightbox-title');
-      const catEl = document.getElementById('lightbox-category');
-      const actions = document.getElementById('lightbox-actions');
-
-      if (!lb) return;
-
-      lbImg.classList.add('hidden');
-      lbVid.classList.remove('hidden');
-
-      const ytId = it.youtube_id || extractYouTubeId(it.video_url);
-      lbVid.innerHTML = `
-        <iframe 
-          class="w-full h-full" 
-          src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0" 
-          title="${esc(it.title)}" 
-          frameborder="0" 
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-          allowfullscreen
-        ></iframe>
-      `;
-
-      if (titleEl) titleEl.innerText = it.title;
-      if (catEl) catEl.innerText = currentLocale === 'it' ? it.category_label_it : it.category_label_en;
-      if (actions) actions.classList.add('hidden');
-
-      lb.classList.remove('hidden');
-    }
-
     function closeLightbox(opts) {
       const lb = document.getElementById('lightbox');
-      const lbVid = document.getElementById('lightbox-video-container');
       const wasOpen = !!(lb && !lb.classList.contains('hidden'));
       if (lb) lb.classList.add('hidden');
-      if (lbVid) lbVid.innerHTML = '';
       const silent = !!(opts && opts.silent);
       // Chiusura esplicita (X / fuori / Esc): si consuma la voce del lightbox,
       // così il back del browser torna alla schermata da cui è stato aperto.
@@ -10659,9 +10250,9 @@
         openImageLightbox(it, opts);
       } else {
         openImageLightbox({
-          title: 'Illustrazione Ufficiale',
-          category_label_it: 'Galleria Art',
-          category_label_en: 'Art Gallery',
+          title: t('lightbox.fallbackTitle'),
+          category_label_it: I18N.it['lightbox.fallbackCategory'],
+          category_label_en: I18N.en['lightbox.fallbackCategory'],
           src: src,
           format: 'JPG'
         }, opts);
@@ -11643,12 +11234,6 @@ function legacyRedirect(h) {
   return null;
 }
 const LEGACY_VIEWS = { '#/timeline': 'timeline', '#/guida': 'guide', '#/sintesi': 'sintesi' };
-function applyWikiChrome() {
-  document.querySelectorAll('#wiki-shell [data-i18n-title]').forEach(el => el.setAttribute('title', t(el.dataset.i18nTitle)));
-  document.querySelectorAll('#wiki-shell [data-i18n]').forEach(el => { el.textContent = t(el.dataset.i18n); });
-  document.querySelectorAll('#wiki-shell [data-i18n-ph]').forEach(el => { el.placeholder = t(el.dataset.i18nPh); });
-  document.querySelectorAll('#wiki-shell [data-i18n-aria]').forEach(el => el.setAttribute('aria-label', t(el.dataset.i18nAria)));
-}
 function syncLangButtons() {
   document.querySelectorAll('[data-w-lang]').forEach(b => {
     const on = b.getAttribute('data-w-lang') === L();
@@ -11662,7 +11247,6 @@ function route() {
   const red = legacyRedirect(h);
   if (red) { history.replaceState(null, '', red); h = red; }
   syncLangButtons();
-  applyWikiChrome();
   // overlay legacy (lightbox arte, tag, novita): restano sopra la vista corrente
   if (h.startsWith('#/art/') || h.startsWith('#/tag/') || h === '#/novita' || h.startsWith('#/novita/')) {
     legacyRoute();
@@ -11704,7 +11288,6 @@ window.setLanguage = function (lang) {
   if (typeof legacySetLanguage === 'function') legacySetLanguage(lang);
   DATA = buildData(); rebuildSearchIndex();
   syncLangButtons();
-  applyWikiChrome();
   const h = location.hash || '#/';
   if (LEGACY_VIEWS[h] || Object.keys(LEGACY_VIEWS).some(k => h.startsWith(k + '/')) || h.startsWith('#/art/') || h.startsWith('#/tag/') || h.startsWith('#/novita')) return;
   route();
@@ -11714,7 +11297,6 @@ document.getElementById('wiki-whatsnew').addEventListener('click', () => { if (t
 window.addEventListener('hashchange', route);
 window.addEventListener('popstate', route);
 if (typeof refreshWhatsNewBadge === 'function') refreshWhatsNewBadge();
-applyWikiChrome();
 route();
 
 })();
