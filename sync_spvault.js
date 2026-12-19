@@ -833,8 +833,27 @@ if (fs.existsSync(npcDir)) {
     const bioEn = hasTranslation ? p.en : '';
     const tags = noteTags(raw);
     if (!bioIt) {
-      drift('nota-vuota', `${name}: nota senza prosa`, rel(full),
-        'La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.', tags.map(t => '#' + t).join(' '));
+      // senza prosa la tab NPC non la mostra, ma se ha un'immagine o un tag
+      // entra nel Glossario come card (solo immagine/tag). Il vuoto totale resta drift.
+      const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
+      const image = imgMatch ? findAsset(imgMatch[1].split('|')[0].trim()) : '';
+      if (image || tags.length) {
+        lexicon.push({
+          term: name,
+          category: 'NPC & Menzionati',
+          def_it: '',
+          def_en: '',
+          tags: tags,
+          image: image,
+          thumb: image ? thumbPath(image) : '',
+          date: gitIsoDate(full),
+          changed_at: changedAt(full),
+          source_file: 'NPC & Menzionati/' + path.relative(npcDir, full).replace(/\\/g, '/')
+        });
+      } else {
+        drift('nota-vuota', `${name}: nota senza prosa`, rel(full),
+          'La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.', tags.map(t => '#' + t).join(' '));
+      }
       return;
     }
     npcs.push({

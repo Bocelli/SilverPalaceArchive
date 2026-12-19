@@ -1,15 +1,8 @@
 {
-  "version": "spvault_sync_db64b4af3d37",
-  "generated_at": "2026-12-19T07:00:47.752Z",
-  "count": 16,
+  "version": "spvault_sync_24d873c4e81f",
+  "generated_at": "2026-12-19T07:10:29.933Z",
+  "count": 12,
   "items": [
-    {
-      "type": "nota-vuota",
-      "title": "Baron Barton: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Baron Barton.md",
-      "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
-      "preview": ""
-    },
     {
       "type": "nota-vuota",
       "title": "Cassina: nota senza prosa",
@@ -40,29 +33,8 @@
     },
     {
       "type": "nota-vuota",
-      "title": "Moira: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Moira.md",
-      "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
-      "preview": ""
-    },
-    {
-      "type": "nota-vuota",
       "title": "Paraffin: nota senza prosa",
       "location": "vault/content/NPC & Menzionati/Paraffin.md",
-      "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
-      "preview": ""
-    },
-    {
-      "type": "nota-vuota",
-      "title": "Queen Rosemary: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Queen Rosemary.md",
-      "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
-      "preview": "#queenrosemary"
-    },
-    {
-      "type": "nota-vuota",
-      "title": "Queen's Herald: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Queen's Herald.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },

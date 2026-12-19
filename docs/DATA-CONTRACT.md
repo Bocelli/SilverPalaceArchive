@@ -95,13 +95,13 @@ popola da `type`).
 la prosa monolingua resta in `bio_it` e la UI la mostra con l'etichetta della lingua), `tags[]`,
 `links[]` = `{ kind: 'character'|'faction', label }` ricavati dai tag (`#firtho` → personaggio,
 `#queen`/`#royaltyandaristocracy` → Casa Reale & Nobiltà). Un tag non censito resta in `tags[]`
-ma non diventa un legame. Nota con soli tag/metadati → `drift` `nota-vuota`, nessuna voce.
+ma non diventa un legame. Nota senza prosa ma con immagine o tag → card nel Glossario (`category: 'NPC & Menzionati'`); nota del tutto vuota → `drift` `nota-vuota`, nessuna voce.
 
 ### lexicon[]
 | Campo | Tipo | Obbligatorio | Note |
 |---|---|---|---|
 | `term` | string | sì | nome del file |
-| `category` | string | sì | `Terminologia & Concetti`, `Mappe & Ambientazione`, `Distretti & Aree Notabili`, `Concetti Chiave` |
+| `category` | string | sì | `Terminologia & Concetti`, `Mappe & Ambientazione`, `Distretti & Aree Notabili`, `Concetti Chiave`, `Eventi Importanti`, `Sintesi Patch`, `Misteri`, `NPC & Menzionati` |
 | `def_it` / `def_en` | string | no | vuote su una nota di soli tag |
 | `tags[]` | string | no | nel Glossario sono chip cliccabili (`openTagDrawer`) |
 | `date`, `source_file` | string | no | |
