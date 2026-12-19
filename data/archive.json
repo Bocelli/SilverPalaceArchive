@@ -10,7 +10,7 @@
     "factions": 12,
     "lexicon": 52,
     "multimedia": 307,
-    "guides": 15
+    "guides": 17
   },
   "cases": [
     {
@@ -8031,6 +8031,20 @@
       "tappa": 15,
       "published_at": "2026-12-18",
       "youtube_id": "oVzoyAw7-cc"
+    },
+    {
+      "id": "silver-palace-cosa-prendo-dai-nuovi-selettori",
+      "title": "Silver Palace: Cosa Prendo dai nuovi SELETTORI",
+      "tappa": 16,
+      "published_at": "2026-12-19",
+      "youtube_id": "AuvE1GP_BnM"
+    },
+    {
+      "id": "silver-palace-nuovi-aggiornamenti-fix-e-selettori-in-regalo",
+      "title": "Silver Palace: Nuovi aggiornamenti/fix e Selettori in regalo!",
+      "tappa": 17,
+      "published_at": "2026-12-19",
+      "youtube_id": "7cqWB5nViYY"
     }
   ]
 }
