@@ -10376,7 +10376,7 @@
       document.getElementById('drawer-gallery-grid').innerHTML = galleryItems.map(item => `
         <div class="space-y-1.5">
           <p class="text-xs text-slate-300 font-medium">${esc(item.label)}</p>
-          <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="aspect-[3/4] rounded-xl overflow-hidden border border-border bg-canvas cursor-pointer group relative shadow-md" onclick="openLightbox('${esc(item.src)}')">
+          <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="aspect-[3/4] rounded-xl overflow-hidden border border-border bg-canvas cursor-pointer group relative shadow-md" data-src="${esc(item.src)}" onclick="openLightbox(this.dataset.src)">
             <img src="${esc(item.src)}" alt="${esc(item.label)}" class="w-full h-full object-cover transition-opacity" decoding="async">
             <div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 flex items-center justify-center transition-opacity text-xs text-white gap-1 font-medium">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0zM10 7v6m3-3H7"/></svg>
@@ -10695,7 +10695,7 @@
               </div>
             </div>
             ${cover ? `
-              <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="media-frame rounded-xl overflow-hidden border border-border aspect-[16/9] sm:aspect-[21/9] cursor-pointer group relative shadow-md" onclick="openLightbox('${esc(d.cover_img)}')">
+              <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="media-frame rounded-xl overflow-hidden border border-border aspect-[16/9] sm:aspect-[21/9] cursor-pointer group relative shadow-md" data-src="${esc(d.cover_img)}" onclick="openLightbox(this.dataset.src)">
                 <img src="${esc(cover)}" alt="${esc(d.title)}" loading="lazy" decoding="async" class="w-full h-full object-cover transition-opacity">
                 <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-70 group-hover:opacity-40 transition-opacity"></div>
               </div>` : ''}
@@ -10730,7 +10730,7 @@
           <div id="faction-${esc(slugifyClient(f.name))}" class="p-6 rounded-xl bg-surface border border-border hover:border-border-active transition-colors flex flex-col space-y-4">
             <div class="space-y-4">
               ${hasBanner ? `
-                <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[21/9] cursor-pointer group relative shadow-inner" onclick="openLightbox('${esc(f.banner)}')">
+                <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[21/9] cursor-pointer group relative shadow-inner" data-src="${esc(f.banner)}" onclick="openLightbox(this.dataset.src)">
                   <img src="${esc(f.banner)}" alt="${esc(f.name)}" class="w-full h-full object-cover transition-opacity" loading="lazy">
                   <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-70 group-hover:opacity-40 transition-opacity"></div>
                   <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-xs text-slate-300 border border-border flex items-center gap-1">
@@ -11108,7 +11108,7 @@
             <div id="lex-${esc(slugifyClient(l.term))}" class="p-5 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3 flex flex-col justify-between shadow-sm">
               <div class="space-y-2">
                 ${l.image ? `
-                  <div class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[16/9] mb-3 cursor-pointer group relative shadow-inner" onclick="openLightbox('${esc(l.image)}')">
+                  <div class="rounded-lg overflow-hidden border border-border bg-canvas aspect-[16/9] mb-3 cursor-pointer group relative shadow-inner" data-src="${esc(l.image)}" onclick="openLightbox(this.dataset.src)">
                     <img src="${esc(l.image)}" alt="${esc(l.term)}" class="w-full h-full object-cover transition-opacity">
                     <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent opacity-60 group-hover:opacity-30 transition-opacity"></div>
                     <span class="absolute bottom-2 right-2 px-2 py-0.5 rounded bg-black/80 text-xs text-slate-300 border border-border flex items-center gap-1">
@@ -11139,7 +11139,7 @@
             </button>
             ${isOpen ? `<div class="px-3 sm:px-4 pt-4 pb-4 border-t border-border/60">
               <div class="directory-3">${cards}</div>
-              ${remaining > 0 ? `<div class="flex justify-center">
+              ${remaining > 0 ? `<div class="flex justify-center mt-4">
                 <button type="button" onclick="showMoreLexicon('${esc(cat)}')" class="min-h-[44px] px-4 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">${esc(t('view.lexicon.showMore'))} <span class="opacity-70">(${remaining})</span></button>
               </div>` : ''}
             </div>` : ''}
