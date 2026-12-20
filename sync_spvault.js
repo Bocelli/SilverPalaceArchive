@@ -1560,12 +1560,33 @@ if (prevArchive) {
 
 fs.writeFileSync(path.join(DATA_DIR, 'archive.json'), JSON.stringify(archive, null, 2), 'utf8');
 fs.writeFileSync(path.join(DATA_DIR, 'drift.json'), JSON.stringify({ version, generated_at: archive.generated_at, count: DRIFT.length, items: DRIFT }, null, 2), 'utf8');
-log(`data/archive.json + data/drift.json scritti (${DRIFT.length} voci di drift).`);
+fs.writeFileSync(path.join(DATA_DIR, 'media.json'), JSON.stringify(multimedia), 'utf8');
+log(`data/archive.json + data/drift.json + data/media.json scritti (${DRIFT.length} voci di drift).`);
 
 let html = fs.readFileSync(INDEX_HTML, 'utf8');
 const start = html.indexOf('const DEFAULT_CASES = [');
 const end = html.indexOf('// Auto-sync with SPVault DB Version');
 if (start === -1 || end === -1 || end < start) fail('marker DEFAULT_CASES / Auto-sync non trovati in index.html');
+
+// La lista multimedia (circa 140 KB) sta in data/media.json e si carica solo quando
+// serve (portale Media, ricerca, Novita, tag). In pagina restano solo conteggio,
+// primi titoli e i nomi file usati dagli embed dei racconti.
+const storyRaw = stories.map(s => String(s.raw_it || '') + '\n' + String(s.raw_en || '')).join('\n');
+const usedMediaBase = new Set();
+let storyEmbed;
+const storyEmbedRe = /!\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g;
+while ((storyEmbed = storyEmbedRe.exec(storyRaw))) usedMediaBase.add(storyEmbed[1].trim());
+const mediaMeta = { count: multimedia.length, samples: multimedia.slice(0, 3).map(m => m.title), base: {} };
+multimedia.forEach(m => {
+  if (!m.src) return;
+  const baseName = m.src.split('/').pop();
+  if (usedMediaBase.has(baseName)) mediaMeta.base[baseName] = m.src;
+});
+const compactJson = (v) => JSON.stringify(v)
+  .replace(/</g, '\\u003c')
+  .replace(/>/g, '\\u003e')
+  .replace(/\u2028/g, '\\u2028')
+  .replace(/\u2029/g, '\\u2029');
 
 const block = [
   'const DEFAULT_CASES = ' + safeJson(cases) + ';',
@@ -1578,7 +1599,9 @@ const block = [
   '',
   '    const DEFAULT_NPCS = ' + safeJson(npcs) + ';',
   '',
-  '    const DEFAULT_MULTIMEDIA = ' + safeJson(multimedia) + ';',
+  '    const DEFAULT_MULTIMEDIA = [];',
+  '',
+  '    const MEDIA_META = ' + compactJson(mediaMeta) + ';',
   '',
   '    const DEFAULT_STORIES = ' + safeJson(stories) + ';',
   '',
@@ -1618,12 +1641,16 @@ if (!NO_THUMBS) {
   if (r.error) log('thumbs: python non disponibile, salto.');
   else if (r.status !== 0) log('thumbs: errore\n' + (r.stderr || '').slice(0, 400));
   else log('thumbs: ' + (r.stdout || '').trim().split('\n').pop());
+  const sv = spawnSync('python', [path.join(SITE_DIR, 'tools', 'stickers_variants.py')], { encoding: 'utf8' });
+  if (sv.error) log('stickers: python non disponibile, salto.');
+  else if (sv.status !== 0) log('stickers: errore\n' + (sv.stderr || '').slice(0, 400));
+  else log('stickers: ' + (sv.stdout || '').trim().split('\n').pop());
 }
 
 // 11. commit locale (mai push)
 if (!NO_COMMIT) {
   try {
-    execSync(`git -C "${SITE_DIR}" add index.html status.html 404.html favicon.svg robots.txt sitemap.xml data _multimedia _thumbs docs tools AGENTS.md CHANGELOG.md README.md sync_spvault.js sync.bat .gitignore`, { encoding: 'utf8' });
+    execSync(`git -C "${SITE_DIR}" add index.html status.html 404.html favicon.svg robots.txt sitemap.xml data _multimedia _thumbs _stickers fonts docs tools AGENTS.md CHANGELOG.md README.md sync_spvault.js sync.bat .gitignore`, { encoding: 'utf8' });
     const dirty = execSync(`git -C "${SITE_DIR}" status --porcelain`, { encoding: 'utf8' }).trim();
     if (dirty) {
       execSync(`git -C "${SITE_DIR}" commit -m "chore(sync): vault ${version}"`, { encoding: 'utf8' });

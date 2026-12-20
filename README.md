@@ -20,10 +20,12 @@ password, nessun salvataggio dal browser. I dati vengono rigenerati dal vault.
 | `index.html` | applicazione completa: 5 viste (Personaggi con tab roster/NPC), scheda personaggio, timeline, glossario, archivio media |
 | `status.html` | diagnostica: cosa c'è nel vault e non ha ancora una UI (**drift**) + prompt da copiare |
 | `sync_spvault.js` | estrae il vault, valida, genera dati e pagine |
-| `data/archive.json` `data/drift.json` | dati generati, leggibili e diffabili |
-| `_multimedia/` | asset originali (55 MB) |
-| `_thumbs/` | versioni leggere per le card (420 px, q74) |
-| `tools/thumbs.py` | rigenera le thumb con Pillow |
+| `data/archive.json` `data/drift.json` `data/media.json` | dati generati, leggibili e diffabili; `media.json` è la lista multimediale caricata on demand |
+| `_multimedia/` | asset originali (130 MB) |
+| `_thumbs/` | versioni leggere per le card (420 px, q74), versioni medie WebP (960 px) per voci e gallerie, copertine 16:9 (1280×720) |
+| `_stickers/` | 48 sticker "Only in Silvernia" (512 px) con varianti telefono 384 px e poster statici |
+| `fonts/` | Playfair Display e Inter in WOFF2, ospitati in locale |
+| `tools/thumbs.py` `tools/stickers_variants.py` | rigenerano thumb, versioni medie, copertine e varianti sticker con Pillow |
 | `docs/` | architettura, contratto dati e `TRAIL.md` (mappa dei punti di contatto + registro) |
 
 ## Uso

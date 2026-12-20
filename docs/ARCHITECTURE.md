@@ -26,7 +26,7 @@ git commit  →  push manuale  →  GitHub Pages (main + gh-pages)
 
 ## index.html
 
-File unico, nessun bundler. Tre `<script>`: config Tailwind, CDN Tailwind, app.
+File unico, nessun bundler. CSS Tailwind statico inline (nessun CDN), font in `fonts/`, app in due script.
 
 | Blocco | Contenuto |
 |---|---|
@@ -52,5 +52,5 @@ Il back del browser funziona perché ogni vista e ogni scheda scrivono nell'hash
 
 ## Vincoli tecnici
 - GitHub Pages: solo file statici, `.nojekyll` presente (necessario per `_multimedia/`).
-- 55 MB di asset originali: le card usano le thumb in `_thumbs/` (600 px), il drawer/lightbox l'originale.
+- Asset originali in `_multimedia/`: le card usano le thumb in `_thumbs/` (420 px), voci e gallerie le versioni medie WebP (960 px), il lightbox e lo zoom l'originale. La lista multimediale (`data/media.json`) e l'indice di ricerca si caricano solo quando servono; il portale Media mostra 36 elementi alla volta.
 - Nessun backend: se in futuro serve scrittura da browser, serve un host con Worker/Node (Sites + D1 o Keystatic).
