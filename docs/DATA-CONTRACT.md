@@ -130,7 +130,7 @@ ogni embed `![[file.ext]]` con estensione immagine viene risolto in `_multimedia
 voci di `images[]` nella galleria della voce.
 
 ### multimedia[]
-`multimedia[].thumb` punta a `_thumbs/`. Le immagini accanto ai capitoli di `Storia/` sono copiate in `_multimedia/Storia/` e indicizzate con categoria `eventi` ed etichette `Storia` / `Story` (usate nei Racconti tramite il nome file dell'embed).
+`multimedia[].thumb` punta a `_thumbs/` (varianti `.jpg`, `.s.webp` 480 px, `.m.webp` 960 px, `.l.webp` 1600 px e `.w.jpg` 16:9). In `data/site-data.js`, `MEDIA_META.dims` riporta `[larghezza, altezza]` delle immagini incorporate nei racconti (lette dall'intestazione PNG/JPEG/WebP/GIF) per riservare lo spazio prima del caricamento. Le immagini accanto ai capitoli di `Storia/` sono copiate in `_multimedia/Storia/` e indicizzate con categoria `eventi` ed etichette `Storia` / `Story` (usate nei Racconti tramite il nome file dell'embed).
 
 ## Derivazione fazione dai tag
 

@@ -13,10 +13,11 @@ sync_spvault.js  (Node, zero dipendenze)
         │  3. rileva drift (contenuto che la UI non sa mostrare)
         │  4. valida lo schema (assert) — se fallisce NON scrive
         ▼
-data/archive.json      data/drift.json
+data/archive.json  data/drift.json  data/site-data.js
+data/media.json    (dal sync)       (GUIDES, DEFAULT_*, MEDIA_META)
         │                     │
         ▼                     ▼
-index.html  (dati iniettati)  status.html (drift iniettato)
+index.html (guscio + app)   status.html (drift iniettato)
         │
         ▼
 git commit  →  push manuale  →  GitHub Pages (main + gh-pages)
@@ -26,7 +27,12 @@ git commit  →  push manuale  →  GitHub Pages (main + gh-pages)
 
 ## index.html
 
-File unico, nessun bundler. CSS Tailwind statico inline (nessun CDN), font in `fonts/`, app in due script.
+File unico, nessun bundler. CSS Tailwind statico inline (nessun CDN), font in `fonts/`. I dati della wiki
+(`GUIDES`, `DEFAULT_*`, `MEDIA_META` con le misure delle immagini dei racconti) stanno in
+`data/site-data.js`, caricato prima dello script dell'app; in `index.html` restano solo `SDB_VERSION` e
+`SDB_DRIFT_COUNT`. All'avvio `index.html` mostra uno scheletro statico (`.boot-skel` + `html.app-booting`)
+che viene rimosso al primo disegno della pagina. `sync_spvault.js` e `tools/sync_guides.js` scrivono
+`data/site-data.js`; il sync non inietta più i dati in `index.html`.
 
 | Blocco | Contenuto |
 |---|---|
@@ -52,5 +58,6 @@ Il back del browser funziona perché ogni vista e ogni scheda scrivono nell'hash
 
 ## Vincoli tecnici
 - GitHub Pages: solo file statici, `.nojekyll` presente (necessario per `_multimedia/`).
-- Asset originali in `_multimedia/`: le card usano le thumb in `_thumbs/` (420 px), voci e gallerie le versioni medie WebP (960 px), il lightbox e lo zoom l'originale. La lista multimediale (`data/media.json`) e l'indice di ricerca si caricano solo quando servono; il portale Media mostra 36 elementi alla volta.
+- Asset originali in `_multimedia/`: le card usano le thumb in `_thumbs/` (420 px, o `.w.jpg` 16:9 per Storia/Sintesi/Fazioni), voci e gallerie usano `srcset` con WebP piccolo (480 px) e medio (960 px), il lightbox e lo zoom usano il WebP grande (1600 px) con ripiego sull'originale; le immagini dei racconti hanno `width`/`height` da `MEDIA_META.dims`. La lista multimediale (`data/media.json`) e l'indice di ricerca si caricano solo quando servono; il portale Media mostra 36 elementi alla volta.
+- Fluidità: memoria di posizione e filtri per voce di cronologia (`scrollMem`, `sessionStorage` `sdb_scroll_mem`, `history.scrollRestoration = 'manual'`), View Transitions scheda→voce quando supportate, preload dell'immagine della voce al passaggio/tocco/focus, `content-visibility: auto` su righe elenco, figure e gallerie, barra in alto senza `backdrop-filter`, tutto spento con `prefers-reduced-motion`.
 - Nessun backend: se in futuro serve scrittura da browser, serve un host con Worker/Node (Sites + D1 o Keystatic).

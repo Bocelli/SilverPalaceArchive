@@ -12,7 +12,7 @@ const https = require('https');
 
 const ROOT = path.resolve(__dirname, '..');
 const GUIDES_JSON = path.join(ROOT, 'data', 'guides.json');
-const INDEX_HTML = path.join(ROOT, 'index.html');
+const SITE_DATA_JS = path.join(ROOT, 'data', 'site-data.js');
 const CHANNEL_ID = 'UC9GX7hm2MrDLsRh3l8VSXtA';
 const FEED = 'https://www.youtube.com/feeds/videos.xml?channel_id=' + CHANNEL_ID;
 const START = '/*GUIDES_START*/';
@@ -170,17 +170,17 @@ function uniqueId(base, list) {
 }
 
 function writeBlock(list) {
-  let html = fs.readFileSync(INDEX_HTML, 'utf8');
-  const s = html.indexOf(START);
-  const e = html.indexOf(END);
+  let js = fs.readFileSync(SITE_DATA_JS, 'utf8');
+  const s = js.indexOf(START);
+  const e = js.indexOf(END);
   if (s === -1 || e === -1 || e < s) {
-    throw new Error('marker ' + START + ' / ' + END + ' non trovati in index.html');
+    throw new Error('marker ' + START + ' / ' + END + ' non trovati in data/site-data.js');
   }
   const json = JSON.stringify(list, null, 2).split('\n')
     .map((line, i) => (i === 0 ? line : '    ' + line)).join('\n');
   const body = '\n    const GUIDES = ' + json + ';\n    ';
-  html = html.slice(0, s + START.length) + body + html.slice(e);
-  fs.writeFileSync(INDEX_HTML, html, 'utf8');
+  js = js.slice(0, s + START.length) + body + js.slice(e);
+  fs.writeFileSync(SITE_DATA_JS, js, 'utf8');
 }
 
 async function main() {
@@ -276,7 +276,7 @@ async function main() {
 
   fs.writeFileSync(GUIDES_JSON, JSON.stringify(guides, null, 2) + '\n', 'utf8');
   writeBlock(guides);
-  log('data/guides.json e blocco GUIDES in index.html aggiornati.');
+  log('data/guides.json e blocco GUIDES in data/site-data.js aggiornati.');
 
   // la lista delle dirette si mantiene da sola: nessun id da aggiungere a mano
   if (lives.size !== livesBefore) {

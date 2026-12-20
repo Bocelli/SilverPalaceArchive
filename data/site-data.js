@@ -1,0 +1,3060 @@
+// Generato da sync_spvault.js e tools/sync_guides.js. Non modificare a mano.
+/*GUIDES_START*/
+    const GUIDES = [
+  {
+    "id": "caratteristiche-personaggi",
+    "tappa": 1,
+    "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
+    "youtube_id": "khvqXj-OpKU",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-12",
+    "tags": [
+      "personaggi",
+      "guida"
+    ],
+    "summary_it": "Come leggere statistiche e caratteristiche di un personaggio prima di scegliere chi portare in squadra.",
+    "summary_en": "How to read a character’s stats and traits before choosing who joins the team."
+  },
+  {
+    "id": "struttura-dei-team",
+    "tappa": 2,
+    "title": "Guide a Silver Palace: Struttura dei Team",
+    "youtube_id": "Q7FWuDDGkEE",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-12",
+    "tags": [
+      "team",
+      "guida"
+    ],
+    "summary_it": "Ruoli, sinergie e ordine dei turni: come dare una struttura a una squadra che funziona.",
+    "summary_en": "Roles, synergies and turn order: how to give a team a structure that works."
+  },
+  {
+    "id": "guardiamo-i-nuovi-trailer-e-demo-di-cinderella-silver-palace",
+    "tappa": 3,
+    "title": "Guardiamo i nuovi Trailer e Demo di CINDERELLA - Silver Palace",
+    "youtube_id": "80Jd9Msf-Hk",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-12",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "Il canale guarda e commenta i nuovi trailer e la demo di Cinderella.",
+    "summary_en": "The channel watches and comments on the new Cinderella trailers and demo."
+  },
+  {
+    "id": "guide-a-silver-palace-5-stelle-standard-una-sintesi-di-cosa-",
+    "tappa": 4,
+    "title": "Guide a Silver Palace: 5 Stelle Standard - Una sintesi di cosa fanno",
+    "youtube_id": "M4N4kOFM4Fk",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-13",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "Cynthia, Gratia, Morgane, Rex e Tinsley: cosa fa ognuno dei cinque personaggi 5 stelle standard.",
+    "summary_en": "Cynthia, Gratia, Morgane, Rex and Tinsley: what each of the five standard 5-star characters does."
+  },
+  {
+    "id": "guide-a-silver-palace-danni-da-resonance-e-resonance-dps",
+    "tappa": 5,
+    "title": "Guide a Silver Palace: Danni da Resonance e Resonance DPS",
+    "youtube_id": "mC-KA8lYR5g",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-13",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "Come funzionano i danni da Resonance: condizioni, formula, statistiche e come aumentare l'applicazione.",
+    "summary_en": "How Resonance damage works: conditions, formula, stats and how to increase application."
+  },
+  {
+    "id": "silver-palace-beginner-banner-prime-pull-dell-account",
+    "tappa": 6,
+    "title": "Silver Palace: BEGINNER BANNER! Prime Pull dell'account!",
+    "youtube_id": "TVAUX6jQan0",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-14",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "Il canale apre il banner per i nuovi giocatori e fa le prime pull dell'account, commentando i risultati.",
+    "summary_en": "The channel opens the beginner banner and does the account's first pulls, commenting on the results."
+  },
+  {
+    "id": "guide-a-silver-palace-cinderella",
+    "tappa": 7,
+    "title": "Guide a Silver Palace: Cinderella",
+    "youtube_id": "nUeRG0hpSmU",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-14",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "Guida a Cinderella: come funziona il personaggio e come si usa in squadra.",
+    "summary_en": "A Cinderella guide: how the character works and how to use her in a team."
+  },
+  {
+    "id": "silver-palace-quante-gratia-endgame-sbloccato",
+    "tappa": 8,
+    "title": "Silver Palace: Quante Gratia? Endgame Sbloccato!",
+    "youtube_id": "QBTaVizbjhY",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-16",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-storia-playthrough-parte-1-patch-1-0",
+    "tappa": 9,
+    "title": "Silver Palace:  Storia Playthrough (Parte 1) [Patch 1.0]",
+    "youtube_id": "5uWLKR2_I0w",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-16",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-prima-volta-nell-hilbert-hotel",
+    "tappa": 10,
+    "title": "Silver Palace: Prima volta nell'Hilbert Hotel!",
+    "youtube_id": "eK4l-NWJNVQ",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-16",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-dubbi-sui-vari-shop-e-banner-quattro-chiaccher",
+    "tappa": 11,
+    "title": "Silver Palace: Dubbi sui vari Shop e Banner! Quattro chiacchere su cosa faccio",
+    "youtube_id": "KwVEPQI_NoA",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-16",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-storia-playthrough-parte-2-patch-1-0",
+    "tappa": 12,
+    "title": "Silver Palace:  Storia Playthrough (Parte 2) [Patch 1.0]",
+    "youtube_id": "gj_Wk07g6Os",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-17",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-quest-di-gratia-playthrough-patch-1-0",
+    "tappa": 13,
+    "title": "Silver Palace:  Quest di Gratia Playthrough [Patch 1.0]",
+    "youtube_id": "wSFsAXjI3qI",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-17",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-storia-playthrough-parte-3-finale-patch-1-0",
+    "tappa": 14,
+    "title": "Silver Palace:  Storia Playthrough (Parte 3 - Finale) [Patch 1.0]",
+    "youtube_id": "UbtfQ69lWtA",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-18",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-le-mie-pull-per-cinderella",
+    "tappa": 15,
+    "title": "Silver Palace: Le mie pull per Cinderella!",
+    "youtube_id": "oVzoyAw7-cc",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-18",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-cosa-prendo-dai-nuovi-selettori",
+    "tappa": 16,
+    "title": "Silver Palace: Cosa Prendo dai nuovi SELETTORI",
+    "youtube_id": "AuvE1GP_BnM",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-19",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-nuovi-aggiornamenti-fix-e-selettori-in-regalo",
+    "tappa": 17,
+    "title": "Silver Palace: Nuovi aggiornamenti/fix e Selettori in regalo!",
+    "youtube_id": "7cqWB5nViYY",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-19",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  },
+  {
+    "id": "silver-palace-quest-di-cynthia-playthrough-patch-1-0",
+    "tappa": 18,
+    "title": "Silver Palace:  Quest di Cynthia Playthrough [Patch 1.0]",
+    "youtube_id": "WqrHuaznZuo",
+    "author": "CatalystOnline",
+    "published_at": "2026-12-19",
+    "tags": [
+      "detectivewanted",
+      "spcreators"
+    ],
+    "summary_it": "",
+    "summary_en": ""
+  }
+];
+    /*GUIDES_END*/
+
+const DEFAULT_CASES = [
+  {
+    "id": "case_alf",
+    "name": "Alf",
+    "faction": "MISS",
+    "role": "Cameriera",
+    "title_it": "Alf (Cameriera)",
+    "title_en": "Alf (Maid)",
+    "quote_it": "Avete molti pensieri per la testa, Padrone? Forse posso occuparmene io. Ci tengo davvero tanto ad aiutarvi.",
+    "quote_en": "Got a lot on your mind, Master? Perhaps I can do some of it for you. Because I really really want to help.",
+    "bio_it": "Una cameriera piuttosto goffa che segue sempre il Detective. Purtroppo, è del tutto priva di buon senso, non sa cogliere le situazioni, è negata per le faccende domestiche e ha la memoria di un pesciolino rosso. È il punto di partenza di una storia ancora tutta da svelare. \"Chi sono, in realtà?\", si chiede spesso davanti allo specchio. Eppure, il suo riflesso non le ha ancora dato una risposta.",
+    "bio_en": "A somewhat clumsy maid who's always tagging along with the Detective. Unfortunately, she lacks any common sense, struggles to read the room, has terrible housekeeping skills, and also has the memory of a goldfish. She stands as the start to a story that's yet to unfold. \"Who am I, really?\", she often asks herself in the mirror. Yet her reflection has yet to yield her an answer. ALF",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Alf Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Alf Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Alf Profile Art.jpg",
+    "thumb_hidden": "_thumbs/Personaggi/Hidden Pages/Alf Hidden pages.jpg",
+    "thumb_official": "",
+    "hidden_img": "_multimedia/Personaggi/Hidden Pages/Alf Hidden pages.jpg",
+    "hidden_imgs": [
+      "_multimedia/Personaggi/Hidden Pages/Alf Hidden pages.jpg"
+    ],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-11-18",
+    "tags": [
+      "alf",
+      "miss",
+      "maid"
+    ]
+  },
+  {
+    "id": "case_argos",
+    "name": "Argos",
+    "faction": "MISS",
+    "role": "Barista",
+    "title_it": "Argos (Barista)",
+    "title_en": "Argos (Bartender)",
+    "quote_it": "Non tutti sono come te, mio ​​caro avventore. Il mio è più che altro un ruolo di supporto, sai? Un po' come un liquore forte che ha bisogno di una spruzzata d'acqua. Persino le menti più brillanti necessitano di un pizzico di astuzia da strada.",
+    "quote_en": "Not everyone's like you, my dear patron. I'm more of a supporting role, you know. Like strong liquor needs a splash of water. Even big brains need a bit of street smarts.",
+    "bio_it": "Un barista dall'eloquio raffinato, nonché misterioso osservatore celato nell'ombra. Lo si vede spesso far roteare il suo shaker, con il bastone-fucile sempre a portata di mano: il primo serve ad accogliere gli amici, il secondo a gestire eventuali guai. Presta ascolto a chiunque, dai nobili decaduti a coloro che si ritrovano travolti dai mutamenti di una società in pieno tumulto. Ed è così che egli coglie tutto ciò che accade a Silvernia, ogni evento, grande o piccolo che sia.",
+    "bio_en": "An eloquent gent of a bartender, and a mysterious watcher of the shadows. Usually seen twirling his cocktail shaker with his cane gun close at hand; the former is a tool for hosting friends, and the latter is a weapon for handling trouble. He lends an ear to all, from fallen nobles to those caught in the currents of a society in upheaval. And so, he sees all that transpires in Silvernia, all events both big and small.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Argos Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Argos Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Argos Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-11-17",
+    "tags": [
+      "argos",
+      "miss"
+    ]
+  },
+  {
+    "id": "case_bentham",
+    "name": "Bentham",
+    "faction": "UMI",
+    "role": "Segretaria",
+    "title_it": "Bentham (Segretaria)",
+    "title_en": "Bentham (Secretary)",
+    "quote_it": "Il futuro di Silvernia dipende da molte... 'variabili controllate'. Forse tu sei una di queste, detective.",
+    "quote_en": "Silvernia's future hinges on many... 'controlled variables'. Perhaps you are one of them, Detective.",
+    "bio_it": "\"Il futuro di Silvernia dipende da molte... 'variabili controllate'. Forse tu sei una di queste, detective.\" --\n\nProfessionista gentile e dai modi raffinati, detiene un grande potere dietro le quinte, muovendo i fili nell'ombra. Si desta di soprassalto, risvegliata dal ronzio del quarzo e dal movimento delle lancette. I sogni della sua infanzia sono ora la forza motrice che la spinge a salire sempre più in alto, instancabile come il ticchettio di un orologio. Eppure, i sogni privi di radici appassiscono insieme alla carne, e il logorio dell'ambizione non risparmia nessuno. E coloro che restano saldi, avanzando incessantemente verso il futuro, non sono mai, nel profondo, davvero innocenti.\n\nAnche se tecnicamente è la segretaria dell'UMI Board Office, è del tutto possibile che in questa fase sia proprio lei a detenere il vero potere.",
+    "bio_en": "\"Silvernia's future hinges on many... 'controlled variables'. Perhaps you are one of them, Detective.\" --\n\nA kind and well-mannered professional, she holds great power behind the scenes as she pulls the strings. She jolts awake, the whirring of quartz and watch hands rousing her from slumber. Her childhood dreams are now a driving force that propels her to ascend ever higher, as tireless as the ticking hands of a clock. But dreams without root wither before the flesh, and the rot of ambition spares none. And those who remain strong, marching ever on into the future, are never truly innocent at heart.\n\nThough she is technically the UMI Board Office secretary, although it is entirely possible she may be the one holding the actual power at this stage.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Bentham Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Bentham Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Bentham Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "bentham",
+      "quartznet",
+      "umi"
+    ]
+  },
+  {
+    "id": "case_bunsen",
+    "name": "Bunsen",
+    "faction": "UMI",
+    "role": "Twilight Morningstar",
+    "title_it": "Bunsen (Twilight Morningstar)",
+    "title_en": "Twilight Morningstar",
+    "quote_it": "ansimando Hahh... Hahh... Sono esausta... Pare che io sia di nuovo a corto di energie.",
+    "quote_en": "pant Hahh... Hahh... I'm exhausted... Looks like I'm out of energy again.",
+    "bio_it": "«ansimando Hahh... Hahh... Sono esausta... Pare che io sia di nuovo a corto di energie.»\nAddetta alla bonifica per conto della United Mining Industry, è considerata una traditrice dagli occhi dei cacciatori. La sua crescita si è arrestata, il suo stomaco è vuoto, eppure si rifiuta di abbandonare il fardello che ha scelto di portare. Solitaria, cammina attraverso la terra dei morti, compiendo un sacrificio che nessuno è in grado di comprendere. «Ho già attraversato tante sofferenze», dice la ragazza. «Che importanza può avere un viaggio in più?»",
+    "bio_en": "\"pant Hahh... Hahh... I'm exhausted... Looks like I'm out of energy again.\"\nThe United Mining Industry's sanitiser, a traitor in the eyes of the hunters. Her growth has ceased, her stomach lies hollow, yet she refuses to relinquish the burden she has chosen to bear. Alone, she walks through the land of the dead, making a sacrifice none can understand. \"I've already travelled through so much suffering,\" says the girl. \"What's one more journey?\"",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Bunsen Drip Marketing.webp",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Bunsen Profile Art.webp",
+    "thumb": "_thumbs/Personaggi/Profile Art/Bunsen Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Bunsen Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Bunsen Acquaintance Intel.webp"
+    ],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "bunsen",
+      "umi"
+    ]
+  },
+  {
+    "id": "case_captain_kaboom",
+    "name": "Captain Kaboom",
+    "faction": "UMI",
+    "role": "Tecnico",
+    "title_it": "Captain Kaboom (Tecnico)",
+    "title_en": "Captain Kaboom (Technician)",
+    "quote_it": "Dicono che i Kaboom portino cattive notizie, ma non è vero. Siamo bravi ragazzi, ci assicuriamo che tutto resti ben illuminato!",
+    "quote_en": "People say Kabooms bring bad news, but that's not true. We're good kids, keeping things lit bright!",
+    "bio_it": "Il Team Kaboom è come un alveare di api operaie, che ronzano instancabili attorno agli Spinotrodes di Silvernia. Non rifiutano mai un po' di latte fresco o qualche moneta per le loro tasche, ma ciò che apprezzano più di ogni altra cosa è la compagnia dei loro cari compagni del Team Kaboom. Essendo bambini senza una casa, si riuniscono spesso, intonando tutti insieme il loro motto: \"Occhio alle scosse, controlla i cavi; tieni tutto in ordine, attiva quando è stabile!\"",
+    "bio_en": "The Kaboom Team are akin to a hive of industrious bees, buzzing tirelessly around Silvernia's Spinotrodes. They never turn down fresh milk and a coin or two for their purses, but most of all, it is the companionship of their beloved Kaboom Team fellows that they treasure. Children without a home, they often gather together, singing their motto as one: \"Mind for shocks, check the cables; keep things clean, activate once stable!\"",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Captain Kaboom Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Captain Kaboom Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Captain Kaboom Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "captainkaboom",
+      "spinotrodes",
+      "teamkaboom",
+      "umi"
+    ]
+  },
+  {
+    "id": "case_cinderella",
+    "name": "Cinderella",
+    "faction": "Fableborne",
+    "role": "La Formica Vendicativa",
+    "title_it": "Cinderella (La Formica Vendicativa)",
+    "title_en": "The Vengeful Ant",
+    "quote_it": "Cenerentola",
+    "quote_en": "Cinderella",
+    "bio_it": "Verità e menzogne, gentilezza e inganno... non mi lascerò più ingannare.\n\nUna donna piena di segreti e assetata di vendetta. Sensibile, parsimoniosa e dotata di un acuto spirito di osservazione, è stata a lungo tormentata dall'insicurezza riguardo alle proprie origini.\n\nIn passato si era alleata con il Detective, unita a lui da obiettivi comuni, ma ha poi preso la propria strada quando i loro intenti hanno smesso di coincidere. Ora, sta bruciando le ultime tracce della sua vita in vista dello scontro finale. Un magma, a lungo compresso sotto il peso degli anni, che cova in silenzio fino a esplodere: un'eruzione nata dalla resistenza, un corpo forgiato come pietra incrollabile. È nota, dunque, come: \"Cenerentola\".",
+    "bio_en": "Truth and lies, kindness and deceit... I will be fooled by them no longer\n\nA woman of secrets with a thirst for vengeance. Sensitive, thrifty, and keenly observant, she has long been weighed down by insecurities of her roots. She once allied with the Detective due to their common goals, but went her own way when they no longer aligned. Now, she is burning away the last vestiges of her life for a final showdown. Magma long suppressed beneath the weight of years, smouldering in silence until it breaks—an eruption born of endurance, a body forged like unyielding stone. Thus known as: \"Cinderella\".",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Cinderella Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Cinderella Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Cinderella Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Cinderella Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Cinderella Acquaintance Intel.webp"
+    ],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [
+      {
+        "title_en": "Night of Enchantment",
+        "title_it": "Notte d'incanto",
+        "youtube_id": "wI83Kexa6UU",
+        "url": "https://www.youtube.com/watch?v=wI83Kexa6UU",
+        "text_en": "This place is full of wonderful memories for me. Just like Cinderella's magical night at the ball\n\nAm I truly worthy to don it, if I merely happened to survive those bygone days and receive your favour? Let me quietly lock this moment within my heart, keeping it secret from fate. I shall treat it as a stroke of enchantment, belonging to me, belonging to this night.",
+        "text_it": "Questo luogo è colmo di ricordi meravigliosi per me. Proprio come la magica serata di Cenerentola al ballo.\n\nSono davvero degna di indossarlo, io che sono semplicemente sopravvissuta a quei giorni lontani e ho ricevuto il tuo favore? Lascia che io custodisca silenziosamente questo momento nel mio cuore, celandolo al destino. Lo considererò un tocco d'incanto, che appartiene a me, che appartiene a questa notte."
+      },
+      {
+        "title_en": "DEMO",
+        "title_it": "DEMO",
+        "youtube_id": "Is9TcB-yKTA",
+        "url": "https://www.youtube.com/watch?v=Is9TcB-yKTA",
+        "text_en": "Truth and lies, kindness and deceit... I will be fooled by them no longer. For our reunion... I want us to face reality together.",
+        "text_it": "Verità e menzogne, gentilezza e inganno... non mi lascerò più ingannare da tutto ciò. Per il nostro ricongiungimento... voglio che affrontiamo insieme la realtà."
+      },
+      {
+        "title_en": "A Fairy Tale Buried Beneath the Ashes",
+        "title_it": "Una fiaba sepolta sotto le ceneri",
+        "youtube_id": "Pc28JZs8caY",
+        "url": "https://www.youtube.com/watch?v=Pc28JZs8caY&t=20s",
+        "text_en": "Arriving in a carriage forged from iron and fire, a farcical masquerade unfolds. The answer lies buried beneath the ashes, where none would seek it, and none would believe it. And so, the girl told a fairy tale: Welcome to your life— There's no turning back.",
+        "text_it": "Giungendo su una carrozza forgiata nel ferro e nel fuoco, ha inizio una farsa mascherata. La risposta giace sepolta sotto le ceneri, là dove nessuno la cercherebbe e nessuno le crederebbe.\n\nE così, la ragazza raccontò una fiaba:\n\nBenvenuto nella tua vita—\n\nNon si può più tornare indietro."
+      }
+    ],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "fableborne",
+      "cinderella"
+    ]
+  },
+  {
+    "id": "case_cordelia",
+    "name": "Cordelia",
+    "faction": "Oz School of Metallurgy",
+    "role": "Tempi difficili",
+    "title_it": "Cordelia (Tempi difficili)",
+    "title_en": "Hard Times",
+    "quote_it": "La scuola non è altro che un covo di leccapiedi ottusi, mentre il resto della città brulica di adulti orribili e puzzolenti! Argh! Che posto noioso!",
+    "quote_en": "School's nothing but brick-brained teacher's pets, while the rest of the city's crawling with horrible, stinky adults! Argh! This place is so booooring!",
+    "bio_it": "«La scuola non è altro che un covo di leccapiedi ottusi, mentre il resto della città brulica di adulti orribili e puzzolenti! Argh! Che posto noioso!» --\n\nUn’alunna problematica, una ragazza timida, una rosa selvatica, spine comprese. Abiti sgargianti, risposte taglienti, vestita di tutto punto — non per compiacere gli altri, ma solo se stessa. I dogmi non sostituiscono la verità, e non spetta certo solo agli adulti stabilire cosa sia giusto o sbagliato. Così, raduna i suoi amici e, insieme, scavalcano le recinzioni delle convenzioni.",
+    "bio_en": "\"School's nothing but brick-brained teacher's pets, while the rest of the city's crawling with horrible, stinky adults! Argh! This place is so booooring!\" --\n\nA troublesome pupil, a timid girl, an untamed rose, thorns and all. Garish clothes, sharp-tongued retorts, dressed to the nines for no one's approval but her own. Dogma is no substitute for truth, and right and wrong are not for grown-ups alone to decide. And thus she gathers her friends, and together they vault over the fences of convention.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Cordelia Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Cordelia Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Cordelia Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Cordelia Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Cordelia Acquaintance Intel.webp"
+    ],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "cordelia",
+      "ozschoolofmetallurgy"
+    ]
+  },
+  {
+    "id": "case_cynthia_ii",
+    "name": "Cynthia II",
+    "faction": "House Luna",
+    "role": "Il Bocciolo d'Oro",
+    "title_it": "Cynthia II (Il Bocciolo d'Oro)",
+    "title_en": "The Goldbud",
+    "quote_it": "Posso chiederti a quanto ammonta il tuo salario, detective? Mi piacerebbe molto pagarlo io, se solo tu volessi restare con me a giocare!",
+    "quote_en": "May I ask your wages, Detective? I'd quite like to pay them for you, if you'd just stay with me and play!",
+    "bio_it": "«Posso chiederti a quanto ammonta il tuo salario, detective? Mi piacerebbe molto pagarlo io, se solo tu volessi restare con me a giocare!»\n\nIl Bocciolo d'Oro, la radiosa luna nascente di House Luna.\nUna giovane aristocratica innocente, dotata di quella capacità di percezione che, per la nobiltà, è un tratto naturale.\n\nOdia i topi, ma adora i gatti. Detesta le lezioni di danza classica, eppure ama sfoggiare le proprie abilità nel balletto.\nPiange facilmente, pur sforzandosi sempre di trattenere le lacrime. Sebbene nutra una grande ammirazione per sua cugina, la Regina, lei stessa è, a sua volta, oggetto dell'ammirazione di qualcun altro.",
+    "bio_en": "\"May I ask your wages, Detective? I'd quite like to pay them for you, if you'd just stay with me and play!\" --\n\nThe Goldbud, and the shining new moon of House Luna. An innocent young aristocrat with a perceptiveness that comes naturally for nobility. Hates mice but loves cats. Hates ballet lessons but loves showing off ballet skills. Cries easily, but is always trying to hold back her tears. Though a great admirer of her cousin, the Queen, she is also somebody's focus of admiration.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Cynthia Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Cynthia Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Cynthia Profile Art.jpg",
+    "thumb_hidden": "_thumbs/Personaggi/Hidden Pages/Cynthia Hidden Pages.jpg",
+    "thumb_official": "_thumbs/Personaggi/Official Art/Cynthia Sky Art.jpg",
+    "hidden_img": "_multimedia/Personaggi/Hidden Pages/Cynthia Hidden Pages.jpg",
+    "hidden_imgs": [
+      "_multimedia/Personaggi/Hidden Pages/Cynthia Hidden Pages.jpg"
+    ],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "_multimedia/Personaggi/Official Art/Cynthia Sky Art.jpg",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "cynthia",
+      "houseluna",
+      "queen",
+      "royaltyandaristocracy"
+    ]
+  },
+  {
+    "id": "case_detective",
+    "name": "Detective",
+    "faction": "S.T.A.T.S.",
+    "role": "Gli Artigli del Corvo",
+    "title_it": "Detective (Gli Artigli del Corvo)",
+    "title_en": "Detective",
+    "quote_it": "La società è un sistema caotico. Ciò che tiene uniti frammenti apparentemente slegati tra loro può essere la logica, ma potrebbe trattarsi anche di illusioni o cospirazioni.",
+    "quote_en": "Society is a system of chaos. What links seemingly unrelated fragments together may be logic, but it could also be illusions or conspiracies.",
+    "bio_it": "Sorella maggiore del celebre duo di investigatori della S.T.A.T.S., un tempo la detective più eminente della città. È scomparsa tre anni fa in un incidente aereo, legato all'assassinio della Regina.",
+    "bio_en": "The elder sister of the famed detective duo at S.T.A.T.S., once the city's most distinguished detective. She disappeared three years ago in an airship crash linked to the Queen's assassination.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Detective F Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Detective F Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Detective F Profile Art.jpg",
+    "thumb_hidden": "_thumbs/Personaggi/Hidden Pages/Detective Hidden Pages.jpg",
+    "thumb_official": "_thumbs/Personaggi/Official Art/Detective Field Manual 2.jpg",
+    "hidden_img": "_multimedia/Personaggi/Hidden Pages/Detective Hidden Pages.jpg",
+    "hidden_imgs": [
+      "_multimedia/Personaggi/Hidden Pages/Detective Hidden Pages.jpg",
+      "_multimedia/Personaggi/Hidden Pages/Detective Hidden page 2.jpg"
+    ],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "_multimedia/Personaggi/Official Art/Detective Field Manual 2.webp",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-11-29",
+    "tags": [
+      "detective",
+      "stats",
+      "queen",
+      "queenassassination",
+      "raven"
+    ]
+  },
+  {
+    "id": "case_feys",
+    "name": "Feys",
+    "faction": "MISS",
+    "role": "Host",
+    "title_it": "Feys (Host) (Albergatrice)",
+    "title_en": "Feys (Host)",
+    "quote_it": "Riposarsi a dovere magari non ti farà fare il salto di qualità, ma di certo è un gran piacere! Ecco, questo sì che è un modo di pensare che non ti porterà fuori strada!",
+    "quote_en": "Plenty of rest might not take you the extra mile, but it sure feels good to get! Now, that's the sort of thinking that won't steer you wrong!",
+    "bio_it": "«Riposarsi a dovere magari non ti farà fare il salto di qualità, ma di certo è un gran piacere! Ecco, questo sì che è un modo di pensare che non ti porterà fuori strada!» --\n\nL’addetta di grado più basso del MISS; l’antitesi assoluta della domestica perfetta. Riviste di gossip, una valigia scintillante e uno straordinario talento nel riuscire a sopravvivere, giorno dopo giorno, sotto il sole. L’assenza di grandi ambizioni non implica una mancanza di entusiasmo, e c’è una certa astuzia nel saper scegliere quando è meglio non sapere troppo. Dopotutto, il valore di una persona non si misura in base alla sua obbedienza.",
+    "bio_en": "\"Plenty of rest might not take you the extra mile, but it sure feels good to get! Now, that's the sort of thinking that won't steer you wrong!\" --\n\nThe Maid Institute, Society, and Services' lowest-ranked host; the very antithesis of a perfect maid. Gossip magazines, a glittering suitcase, and a knack for surviving one day at a time beneath the sun. A lack of grand ambitions does not mean a lack of enthusiasm, and there is a certain cleverness in knowing when not to know too much. For a person's worth is not measured by their obedience.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Feys Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Feys Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Feys Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Feys Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Feys Acquaintance Intel.webp"
+    ],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "feys",
+      "miss"
+    ]
+  },
+  {
+    "id": "case_firtho",
+    "name": "Firtho",
+    "faction": "S.T.A.T.S.",
+    "role": "Medico",
+    "title_it": "Firtho (Medico)",
+    "title_en": "Firtho (Doctor)",
+    "quote_it": "Distribuire farmaci, eseguire interventi chirurgici, analisi chimiche, medicina legale... sono l'unica persona in questa città in grado di soddisfare ogni vostra esigenza, non è vero?",
+    "quote_en": "Dispensing drugs, performing surgeries, chemical analysis, forensics... I'm the only person in this city who meets all your needs, no?",
+    "bio_it": "Un medico, perito e amico di cui ci si può fidare. Vive a stretto contatto con la morte, giorno dopo giorno, eseguendo dissezioni e autopsie, facendosi testimone delle ultime rivelazioni di chi non c'è più. Non prova pietà, non cerca gratitudine, né si cura degli addii. La vita non è che una marea passeggera lungo il fiume dei defunti.",
+    "bio_en": "A trustworthy doctor, examiner, and friend. She lives alongside death day after day, performing dissections and autopsies, bearing witness to the final testimonies of the deceased. Cares not for pity, debts of gratitude, nor farewells. Life is but a fleeting tide upon the river of the departed.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Firtho Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Firtho Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Firtho Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "firtho",
+      "thecornerclinic",
+      "stats"
+    ]
+  },
+  {
+    "id": "case_gratia",
+    "name": "Gratia",
+    "faction": "Casa Reale & Nobiltà",
+    "role": "Cavaliere",
+    "title_it": "Gratia (Cavaliere)",
+    "title_en": "Gratia (Knight)",
+    "quote_it": "Oh, grande detective! Ti aspetto da un'eternità! Che ne dici di fare un giro in città? Possiamo pattugliare le strade e acciuffare qualche malfattore, insieme!",
+    "quote_en": "O great Detective! I've been waiting ages for you! Fancy a walk around town? We can patrol and catch some evildoers together!",
+    "bio_it": "Un cavaliere di una lealtà incrollabile e una seguace coraggiosa (seppur un po' sciocca). Impugna spada e scudo in nome dell'onore cavalleresco e della grazia della Regina. Molti oscuri segreti covano sotto il trono. Preghiamo affinché gli illuminati scendano tra noi per condurci alla salvezza.",
+    "bio_en": "A fiercely loyal knight and a brave (if foolish) follower. She raises her sword and shield in the name of knightly honour and the Queen's grace. Many dark secrets fester beneath the throne. Pray that the enlightened shall descend to deliver us unto salvation.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Gratia Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Gratia Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Gratia Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "_thumbs/Personaggi/Official Art/Gratia Launch Celeb.jpg",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "_multimedia/Personaggi/Official Art/Gratia Launch Celeb.webp",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-11-17",
+    "tags": [
+      "gratia",
+      "queen",
+      "royaltyandaristocracy"
+    ]
+  },
+  {
+    "id": "case_grimm",
+    "name": "Grimm",
+    "faction": "S.T.A.T.S.",
+    "role": "Giornalista",
+    "title_it": "Grimm (Giornalista)",
+    "title_en": "Grimm (Journalist)",
+    "quote_it": "Una verità priva di prove è assai fragile. Lo scontro diretto non fa per me; combatto le mie battaglie altrove.",
+    "quote_en": "Undocumented truth is really flimsy. Direct confrontation is not my thing. I fight my battles elsewhere.",
+    "bio_it": "Giovane giornalista nato negli strati più umili della società, è un uomo ambizioso, dotato di una mente tanto acuta quanto la sua lingua. Cronista della realtà contemporanea, non esita mai a correre rischi quando si presenta l'occasione giusta. Che si tratti di denunciare scandali o di dare voce a chi purtroppo non c'è più, egli è fermamente convinto che la verità possieda un potere assoluto e che, come tale, debba essere ascoltata.",
+    "bio_en": "A young journalist born into the lower levels of society, he is an ambitious fellow with a mind just as sharp as his tongue. A chronicler of modern society, never hesitating to risk danger when opportunity knocks. Whether denouncing scandals or giving a voice to the sadly departed— He believes that the truth is all-powerful, and it must be heard.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Grimm Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Grimm Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Grimm Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "grimm",
+      "stats"
+    ]
+  },
+  {
+    "id": "case_gucia",
+    "name": "Gucia",
+    "faction": "Hunter's Guild",
+    "role": "Apprendista",
+    "title_it": "Gucia (Apprendista)",
+    "title_en": "Gucia (Apprentice)",
+    "quote_it": "Ho visto me stessa in quelle creature, sospese in una penombra tra la vita e la non-vita.",
+    "quote_en": "I saw myself in those creatures, existing in a shade between life and un-life.",
+    "bio_it": "\"Ho visto me stessa in quelle creature, sospese in una penombra tra la vita e la non-vita.\"\n\nUna cercatrice di conoscenza, una collezionista di segreti, una studiosa oltremodo appassionata. Si è sempre tenuta in disparte: una ragazza riservata e timida, dall'aria studiosa. Solo quando la conversazione vira verso eventi o esseri misteriosi e soprannaturali — verso ciò di cui si parla soltanto a bassa voce — lei interviene, con gli occhi che le brillano. Perché è proprio nell'ignoto insondabile che Gucia scorge un riflesso di se stessa.",
+    "bio_en": "\"I saw myself in those creatures, existing in a shade between life and un-life.\" --\n\nA seeker of knowledge, a gatherer of secrets, and a most eager researcher. She had always distanced herself from others, a quiet and shy girl with a studious air. Only when conversation veered toward mysterious and supernatural happenings and beings, toward that which is spoken in hushed whispers, would she pipe up with eyes a-sparkling. For it is within the unfathomable unknown that she sees a reflection of herself.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Gucia Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Gucia Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Gucia Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "gucia",
+      "ivorytower",
+      "huntersguild"
+    ]
+  },
+  {
+    "id": "case_lorin",
+    "name": "Lorin",
+    "faction": "River Constabulary",
+    "role": "Ispettore Capo",
+    "title_it": "Lorin (Ispettore Capo)",
+    "title_en": "Lorin (Chief Inspector)",
+    "quote_it": "Teniamo a bada questi monelli, così potremo goderci le vacanze in santa pace.",
+    "quote_en": "Let's keep those brats in check, and then we'll get to have our vacation in peace.",
+    "bio_it": "Un ispettore capo degno della vostra fiducia: un’anima buona, sempre in movimento Ldall’alba al tramonto. In gioventù si fece un nome per la potenza dei suoi pugni, ma ha poi appeso i guantoni al chiodo per impugnare una penna e dedicarsi a una pila di fascicoli che lo tengono impegnato per tutta la notte. Oggi, fiero nella sua divisa, si schiera contro la violenza; perché la giustizia e l'equità non dipendono certo dalla forza di un pugno.",
+    "bio_en": "A chief inspector worthy of your trust—a good soul who's always on his feet from dawn till dusk. Rose to some fame in his youth for the strength of his punches, but hung up his gloves for a pen and a stack of case files that'll keep him busy all night. Today, he takes a stance against violence as he stands proudly in uniform. For justice and fairness depend on more than how hard you can throw a punch.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Lorin Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Lorin Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Lorin Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "riverconstabulary",
+      "lorin"
+    ]
+  },
+  {
+    "id": "case_morgane",
+    "name": "Morgane",
+    "faction": "Hunter's Guild",
+    "role": "Guardiana delle Tombe",
+    "title_it": "Morgane (Guardiana delle Tombe)",
+    "title_en": "Morgane (Gravekeeper)",
+    "quote_it": "La verità non risiede né nel qui né nel presente. Possa tu trovare le tue risposte nel mondo della veglia/dei vivi --",
+    "quote_en": "The truth resides neither in the here nor the now. May you find your answers in the world of the waking.",
+    "bio_it": "\"Quella strega\", mentore del Cognito Sea (Mare di Cognito), custode del Pinchgate Cemetery (Cimitero di Pinchgate). Indichiamo il nero e dichiariamo: \"Questa è la morte\". Indichiamo il corvo e proclamiamo: \" La Grim Reaper (Triste Mietitrice) cavalca sul suo dorso\". Leviamo lo sguardo verso queste solenni parole: la sofferenza è la culla, la paura il letto caldo, il destino la tomba. Osserva con occhio gelido la vita, la morte. Cavaliere, prosegui oltre!",
+    "bio_en": "\"That witch\", mentor of the Cognito Sea, keeper of the Pinchgate Cemetery. We point to black and declare, \"This is death.\" We point to the crow and proclaim, \"The Grim Reaper rides upon its back.\" We look up at these lofty words: suffering is the cradle, fear the warm bed, fate the tomb. Cast a cold eye on life, on death. Horseman, pass by!",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Morgane Drip Marketing.webp",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Morgane Profile Art.webp",
+    "thumb": "_thumbs/Personaggi/Profile Art/Morgane Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Morgane Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Morgane Acquaintance Intel.webp"
+    ],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "huntersguild",
+      "morgane",
+      "pinchgatecemetery",
+      "cognitosea",
+      "grimreaper"
+    ]
+  },
+  {
+    "id": "case_red_rose",
+    "name": "Red Rose",
+    "faction": "Casa Reale & Nobiltà",
+    "role": "Ballerina",
+    "title_it": "Red Rose (Ballerina)",
+    "title_en": "Red Rose (Dancer)",
+    "quote_it": "Cala il sipario; ed eccomi giunta a te. Dopo una lunga separazione, quanto sarà breve il nostro incontro?",
+    "quote_en": "The curtain falls; thus have I come to thee. Long parted, how brief shall our meeting be?",
+    "bio_it": "Padrona della Midsummer Night's Ballroom (Sala da Ballo di Mezza Estate), è una ballerina che non si ferma mai. Cacciatrice e assassina. Una rosa cremisi che fiorisce in un terreno intriso di sangue; il suo splendore brilla attraverso un involucro irto di spine.\n\nEppure, un pallido chiarore lunare e nebbie venefiche la avvolgono, lasciando cicatrici nella sua stessa anima. Nonostante il nome che richiama il rosso, il destino le ha riservato una sorte oscura e crudele. Solo nell'amore o nella morte le sarà concesso il perdono.",
+    "bio_en": "Master of the Midsummer Night's Ballroom, she is a dancer who never stops. A hunter, and an assassin. A crimson rose that flourishes in blood-soaked soil, her brilliance shining through her thorny exterior. Yet wan moonlight and noxious mists pervade, enshrouding her, and scarring her very soul. Though red by name, the hand given to her by fate is dark and cruel. Only in love or in death shall she be granted forgiveness.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "Odia House Luna",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Red Rose Drip Marketing.webp",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Red Rose Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Red Rose Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Red Rose Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Red Rose Acquaintance Intel.webp"
+    ],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-09",
+    "tags": [
+      "redrose",
+      "royaltyandaristocracy",
+      "midsummernightsballroom"
+    ]
+  },
+  {
+    "id": "case_rex",
+    "name": "Rex",
+    "faction": "River Constabulary",
+    "role": "Sovrintendente",
+    "title_it": "Rex (Sovrintendente)",
+    "title_en": "Rex (Superintendent)",
+    "quote_it": "Chi fa rispettare la legge non deve mostrare alcuna clemenza, se vuole preservarne l'autorità.",
+    "quote_en": "Enforcers of the law must show no leniency to maintain its authority.",
+    "bio_it": "Un giovane sovrintendente, pronto a intervenire con prontezza nei momenti di crisi, che nutre una fede nell'ordine ai limiti del fanatismo. Giusto e sbagliato. Bianco e nero. La legge non ammette compromessi. Per farla rispettare, bisogna bandire ogni forma di pietà: ai suoi occhi, infatti, il male non conosce sfumature di grigio.",
+    "bio_en": "A young superintendent who is quick to step up in times of crisis, with a belief in order that borders on the fanatical. Right and wrong. Black and white. The law knows no compromise. To enforce the law, one must cast out all notions of mercy— For in his eyes, evil has no shades of grey.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Rex Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Rex Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Rex Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "_thumbs/Personaggi/Official Art/Rex Launch Celebration.jpg",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "",
+    "intel_imgs": [],
+    "official_art": "_multimedia/Personaggi/Official Art/Rex Launch Celebration.webp",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "rex",
+      "riverconstabulary"
+    ]
+  },
+  {
+    "id": "case_skink",
+    "name": "Skink",
+    "faction": "Crag Edgers",
+    "role": "La Lingua Melliflua",
+    "title_it": "Skink (La Lingua Melliflua)",
+    "title_en": "The Honeyed Tongue",
+    "quote_it": "Il mio nome è Skink, consulente dei Crag Edger. Sono specializzato nella mediazione di dispute interpersonali e... in altre faccende, decisamente meno nobili. Non vedo l'ora di lavorare con voi.",
+    "quote_en": "My name is Skink, consultant to the Crag Edgers. I specialise in mediating interpersonal disputes and... other, less savoury matters. I look forward to working with you.",
+    "bio_it": "\"Il mio nome è Skink, consulente dei Crag Edger. Sono specializzato nella mediazione di dispute interpersonali e... in altre faccende, decisamente meno nobili. Non vedo l'ora di lavorare con voi.\" --\n\nQuesto rettile, proveniente da una terra lontana, è approdato a Silvernia dopo essere sopravvissuto a un brutale massacro. Per sua fortuna, è riuscito a tenere le sue scaglie lucenti al riparo dalla luce solare, sfruttando le lunghe ombre di Middensea.\n\nCol passare del tempo, la benevolenza che un tempo gli scorreva nelle vene si è spenta. Ora vive tra creature a sangue caldo, servendosi di lame avvelenate e astuti stratagemmi per guadagnarsi da vivere.",
+    "bio_en": "\"My name is Skink, consultant to the Crag Edgers. I specialise in mediating interpersonal disputes and... other, less savoury matters. I look forward to working with you.\" --\n\nThis reptile from a distant land washed up in Silvernia after having survived a game of slaughter. He has mercifully managed to keep his gleaming scales out of the sunlight thanks to the long shadows in Middensea.\n\nOver time, the kindness that once ran in his blood cooled. Now, he lives among warm-blooded creatures, plying poisoned blades and cunning tricks to earn his keep.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Sking Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Skink Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Skink Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Skink Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Skink Acquaintance Intel.webp"
+    ],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "skink",
+      "cragedgers",
+      "middensea"
+    ]
+  },
+  {
+    "id": "case_susan",
+    "name": "Susan",
+    "faction": "UMI",
+    "role": "Messaggera",
+    "title_it": "Susan (Messaggera)",
+    "title_en": "Susan (Messenger)",
+    "quote_it": "Le lettere... trasmettono sentimenti. Se posso aiutare a... portare un po' di felicità... allora anch'io... ne provo.",
+    "quote_en": "Letters c—carry feelings. If I c—can help d—deliver happiness... that makes me happy, t—too.",
+    "bio_it": "«Le lettere... trasmettono sentimenti. Se posso aiutare a... portare un po' di felicità... allora anch'io... ne provo.» --\n\nUna messaggera silenziosa, un uccello meccanico che reca ordini. Fedele ai desideri altrui, capace di ricordare ogni strada e ogni vicolo, segue le direttive alla lettera; sia i suoi movimenti che il suo modo di parlare appaiono, per natura, alquanto meccanici. Eppure, le sue stesse parole non hanno più una meta, smarrite in anni di silenzio. Fluttua come un uccello sperduto, in balia dei venti. Senza rendersi conto che, spesso, la fortuna si trova a un breve volo di distanza dalla sventura in cui ci ritroviamo invischiati...",
+    "bio_en": "\"Letters c—carry feelings. If I c—can help d—deliver happiness... that makes me happy, t—too.\" --\n\nA silent messenger, a clockwork bird bearing commands. Faithful to the wishes of others, remembering every road and alleyway, she follows orders to the letter, both her movements and speech somewhat mechanical in nature. Yet her own words have nowhere left to go, lost in years of silence. She floats like a lost bird upon the winds. Unaware that fortune is often only a short flight away from the misfortune we find ourselves mired within...",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Susan Drip Marketing.jpg",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Susan Profile Art.jpg",
+    "thumb": "_thumbs/Personaggi/Profile Art/Susan Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Susan Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Susan Acquaintance Intel.webp"
+    ],
+    "official_art": "",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "susan",
+      "umi"
+    ]
+  },
+  {
+    "id": "case_tinsley",
+    "name": "Tinsley",
+    "faction": "Oz School of Metallurgy",
+    "role": "Studentessa modello",
+    "title_it": "Tinsley (Studentessa modello)",
+    "title_en": "Tinsley (Star Student)",
+    "quote_it": "Un progetto perfetto è solo una base di partenza. Ho ancora molta strada da fare prima di potermi definire una vera grande inventrice.",
+    "quote_en": "A perfect design is merely a foundation. I've a long way to go before I can call myself a truly great inventor.",
+    "bio_it": "Un genio, una ragazza adorabile, un'allieva modello; un'inventrice dal cuore vuoto. Mentre l'industria estrattiva continua a brontolare incessantemente, lei studia gli ingranaggi, li mette in moto, finendo per diventare, a sua volta, nient'altro che un altro ingranaggio nel meccanismo. I pionieri avanzano, e il grande boato del mondo si avvicina, giungendo da lontano. I progetti si srotolano, gli ingranaggi girano, e lei deve trovare un desiderio che possa dirsi veramente suo.",
+    "bio_en": "A genius, a darling, a model pupil; an inventor with an empty heart. As the mining industry rumbles on without end, she studies the gears, sets them turning, and is herself no more than another cog in the machine. The pioneers forge ahead, and the world's great rumbling draws nearer from afar. The blueprints unfurl, the gears turn, and she must seek out a desire she can call her own.",
+    "has_hidden": false,
+    "hidden_title_it": "",
+    "hidden_title_en": "",
+    "hidden_story_it": "",
+    "hidden_story_en": "",
+    "creator_notes_it": "Non gli piace il controllo che ha la UMI",
+    "creator_notes_en": "",
+    "drip_img": "_multimedia/Personaggi/Drip Marketing/Tinsley Drip Marketing.webp",
+    "profile_img": "_multimedia/Personaggi/Profile Art/Tinsley Profile Art.webp",
+    "thumb": "_thumbs/Personaggi/Profile Art/Tinsley Profile Art.jpg",
+    "thumb_hidden": "",
+    "thumb_official": "_thumbs/Personaggi/Official Art/Tinsley Launch Celebration.jpg",
+    "hidden_img": "",
+    "hidden_imgs": [],
+    "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Tinsley Acquaintance Intel.webp",
+    "intel_imgs": [
+      "_multimedia/Personaggi/Acquaintance Intel/Tinsley Acquaintance Intel.webp"
+    ],
+    "official_art": "_multimedia/Personaggi/Official Art/Tinsley Launch Celebration.webp",
+    "trailer_url": "",
+    "extra_videos": [],
+    "x_url": "",
+    "x_post_url": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "ozschoolofmetallurgy",
+      "tinsley"
+    ]
+  }
+];
+
+const DEFAULT_DISPATCHES = [
+  {
+    "id": "disp_13",
+    "title": "Silver Palace launch celebration",
+    "type": "Annuncio Ufficiale",
+    "date": "2026-12-20",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-12-20",
+    "images": [
+      "_multimedia/Personaggi/Official Art/Ashley Launch Celebration.webp",
+      "_multimedia/Personaggi/Official Art/Gratia Launch Celeb.webp",
+      "_multimedia/Personaggi/Official Art/Rex Launch Celebration.webp",
+      "_multimedia/Personaggi/Official Art/Tinsley Launch Celebration.webp"
+    ],
+    "cover_img": "_multimedia/Personaggi/Official Art/Ashley Launch Celebration.webp",
+    "thumb": "_thumbs/Personaggi/Official Art/Ashley Launch Celebration.jpg",
+    "link": "",
+    "tags": [
+      "ashley",
+      "gratia",
+      "rex"
+    ]
+  },
+  {
+    "id": "disp_15",
+    "title": "Sticker Collection",
+    "type": "Extra Multimediali",
+    "date": "2026-12-20",
+    "desc_en": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1\n\nSticker Pack Vol. 3",
+    "desc_it": "",
+    "changed_at": "2026-12-20",
+    "images": [],
+    "cover_img": "",
+    "thumb": "",
+    "link": "https://x.com/SilverPalace_EN/status/2100057090899558681",
+    "tags": []
+  },
+  {
+    "id": "disp_21",
+    "title": "The Opening of a Fairy Tale Lore Trailer",
+    "type": "Lore Trailer",
+    "date": "2026-12-18",
+    "desc_en": "The printed word, like ivy, creeps across the withered pages. A blackbird alights upon the window lattice, whispering the ending, ever unchanged. Until, at last, those very words find their way into your song. In the fathomless depths of night, only silver and blood murmur to one another: \"The fable shall, in time, be fulfilled.\"",
+    "desc_it": "La parola stampata, come l'edera, striscia sulle pagine ingiallite. Un merlo si posa sull'intelaiatura della finestra e sussurra il finale, che resta immutato. Finché, infine, quelle stesse parole non trovano la via per entrare nel tuo canto. Nell'abisso insondabile della notte, solo l'argento e il sangue si sussurrano a vicenda: \"La favola, col tempo, si compirà\".",
+    "changed_at": "2026-12-18",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/0f81JRlfDEg/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/0f81JRlfDEg/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=0f81JRlfDEg",
+    "tags": [
+      "cinderella",
+      "raven",
+      "detective",
+      "sleepingbeauty",
+      "peterpan",
+      "thehappyprince",
+      "snowwhite",
+      "beautyandthebeast",
+      "littleredridinghood",
+      "thelittlemermaid",
+      "loop",
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_27",
+    "title": "The Golden Age of Detectives",
+    "type": "Trailer Ufficiale",
+    "date": "2026-12-18",
+    "desc_en": "In the third year of Queen Feliana’s reign, the detective returns. Silvernia straddles the crossroads of splendor and decay, where reality blurs with fables. Through diplomacy, deduction, instinct, and steel—trace the origin of that fatal shot. Your choice will carve not just your destiny... but the fate of many.",
+    "desc_it": "Nel terzo anno del regno della regina Feliana, il detective fa ritorno. Silvernia si trova al crocevia tra splendore e decadenza, un luogo in cui la realtà si confonde con la favola. Affidandoti alla diplomazia, alla deduzione, all'istinto e all'acciaio, risali all'origine di quel colpo fatale. Le tue scelte non determineranno soltanto il tuo destino... ma anche quello di molti altri.",
+    "changed_at": "2026-12-18",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/ELC4r7fbKEQ/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/ELC4r7fbKEQ/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=ELC4r7fbKEQ",
+    "tags": [
+      "queenfeliana",
+      "queen",
+      "detective",
+      "fables",
+      "fate",
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_1",
+    "title": "Patch 1.0",
+    "type": "Calendario Eventi",
+    "date": "2026-12-12",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-12-12",
+    "images": [
+      "_multimedia/Calendario Eventi/Patch 1.0.webp",
+      "_multimedia/Calendario Eventi/Patch 1.0 p2.webp"
+    ],
+    "cover_img": "_multimedia/Calendario Eventi/Patch 1.0.webp",
+    "thumb": "_thumbs/Calendario Eventi/Patch 1.0.jpg",
+    "link": "",
+    "tags": []
+  },
+  {
+    "id": "disp_18",
+    "title": "Detective Field Manual 2",
+    "type": "Game Guide",
+    "date": "2026-12-12",
+    "desc_en": "Detective's Field Manual II The investigation continues, bringing new challenges to your judgement in the heat of battle and your ability to work alongside your partners. Read your enemies' attacks, choose the right response and make the most of each partner's strengths. Adapt to the changing tide of battle and seize every opportunity to gain the upper hand.",
+    "desc_it": "",
+    "changed_at": "2026-12-12",
+    "images": [
+      "_multimedia/Personaggi/Official Art/Detective Field Manual 2.webp"
+    ],
+    "cover_img": "_multimedia/Personaggi/Official Art/Detective Field Manual 2.webp",
+    "thumb": "_thumbs/Personaggi/Official Art/Detective Field Manual 2.jpg",
+    "link": "https://silverpalace.elementagames.com/en-us/newsDetail?id=236",
+    "tags": [
+      "gameguides"
+    ]
+  },
+  {
+    "id": "disp_19",
+    "title": "Detective Field Manual",
+    "type": "Game Guide",
+    "date": "2026-12-12",
+    "desc_en": "Danger is never far away when pursuing the truth. Learn to recognise enemy weaknesses, master your own combat style, know when to switch between offence and defence, and coordinate closely with your partner. Proper preparation before an encounter is key to facing the challenges of any investigation with confidence.",
+    "desc_it": "",
+    "changed_at": "2026-12-12",
+    "images": [
+      "_multimedia/Personaggi/Official Art/Detective Field Manual.webp"
+    ],
+    "cover_img": "_multimedia/Personaggi/Official Art/Detective Field Manual.webp",
+    "thumb": "_thumbs/Personaggi/Official Art/Detective Field Manual.jpg",
+    "link": "https://silverpalace.elementagames.com/en-us/newsDetail?id=220",
+    "tags": [
+      "gameguides"
+    ]
+  },
+  {
+    "id": "disp_14",
+    "title": "Silverium Pegasus Nightstride Demo",
+    "type": "Extra Multimediali",
+    "date": "2026-12-11",
+    "desc_en": "Inspired by the Argent Strand swirling across the night sky, this Silverium Pegasus marries beauty with utility: starlight flows through its body, yet it passes through the darkness all but unseen. A silent shadow in the dead of night, a messenger galloping towards the dawn.",
+    "desc_it": "Ispirato alla Scia d'Argento che serpeggia nel cielo notturno, questo Pegaso di Silverium coniuga bellezza e utilità: la luce delle stelle scorre attraverso il suo corpo, eppure egli attraversa l'oscurità restando quasi invisibile. Un'ombra silenziosa nel cuore della notte, un messaggero che galoppa verso l'alba.",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/-we0_Pa-39o/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/-we0_Pa-39o/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=-we0_Pa-39o",
+    "tags": [
+      "pegasus"
+    ]
+  },
+  {
+    "id": "disp_20",
+    "title": "Secret Trailer",
+    "type": "Lore Trailer",
+    "date": "2026-12-11",
+    "desc_en": "Nella Live 1.0 era nascosto un sito web segreto con un indovinello da risolvere, prendendo riferimento da \"The Gold Bug\" di Edgar Allan Poe.\n\nhttps://silverpalace.elementagames.com/special/achallengefromthegoldbug/\n\nLa traduzione del codice è: the golden age of detectives is about to begin stay tuned",
+    "desc_it": "",
+    "changed_at": "2026-12-11",
+    "images": [
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-3.webp",
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-1.webp",
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-2.webp",
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-4.webp",
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-5.webp"
+    ],
+    "cover_img": "_multimedia/Trailers/Secret Trailer/Secret Trailer-3.webp",
+    "thumb": "_thumbs/Trailers/Secret Trailer/Secret Trailer-3.jpg",
+    "link": "https://www.youtube.com/watch?v=AqvVUfi-YPs",
+    "tags": [
+      "edgarallanpoe",
+      "thegoldbug",
+      "detective",
+      "fables",
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_22",
+    "title": "Version 1.0 Trailer - Burned to Cinders",
+    "type": "Trailer Ufficiale",
+    "date": "2026-12-11",
+    "desc_en": "The city is a furnace, its fires fed by desire. Silver flows above the vaulted heavens; beneath the ashes, flames lie hidden. And the long night is hollow unto itself. Who shall be transformed? Who shall endure, undying? Find the answer, Detective, ere all is consumed by fire.",
+    "desc_it": "La città è una fornace, i suoi fuochi alimentati dal desiderio. L'argento scorre sopra le volte del cielo; sotto la cenere si nascondono le fiamme. E la lunga notte è vuota in se stessa. Chi sarà trasformato? Chi resisterà, immortale? Trova la risposta, detective, prima che tutto venga consumato dal fuoco.",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/Io-wGafft84/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/Io-wGafft84/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=Io-wGafft84",
+    "tags": [
+      "silver",
+      "detective",
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_23",
+    "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
+    "type": "Trailer Ufficiale",
+    "date": "2026-12-11",
+    "desc_en": "The curtain rises on a pageant of human nature laid bare. Some mask their sins upon the dance floor, while others reconstruct truth from ruin and bone. An unseen author has inscribed fate's first stroke. When the final act dissolves into silence, the crowd disperses, twilight descends, and the ravens fly homeward once more. Tell me, Detective, what answer do you hope to find?",
+    "desc_it": "Si alza il sipario su uno spettacolo in cui la natura umana viene messa a nudo.\nC’è chi cela i propri peccati sulla pista da ballo, e chi invece ricostruisce la verità partendo da rovine e ossa.\n\nUn autore invisibile ha tracciato il primo segno del destino. Quando l’atto finale svanisce nel silenzio, la folla si disperde, cala il crepuscolo e i corvi tornano, ancora una volta, verso casa. Dimmi, detective: quale risposta speri di trovare?",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/ofTnT5Bk1_Y/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/ofTnT5Bk1_Y/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=ofTnT5Bk1_Y",
+    "tags": [
+      "redrose",
+      "detective",
+      "eternalsummer",
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_24",
+    "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
+    "type": "Trailer Ufficiale",
+    "date": "2026-12-11",
+    "desc_en": "When gravity turns, so too does the tide of offence and defence. Human relations are like Silverium, ever flowing, ever changing... Yesterday's foe may well be today's friend. And, naturally, today's friend may become tomorrow's foe.",
+    "desc_it": "Quando la gravità muta, muta anche la dinamica tra attacco e difesa.\nLe relazioni umane sono come il Silverium: in costante flusso, in continuo mutamento...\nIl nemico di ieri potrebbe benissimo essere l'amico di oggi.\nE, naturalmente, l'amico di oggi potrebbe diventare il nemico di domani.",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/5kn2PqGuhY4/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/5kn2PqGuhY4/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=5kn2PqGuhY4",
+    "tags": [
+      "silverium",
+      "detective",
+      "redrose",
+      "bentham",
+      "reactor",
+      "stats",
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_25",
+    "title": "Monotype Beta Test Trailer",
+    "type": "Trailer Ufficiale",
+    "date": "2026-12-11",
+    "desc_en": "Ashen words upon the wall, in misfortune's wake lies revelation. \"Tis some visitor tapping at your chamber door.\" Only this and nothing more.",
+    "desc_it": "Parole color cenere sulla parete; sulla scia della sventura giunge una rivelazione.\n«È un visitatore che bussa alla porta della tua stanza.»\nSolo questo, e nulla più.",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/H_mgS0oQQM0/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/H_mgS0oQQM0/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=H_mgS0oQQM0",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_26",
+    "title": "TGA 2026 Special Trailer - Through the Flames",
+    "type": "Trailer Ufficiale",
+    "date": "2026-12-11",
+    "desc_en": "If you are fated to die unheard, if the price be naught but your very self. Then with what face shall you go forth? Burn, then. From this long and dreadful waking— Walk into the fire, into the dream, into the very end of night. Reset the board, nevermore.",
+    "desc_it": "Se il tuo destino è morire senza che nessuno ti ascolti, se il prezzo da pagare è nientemeno che te stesso... allora, con quale volto ti presenterai? Brucia, dunque. Da questo lungo e terribile risveglio, inoltrati nel fuoco, nel sogno, fin nel profondo della notte. Azzera la scacchiera, per non tornare mai più.",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/ccTIbxJbzlE/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/ccTIbxJbzlE/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=ccTIbxJbzlE",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_28",
+    "title": "gamescom 2026 Special Trailer - The Price of Truth",
+    "type": "Trailer Ufficiale",
+    "date": "2026-12-11",
+    "desc_en": "Emotion is but greed given a name, an obsession we cannot escape. Wealth, fame, or perhaps a relentless pursuit of truth and the regrets that haunt us... Are you ready to place your soul upon the scales, and pay the price for the answer buried within?",
+    "desc_it": "L'emozione non è altro che avidità a cui è stato dato un nome, un'ossessione da cui non possiamo sfuggire. Ricchezza, fama, o magari l'incessante ricerca della verità, insieme ai rimpianti che ci perseguitano... Sei pronto a porre la tua anima sulla bilancia e a pagare il prezzo per la risposta che vi giace sepolta?",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/hDHFxsh02aE/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/hDHFxsh02aE/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=hDHFxsh02aE",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_29",
+    "title": "Cynthia Trailer Link",
+    "type": "Character Trailer",
+    "date": "2026-12-11",
+    "desc_en": "A doll's house fashioned from a hundred measures of gold; its young scion has yet to understand that power takes the form of a tightening noose. A hundred keys grant passage to infinite spectacle and privilege. With her head held high and her hands on her hips, she leads a steadfast company of loyal knights. A game within a mirror, a dream within a cage. The Goldbud journeys forth unto the moonlit court.",
+    "desc_it": "Una casa delle bambole forgiata con cento misure d’oro; la sua giovane erede deve ancora comprendere che il potere assume le sembianze di un cappio che si stringe. Cento chiavi aprono il varco verso uno spettacolo e un privilegio infiniti. A testa alta e con le mani sui fianchi, ella guida una schiera incrollabile di cavalieri fedeli. Un gioco dentro uno specchio, un sogno dentro una gabbia. Il Germoglio d’Oro muove verso la corte baciata dal chiarore lunare.",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/ZcDBkBs7J6g/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/ZcDBkBs7J6g/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=ZcDBkBs7J6g",
+    "tags": [
+      "cynthia",
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_30",
+    "title": "Gratia Trailer Descrizione e Link",
+    "type": "Character Trailer",
+    "date": "2026-12-11",
+    "desc_en": "What manner of knight deserves to be praised? The bunny knight's ears drooped, as she racked her brains for an answer. Guided by a sage, she ventured forth tentatively, searching step by step. Until... a piercing shriek rang out above the city, and a storm descended without warning. With no time to ponder, she spurred her steed skywards and charged forth, sword in hand. Once again, through her actions and by following her heart, Gratia had found her answer.",
+    "desc_it": "Che sorta di cavaliere merita di essere lodato? Le orecchie della cavaliere-coniglio si abbassarono, mentre si scervellava alla ricerca di una risposta. Guidata da un saggio, si avventurò con cautela, procedendo passo dopo passo. Finché... un grido lacerante risuonò sopra la città e, senza alcun preavviso, si scatenò una tempesta. Senza tempo per riflettere, spronò il suo destriero verso il cielo e si lanciò in avanti, spada in pugno. Ancora una volta, attraverso le sue azioni e seguendo il proprio cuore, Gratia aveva trovato la risposta.",
+    "changed_at": "2026-12-11",
+    "images": [],
+    "cover_img": "https://i.ytimg.com/vi/HdbINn5ciIs/hqdefault.jpg",
+    "thumb": "https://i.ytimg.com/vi/HdbINn5ciIs/hqdefault.jpg",
+    "link": "https://www.youtube.com/watch?v=HdbINn5ciIs",
+    "tags": [
+      "gratia",
+      "trailer"
+    ]
+  },
+  {
+    "id": "disp_4",
+    "title": "Annuncio Live 1.0",
+    "type": "Annuncio Ufficiale",
+    "date": "2026-12-09",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-12-09",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Release Countdown/Annuncio Live 1.0.webp"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Release Countdown/Annuncio Live 1.0.webp",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Release Countdown/Annuncio Live 1.0.jpg",
+    "link": "",
+    "tags": []
+  },
+  {
+    "id": "disp_8",
+    "title": "Official Launch Special Preview",
+    "type": "Annuncio Ufficiale",
+    "date": "2026-11-29",
+    "desc_en": "Silver Palace Official Launch Special Preview | Livestream Announcement",
+    "desc_it": "",
+    "changed_at": "2026-11-29",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Official Launch Special Preview.webp"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Official Launch Special Preview.webp",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Official Launch Special Preview.jpg",
+    "link": "",
+    "tags": []
+  },
+  {
+    "id": "disp_10",
+    "title": "Gamescom 2026",
+    "type": "Live Event Internazionale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Gamescom 2026.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Gamescom 2026.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Gamescom 2026.jpg",
+    "link": "",
+    "tags": []
+  },
+  {
+    "id": "disp_11",
+    "title": "Japan EXPO 2026",
+    "type": "Live Event Internazionale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Japan EXPO 2026.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Japan EXPO 2026.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Japan EXPO 2026.jpg",
+    "link": "",
+    "tags": []
+  },
+  {
+    "id": "disp_12",
+    "title": "Thailand Gameshow 2026",
+    "type": "Live Event Internazionale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Thailand Gameshow 2026.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Thailand Gameshow 2026.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Thailand Gameshow 2026.jpg",
+    "link": "",
+    "tags": [
+      "detective"
+    ]
+  },
+  {
+    "id": "disp_16",
+    "title": "April Fools 2026",
+    "type": "Evento Festività",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Festività/April Fool Alf.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Festività/April Fool Alf.jpg",
+    "thumb": "_thumbs/Post Ufficiali Festività/April Fool Alf.jpg",
+    "link": "",
+    "tags": [
+      "alf"
+    ]
+  },
+  {
+    "id": "disp_17",
+    "title": "Halloween 2026",
+    "type": "Evento Festività",
+    "date": "2026-11-17",
+    "desc_en": "A Night When Magic Lingers Her skirt swirls into a ring of magic, her heartbeat murmuring an incantation. \"Detective, do you think my new dress suits me?\" Spurning the illusory ball, the witch for the night takes matters into her own hands, finding a new purpose for a pumpkin. \"This one's me.\" A little round face. \"And the biggest one is the Detective.\" The most extraordinary eyes. Her pointed hat sits at a jaunty angle, and her knack for mischief quietly takes root. \"Even if you hand over your sweets, don't think you can get rid of me that easily.\"",
+    "desc_it": "Una notte in cui aleggia la magia. La sua gonna vortica formando un cerchio incantato, mentre il battito del suo cuore mormora un incantesimo. \"Detective, pensi che questo nuovo vestito mi stia bene?\" Ignorando il ballo illusorio, la strega per una notte prende in mano la situazione, trovando un nuovo scopo per una zucca. \"Questa sono io.\" Un visino tondo. \"E quella più grande è il Detective.\" Occhi straordinari. Il cappello a punta è inclinato con aria sbarazzina, e la sua propensione per i dispetti inizia a farsi strada. \"Anche se mi dai i tuoi dolciumi, non credere di poterti liberare di me così facilmente.\"",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Festività/Halloween 2026.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Festività/Halloween 2026.jpg",
+    "thumb": "_thumbs/Post Ufficiali Festività/Halloween 2026.jpg",
+    "link": "",
+    "tags": [
+      "halloween"
+    ]
+  },
+  {
+    "id": "disp_2",
+    "title": "20 Milioni Pre Reg ART",
+    "type": "Annuncio Ufficiale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/20 Milioni Pre REG.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/20 Milioni Pre REG.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/20 Milioni Pre REG.jpg",
+    "link": "",
+    "tags": [
+      "cynthia"
+    ]
+  },
+  {
+    "id": "disp_3",
+    "title": "4 Milioni PRE REG",
+    "type": "Annuncio Ufficiale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/4 Milioni PRE REG.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/4 Milioni PRE REG.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/4 Milioni PRE REG.jpg",
+    "link": "",
+    "tags": []
+  },
+  {
+    "id": "disp_5",
+    "title": "Beta Test End",
+    "type": "Annuncio Ufficiale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Beta Test End.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Beta Test End.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Beta Test End.jpg",
+    "link": "",
+    "tags": [
+      "redrose"
+    ]
+  },
+  {
+    "id": "disp_6",
+    "title": "Beta Test Recruitment",
+    "type": "Annuncio Ufficiale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Beta Test Artwork.jpg",
+      "_multimedia/Post Ufficiali Eventi/Beta Test Artwork Clean.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Beta Test Artwork.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Beta Test Artwork.jpg",
+    "link": "",
+    "tags": [
+      "detective"
+    ]
+  },
+  {
+    "id": "disp_7",
+    "title": "Global Pre Registration",
+    "type": "Annuncio Ufficiale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Global Pre Reg Art.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Global Pre Reg Art.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Global Pre Reg Art.jpg",
+    "link": "",
+    "tags": []
+  },
+  {
+    "id": "disp_9",
+    "title": "Anime EXPO 2026",
+    "type": "Live Event Internazionale",
+    "date": "2026-11-17",
+    "desc_en": "",
+    "desc_it": "",
+    "changed_at": "2026-11-17",
+    "images": [
+      "_multimedia/Post Ufficiali Eventi/Anime EXPO 2026.jpg"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Eventi/Anime EXPO 2026.jpg",
+    "thumb": "_thumbs/Post Ufficiali Eventi/Anime EXPO 2026.jpg",
+    "link": "",
+    "tags": []
+  }
+];
+
+const DEFAULT_FACTIONS = [
+  {
+    "name": "Crag Edgers",
+    "alias": "",
+    "desc_it": "",
+    "desc_en": "",
+    "images": [],
+    "banner": "",
+    "thumb": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "cragedgers"
+    ]
+  },
+  {
+    "name": "Hunter's Guild",
+    "alias": "",
+    "desc_it": "",
+    "desc_en": "",
+    "images": [],
+    "banner": "",
+    "thumb": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "huntersguild"
+    ]
+  },
+  {
+    "name": "MISS",
+    "alias": "Maid Institute Society and Services",
+    "desc_it": "",
+    "desc_en": "Maid Institute Society and Services",
+    "images": [],
+    "banner": "",
+    "thumb": "",
+    "changed_at": "2026-11-21",
+    "tags": [
+      "miss"
+    ]
+  },
+  {
+    "name": "Oz School of Metallurgy",
+    "alias": "",
+    "desc_it": "La Scuola di Metallurgia di Oz vanta una storia lunga e ricca di vicende; fu fondata durante il regno della Regina Mary. La leggenda narra che quattro filosofi, ciascuno portatore di ideali differenti, abbiano dato vita a quattro distinti collegi, i quali, col tempo, si sono uniti per formare la scuola così come la conosciamo oggi.\n\nL'istituto è specializzato nello studio del Silverium e ha formato numerosi e straordinari \"sintonizzatori d'argento\" (Silvertuner). Gli studenti volgono lo sguardo altrove, con gli occhi colmi di una meraviglia giovanile, mentre il mondo che li circonda e il loro stesso io devono ancora prendere forma. Rivolgono un'occhiata fugace a quel mistero che chiamiamo \"futuro\": quale sorta di individuo emergerà, alla fine, dall'interno dell'alambicco?",
+    "desc_en": "With a long and storied history, the Oz School of Metallurgy was founded during the reign of Queen Mary. Legend has it that four philosophers, each with differing ideals, established four separate colleges, which eventually came together to form the school as we know it today. The school specialises in the study of Silverium, nurturing many exceptional Silvertuners. The students look up, their eyes filled with youthful wonder, their surroundings and inner selves yet to take shape. They cast a fleeting glance towards the mystery known as the \"future\"—what manner of self shall emerge from within the flask?",
+    "images": [
+      "_multimedia/Fazioni/Oz School of Metallurgy Art.webp"
+    ],
+    "banner": "_multimedia/Fazioni/Oz School of Metallurgy Art.webp",
+    "thumb": "_thumbs/Fazioni/Oz School of Metallurgy Art.jpg",
+    "changed_at": "2026-12-19",
+    "tags": [
+      "ozschoolofmetallurgy"
+    ]
+  },
+  {
+    "name": "PURISTS",
+    "alias": "",
+    "desc_it": "",
+    "desc_en": "Assassinio di Auguria",
+    "images": [],
+    "banner": "",
+    "thumb": "",
+    "changed_at": "2026-12-15",
+    "tags": [
+      "purists"
+    ]
+  },
+  {
+    "name": "River Constabulary",
+    "alias": "Polizia Fluviale di Silvernia",
+    "desc_it": "Un filo della storia | River Constabulary (Polizia Fluviale)\n\nUn corpo di pubblica sicurezza istituito dalla Marina, per volere della Corona e finanziato dall' United Mining Industry (UMI) I suoi agenti operano all'interno di un vecchio edificio — abbandonato dopo il trasferimento della Marina in sedi più moderne — e si impegnano a fondo per mantenere l'ordine a Silvernia. Nonostante i loro sforzi, sono privi di reale autorità e vengono costantemente ostacolati dagli interessi dei ricchi e dei potenti; ciò porta persino la gente comune a dubitare delle loro capacità. Il fascio di una torcia non illumina mai molto lontano: una verità che gli agenti di pattuglia notturna conoscono fin troppo bene.",
+    "desc_en": "A Thread of the Story | River Constabulary\n\nA law enforcement agency established by the Navy, at the behest of the Crown, and funded by the United Mining Industry. Its constables operate out of an old office building—vacated when the Navy moved to newer premises—working hard to keep the peace in Silvernia. Despite their efforts, they lack authority and are hampered at every turn by the interests of the rich and powerful, leaving even the common folk to doubt their capabilities. The beam of a flashlight barely reaches far, a truth that night patrol constables know all too well.",
+    "images": [
+      "_multimedia/Fazioni/River Constabulary Art.jpg",
+      "_multimedia/Fazioni/Loghi Fazioni/Logo River Constabulary.webp"
+    ],
+    "banner": "_multimedia/Fazioni/River Constabulary Art.jpg",
+    "thumb": "_thumbs/Fazioni/River Constabulary Art.jpg",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "riverconstabulary"
+    ]
+  },
+  {
+    "name": "Casa Reale & Nobiltà",
+    "alias": "",
+    "desc_it": "",
+    "desc_en": "",
+    "images": [],
+    "banner": "",
+    "thumb": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "royaltyandaristocracy"
+    ]
+  },
+  {
+    "name": "S.T.A.T.S.",
+    "alias": "Surveillance, Tracking and Troubleshooting Services",
+    "desc_it": "L'ufficio S.T.A.T.S. in Morgue Street è il luogo in cui risiede il Detective. Dopo un grave incidente, la sede è rimasta sigillata per tre anni, ma ora ha riaperto i battenti. I collaboratori del Detective vi fanno spesso visita: si riuniscono, lavorano in sinergia e custodiscono gelosamente i segreti che portano dentro di sé – una verità soffocata da cospirazioni, un corpo segnato fin dalla nascita, una cicatrice da tenere nascosta, identità ancora sfumate e indefinite... Indagare sui casi significa svelare le anime celate. Ciò che emerge attraverso le parole non è che la punta dell'iceberg.",
+    "desc_en": "A Thread of the Story | S.T.A.T.S.\n\nThe S.T.A.T.S. office on Morgue Street is where the Detective lives. It was sealed off for three years after a major incident, but the establishment has been reopened for business. The Detective's partners often pay a visit to this place. They gather, collaborate, and carefully guard the secrets they carry within: a truth smothered by conspiracies, a body marked since birth, a scar not to be disclosed, and selves still blurred and undefined... To investigate cases is to unveil the hidden souls. What surfaces in words is but the tip of the iceberg.",
+    "images": [
+      "_multimedia/Fazioni/Stats Faction Art.jpg",
+      "_multimedia/Fazioni/Loghi Fazioni/Logo STATS.webp",
+      "_multimedia/Fazioni/Sedi e Location/Sede STATS.webp"
+    ],
+    "banner": "_multimedia/Fazioni/Stats Faction Art.jpg",
+    "thumb": "_thumbs/Fazioni/Stats Faction Art.jpg",
+    "changed_at": "2026-11-17",
+    "tags": [
+      "stats"
+    ]
+  },
+  {
+    "name": "UMI",
+    "alias": "United Mining Industry",
+    "desc_it": "",
+    "desc_en": "United Mining Industry",
+    "images": [],
+    "banner": "",
+    "thumb": "",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "umi"
+    ]
+  },
+  {
+    "name": "House Luna",
+    "alias": "La Casata Reale di Silvernia",
+    "desc_it": "Casata nobiliare e dinastia reale di Silvernia.",
+    "desc_en": "Royal house of Silvernia.",
+    "banner": "",
+    "thumb": "",
+    "tags": [
+      "houseluna"
+    ],
+    "derived": true,
+    "changed_at": "2026-12-18"
+  },
+  {
+    "name": "Fableborne",
+    "alias": "Popolo delle Favole",
+    "desc_it": "Fazione citata negli atti dei personaggi Fableborne.",
+    "desc_en": "Faction referenced in Fableborne character records.",
+    "banner": "",
+    "thumb": "",
+    "tags": [
+      "fableborne"
+    ],
+    "derived": true,
+    "changed_at": "2026-12-18"
+  },
+  {
+    "name": "Ivory Tower",
+    "alias": "La Torre d’Avorio",
+    "desc_it": "Accademia e circolo di studiosi di Silvernia.",
+    "desc_en": "Academy and scholars circle of Silvernia.",
+    "banner": "",
+    "thumb": "",
+    "tags": [
+      "ivorytower"
+    ],
+    "derived": true,
+    "changed_at": "2026-12-18"
+  }
+];
+
+const DEFAULT_LEXICON = [
+  {
+    "term": "Middensea",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-18",
+    "source_file": "Mappe/Middensea/Middensea.md"
+  },
+  {
+    "term": "Shadow's End",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Middensea/Shadow's End.md"
+  },
+  {
+    "term": "Bridgehead",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Area di Silvernia dove si trova il rifugio di Evan King e dove Ashley aveva eliminato qualcuno prima di incontrare Red Rose.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead.md"
+  },
+  {
+    "term": "Evermore",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Dirigibile costruito dall'UMI per celebrare eventi importanti.\n\nIn Questo evento viene consegnato un nuovo modello di Reactor fatto da UMI e Royalty and Aristocracy al detective per premiarli delle loro imprese\n\nIl reactor della Evermore viene corrotto da un entità fatta di Silverium, evento che porta all'Assassinio di Auguria e la morte del fratello sorella del Detective",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797326954328.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797326958864.webp",
+      "_multimedia/Avvenimenti/Assassinio di Auguria/Evermore-1797328483554.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327165630.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327185250.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327095392.webp"
+    ],
+    "image": "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
+    "thumb": "_thumbs/Mappe/Evermore/Evermore-1797326935575.jpg",
+    "changed_at": "2026-12-18",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore.md"
+  },
+  {
+    "term": "Crematorium",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Area industriale nella periferia di Gravelkin (nota anche come The Incinerator's Abyss), destinazione del treno carico dei corpi delle operaie della United Vermentum Works e luogo centrale del Cinderella Case.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Crematorium.md"
+  },
+  {
+    "term": "The Incinerator's Abyss",
+    "category": "Mappe & Ambientazione",
+    "def_it": "L'abisso dell'inceneritore\nLe strutture sotterranee dell'inceneritore, situato in periferia, sono collegate alla rete fognaria dell'impianto di fusione. Anni di abbandono hanno ridotto ogni cosa sull'orlo del crollo. Fanghi metallici scorrono in cicli infiniti di raffreddamento e riaccensione. Da qualche parte, lontano da sguardi indiscreti, un fiume silenzioso erompe con furia bruciante, rispecchiando la verità che viene a galla. \"Questa è la notte... in cui tutto finisce.\"",
+    "def_en": "Footnotes // The Incinerator's Abyss\n\nThe underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
+    "images": [
+      "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg"
+    ],
+    "image": "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg",
+    "thumb": "_thumbs/Mappe/Silvernia/Incinerator Abyss.jpg",
+    "changed_at": "2026-12-20",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes.md"
+  },
+  {
+    "term": "Gravelkin",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto a valle lungo il fiume che scorre verso il nord di High Peers\nche viene ancora usato come mezzo di trasporto da molti.\n\nRispetto ad High Peers, Gravelkin si trova più a valle rispetto alle fabbriche, che la inquinano in misura notevole.",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/Gravelkin/Gravelkin Live 1.webp",
+      "_multimedia/Mappe/Gravelkin/Gravelkin Live 2.webp",
+      "_multimedia/Mappe/Gravelkin/Gravelkin Live 3.webp",
+      "_multimedia/Mappe/Gravelkin/Gravelkin Live 4.webp"
+    ],
+    "image": "_multimedia/Mappe/Gravelkin/Gravelkin Live 1.webp",
+    "thumb": "_thumbs/Mappe/Gravelkin/Gravelkin Live 1.jpg",
+    "changed_at": "2026-12-18",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Gravelkin.md"
+  },
+  {
+    "term": "Greenhouse",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Serra situata vicino all'ufficio del Detective, dove lavora Bryony e dove appare una versione adulta del protagonista.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse.md"
+  },
+  {
+    "term": "Botique",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Botique.md"
+  },
+  {
+    "term": "High Peers & Spinotrode",
+    "category": "Mappe & Ambientazione",
+    "def_it": "High Peers. Il gioiello più prezioso di Silvernia: un luogo splendente, tranquillo e prospero. A dominare il distretto si ergono le Spinotrode — particolari reattori dalla sommità conica che trasformano il Silverium in energia elettrica. Esse costituiscono la spina dorsale dell'infrastruttura elettrica della città e sono le artefici delle sue meraviglie moderne. È qui che gli abitanti si dedicano a festeggiamenti e piaceri lussuosi, chiudendo deliberatamente un occhio sulla presenza di non umani che si celano tra loro. High Peers non è priva di ombre, ma il giorno in cui le sue torri dorate crolleranno non è ancora giunto... per ora.",
+    "def_en": "Footnotes // High Peers & Spinotrode\n\nHigh Peers. The gleaming, tranquil, and prosperous crowning jewel of Silvernia. Dominating the district stand the Spinotrodes—a type of cone-tipped reactor that convert Silverium into electricity. They are the spinal column of the city's electrical infrastructure and the architects of its modern marvels. This is the place where residents host celebrations and indulge in luxuries while turning a blind eye to the non-humans disguised among them. High Peers is not without its shadows, but the day when the gilded towers fall hasn't arrived... yet.",
+    "images": [
+      "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg"
+    ],
+    "image": "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
+    "thumb": "_thumbs/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Footnotes.md"
+  },
+  {
+    "term": "Gourmet Market",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "BENVENUTI AL GOURMET MARKET\n\nDalle sfrigolanti prelibatezze di strada alle più raffinate delizie culinarie, ogni visitatore può scoprire un sapore che vale la pena assaporare.",
+    "def_en": "WELCOME TO THE GOURMET MARKET\n\nFrom sizzling street-side treats to the finest culinary delights, every visitor can discover a flavour worth savouring.",
+    "images": [
+      "_multimedia/Mappe/Silvernia/Gourmet Market.webp"
+    ],
+    "image": "_multimedia/Mappe/Silvernia/Gourmet Market.webp",
+    "thumb": "_thumbs/Mappe/Silvernia/Gourmet Market.jpg",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Gourmet Market.md"
+  },
+  {
+    "term": "High Peers",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto dell'arte e della Nobiltà di Silvernia\nè la facciata della prosperità di Silvernia, con condizioni di vita sicure e positive.\nI residenti sono appassionati di arte e tendono ad essere educati, si vestono in modo adeguato e vivono nel comfort.",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/High Peers/High Peers Live 2.webp",
+      "_multimedia/Mappe/High Peers/High Peers Live 1.webp",
+      "_multimedia/Mappe/High Peers/High Peers Live 3.webp",
+      "_multimedia/Mappe/High Peers/High Peers Live 5.webp",
+      "_multimedia/Mappe/High Peers/High Peers live 8.webp",
+      "_multimedia/Mappe/High Peers/High Peers live 9.webp",
+      "_multimedia/Mappe/High Peers/High Peers live 7.webp"
+    ],
+    "image": "_multimedia/Mappe/High Peers/High Peers Live 2.webp",
+    "thumb": "_thumbs/Mappe/High Peers/High Peers Live 2.jpg",
+    "changed_at": "2026-12-18",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers.md"
+  },
+  {
+    "term": "Memoir Bar",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Memoir Bar.md"
+  },
+  {
+    "term": "Midsummer Night's Ballroom",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Midsummer Night's Ballroom.md"
+  },
+  {
+    "term": "Morgue Street",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "è una delle strade principali di High Peers e Cynthia è la sua proprietaria.\nL'ufficio del detective si trova in questa via",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Quest/Cynthia/Morgue Street-1797617605990.webp"
+    ],
+    "image": "_multimedia/Quest/Cynthia/Morgue Street-1797617605990.webp",
+    "thumb": "_thumbs/Quest/Cynthia/Morgue Street-1797617605990.jpg",
+    "changed_at": "2026-12-18",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Morgue Street.md"
+  },
+  {
+    "term": "Pinchgate Cemetery",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Pinchgate Cemetery.md"
+  },
+  {
+    "term": "Preton Villas",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-18",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Preton Villas.md"
+  },
+  {
+    "term": "Queen's Tower",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Queen's Tower.md"
+  },
+  {
+    "term": "Sparrow Post",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Sparrow Post.md"
+  },
+  {
+    "term": "The Corner Clinic",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/The Corner Clinic.md"
+  },
+  {
+    "term": "Toroid Spine Traid Fair",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "FIERA COMMERCIALE DEL TOROID SPINE\n\nCuriosi di scoprire le ultime novità nella tecnologia dei Reactor? Non perdetevi questa spettacolare vetrina dell'innovazione.",
+    "def_en": "TOROID SPINE TRADE FAIR\n\nCurious about the latest in Reactor technology? Don't miss this spectacular showcase of innovation.",
+    "images": [
+      "_multimedia/Mappe/Silvernia/Toroid Spine Traid Fair.webp"
+    ],
+    "image": "_multimedia/Mappe/Silvernia/Toroid Spine Traid Fair.webp",
+    "thumb": "_thumbs/Mappe/Silvernia/Toroid Spine Traid Fair.jpg",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair.md"
+  },
+  {
+    "term": "Royal Bank",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Banca di Silvernia legata agli intrighi e al contrabbando di Daniel Boulden.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank.md"
+  },
+  {
+    "term": "Verdant Vale",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Situato a Nord di Gravelkin\nUna volta era un tranquillo lembo di campagna, oggi però è deserto",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/Verdant Vale Live 2.webp",
+      "_multimedia/Mappe/Verdant Vale Live 1.webp"
+    ],
+    "image": "_multimedia/Mappe/Verdant Vale Live 2.webp",
+    "thumb": "_thumbs/Mappe/Verdant Vale Live 2.jpg",
+    "changed_at": "2026-12-18",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Verdant Vale/Verdant Vale.md"
+  },
+  {
+    "term": "Silvernia",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Informazioni\n\nTHE CITY'S SILVER LIFEBLOOD\nSilvernia is a living, breathing metropolis; Silverium flows through the veins of the city and its people.\n\nMaggiorparte delle infrastrutture di Silvernia vengono fatte grazie al Silverium.",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/Silvernia/Silvernia Map 1.webp",
+      "_multimedia/Mappe/Silvernia/Silvernia Map 2.webp",
+      "_multimedia/Mappe/Silvernia/Silvernia Map 3.webp",
+      "_multimedia/Mappe/Silvernia/Silvernia Map 4.webp"
+    ],
+    "image": "_multimedia/Mappe/Silvernia/Silvernia Map 1.webp",
+    "thumb": "_thumbs/Mappe/Silvernia/Silvernia Map 1.jpg",
+    "changed_at": "2026-12-09",
+    "source_file": "Mappe/Silvernia/Silvernia.md"
+  },
+  {
+    "term": "Baron Barton",
+    "category": "NPC & Menzionati",
+    "def_it": "",
+    "def_en": "",
+    "tags": [],
+    "images": [
+      "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp"
+    ],
+    "image": "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp",
+    "thumb": "_thumbs/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.jpg",
+    "date": "2026-12-19",
+    "changed_at": "2026-12-19",
+    "source_file": "NPC & Menzionati/Baron Barton.md"
+  },
+  {
+    "term": "Moira",
+    "category": "NPC & Menzionati",
+    "def_it": "",
+    "def_en": "",
+    "tags": [],
+    "images": [
+      "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp"
+    ],
+    "image": "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp",
+    "thumb": "_thumbs/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.jpg",
+    "date": "2026-12-19",
+    "changed_at": "2026-12-19",
+    "source_file": "NPC & Menzionati/Moira.md"
+  },
+  {
+    "term": "Queen's Herald",
+    "category": "NPC & Menzionati",
+    "def_it": "",
+    "def_en": "",
+    "tags": [],
+    "images": [
+      "_multimedia/Personaggi/NPC/Queen's Herald-1797648501094.webp",
+      "_multimedia/Personaggi/NPC/Queen's Herald-1797648506501.webp",
+      "_multimedia/Personaggi/NPC/Queen's Herald-1797648526639.webp",
+      "_multimedia/Personaggi/NPC/Queen's Herald-1797648533044.webp"
+    ],
+    "image": "_multimedia/Personaggi/NPC/Queen's Herald-1797648501094.webp",
+    "thumb": "_thumbs/Personaggi/NPC/Queen's Herald-1797648501094.jpg",
+    "date": "2026-12-19",
+    "changed_at": "2026-12-19",
+    "source_file": "NPC & Menzionati/Queen's Herald.md"
+  },
+  {
+    "term": "Security Captain Sigma",
+    "category": "NPC & Menzionati",
+    "def_it": "",
+    "def_en": "",
+    "tags": [
+      "securitybreach"
+    ],
+    "images": [
+      "_multimedia/Security Captain Sigma-1797714589979.webp",
+      "_multimedia/Security Captain Sigma-1797714600782.webp",
+      "_multimedia/Security Captain Sigma-1797714619048.webp"
+    ],
+    "image": "_multimedia/Security Captain Sigma-1797714589979.webp",
+    "thumb": "_thumbs/Security Captain Sigma-1797714589979.jpg",
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "NPC & Menzionati/Taglie/Security Captain Sigma.md"
+  },
+  {
+    "term": "The Eradicator",
+    "category": "NPC & Menzionati",
+    "def_it": "",
+    "def_en": "",
+    "tags": [],
+    "images": [
+      "_multimedia/The Eradicator-1797714283464.webp",
+      "_multimedia/The Eradicator-1797714412150.webp"
+    ],
+    "image": "_multimedia/The Eradicator-1797714283464.webp",
+    "thumb": "_thumbs/The Eradicator-1797714283464.jpg",
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "NPC & Menzionati/Taglie/The Eradicator.md"
+  },
+  {
+    "term": "UMI Branch Manager Mark",
+    "category": "NPC & Menzionati",
+    "def_it": "",
+    "def_en": "",
+    "tags": [
+      "umi"
+    ],
+    "images": [
+      "_multimedia/UMI Branch Manager Mark-1797715299312.webp",
+      "_multimedia/UMI Branch Manager Mark-1797715479621.webp",
+      "_multimedia/UMI Branch Manager Mark-1797715486009.webp"
+    ],
+    "image": "_multimedia/UMI Branch Manager Mark-1797715299312.webp",
+    "thumb": "_thumbs/UMI Branch Manager Mark-1797715299312.jpg",
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "NPC & Menzionati/Taglie/UMI Branch Manager Mark.md"
+  },
+  {
+    "term": "Cognito Sea",
+    "category": "Concetti Chiave",
+    "def_it": "",
+    "def_en": "",
+    "tags": [
+      "morgane",
+      "detective"
+    ],
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Concetti Chiave/Cognito Sea.md"
+  },
+  {
+    "term": "Collective Nightmares",
+    "category": "Concetti Chiave",
+    "def_it": "Incubi collettivi si celano negli angoli bui della città, contaminati dai Puristi. Si tratta di strane lacerazioni nel tessuto della realtà, che deformano strade ed edifici familiari trasformandoli in qualcosa di insolito e pericoloso.",
+    "def_en": "Collective Nightmares Lurk in dark city corners, tainted by the Purists. Strange tears in the fabric of reality that warp familiar streets and buildings into something strange and dangerous",
+    "tags": [],
+    "images": [
+      "_multimedia/Concetti/Collective Nightmares/Nightmare 3.webp",
+      "_multimedia/Concetti/Collective Nightmares/Nightmare 2.webp",
+      "_multimedia/Concetti/Collective Nightmares/Nightmare 1.webp"
+    ],
+    "image": "_multimedia/Concetti/Collective Nightmares/Nightmare 3.webp",
+    "thumb": "_thumbs/Concetti/Collective Nightmares/Nightmare 3.jpg",
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "Concetti Chiave/Collective Nightmares/Collective Nightmares.md"
+  },
+  {
+    "term": "Infezione da Silverium",
+    "category": "Concetti Chiave",
+    "def_it": "Condizione causata dall'esposizione o iniezione di Silverium (infezione da metalli), che provoca il gonfiore degli arti e conduce alla morte — oppure, in casi eccezionali come Ashley, alla sostituzione di parti del corpo e al controllo del metallo.",
+    "def_en": "",
+    "tags": [
+      "silverium",
+      "cinderella",
+      "cinderellacase",
+      "purists"
+    ],
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "Concetti Chiave/Infezione da Silverium.md"
+  },
+  {
+    "term": "Marchio",
+    "category": "Concetti Chiave",
+    "def_it": "La Prova essenziale dell'omicidio del Detective\nCoinvolto anche nell' Cinderella Case, stampato sui corpi delle vittime\ne presente sul proiettile sparato per assassinare il detective",
+    "def_en": "",
+    "tags": [
+      "marchio",
+      "detective"
+    ],
+    "images": [
+      "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
+      "_multimedia/Concetti/Marchio/marchio-1797328835583.webp",
+      "_multimedia/Concetti/Marchio/marchio-1797328849673.webp"
+    ],
+    "image": "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
+    "thumb": "_thumbs/Concetti/Marchio/marchio-1797328736773.jpg",
+    "date": "2026-12-18",
+    "changed_at": "2026-12-18",
+    "source_file": "Concetti Chiave/Marchio.md"
+  },
+  {
+    "term": "Mind Palace",
+    "category": "Concetti Chiave",
+    "def_it": "Nel Mind Palace vengono ricreate le scene del crimine e gli eventi che hanno portato a quella scena.\nUn \"luogo\" in cui ti trovi quando pensi profondamente alle prove raccolte.\n\nFonte: Live presentazione 1.0\n\nDefinito come \"Mental Realm\", il posto dove raccogli dettagli sui casi e ricrei le scene al suo interno. Qui le deduzioni portano a ipotesi, i meccanismi interni della tua mente da detective prendono forma qui.\n//visualizzazione dei ragionamenti mentali del detective",
+    "def_en": "",
+    "tags": [
+      "mindpalace",
+      "detective"
+    ],
+    "images": [
+      "_multimedia/Concetti/Mind palace/Mind Palace 1.webp",
+      "_multimedia/Concetti/Mind palace/Mind Palace 2.webp",
+      "_multimedia/Concetti/Mind palace/Mind Palace live 1.webp",
+      "_multimedia/Concetti/Mind palace/Mind Palace live 2.webp"
+    ],
+    "image": "_multimedia/Concetti/Mind palace/Mind Palace 1.webp",
+    "thumb": "_thumbs/Concetti/Mind palace/Mind Palace 1.jpg",
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Concetti Chiave/Mind Palace.md"
+  },
+  {
+    "term": "Reactor",
+    "category": "Concetti Chiave",
+    "def_it": "Dispositivo alimentato a Silverium alla base dell'equipaggiamento in Silvernia, reso pubblico grazie alla collaborazione tra famiglia reale e UMI.",
+    "def_en": "",
+    "tags": [
+      "reactor",
+      "silverium",
+      "umi",
+      "royaltyandaristocracy"
+    ],
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "Concetti Chiave/Reactor.md"
+  },
+  {
+    "term": "Art Nouveau",
+    "category": "Concetti Chiave",
+    "def_it": "Movimento Artistico, architettonico e di design nato tra fine 1800 e inizio 1900, celebre per le linee sinuose e l'ispirazione alla natura.\nIn Italia prende il nome di stile Liberty o  Floreale",
+    "def_en": "",
+    "tags": [],
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "date": "2026-12-18",
+    "changed_at": "2026-12-18",
+    "source_file": "Concetti Chiave/Riferimenti Artistici/Art Nouveau.md"
+  },
+  {
+    "term": "Silverium Steed",
+    "category": "Concetti Chiave",
+    "def_it": "",
+    "def_en": "",
+    "tags": [
+      "silverium"
+    ],
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "date": "2026-12-19",
+    "changed_at": "2026-12-19",
+    "source_file": "Concetti Chiave/Silverium Steed.md"
+  },
+  {
+    "term": "Silverium",
+    "category": "Concetti Chiave",
+    "def_it": "Dalla Live di presentazione 1.0:\n\"è un tipo di meccanica quantistica\" e secondo la fisica si può pensare che sia legata alle teorie quantistiche e sull'entropia.\n\n\"Imaginary Resource and Technology\" Tecnologia e Risorsa Immaginaria con un ruolo importante.\n\nL'essere una fonte di energia lo rende anche motivo di spionaggi e guerre.\n\nViene paragonato a combustibile nucleare\n\nSimbolo di ricchezza e desiderio (come metafora), ed era ovunque nella società.",
+    "def_en": "",
+    "tags": [
+      "silverium",
+      "silveriumlifeforms",
+      "silvernia"
+    ],
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "date": "2026-12-09",
+    "changed_at": "2026-12-09",
+    "source_file": "Concetti Chiave/Silverium.md"
+  },
+  {
+    "term": "Un messaggio ai visitatori",
+    "category": "Oggetti e Documenti",
+    "def_it": "Un messaggio a tutti i visitatori:\n\nNonostante il passare degli anni, la nostra città rimane splendente come sempre. La Queen Rosemary donò grande pace e prosperità a Silvernia, e per questo motivo abbiamo chiamato questa torre, la Queen's Tower (Torre della Regina), in suo onore. Fin dal primo giorno della sua apertura, è fiorita con la vivacità del suo regno, testimone dell'infinita meraviglia che rende la nostra città la nostra casa.\n\nUna serie di lavori di ristrutturazione e generosi contributi nel corso degli anni hanno permesso a questo edificio storico di continuare ad aprire le sue porte a tutti voi, maestoso come sempre.\n\nL'ultimo ciclo di ristrutturazioni è completo, durante il glorioso regno della Queen Auguria (regina Auguria). Le strutture portanti sono più solide che mai e l'esterno è stato completamente ridipinto.\n\nLa Torre della Regina rinasce, pronta per i decenni a venire. È costruita per resistere alla prova del tempo e per essere all'altezza degli elevati standard che tutti voi meritate.\n\nVi auguriamo un piacevole shopping al suo interno.\n\nAvviso affisso: Auguria 27",
+    "def_en": "",
+    "tags": [
+      "queenauguria",
+      "queenrosemary",
+      "silvernia"
+    ],
+    "images": [
+      "_multimedia/Quest/Rosemary Art Festival/Un messaggio ai visitatori-1797711823115.webp"
+    ],
+    "image": "_multimedia/Quest/Rosemary Art Festival/Un messaggio ai visitatori-1797711823115.webp",
+    "thumb": "_thumbs/Quest/Rosemary Art Festival/Un messaggio ai visitatori-1797711823115.jpg",
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "Oggetti e Documenti/Manifesti/Un messaggio ai visitatori.md"
+  }
+];
+
+const DEFAULT_NPCS = [
+  {
+    "id": "npc_bryony",
+    "name": "Bryony",
+    "bio_it": "Fioraia dai capelli rosa della Greenhouse vicino all'ufficio del Detective. Sembra sempre molto assonnata ed è sonnambula: continua a lavorare perfino mentre dorme. Aveva dato al Detective dei fiori da regalare ad Ashley.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "detective",
+      "sleepingbeauty",
+      "ashley"
+    ],
+    "links": [
+      {
+        "kind": "character",
+        "label": "Detective",
+        "tags": [
+          "detective"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Bryony.md"
+  },
+  {
+    "id": "npc_emily",
+    "name": "Emily",
+    "bio_it": "Operaia della United Vermentum Works sopravvissuta e portata in infermeria; viene salvata dal Detective e affidata alle cure di Firtho.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "umi",
+      "silverium",
+      "firtho",
+      "cinderellacase"
+    ],
+    "links": [
+      {
+        "kind": "character",
+        "label": "Firtho",
+        "tags": [
+          "firtho"
+        ]
+      },
+      {
+        "kind": "faction",
+        "label": "UMI",
+        "tags": [
+          "umi"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Emily.md"
+  },
+  {
+    "id": "npc_erwing",
+    "name": "Erwing",
+    "bio_it": "Studioso della Royal Academy, padre di Firtho.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-11-23",
+    "tags": [
+      "firtho",
+      "royalacademy"
+    ],
+    "links": [
+      {
+        "kind": "character",
+        "label": "Firtho",
+        "tags": [
+          "firtho"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Erwing.md"
+  },
+  {
+    "id": "npc_lead-chief",
+    "name": "Lead & Chief",
+    "bio_it": "Robot in Silverium affrontati all'interno della fabbrica della United Vermentum Works.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "silverium",
+      "umi"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "UMI",
+        "tags": [
+          "umi"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Lead & Chief.md"
+  },
+  {
+    "id": "npc_pixy",
+    "name": "Pixy",
+    "bio_it": "Ragazzina che salviamo appena torniamo a Silvernia, usata da Grimm per avvisarci di aver nascosto le prove del Cinderella Case nel nostro ufficio.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "silvernia",
+      "grimm",
+      "cinderellacase"
+    ],
+    "links": [
+      {
+        "kind": "character",
+        "label": "Grimm",
+        "tags": [
+          "grimm"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Pixy.md"
+  },
+  {
+    "id": "npc_queen-auguria",
+    "name": "Queen Auguria",
+    "bio_it": "Regina di Silvernia\n\nGrazie ad una serie di politiche ed in collaborazione con UMI organizza un banchetto per inaugurare l'uso comune e pubblico del Silverium tramite i Reactor, sfruttando la UMI stessa, dandogli diritti sulle lavorazioni del Silverium\n\nQuesto succede togliendo il diritto esclusivo alla nobiltà sull'uso del Silverium, che porta la nobiltà stessa, ormai abituata a quell'esclusività, a scontrarsi con lei.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326380126.webp",
+      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326723277.webp",
+      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326731695.webp",
+      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326741784.webp"
+    ],
+    "image": "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326380126.webp",
+    "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Auguria-1797326380126.jpg",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "queenauguria",
+      "evermore",
+      "royaltyandaristocracy",
+      "umi"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "Casa Reale & Nobiltà",
+        "tags": [
+          "royaltyandaristocracy"
+        ]
+      },
+      {
+        "kind": "faction",
+        "label": "UMI",
+        "tags": [
+          "umi"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Queen Auguria.md"
+  },
+  {
+    "id": "npc_queen-feliana",
+    "name": "Queen Feliana",
+    "bio_it": "Regina di Silvernia, cugina di Cynthia.\nÈ ancora giovane e sta per arrivare al potere dopo l'assassinio della precedente Queen Auguria",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
+      "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271436.webp"
+    ],
+    "image": "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
+    "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Feliana-1797326271434.jpg",
+    "changed_at": "2026-12-18",
+    "tags": [
+      "silvernia",
+      "queen",
+      "royaltyandaristocracy",
+      "queenassassination",
+      "queenfeliana"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "Casa Reale & Nobiltà",
+        "tags": [
+          "queen",
+          "royaltyandaristocracy"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Queen Feliana.md"
+  },
+  {
+    "id": "npc_queen-rosemary",
+    "name": "Queen Rosemary",
+    "bio_it": "Prima Regina di Silvernia\n\nLa Queen's Tower ospita un Art Festival in onore della Queen Rosemary\n\nUna donna Nobile ci dice che regnava durante un era in cui vivevano i Vampiri\ne che i loro antenati sono sopravvissuti solo grazie a lei\n\nEra una leader Perspicace ed offriva rifiugio nei momenti di pericolo\n\nRiuscì a proteggere gli antenati dell'attuale popolo di Silvernia e permise a loro di espandere i loro territori e quindi far esistere Silvernia, lei è la fondatrice di Silvernia\nchiamata anche sacred mother (madre sacra).\n\n\"La Brillantezza di Silvernia deriva dalla sua Grazia\"\n\nLe giovani donne hanno ritratti della regina Rosemary e la prima cosa che gli viene in mente pensando a lei è quanto fosse bella,\n\nDifatti credono che abbia avuto più relazioni con i cavalieri, e si raccontano storie (probabilmente false) di cavalieri che cadono all suo cospetto.\nComunque pensare a lei fa pensare anche al romanticismo ed alla bellezza\n\nSembra che ai Werewolf non piaccia la Regina, anzi, Quando la vedono, qualcosa nel loro sangue inizia a pulsare, irrequieto e selvaggio.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711182627.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711257691.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711324004.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711389621.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711475038.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711505195.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711535841.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711650846.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711662390.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712171001.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712176589.webp"
+    ],
+    "image": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
+    "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "queenrosemary",
+      "silvernia",
+      "artfestival",
+      "royaltyandaristocracy",
+      "sacredmother",
+      "vampiri",
+      "werewolf"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "Casa Reale & Nobiltà",
+        "tags": [
+          "royaltyandaristocracy"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Queen Rosemary.md"
+  },
+  {
+    "id": "npc_sorella-o-fratello-del-detective",
+    "name": "Sorella o Fratello del Detective",
+    "bio_it": "Sorella o fratello gemello/a del Detective, creduto/a morto/a durante l'Assassinio di Auguria nel tentativo di proteggere il protagonista dal proiettile con il Marchio. In realtà sopravvive grazie a un esperimento proibito di Firtho e continua a operare nell'ombra aiutandolo attraverso il Mind Palace.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "detective",
+      "queenassassination",
+      "mindpalace",
+      "firtho",
+      "reactor"
+    ],
+    "links": [
+      {
+        "kind": "character",
+        "label": "Detective",
+        "tags": [
+          "detective"
+        ]
+      },
+      {
+        "kind": "character",
+        "label": "Firtho",
+        "tags": [
+          "firtho"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Sorella o Fratello del Detective.md"
+  },
+  {
+    "id": "npc_extorter-bluffer",
+    "name": "Extorter Bluffer",
+    "bio_it": "Debt Collector Knocker: il braccio destro della banda responsabile di avvicinare le vittime e chiedere denaro per protezione. Usa la mazza per minacciare chi non paga, da qua il soprannome.\nNonostante l'atteggiamento arrogante in realtà è un codarso che se la prende coi deboli e fugge appena compaiono River Constabulary  e i Cavalieri dell Order of the Tide\n\nExtorter Bluffer: Leader della banda che estorce denaro nella zona, anche se non si direbbe visto l'aspettorispettabile e ben vestito.\nNon si sofferma sui dettagli, ma si inventa somme sul momento e da li deriva quel nome.\n\nNon è un Werewolf anche se le voci in merito lo divertono molto. Può essere che siano parte dei suoi piani per fuggire però.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Knocker Debt Collector-1797714897047.webp",
+      "_multimedia/Extorter Bluffer-1797714932721.webp"
+    ],
+    "image": "_multimedia/Knocker Debt Collector-1797714897047.webp",
+    "thumb": "_thumbs/Knocker Debt Collector-1797714897047.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [],
+    "links": [],
+    "source_file": "NPC & Menzionati/Taglie/Extorter Bluffer.md"
+  },
+  {
+    "id": "npc_harmant-the-lender",
+    "name": "Harmant the Lender",
+    "bio_it": "Harmant L'usuraio\nUn noto trafficante di essere umani, arrestarlo aiuterebbe a rovesciare la rete clandestina di usurai in Silvernia\n\nDiverse persone sono finite in bancarotta a causa delle sue Riscossioni di debiti. Le sue mani sono macchiate del sangue di molti ma sembra imperturbabile.\nè sempre circondato di guardie del corpo visti tutti i nemici che si è fatto.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Harmant the Lender-1797713739591.webp",
+      "_multimedia/Harmant the Lender-1797713820534.webp"
+    ],
+    "image": "_multimedia/Harmant the Lender-1797713739591.webp",
+    "thumb": "_thumbs/Harmant the Lender-1797713739591.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "humantrafficking"
+    ],
+    "links": [],
+    "source_file": "NPC & Menzionati/Taglie/Harmant the Lender.md"
+  },
+  {
+    "id": "npc_heart-longblade-specialist",
+    "name": "Heart Longblade Specialist",
+    "bio_it": "Membro del MISS. Questa donna non sa fare altro che brandire una spada ed ha il coraggio di definirsi un esperta. è ora che impari il vero potere delle armi da fuoco.\nChiunque disposto ad accettare l'incarico è pregato di visitare la filiale in Botique dei Miss\n\nMaid Numero 8345 vista anche nella battaglia durante la storia principale ingaggiata da Daniel Boulden\n\nUna specialista di spade lunghe proveniente da una terra lontana.\nIl suo numero da maid a quattro cifre testimonia la sua abilità, mentre le sue tattiche insolite colgono di sorpresa gli avversari, non si può fare a meno di chiedersi, quanto costi ingaggiarla",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Heart Longblade Specialist-1797716485114.webp",
+      "_multimedia/Heart Longblade Specialist-1797716793201.webp"
+    ],
+    "image": "_multimedia/Heart Longblade Specialist-1797716485114.webp",
+    "thumb": "_thumbs/Heart Longblade Specialist-1797716485114.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "miss",
+      "cinderellacase"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "MISS",
+        "tags": [
+          "miss"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Taglie/Heart Longblade Specialist.md"
+  },
+  {
+    "id": "npc_revolver-rose",
+    "name": "Revolver Rose",
+    "bio_it": "Un'addetta alla sicurezza che indossa una maschera di metallo, abile utilizzatrice di Revolver. Ha lavorato a lungo nell'office of security operations (nell'ufficio delle operazioni di sicurezza) della UMI dove si dimostrò una personla di talento, ma per ragioni ancora non chiare è caduta in disgrazia a seguito di una violazione di sicurezza.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Revolver Rose-1797713612459.webp"
+    ],
+    "image": "_multimedia/Revolver Rose-1797713612459.webp",
+    "thumb": "_thumbs/Revolver Rose-1797713612459.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "umi",
+      "securitybreach"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "UMI",
+        "tags": [
+          "umi"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Taglie/Revolver Rose.md"
+  },
+  {
+    "id": "npc_spider-eye",
+    "name": "Spider Eye",
+    "bio_it": "Una soffiata da una fonte anonima ha rivelato la presenza di qualcuno che osserva e riferisce dalle ombre: qualcuno mutato dal Silverium, che si integra nella popolazione, e potrebbe essere ovunque in qualsiasi momento.\n\nLo Spider Eye è un automa con occhi simili a quelli di un ragno sviluppato dall' UMI come dispositivo di monitoraggio. Molti informatori lo considerano un superiore cattivo, a cui fare rapporto. Se il suo bersaglio le rileva la presenza, non perde tempo ed entra in modalità di combattimento",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Spider Eye-1797714027722.webp",
+      "_multimedia/Spider Eye-1797714039754.webp"
+    ],
+    "image": "_multimedia/Spider Eye-1797714027722.webp",
+    "thumb": "_thumbs/Spider Eye-1797714027722.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "umi",
+      "silverium",
+      "silveriummutations"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "UMI",
+        "tags": [
+          "umi"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Taglie/Spider Eye.md"
+  },
+  {
+    "id": "npc_the-devourer-glutton",
+    "name": "The Devourer Glutton",
+    "bio_it": "Glutton è un Werewolf (Lupo Mannaro) recidivo, in passato membro di una banda di Gravelkin ed ha orchestrato molteplici brutali omicidi.\nNegli ultimi giorni è stata segnalata la sua presenza in Morgue Street\nè sospettato di essere coinvolto nella recente sommossa di Theriomania.\n\nLa taglia viene dal River Constabulary Che chiede aiuto per arrestarlo/eliminarlo.\n\nUn tempo Glutton era membro della banda chimata Crag Edgers che lasciò per ragioni sconosciute arrivando in Morgue Street ed iniziando una serie di crimini, con bersagli sia umani che Werewolf",
+    "bio_en": "",
+    "images": [
+      "_multimedia/The Devourer Glutton-1797716071411.webp",
+      "_multimedia/The Devourer Glutton-1797716309621.webp"
+    ],
+    "image": "_multimedia/The Devourer Glutton-1797716071411.webp",
+    "thumb": "_thumbs/The Devourer Glutton-1797716071411.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "theriomania",
+      "cragedgers",
+      "gravelkin"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "Crag Edgers",
+        "tags": [
+          "cragedgers"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Taglie/The Devourer Glutton.md"
+  },
+  {
+    "id": "npc_the-kingping-silverblade",
+    "name": "The Kingping Silverblade",
+    "bio_it": "UMI ha ricevuto segnalazioni che la accusano di collusione con bande criminali, ed hanno scoperto che il loro automa Goods Guardian (Guardiano di merci) è stato sequestrato da criminali e modificato per agevolare i loro affari.\n\nQuesto è un colpo pesante all'immagine pubblica della UMI e quindi hanno pubblicato questa taglia.\n\nLa leader della Gang è una Maid spietata chiamata Silverblade. Dopo aver perso la sua affiliazione alla MISS per via delle lamentele dei datori di lavoro, intraprese una lunga strada di vendetta. Per finanziarla, guidò la sua banda in una serie di piccoli furti, per poi passare alla merce della UMI.\n\nAiutanti: Goods Guardian e The Gunner \"Calibre\"\n\nGoods Guardian: è l'automa che è stato rapito ed ha subito una serie di modifiche dalla banda che lo hanno portato fuori controllo. Chiunque si avvicina viene attaccato.\n\nCalibre: è il pezzo grosso della banda. Era noto come Pebble precedentemente quando era ancora un delinquente. Ma da quando riusci, attraverso una rapina a mettere le mani su un cannone, divenne una forza da non sottovalutare e il suo soprannome cambiò.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/The Kingping Silverblade-1797712997542.webp",
+      "_multimedia/The Kingping Silverblade-1797713262603.webp",
+      "_multimedia/The Kingping Silverblade-1797713197734.webp",
+      "_multimedia/The Kingping Silverblade-1797713210404.webp"
+    ],
+    "image": "_multimedia/The Kingping Silverblade-1797712997542.webp",
+    "thumb": "_thumbs/The Kingping Silverblade-1797712997542.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "silverblade",
+      "umi",
+      "miss"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "UMI",
+        "tags": [
+          "umi"
+        ]
+      },
+      {
+        "kind": "faction",
+        "label": "MISS",
+        "tags": [
+          "miss"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Taglie/The Kingping Silverblade.md"
+  },
+  {
+    "id": "npc_the-vanquisher",
+    "name": "The Vanquisher",
+    "bio_it": "Un maggiordomo in pensione ex membro del MISS è stato costretto a fare da Cavia trattato come sacco da Boxe dal Vanquisher (Conquistatore)",
+    "bio_en": "",
+    "images": [
+      "_multimedia/The Vanquisher-1797712817907.webp",
+      "_multimedia/The Vanquisher-1797712941238.webp"
+    ],
+    "image": "_multimedia/The Vanquisher-1797712817907.webp",
+    "thumb": "_thumbs/The Vanquisher-1797712817907.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "miss"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "MISS",
+        "tags": [
+          "miss"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Taglie/The Vanquisher.md"
+  },
+  {
+    "id": "npc_the-rogue",
+    "name": "The Rogue",
+    "bio_it": "Famoso ladro di Silvernia, il cui nome viene sfruttato da Daniel Boulden per tentare di inscenare un furto alla Royal Bank.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "silvernia",
+      "detective"
+    ],
+    "links": [
+      {
+        "kind": "character",
+        "label": "Detective",
+        "tags": [
+          "detective"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/The Rogue.md"
+  }
+];
+
+const DEFAULT_MULTIMEDIA = [];
+
+const MEDIA_META = {"count":348,"samples":["Assassinio di Auguria-1797327462389","Assassinio di Auguria-1797328056938","Assassinio di Auguria-1797328056939"],"base":{"Assassinio di Auguria-1797327462389.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.webp","Assassinio di Auguria-1797328056938.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056938.webp","Assassinio di Auguria-1797328056939.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056939.webp","Assassinio di Auguria-1797328122997.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328122997.webp","Assassinio di Auguria-1797328155010.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155010.webp","Assassinio di Auguria-1797328155011.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155011.webp","Assassinio di Auguria-1797328232880.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232880.webp","Assassinio di Auguria-1797328232881.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232881.webp","Assassinio di Auguria-1797328242749.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328242749.webp","Assassinio di Auguria-1797328255365.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328255365.webp","Assassinio di Auguria-1797328622826.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328622826.webp","Assassinio di Auguria-1797328626023.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328626023.webp","Assassinio di Auguria-1797328639222.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328639222.webp","The New Moon's Secret Friends (Quest)-1797613008358.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008358.webp","The New Moon's Secret Friends (Quest)-1797613008360.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008360.webp","The New Moon's Secret Friends (Quest)-1797613139036.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613139036.webp","The New Moon's Secret Friends (Quest)-1797613172798.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613172798.webp","The New Moon's Secret Friends (Quest)-1797613268822.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613268822.webp","The New Moon's Secret Friends (Quest)-1797613753046.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613753046.webp","The New Moon's Secret Friends (Quest)-1797614503447.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp","The New Moon's Secret Friends (Quest)-1797614525935.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614525935.webp","The New Moon's Secret Friends (Quest)-1797614715693.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614715693.webp","The New Moon's Secret Friends (Quest)-1797614724302.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614724302.webp","The New Moon's Secret Friends (Quest)-1797614821427.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614821427.webp","The New Moon's Secret Friends (Quest)-1797614845696.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614845696.webp","The New Moon's Secret Friends (Quest)-1797614990902.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614990902.webp","The New Moon's Secret Friends (Quest)-1797615318386.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615318386.webp","The New Moon's Secret Friends (Quest)-1797615569603.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615569603.webp","The New Moon's Secret Friends (Quest)-1797615580430.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615580430.webp","The New Moon's Secret Friends (Quest)-1797615778105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615778105.webp","The New Moon's Secret Friends (Quest)-1797615785172.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp","The New Moon's Secret Friends (Quest)-1797616084327.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616084327.webp","The New Moon's Secret Friends (Quest)-1797616095188.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616095188.webp","The New Moon's Secret Friends (Quest)-1797616128047.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616128047.webp","The New Moon's Secret Friends (Quest)-1797616173086.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616173086.webp","The New Moon's Secret Friends (Quest)-1797616338349.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616338349.webp","The New Moon's Secret Friends (Quest)-1797616346305.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616346305.webp","The New Moon's Secret Friends (Quest)-1797616517567.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517567.webp","The New Moon's Secret Friends (Quest)-1797616517568.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517568.webp","The New Moon's Secret Friends (Quest)-1797617137644.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617137644.webp","The New Moon's Secret Friends (Quest)-1797617147105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617147105.webp","The New Moon's Secret Friends (Quest)-1797617160069.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617160069.webp","Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp","Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp","Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp","Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp","Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp","Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp","Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp","Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp","Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp","Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp","Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp","Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp","Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp","Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp","Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp","Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp","Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp","Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp","Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp","Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp","Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp","Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp","Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp","Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp","Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp","Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp","Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp","Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp","Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp","Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp","Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp","Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp","Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp","Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp","Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp","Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp","Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp","Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp","Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp","Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp","Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp","Appunti 1.0.png":"_multimedia/Storia/Patch 1.0/Appunti 1.0.png"},"dims":{"Assassinio di Auguria-1797327462389.webp":[1920,1080],"Assassinio di Auguria-1797328056938.webp":[1920,1080],"Assassinio di Auguria-1797328056939.webp":[1920,1080],"Assassinio di Auguria-1797328122997.webp":[1920,1080],"Assassinio di Auguria-1797328155010.webp":[1920,1080],"Assassinio di Auguria-1797328155011.webp":[1920,1080],"Assassinio di Auguria-1797328232880.webp":[1920,1080],"Assassinio di Auguria-1797328232881.webp":[1920,1080],"Assassinio di Auguria-1797328242749.webp":[1920,1080],"Assassinio di Auguria-1797328255365.webp":[1920,1080],"Assassinio di Auguria-1797328622826.webp":[1920,1080],"Assassinio di Auguria-1797328626023.webp":[1920,1080],"Assassinio di Auguria-1797328639222.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008358.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008360.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613139036.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613172798.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613268822.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613753046.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614503447.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614525935.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614715693.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614724302.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614821427.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614845696.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614990902.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615318386.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615569603.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615580430.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615778105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615785172.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616084327.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616095188.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616128047.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616173086.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616338349.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616346305.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517567.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517568.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617137644.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617147105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617160069.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":[1920,1080],"Appunti 1.0.png":[3960,19396]}};
+
+const DEFAULT_STORIES = [
+  {
+    "id": "racconto-assassinio-di-auguria",
+    "title": "Assassinio di Auguria",
+    "category": "Eventi importanti",
+    "folder": "Eventi Importanti",
+    "raw_en": "",
+    "raw_it": "[[Queen Auguria]] viene assassinata durante il banchetto fatto in collaborazione con [[UMI]] sulla [[Evermore]]\n\n![[Assassinio di Auguria-1797327462389.webp|493]]\n\n\nI detective trovano un Reactor modificato pianificato per far cadere il lampadario\n\n![[Assassinio di Auguria-1797328056939.webp|249]]![[Assassinio di Auguria-1797328056938.webp|247x143]]\n\n![[Assassinio di Auguria-1797328122997.webp|240]]\n\nScopriamo chi è il primo assassino della regina, un nobile molto vicino alla corona, e la proteggiamo in tempo\n\n![[Assassinio di Auguria-1797328155010.webp|260]]![[Assassinio di Auguria-1797328155011.webp|261]]\n\nMentre viene arrestato dice \"Only the [[Purists]] can protect the Founts\".\nMa dal suo corpo esce del Silverium, che corrompe l'Evermore, da cui escono 2 creature che si affrontano tra loro, nel processo, la regina muore.\n\n![[Assassinio di Auguria-1797328232881.webp|268]]![[Assassinio di Auguria-1797328232880.webp|266]]![[Assassinio di Auguria-1797328242749.webp|271]]![[Assassinio di Auguria-1797328255365.webp|267]]\n\nDopo aver affrontato l'evermore corrotto, un'entità fatta di Silverium spara con un proiettile con un [[Marchio]] speciale al detective, e suo fratello/sorella muore per proteggerci prendendo il colpo al suo posto\n\n![[Assassinio di Auguria-1797328622826.webp|270]]![[Assassinio di Auguria-1797328626023.webp|267]]\n![[Assassinio di Auguria-1797328639222.webp|270]]",
+    "tags": [
+      "queenauguria",
+      "queenassassination",
+      "bullet",
+      "marchio",
+      "umi"
+    ],
+    "links": [],
+    "date": "2026-12-18",
+    "changed_at": "2026-12-18",
+    "source_file": "Eventi Importanti/Assassinio di Auguria.md"
+  },
+  {
+    "id": "racconto-cinderella-case",
+    "title": "Cinderella Case",
+    "category": "Eventi importanti",
+    "folder": "Eventi Importanti",
+    "raw_en": "",
+    "raw_it": "*Conosciuto inizialmente come **Ashen Case** (caso dei corpi carbonizzati), prima di trovare gli appunti di [[Grimm]].*",
+    "tags": [
+      "cinderellacase",
+      "cinderella",
+      "ashley",
+      "grimm",
+      "silvernia"
+    ],
+    "links": [],
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "Eventi Importanti/Casi/Cinderella Case.md"
+  },
+  {
+    "id": "racconto-patch-1-0",
+    "title": "Patch 1.0",
+    "category": "Storia",
+    "folder": "Storia",
+    "raw_en": "",
+    "raw_it": "Riassunto completo diviso per capitoli della trama della Versione 1.0.\n\n## 01 - Detective Invitati al banchetto della regina\nLa storia inizia con qualcuno che inizia a scrivere una favola su un libro.\n\nSi festeggia la collaborazione tra la famiglia reale e la [[UMI]] perché il [[Silverium]] diventa di dominio pubblico tramite i [[Reactor]], resi disponibili a tutti e non più solo ai nobili.\n\n## 02 - Assassinio della regina\nA parte tentativi inutili e semplici fatti da nobili che lavorano per la [[Queen Auguria|Regina]], il [[Silverium]] viene usato per manomettere l'[[Evermore]] (il dirigibile creato dall'[[UMI]] per la cerimonia).\n\nMuore la regina e muore anche [[Sorella o Fratello del Detective|nostra sorella/fratello]], colpiti da un'entità che sembra fatta di Silverium con un proiettile recante un [[Marchio]] speciale.\n\n## 03 - 3 anni dopo torniamo a Silvernia\n[[Lorin]] ci parla del [[Cinderella Case|caso Ashen]] (corpi carbonizzati), sui quali troviamo lo stesso [[Marchio]] del proiettile dell'assassinio. Ci chiede di aiutarlo sul caso e ci propone di cercare un assistente: conosciamo [[Alf]] e [[Cinderella|Ashley]], mentre [[Red Rose]] si infiltra nel nostro ufficio mascherandosi da presunta assistente mandata da Lorin.\n\nSalutiamo la bara di [[Sorella o Fratello del Detective|nostra sorella/fratello]] e partiamo per [[Silvernia]]. La prima notte in cui collassiamo a letto entriamo in un incubo stranissimo, dove incontriamo il fantasma della sorella/fratello che ci aiuta a sfuggire da lì. Ogni volta che avremo incubi o sogni da lì in poi incontreremo quel fantasma, sempre per aiutarci.\n\nAlf diventa la nostra Maid, mentre Ashley sembra super intelligente e la accettiamo come assistente. Durante il colloquio con Ashley, [[Grimm]] fotografa l'avvenimento e ci avvisa che sta lavorando su un caso e che dovremmo scegliere lui come assistente.\n\n## 04 - Il caso di Ashley e Grimm\nDopo esserci organizzati con [[Cinderella|Ashley]], il giorno dopo lei arriva in ritardo e ci presenta un caso irrisolto: a un nobile è stato rubato il contenuto di una cassaforte, ma la chiave l'aveva solo lui e il [[River Constabulary|Constabulary]] non ha trovato risposte.\n\nNel corso dell'analisi del caso ci viene comunicata la morte di [[Grimm]] in un vicolo, dove avrebbe preso fuoco. Troviamo un testimone che dice di averlo visto bruciare e raccogliamo diverse prove (tra cui un liquido ignifugo) e un corpo carbonizzato.\n\nInvestighiamo e grazie a [[Firtho]] scopriamo che il cadavere non può essere quello di Grimm, ma appartiene a un trentenne che aveva subito un'operazione al braccio sinistro; inoltre vengono trovati resti del liquido ignifugo sia sulla scarpa sia sul corpo. Questo ci porta a dedurre che sia stato tutto preparato per fargli fingere la propria morte. Aveva una complice, che nella fuga ha perso una scarpetta con i tacchi.\n\nGrimm fa sapere a [[Pixy]] (la ragazzina che salviamo appena torniamo a [[Silvernia]]) di aver nascosto le prove chiave del caso nel posto più sicuro di tutti: il nostro ufficio. Qui troviamo il suo diario degli appunti e scopriamo che stava lavorando al nostro stesso caso, ma chiamandolo con un nome diverso: [[Cinderella Case|Cinderella]].\n\nUn membro di una gang ci osserva; lo inseguiamo per interrogarlo e ci rivela che una donna nobile lo aveva picchiato, perdendo però una sua scarpetta con i tacchi. Nel frattempo arriva [[Rex]], che prende il corpo carbonizzato e le prove e li porta al Constabulary. Ci infiltriamo grazie a [[Lorin]] per riprenderci il materiale: Rex ci scopre, ma [[Red Rose]] libera dei [[Werewolf]] per distrarlo e permetterci di scappare.\n\n## 05 - Royal Bank\nIn una delle foto del diario di [[Grimm]] compariva un uomo nobile. [[Alf]] riconosce dove è stata scattata la foto (alla [[Royal Bank]]) e andiamo a investigare.\n\nSi scopre che si tratta di un banchiere, [[Daniel Boulden]], che sta approfittando dei nobili che hanno perso soldi negli investimenti per l'[[Evermore|dirigibile]] del banchetto della regina, promettendo ritorni assicurati su investimenti all'estero mentre fa contrabbando di [[Silverium]]. Sembra inoltre avere connessioni con la [[United Vermentum Works]] (fabbrica associata all'[[UMI]]), dato che lo vediamo stringere accordi con il loro capo, Mr. [[Vorsch]], prima di incontrarlo.\n\nIl banchiere aveva pianificato di inscenare un furto ai propri danni sfruttando il nome di un famoso ladro (*[[The Rogue]]*) e la forza militare delle maid a 3 cifre del [[MISS]] (qui scopriamo l'esistenza di una maid a 4 cifre e che le cifre indicano il numero di recensioni/lavori svolti dalle maid, tutte armate di [[Reactor]]).\n\nLo fermiamo e lo facciamo arrestare da [[Rex]]: avendo rifiutato il tentativo di corruzione del banchiere, entriamo nelle grazie di Rex.\n\n## 06 - Post Royal Bank\nIntanto [[Lorin]] era incaricato di indagare sulla scarpetta trovata dopo lo scontro con il nobile e anche su un altro uomo presente tra le foto di [[Grimm]], che si scopre essere un [[Detective]] di nome [[Evan King]], diventato famoso nei 3 anni in cui eravamo spariti e poi scomparso a sua volta (il suo nome compariva nella lista delle persone scomparse al [[River Constabulary|Constabulary]]). Lorin riesce però a risalire al negozio che ha realizzato quelle scarpe coi tacchi su misura.\n\nNel frattempo portiamo [[Cinderella|Ashley]] a comprarsi un abito nuovo (dato che durante l'episodio della banca aveva ricevuto rifiuti per la sua povertà e la provenienza da [[Gravelkin]]) e le facciamo passare una serata tranquilla, anche in vista dell'evento straordinario in cui il [[Silverium]] si raccoglie una volta all'anno.\n\nDurante quell'evento il Detective collassa e sogna l'incubo di una persona trascinata via con la forza; ci risvegliamo poi nella clinica di [[Firtho]], dove ci ha portati Ashley.\n\n## 07 - La Ricerca di Firtho\nA [[Firtho]] avevamo chiesto di indagare sulla terza persona delle foto e ci rivela che si tratta del [[Dr Romme|dottor Romme]], un medico che fa visite soprattutto alla gente dei quartieri poveri ed era scomparso da un po'.\n\nPrima di andarcene, Firtho ci fa capire due cose: che avremmo dovuto scegliere lei come assistente e che non si fida di [[Cinderella|Ashley]], poiché quest'ultima non vuole farle vedere le sue cicatrici e non si sa nulla del suo passato.\n\nAndiamo a trovare il dottore al suo ospedale, ma appena vede Ashley scappa immediatamente dicendo che è lei la donna coi tacchi che sta per eliminarli tutti. Lo inseguiamo e, proprio mentre scopriamo che anche lui ha legami con la [[United Vermentum Works]], Ashley ci raggiunge; Romme va nel panico, degli assassini lo fanno fuori e noi scappiamo. Chiediamo ad Ashley di chiamare il [[River Constabulary|Constabulary]], ma al loro posto arriva [[Red Rose]], che ci salva e ci invita a fare coppia con lei d'ora in avanti.\n\n## 08 - Ashley è SUS\nDalle indagini sui negozi di scarpe, [[Lorin]] scopre che ad acquistare quelle scarpe era stata una persona dai capelli blu e nota tantissimi elementi che rendono [[Cinderella|Ashley]] estremamente sospetta: la sua paura per gli ospedali, il ritardo al momento della finta morte di [[Grimm]], il contatto con [[Red Rose]] e il negozio di scarpe stesso. Lorin minaccia quindi di arrestarla.\n\nDecidiamo allora di farle provare la scarpetta trovata, per capire se sia davvero lei la complice di Grimm e la probabile assassina del corpo carbonizzato usato da Grimm come sostituto. La scarpa però non le entra; ciò nonostante Ashley sembra perdere fiducia in noi per aver dubitato di lei e ci lascia come assistente, confermandoci però che sta custodendo molti segreti che non può rivelarci per il nostro bene.\n\n## 09 - Red Rose\nAccettiamo l'invito di [[Red Rose]] e andiamo alla [[Midsummer Night's Ballroom]]. Dopo un ballo insieme ci rivela la verità: incontrò [[Cinderella|Ashley]] subito dopo che questa aveva eliminato qualcuno a [[Bridgehead]] ed era sporca di sangue e ridotta male.\n\nLì Red Rose la salvò da alcuni gangster e avrebbe voluto farla entrare in [[House Flora]], che tra le famiglie nobili è famosa per avere nobili assassine. Ashley però le chiese invece di eliminare qualcuno per conto suo e Red Rose accettò solo dietro pagamento.\n\nNon avendo abbastanza soldi per pagare l'omicidio di un pezzo grosso dell'[[UMI]] (presumibilmente [[Vorsch]]), Ashley paga di tanto in tanto Red Rose per salvare il [[Detective]]: ogni volta che Red Rose è intervenuta, lo ha fatto perché pagata da Ashley per aiutarci.\n\nRicordiamo comunque che a Bridgehead si trova anche il rifugio di cui parlava il [[Dr Romme]] e andiamo lì a indagare su cosa stia succedendo.\n\n## 10 - Evan King\nTroviamo il rifugio di [[Evan King]] a [[Bridgehead]], dove notiamo macchie di sangue e una lavagna per la raccolta delle prove investigative. Scopriamo che stava facendo sparire le prove relative ad alcune operaie fuggite da una fabbrica: 7 risultano morte e 1 si crede sia carbonizzata. Troviamo inoltre un assegno emesso dalla [[Royal Bank]] da parte di [[Vorsch]].\n\nDopo aver dedotto che Evan King è stato ucciso (in modo non premeditato) durante la visita di qualcuno usando il suo stesso coltello, arriva proprio Vorsch al rifugio con due guardie della sua fabbrica. Vorsch ci mente praticamente su tutto, così lo convinciamo a farci visitare lo stabilimento per chiarire e smentire le voci negative sul suo conto.\n\nAlla fabbrica iniziano subito i controlli di sicurezza, che non lasciano passare oggetti in [[Silverium]]. Sentiamo voci secondo cui del Silverium sarebbe stato rubato dallo stabilimento, ma loro negano viste le misure di sicurezza. Lì incontriamo [[Bentham]], mandato dall'[[UMI]] proprio per indagare sulla vicenda.\n\nUna volta entrati troviamo una sola operaia rimasta, che lavorava lì da almeno 6 mesi, ferita a un braccio e spaventata anche solo a parlare; sul polso aveva il [[Marchio]] del proiettile, ma coperto. Da lì è chiaro che Vorsch stia nascondendo qualcosa, e ci manda via.\n\n## 11 - La Fabbrica di Vorsch (United Vermentum Works)\nDecidiamo di intrufolarci nella fabbrica di [[Vorsch]] ([[United Vermentum Works]]) attraverso il nastro trasportatore della merce, usando un [[Reactor]] *Glacies* costruito da noi.\n\nAll'interno scopriamo:\n- Che producono [[Silverium]] raffinato fino al 91%, materiale che dovrebbe essere militare e illegale.\n- Turni notturni non autorizzati che non dovrebbero esistere.\n- L'ufficio di Vorsch, dove troviamo una lettera in cui capiamo che sospetta dei nostri dubbi su di lui e chiede a *\"Sua Eccellenza\"* aiuto per eliminarci.\n- Riferimenti a trasporti via acqua dal porto tramite la società di [[Daniel Boulden|Boulden]].\n\nMentre siamo lì sentiamo due guardie che portano l'operaia vista prima ([[Emily]]) in infermeria perché si sente male; secondo una delle guardie *\"ora servirà ad almeno una cosa\"*. Avanzando verso l'infermeria troviamo condizioni di lavoro terribili, con gas di scarico tossici nell'aria mentre le operaie continuano a lavorare.\n\nPrima di arrivare all'infermeria veniamo fermati da dei robot di Silverium ([[Lead & Chief]]), ma riusciamo ad abbatterli. Ne arriva un terzo, ma è controllato a distanza da [[Bentham]] che ci lascia passare.\n\nIn infermeria scopriamo che iniettano il Silverium nei corpi delle operaie morenti per poi rivenderlo illegalmente, trasportando direttamente i corpi sulle navi. Tramite un altro incubo vediamo questa stessa scena accadere ad [[Cinderella|Ashley]] e capiamo come stanno le cose. Salviamo Emily e la portiamo da [[Firtho]]. A quanto pare, riusciamo a vedere il passato degli altri tramite gli incubi.\n\n## 12 - Il Treno\nDecidiamo di andare al porto per investigare sulle casse e sulla merce trasportata dall'azienda di [[Vorsch]] durante i viaggi extra non registrati. Lì troviamo [[Cinderella|Ashley]], che ci inietta un sedativo per non farci rischiare la vita e se ne va. Prima di collassare riusciamo però a chiuderci dentro una cassa e a farci caricare sul treno.\n\nMentre siamo svenuti rivediamo [[Sorella o Fratello del Detective|nostro fratello/sorella]] in sogno, che ci aiuta a svegliarci. Ci riprendiamo durante il viaggio e incontriamo finalmente [[Grimm]]: stava seguendo le stesse tracce ma senza rendersi conto della gravità della situazione; comunque è vivo e si stava solo nascondendo.\n\nSul treno scopriamo che nelle casse stanno trasportando i corpi delle operaie pieni di [[Silverium]], oltre a grandi quantità di armamenti in Silverium. In qualche modo riusciamo a collegarci al [[Mind Palace]] di Ashley, dove risolviamo finalmente lo *[[The Stolen Silver Mystery|Stolen Silver Mystery]]*: l'enigma è praticamente una metafora della vita di Ashley e delle sue amiche:\n- Le monete d'argento (*Silver Coin*) rubate al ricco sono il Silverium.\n- Il ricco è Vorsch.\n- Le formiche che entrano nelle fessure della cassaforte, sciolgono le monete e le portano fuori divora­ndole sono le operaie con il Silverium ad alta purezza dentro i loro corpi. Vengono sfruttate per il furto e poi mandate a bruciare, perché dopo la combustione resta solo il Silverium puro al loro interno, resistente alle fiamme.\n\nLa destinazione del treno è quindi un [[Crematorium|crematorio]]. Decidiamo di fermarlo, eliminiamo gran parte del personale di Vorsch fino a raggiungerlo e gli spariamo a una gamba. Lui ci implora di proteggerlo da Ashley, che è lì per vendicarsi, promettendoci in cambio informazioni sull'assassinio della [[Queen Auguria|regina]] e di nostra sorella. Accettiamo e cerchiamo di fermare Ashley sparandole con un proiettile indebolito e sfiorandola.\n\n## 13 - Cinderella\n[[Cinderella|Ashley]] vive il nostro intervento per fermarla come un tradimento e manipola il [[Silverium]] per trasformarsi in colei che chiamiamo Cinderella. Nel processo fa esplodere il treno sopra il [[Crematorium|crematorio]] ed entriamo nel suo [[Mind Palace]], dove vediamo tutto il suo passato:\n- La morte della madre la costrinse a lavorare fin da giovane proprio nelle fabbriche di [[Vorsch]].\n- Lei e le sue colleghe operaie venivano abusate e costrette ai lavori forzati nell'ambiente tossico creato dall'esposizione al Silverium.\n- Vedendole indebolite, Vorsch creò un'infermeria con il dottor [[Dr Romme|Romme]], non per curarle ma per iniettare loro il Silverium.\n- Le operaie capirono che le stavano uccidendo e provarono a denunciare, senza essere ascoltate da nessuno.\n- Consegnarono tutte le prove a un detective privato, [[Evan King]], che però era stato comprato da Vorsch e le vendette.\n\n*(Da qui nasce la serie di tradimenti subiti da Cinderella, motivo per cui non si fida di nessuno e mente continuamente anche a noi.)*\n\n- Dopo la vendita delle informazioni da parte di Evan King, scapparono in un'altra fabbrica dove, ormai quasi morenti, tutte le sue amiche decisero di darsi fuoco così che i corpi carbonizzati non permettessero di riconoscerne i volti, salvando solo Ashley. Lei però rifiutò di restare sola e si gettò tra le fiamme: invece di morire carbonizzata, il Silverium dentro di lei le assorbì e sostituì parti del suo corpo, permettendole ora di controllarlo.\n\nScopriamo così anche perché la scarpetta non le entrava: l'[[Infezione da Silverium|infezione da metalli]] le fa gonfiare gli arti. Quando la scarpa non le andava era disperata perché pensava le restasse poco da vivere a causa dell'infezione, e decise di andarsene per compiere la sua vendetta il prima possibile. Quelle scarpe, inoltre, erano frutto del sacrificio delle sue colleghe: l'unico modo per distrarsi era fingere di prepararsi al ballo di un principe che le avrebbe portate via da quell'inferno, confezionando abiti e scarpe appositamente per quello.\n\n## 14 - I Puristi\n[[Cinderella|Ashley]], ancora furiosa per il tradimento, ci attacca, ma alla fine la abbracciamo e crolla dalla stanchezza.\n\nArriva allora l'assassino di nostra sorella e della regina: [[Paraffin]], uno dei capi dei [[Purists|Puristi]], mascherato da [[Vorsch]]. Ce ne accorgiamo subito perché il falso Vorsch non ha la ferita alla gamba che gli avevamo inflitto.\n\nScopriamo che i Puristi sono un gruppo immortale che trasforma gli umani tramite il [[Silverium]] e lo venera: solo chi ritengono meritevole riceve il dono di controllarlo. Tutti gli esperimenti e i marchi sulle operaie erano opera loro: le operaie erano cavie, e Ashley è l'unico esperimento riuscito.\n\nCombattiamo Paraffin e all'improvviso arriva [[Sorella o Fratello del Detective|nostra sorella/fratello]] a salvarci: è ancora viva, o quasi. Scopriremo poi che, su richiesta del protagonista, [[Firtho]] aveva eseguito un esperimento proibito per condividere parte della vita del protagonista con lei, tagliando molti anni di vita pur di farla tornare: ora sono come luce e ombra, due corpi e una sola mente, ma al protagonista restano solo circa 2 anni di vita (5 iniziali meno i 3 dell'assenza).\n\nRiusciamo a indebolire Paraffin e facciamo esplodere il [[Crematorium|crematorio]]. Sia Paraffin sia Cinderella risultano apparentemente immortali: secondo Firtho, Ashley non è più considerabile umana per la quantità interna di Silverium, che le garantisce un'altissima autoguarigione (ed è anche per questo — oltre al trauma con i medici e all'infezione — che rifiutava di farsi visitare negli ospedali).\n\nTerminato lo scontro ci risvegliamo da Firtho:\n- [[Grimm]] ha pubblicato un articolo sulla vicenda.\n- La [[UMI]], dato che l'azienda di Vorsch era una sua affiliata indipendente, perde reputazione e i coinvolti temono che Vorsch parli dopo l'arresto, spingendo per fargli ottenere la libertà vigilata.\n- [[Rex]] vuole arrestare Ashley per il presunto omicidio di Evan King, ma [[Lorin]] lo frena per darci tempo.\n\nAshley scopre che Vorsch è ancora vivo e che stanno per scagionarlo addossando tutta la colpa al dottore; va quindi in prigione e gli dà fuoco per vendicarsi. Dopo l'accaduto la portiamo via, ma ora è ricercata sia dai Puristi sia dal [[River Constabulary|Constabulary]] e decide di partire fuori da [[Silvernia]] per proseguire la sua crociata contro i Puristi in nome delle *\"formiche\"*. Al [[Detective]] dispiace moltissimo sapendo quanto abbia sofferto e prova a trattenerla, ma lei promette che tornerà, ci bacia e se ne va.\n\n## 15 - La Bella Addormentata\n[[Sorella o Fratello del Detective|Nostra sorella/fratello]] ci saluta e continua a operare nell'ombra come negli ultimi anni, aiutandoci attraverso il [[Mind Palace]] che ci collega. Sembra possedere un [[Reactor]] speciale rosso ricevuto da una fonte anonima che la aiuta a combattere, ma nessuno può sapere che è ancora viva perché l'esperimento di [[Firtho]] è proibito.\n\nCi ritroviamo davanti alla bara di nostra sorella/fratello e scopriamo di essere nel Mind Palace di [[Morgane]], la quale ci spiega che:\n- Ogni persona ha un proprio Mind Palace.\n- Il [[Detective]] ha il potere di connettersi al Mind Palace degli altri: quelli che vede non sono incubi, ma il vero passato delle persone con cui entra in contatto, anche se non riesce ancora a controllarlo.\n- Le bare nel Mind Palace di Morgane sono per i morti, ma il Detective le aveva già fatto preparare quella di loro due perché è ciò che gli dà la forza di andare avanti: quella morte è stata insieme una fine e un nuovo inizio, che lo ha spinto a indagare sui [[Purists|Puristi]] per scoprire la verità.\n\nNel Mind Palace di Morgane vediamo anche altre bare i cui nomi sono stati cancellati dal tempo, perché il tempo scorre anche lì dentro. È stata Morgane a insegnarci come funziona il Mind Palace e continua a guidarci. Prima di salutarci ci consiglia di visitare la [[Greenhouse]] (Serra) vicino al nostro ufficio, dove ha percepito qualcosa.\n\nArrivati alla Greenhouse incontriamo una versione adulta di noi stessi, a cui cade il libro in cui scrive le sue favole — lo stesso dell'inizio della storia. Ha sia gli occhi rossi sia il Reactor: potrebbe essere la persona che lo ha regalato a nostra sorella/fratello, oppure un indizio legato al fatto che sia morto anche lui (dato che anche i suoi occhi sono rossi).\n\nSubito dopo parte il titolo **[[The Sleeping Beauty Mystery|Sleeping Beauty]]**, annunciando la conclusione del caso [[Cinderella Case|Cinderella]] e anticipando che la prossima indagine riguarderà la Bella Addormentata. Alla Greenhouse incontriamo anche [[Bryony]], la fioraia dai capelli rosa che ci aveva dato dei fiori da regalare ad [[Cinderella|Ashley]] durante la storia: sembra sempre molto assonnata, e tornando lì di notte scopriamo che è sonnambula e continua a lavorare perfino mentre dorme.\n\n## Appunti 1.0\nSchema visivo originale creato con Excalidraw per la trama della Versione 1.0.\n\n![[Appunti 1.0.png]]",
+    "tags": [
+      "umi",
+      "silverium",
+      "reactor",
+      "royaltyandaristocracy",
+      "queenauguria",
+      "queenassassination",
+      "evermore",
+      "marchio",
+      "silvernia",
+      "lorin",
+      "alf",
+      "ashley",
+      "redrose",
+      "grimm",
+      "detective",
+      "firtho",
+      "rex",
+      "riverconstabulary",
+      "werewolf",
+      "cinderellacase",
+      "miss",
+      "gravelkin",
+      "midsummernightsballroom",
+      "houseflora",
+      "bentham",
+      "mindpalace",
+      "crematorium",
+      "cinderella",
+      "purists",
+      "morgane",
+      "sleepingbeauty"
+    ],
+    "links": [],
+    "date": "2026-12-20",
+    "changed_at": "2026-12-20",
+    "source_file": "Storia/Patch 1.0"
+  },
+  {
+    "id": "racconto-the-new-moon-s-secret-friends-quest",
+    "title": "The New Moon's Secret Friends (Quest)",
+    "category": "Eventi importanti",
+    "folder": "Racconti",
+    "auto": true,
+    "raw_en": "",
+    "raw_it": "![[The New Moon's Secret Friends (Quest)-1797613008360.webp|273]]![[The New Moon's Secret Friends (Quest)-1797613008358.webp|278]]\n\nIl [[Detective]] sta cercando commissioni urgenti con paga alta per pagare l'affitto dell'ufficio in [[Morgue Street]] ma troviamo solamente commissioni semplici e con paghe relativamente basse (legate ai gatti molte di queste)\n\n[[Alf]] ci avvisa che [[Lorin]] ha ricevuto una commissione importante e che ci aspetta al cafè di fronte.\n![[The New Moon's Secret Friends (Quest)-1797613139036.webp|267]]![[The New Moon's Secret Friends (Quest)-1797613172798.webp|267]]\n\nLo Incontriamo e ci dice che è una commissione di [[Cynthia II|Cynthia]] la cugina dell'attuale regina di [[Silvernia]] [[Queen Feliana]] , non solo, ci dice anche che lei sarebbe la diretta erede al trono dopo Feliana (entrambe, come la regina precedente, di [[House Luna]])\n\n![[The New Moon's Secret Friends (Quest)-1797613268822.webp|528]]\n\n\nAndiamo ad incontrarla e la troviamo insieme alla sua istruttrice di etichetta reale, [[Moira]]:\n- Ci comunicano che dobbiamo trovare 3 gatti su 12 dispersi che sono \"usciti\" dall'abitazione: Gracie, Domeow, Fifiana e che l'unica area ancora non coperta tra le ricerche era Morgue Street, quindi cercavano qualcuno di affidabile per accompagnarla visto che vuole uscire Cynthia\n\n![[The New Moon's Secret Friends (Quest)-1797613753046.webp|291]]![[The New Moon's Secret Friends (Quest)-1797614503447.webp|289]]\n![[The New Moon's Secret Friends (Quest)-1797614525935.webp|579]]\n\n\nIniziamo facendo un pò di domande alle persone del posto, tra queste troviamo una ragazza amante dei gatti che però non riesce ad aiutarci, in ogni caso Cynthia ci va subito d'accordo per la passione per i gatti in comune, ma l'idea generale è che questa è la prima volta che esce, e per lei è tutto una novità. Menziona anche una certa [[Cassina]], probabilmente un'altra sua istruttrice/maid?\n\nMoira approfitta sempre per ricordargli di stare in guardia dalla gente comune e di comportarsi a modo.\n\n![[The New Moon's Secret Friends (Quest)-1797614715693.webp|287]]![[The New Moon's Secret Friends (Quest)-1797614724302.webp|283]]\n\n\nRiusciamo a trovare 2 dei 3 gatti scomparsi e grazie alla discussione con 1 altra persona scopriamo che le abitazioni di Cynthia sono le [[Preton Villas]]\n\n![[The New Moon's Secret Friends (Quest)-1797614821427.webp|290]]![[The New Moon's Secret Friends (Quest)-1797614845696.webp|296]]\n\nNel cercare i 2 gatti si fa tardi e Moira preoccupata per Cynthia vuole farla tornare a casa, ma Cynthia si rifiuta e dice che vuole continuare a cercare il gatto ed ordina a Moira di andarsene senza di lei, stufa dei suoi commenti di precauzione contro la gente etc..\n\n![[The New Moon's Secret Friends (Quest)-1797614990902.webp|586]]\n\nIn ogni caso, assicuriamo a Moira che la proteggiamo noi.\nIniziamo la ricerca per il terzo gatto, Fifiana, ed una banda di \"teppisti\", che scopriamo subito in realtà essere servi di una gilda, [[Guild Crescent]] , che a quanto pare ha trovato il gatto al posto nostro, ma per farli parlare li meniamo\n\n![[The New Moon's Secret Friends (Quest)-1797615318386.webp|583]]\n\nLi facciamo scappare per scoprire dov'è la loro \"base/nascondiglio\" e nel processo troviamo un rifugio (appartamento) messo malissimo dove è stata picchiata e legata la ragazza amante dei gatti trovata prima, che però si risveglia, sembra incazzata con i nobili e vedendo cynthia si trasforma in un [[Werewolf]] e ci attacca\n\n![[The New Moon's Secret Friends (Quest)-1797615569603.webp|300]]![[The New Moon's Secret Friends (Quest)-1797615580430.webp|304]]\n\nDopo averla sconfitta Cynthia decide di salvarla e la portiamo da [[Firtho]] per le cure.\nIntanto Cynthia, si rende conto di come stanno le cose nella società ed inizia a farsi domande sul perchè le varie specie e classi sociali litigano tra loro nonostante siano \"buone\", si rende conto anche che Moira si stava preoccupando per lei.\n\n\nLi, Moira si presenta con il capo di Guild Crescent, [[Baron Barton]] che ha trovato il gatto e lo ha consegnato alla loro villa. Cynthia e Moira si allontanano ma noi ci rendiamo conto che è stato barton stesso sia a rapire la Werewolf che il gatto.\n\n![[The New Moon's Secret Friends (Quest)-1797615778105.webp|306]]![[The New Moon's Secret Friends (Quest)-1797615785172.webp|308]]\n\nBarton rimane li a prendere tempo, mentre i suoi uomini rapiscono nuovamente la ragazza Werewolf e lo inseguiamo.\n\nUna volta raggiunto lo troviamo con gli uomini della sua Gilda e con il corpo della ragazza, essendo una gilda di mercanti aristocratica ci vengono dubbi del perchè dovrebbe fare tutto questo casino, tra l'altro assumendo gente comune nella gilda, e sembra che in realtà il tutto sia per far ricadere le colpe della mancanza di fondi ai suoi uomini e la loro base ad un furto mai esistito fatto dai 2 Werewolf (ragazza e padre).\n\n![[The New Moon's Secret Friends (Quest)-1797616095188.webp|306]]![[The New Moon's Secret Friends (Quest)-1797616128047.webp|317]]\n\nLui crede di poter fare quello che vuole perchè se viene scoperto dalla nobiltà, a loro non frega niente della gente comune e quindi si sente libero di portare avanti queste atrocità, ma Cynthia torna indietro rendendosi conto dopo aver parlato con Moira di cosa stava veramente facendo Barton, sente tutto e decide di contattare la regina per togliergli il titolo nobiliare il giorno dopo. Nel processo, lo meniamo.\n\n![[The New Moon's Secret Friends (Quest)-1797616084327.webp|321x181]]![[The New Moon's Secret Friends (Quest)-1797616173086.webp|318]]\n\nAlla fine la ragazza si risveglia e si ritrasforma in Werewolf, menando a sua volta Barton, ma prima che meni noi, Cynthia la abbraccia e si calma.\nHa trovato una nuova amica.\n\n![[The New Moon's Secret Friends (Quest)-1797616338349.webp|321]]![[The New Moon's Secret Friends (Quest)-1797616346305.webp|319]]\n\nA fine storia scopriamo che Moira era un ex cavaliere (probabilmente dell'[[Order of the Tide]]) ed infatti sapeva combattere, inoltre Cynthia ha deciso di pagare 100 casse di stabilizzatori per i Werewolf.\n\n![[The New Moon's Secret Friends (Quest)-1797616517568.webp|316]]![[The New Moon's Secret Friends (Quest)-1797616517567.webp|311]]\n![[The New Moon's Secret Friends (Quest)-1797617137644.webp|313]]![[The New Moon's Secret Friends (Quest)-1797617147105.webp|313]]\n\nQueste 100 casse coprivano tutti i fondi mensili a sua disposizione e quindi la nostra paga è volata, e cosi il nostro pagamento per l'affitto, questo finchè non scopriamo che tutta Morgue Street in realtà appartiene a Cynthia e che da adesso in poi possiamo non pagarlo più, a patto che giochiamo con lei.\n\n![[The New Moon's Secret Friends (Quest)-1797617160069.webp]]",
+    "tags": [
+      "cynthia",
+      "queenfeliana",
+      "morguestreet",
+      "guildcrescent",
+      "royaltyandaristocracy",
+      "moira",
+      "cassina"
+    ],
+    "links": [],
+    "date": "2026-12-19",
+    "changed_at": "2026-12-19",
+    "source_file": "Personaggi/Cynthia II/The New Moon's Secret Friends (Quest).md"
+  },
+  {
+    "id": "racconto-bewildered-bunny-and-mr-horse-quest",
+    "title": "Bewildered Bunny and Mr Horse (Quest)",
+    "category": "Eventi importanti",
+    "folder": "Racconti",
+    "auto": true,
+    "raw_en": "",
+    "raw_it": "La quest inizia con 3 bambini che stanno cercando [[Gratia]] a detta loro il cavaliere più coraggioso di [[Silvernia]] dell' [[Order of the Tide]] . A quanto pare c'è un torneo importante, il [[Royal Equestrian Tournament]], e devono trovarla. Questo evento sembra importante perchè [[Queen Feliana]] la ha nominata Royal Knights.\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp|241]]![[Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp|241]]![[Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp|242]]![[Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp|247]]\n\nAndiamo a cercarla per conto loro, ed è praticamente nascosta in un cespuglio.\nSembra che abbia vergogna di farsi vedere perchè il suo nuovo [[Silverium Steed]] che gli ha regalato la regina stessa, che a quanto pare ha una mente tutta sua, si è arrabbiato con lei dopo una discussione ed è scappato via\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp|246]]![[Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp|251]]![[Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp|247]]![[Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp|250]]\n\nIniziamo a cercarlo, e siccome supponiamo che possa essere \"tornato a casa\" andiamo al centro allenamento dei cavalieri a chiedere informazioni.\nNel processo capiamo che Gratia è abbastanza ingenua, ma onesta e coraggiosa, ma i suoi compagni la prendono un pò in giro per questo (non in modo malizioso).\nComunque il cavallo, non è tornato, e credono che delle gang possano rubarne l'equipaggiamento visto che sia il cavallo che quello che ha sopra vale veramente tanto, e corriamo a cercarlo\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp|242]]![[Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp|249]]\n![[Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp|244]]![[Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp|247]]\n\nEffettivamente il cavallo era stato trovato da una gang, ma li aveva scalciati via, è troppo forte. Lo incontriamo per la prima volta ed effettivamente comprende quello che gli dice Gratia, sembra essere senziente, ed ovviamente, sembriamo piacergli. Gratia fa pace con lui e decide di dargli un nome: Top Hat, beh, riferimento al [[Detective]] \n\n![[Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp|246]]![[Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp|249]]![[Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp|244]]![[Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp|244]]\n\nGratia torna quindi ad allenarsi fino al giorno del torneo.\nIl torneo viene decorato e preparato a modo dai reali stessi, ed ovviamente l'idea di base è una mostra dell'ordine dei cavalieri. Ci sono molte persone, ma i bambini sembrano fare tutti il tifo per Gratia. Gli altri cavalieri sanno che quando Gratia deve lavorare per la regina, ce la mette tutta, e per la gara la temono un pò, ma è spirito competitivo.\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp|240]]![[Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp|244]]![[Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp|241]]![[Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp|244]]\n\nInizia la gara, e mentre è in corso viene interrotta da un attacco da parte delle [[Arpie]]. Da qui, il suo cavallo sembra comprendere le sue intenzioni di salvare il pubblico, ed inizia a volare, a sorpresa di tutti, gratia compresa. Riesce ad eliminare le arpie, ma perde la gara.\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp|237]]![[Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp|244]]![[Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp|239]]![[Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp|241]]\n\nSi deprime, ma appare puntualmente la [[Queen's Herald]] un messaggero/ufficiale di corte (araldo) della regina. La regina sa già tutto quello che è successo, e la ha mandata qui.\n\nQua dice che aver perso la gara fa meritare a Gratia una punizione, (le fa pulire il casino creato) ma aver protetto il pubblico, merita anche un premio, anche se non glielo dice direttamente\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp|238]]![[Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp|242]]![[Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp|239]]![[Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp|243]]\n\nGli parliamo successivamente in privato e..:\n- L'attacco era già stato previsto (non organizzato, si parla di prevedere il futuro?)\n- Sapevano che era un attacco semplice, ma volevano dimostrare due cose: 1 un'immagine dei cavalieri che salva il popolo, 2 la possibilità dei cavalli dell'ordine dei cavalieri di volare. I Reali hanno il controllo dei cieli.\n- Ci conferma che la regina ha scelto Gratia come guardia personale per via della sua fedeltà, coraggio, ma anche ingenuità. Si fida dell'istinto di Gratia, e dell'intuito della regina stessa.\n- Inoltre Gratia è fondamentale perchè viene seguita fedelmente dai bambini, che sono il futuro di Silvernia\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp|239]]![[Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp|242]]![[Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp|241]]![[Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp|246]]![[Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp|245]]![[Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp|248]]\n\nInoltre, visto che Gratia ha infranto le regole del torneo, non possono premiarla direttamente, quindi lo fanno attraverso noi:\nCi reputano comunque fedeli alla regina, ed inoltre Gratia si fida di noi.\nSecondo l'araldo siamo il Quadrifoglio del Cavaliere, ed infatti, ci da una spilla della regina rappresentando quel quadrifoglio da consegnare con una cerimonia, beh, privata.\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp|239]]![[Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp|253]]![[Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp|240]]![[Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp|248]]\n\nProcediamo a fare una cerimonia di premiazione, davanti a tutti i suoi colleghi, lei presta giuramento, e poi.. rincorre il suo cavallo. Comunque, il gruppo dei cavalieri sembra molto unito. Secondo il detective, è esattamente quello che vuole la regina.\n\n![[Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp|245]]![[Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp|246]]![[Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp|493]]",
+    "tags": [
+      "queen",
+      "gratia",
+      "orderofthetide",
+      "silverium"
+    ],
+    "links": [],
+    "date": "2026-12-19",
+    "changed_at": "2026-12-19",
+    "source_file": "Personaggi/Gratia/Bewildered Bunny and Mr Horse (Quest).md"
+  }
+];

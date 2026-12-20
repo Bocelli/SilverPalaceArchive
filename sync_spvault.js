@@ -158,6 +158,44 @@ function rel(p) {
   return path.relative(SITE_DIR, p).replace(/\\/g, '/');
 }
 
+/** Larghezza e altezza di PNG, JPEG, WebP o GIF leggendo solo l'intestazione.
+ *  Serve a prenotare lo spazio delle immagini dei racconti prima che arrivino. */
+function imageSize(file) {
+  try {
+    const fd = fs.openSync(file, 'r');
+    const buf = Buffer.alloc(64 * 1024);
+    const n = fs.readSync(fd, buf, 0, buf.length, 0);
+    fs.closeSync(fd);
+    const b = buf.subarray(0, n);
+    if (b.length >= 24 && b[0] === 0x89 && b.toString('ascii', 1, 4) === 'PNG') return [b.readUInt32BE(16), b.readUInt32BE(20)];
+    if (b.length >= 10 && b.toString('ascii', 0, 3) === 'GIF') return [b.readUInt16LE(6), b.readUInt16LE(8)];
+    if (b.length >= 30 && b.toString('ascii', 0, 4) === 'RIFF' && b.toString('ascii', 8, 12) === 'WEBP') {
+      const kind = b.toString('ascii', 12, 16);
+      if (kind === 'VP8X') return [1 + b.readUIntLE(24, 3), 1 + b.readUIntLE(27, 3)];
+      if (kind === 'VP8 ') return [b.readUInt16LE(26) & 0x3fff, b.readUInt16LE(28) & 0x3fff];
+      if (kind === 'VP8L') {
+        const bits = b.readUInt32LE(21);
+        return [(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1];
+      }
+      return null;
+    }
+    if (b.length >= 4 && b[0] === 0xff && b[1] === 0xd8) {
+      let i = 2;
+      while (i + 9 < b.length) {
+        if (b[i] !== 0xff) { i++; continue; }
+        const m = b[i + 1];
+        if (m === 0xd8 || m === 0x01 || (m >= 0xd0 && m <= 0xd7)) { i += 2; continue; }
+        const len = b.readUInt16BE(i + 2);
+        if (m >= 0xc0 && m <= 0xcf && m !== 0xc4 && m !== 0xc8 && m !== 0xcc) {
+          return [b.readUInt16BE(i + 7), b.readUInt16BE(i + 5)];
+        }
+        i += 2 + len;
+      }
+    }
+    return null;
+  } catch (_) { return null; }
+}
+
 // ---------------------------------------------------------------- markdown
 
 const TRAILING_SECTION = /(?:^|\n)(?:#{1,6}\s*)?(?:Post|Video|Immagin[ie].*|Media.*|Font[ie].*|Tag[s]?.*|Link[s]?.*|\*?Data di creazione:?.*)\s*(?:\n|$)/i;
@@ -1563,11 +1601,8 @@ fs.writeFileSync(path.join(DATA_DIR, 'drift.json'), JSON.stringify({ version, ge
 fs.writeFileSync(path.join(DATA_DIR, 'media.json'), JSON.stringify(multimedia), 'utf8');
 log(`data/archive.json + data/drift.json + data/media.json scritti (${DRIFT.length} voci di drift).`);
 
-let html = fs.readFileSync(INDEX_HTML, 'utf8');
-const start = html.indexOf('const DEFAULT_CASES = [');
-const end = html.indexOf('// Auto-sync with SPVault DB Version');
-if (start === -1 || end === -1 || end < start) fail('marker DEFAULT_CASES / Auto-sync non trovati in index.html');
-
+// I dati stanno in data/site-data.js (caricato subito dopo lo scheletro della pagina):
+// index.html resta leggero e il browser puo' disegnare la cornice mentre arrivano i dati.
 // La lista multimedia (circa 140 KB) sta in data/media.json e si carica solo quando
 // serve (portale Media, ricerca, Novita, tag). In pagina restano solo conteggio,
 // primi titoli e i nomi file usati dagli embed dei racconti.
@@ -1576,39 +1611,60 @@ const usedMediaBase = new Set();
 let storyEmbed;
 const storyEmbedRe = /!\[\[([^\]|]+)(?:\|[^\]]*)?\]\]/g;
 while ((storyEmbed = storyEmbedRe.exec(storyRaw))) usedMediaBase.add(storyEmbed[1].trim());
-const mediaMeta = { count: multimedia.length, samples: multimedia.slice(0, 3).map(m => m.title), base: {} };
+const mediaMeta = { count: multimedia.length, samples: multimedia.slice(0, 3).map(m => m.title), base: {}, dims: {} };
 multimedia.forEach(m => {
   if (!m.src) return;
   const baseName = m.src.split('/').pop();
-  if (usedMediaBase.has(baseName)) mediaMeta.base[baseName] = m.src;
+  if (!usedMediaBase.has(baseName)) return;
+  mediaMeta.base[baseName] = m.src;
+  const size = imageSize(path.join(SITE_DIR, m.src));
+  if (size) mediaMeta.dims[baseName] = size;
 });
+if (!Object.keys(mediaMeta.dims).length) delete mediaMeta.dims;
 const compactJson = (v) => JSON.stringify(v)
   .replace(/</g, '\\u003c')
   .replace(/>/g, '\\u003e')
   .replace(/\u2028/g, '\\u2028')
   .replace(/\u2029/g, '\\u2029');
 
-const block = [
+let guides = [];
+try {
+  guides = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'guides.json'), 'utf8'));
+} catch (e) {
+  if (e && e.code !== 'ENOENT') fail('data/guides.json illeggibile (' + e.message.split('\n')[0] + ').');
+}
+if (!Array.isArray(guides)) guides = [];
+
+const siteData = [
+  '// Generato da sync_spvault.js e tools/sync_guides.js. Non modificare a mano.',
+  '/*GUIDES_START*/',
+  '    const GUIDES = ' + safeJson(guides) + ';',
+  '    /*GUIDES_END*/',
+  '',
   'const DEFAULT_CASES = ' + safeJson(cases) + ';',
   '',
-  '    const DEFAULT_DISPATCHES = ' + safeJson(dispatches) + ';',
+  'const DEFAULT_DISPATCHES = ' + safeJson(dispatches) + ';',
   '',
-  '    const DEFAULT_FACTIONS = ' + safeJson(allFactions) + ';',
+  'const DEFAULT_FACTIONS = ' + safeJson(allFactions) + ';',
   '',
-  '    const DEFAULT_LEXICON = ' + safeJson(lexicon) + ';',
+  'const DEFAULT_LEXICON = ' + safeJson(lexicon) + ';',
   '',
-  '    const DEFAULT_NPCS = ' + safeJson(npcs) + ';',
+  'const DEFAULT_NPCS = ' + safeJson(npcs) + ';',
   '',
-  '    const DEFAULT_MULTIMEDIA = [];',
+  'const DEFAULT_MULTIMEDIA = [];',
   '',
-  '    const MEDIA_META = ' + compactJson(mediaMeta) + ';',
+  'const MEDIA_META = ' + compactJson(mediaMeta) + ';',
   '',
-  '    const DEFAULT_STORIES = ' + safeJson(stories) + ';',
-  '',
-  '    '
+  'const DEFAULT_STORIES = ' + safeJson(stories) + ';',
+  ''
 ].join('\n');
+fs.writeFileSync(path.join(DATA_DIR, 'site-data.js'), siteData, 'utf8');
+log('data/site-data.js aggiornato (' + Math.round(Buffer.byteLength(siteData) / 1024) + ' KB)');
 
-html = html.slice(0, start) + block + html.slice(end);
+let html = fs.readFileSync(INDEX_HTML, 'utf8');
+if (!/const SDB_VERSION = "[^"]+";/.test(html) || !/const SDB_DRIFT_COUNT = [0-9]+;/.test(html)) {
+  fail('marker SDB_VERSION / SDB_DRIFT_COUNT non trovati in index.html');
+}
 html = html.replace(/const SDB_VERSION = "[^"]+";/, `const SDB_VERSION = "${version}";`);
 html = html.replace(/const SDB_DRIFT_COUNT = [0-9]+;/, `const SDB_DRIFT_COUNT = ${DRIFT.length};`);
 fs.writeFileSync(INDEX_HTML, html, 'utf8');
