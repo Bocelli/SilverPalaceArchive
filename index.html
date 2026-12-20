@@ -316,6 +316,22 @@
 #wiki-shell .entry-row{content-visibility:auto;contain-intrinsic-size:auto 69px}
 #wiki-shell .story-figure{content-visibility:auto;contain-intrinsic-size:auto 320px}
 #wiki-shell .gallery-item{content-visibility:auto;contain-intrinsic-size:auto 240px}
+#wiki-shell .wiki-grid.single{grid-template-columns:minmax(0,1fr);grid-template-areas:"main"}
+#wiki-shell .wiki-grid.single .article{max-width:940px}
+#wiki-shell .guide-player{position:relative;width:100%;aspect-ratio:16/9;background:#000;border:1px solid var(--line);overflow:hidden}
+#wiki-shell .guide-player iframe,#wiki-shell .guide-player-btn{position:absolute;inset:0;width:100%;height:100%;border:0}
+#wiki-shell .guide-player-btn{display:block;padding:0;background:#000;cursor:pointer}
+#wiki-shell .guide-player-btn img{display:block;width:100%;height:100%;object-fit:cover;opacity:.86;transition:opacity .18s var(--ease)}
+#wiki-shell .guide-player-btn:hover img,#wiki-shell .guide-player-btn:focus-visible img{opacity:1}
+#wiki-shell .guide-player-btn:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+#wiki-shell .guide-play-ic{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:68px;height:68px;display:flex;align-items:center;justify-content:center;background:rgba(9,11,16,.86);border:1px solid var(--gold);color:var(--gold);transition:background-color .18s var(--ease),color .18s var(--ease)}
+#wiki-shell .guide-play-ic svg{width:26px;height:26px;margin-left:3px;fill:currentColor}
+#wiki-shell .guide-player-btn:hover .guide-play-ic,#wiki-shell .guide-player-btn:focus-visible .guide-play-ic{background:var(--gold);color:#15130b}
+#wiki-shell .guide-summary{margin:18px 0 0;font-size:15.5px;line-height:1.6;max-width:70ch}
+#wiki-shell .guide-meta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 18px;margin-top:16px;font-size:13px;color:var(--muted)}
+#wiki-shell .guide-yt{display:inline-flex;align-items:center;gap:7px;height:38px;padding:0 14px;border:1px solid var(--gold-line);background:var(--gold-dim);color:var(--gold);font-size:13px;font-weight:500;transition:background-color .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease)}
+#wiki-shell .guide-yt:hover{background:var(--gold);border-color:var(--gold);color:#15130b}
+#wiki-shell .guide-yt svg{width:13px;height:13px}
 /* Passaggio scheda -> voce: l'immagine e il titolo continuano da una pagina all'altra */
 ::view-transition-group(sdb-media){animation-duration:.32s;animation-timing-function:cubic-bezier(.22,.68,.32,1)}
 ::view-transition-group(sdb-title){animation-duration:.3s;animation-timing-function:cubic-bezier(.22,.68,.32,1)}
@@ -826,7 +842,7 @@
   "wiki.section.membri": "Membri e affiliati",
   "wiki.section.correlati": "Voci correlate",
   "wiki.section.backlink": "Pagine che citano questa voce",
-  "wiki.guide.published": "Guida pubblicata il {date}. Il video si apre su YouTube in una nuova scheda.",
+  "wiki.guide.published": "Guida pubblicata il {date}.",
   "wiki.faction.placeholder": "Il vault non ha ancora una descrizione per {title}. La voce esiste ed è già collegata a tag e voci correlate: appena il vault si arricchisce, il testo compare qui.",
   "wiki.backlinks.empty": "Nessun'altra voce cita ancora «{title}». I backlink compaiono automaticamente quando i wikilink del vault puntano qui.",
   "wiki.fact.role": "Ruolo",
@@ -1025,7 +1041,7 @@
   "wiki.section.membri": "Members and affiliates",
   "wiki.section.correlati": "Related entries",
   "wiki.section.backlink": "Pages that cite this entry",
-  "wiki.guide.published": "Guide published on {date}. The video opens on YouTube in a new tab.",
+  "wiki.guide.published": "Guide published on {date}.",
   "wiki.faction.placeholder": "The vault has no description for {title} yet. The entry exists and is already linked to tags and related entries: as soon as the vault is updated, the text appears here.",
   "wiki.backlinks.empty": "No other entry cites \"{title}\" yet. Backlinks appear automatically when vault wikilinks point here.",
   "wiki.fact.role": "Role",
@@ -2093,7 +2109,7 @@ function buildData() {
     key: 'g-' + slugify(g.id || g.title), type: 'guida', typeLabel: t('wiki.type.guida'), portal: 'guide', slug: slugify(g.id || g.title),
     title: g.title, sub: g.tappa ? tf('wiki.entry.stage', { n: g.tappa }) : '—', text: '', quote: '', tags: [], date: g.published_at || '',
     img: g.youtube_id ? 'https://i.ytimg.com/vi/' + g.youtube_id + '/hqdefault.jpg' : '', gallery: [],
-    extra: { youtube_id: g.youtube_id || '', tappa: g.tappa || 0 }
+    extra: { youtube_id: g.youtube_id || '', tappa: g.tappa || 0, author: g.author || '', summary: pick(g.summary_it, g.summary_en) }
   }));
 
   // Racconti: Eventi Importanti; il racconto Storia va nel portale Sintesi storia.
@@ -3005,11 +3021,35 @@ function armImageFades(root) {
     img.addEventListener('error', done, { once: true });
   });
 }
+// Video delle guide: poster con pulsante, il clic carica il player YouTube nella pagina.
+function guidePlayerHtml(e) {
+  const id = (e.extra && e.extra.youtube_id) || '';
+  if (!id) return '';
+  const yt = esc(id);
+  const thumb = `https://i.ytimg.com/vi/${yt}/maxresdefault.jpg`;
+  const fallback = `https://i.ytimg.com/vi/${yt}/hqdefault.jpg`;
+  return `<div class="guide-player">
+      <button type="button" class="guide-player-btn" data-guide-youtube="${yt}" data-guide-title="${esc(e.title)}" aria-label="${esc(t('guide.play'))}: ${esc(e.title)}">
+        <img src="${thumb}" onerror="this.onerror=null;this.src='${fallback}'" alt="" decoding="async">
+        <span class="guide-play-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+      </button>
+    </div>`;
+}
+document.addEventListener('click', ev => {
+  const btn = ev.target instanceof Element ? ev.target.closest('[data-guide-youtube]') : null;
+  if (!btn) return;
+  const box = btn.closest('.guide-player');
+  const id = btn.getAttribute('data-guide-youtube') || '';
+  if (!box || !/^[A-Za-z0-9_-]{6,20}$/.test(id) || box.querySelector('iframe')) return;
+  const title = btn.getAttribute('data-guide-title') || '';
+  box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${esc(id)}?autoplay=1&rel=0" title="${esc(title)}" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+});
 function renderEntry(type, slug) {
   const e = DATA.entries.find(x => x.type === type && x.slug === slug);
   if (!e) { location.hash = '#/'; return; }
   const portal = DATA.portals.find(p => p.id === e.portal);
   const isStory = e.type === 'racconto';
+  const isGuide = e.type === 'guida';
 
   const sections = [];
   const addSec = (id, label, html) => sections.push({ id, label, html });
@@ -3027,9 +3067,17 @@ function renderEntry(type, slug) {
 
   if (!isStory) {
     const sectionNames = { personaggio: t('wiki.section.descrizione'), npc: t('wiki.section.descrizione'), fazione: t('wiki.section.storia'), termine: t('wiki.section.definizione'), dispaccio: t('wiki.section.dettagli'), guida: t('wiki.section.video') };
-    if (e.type === 'guida') {
-      addSec('descrizione', t('wiki.section.video'), `<div class="gallery-grid" style="grid-template-columns:1fr">${galleryHtml(e, true)}</div>
-        <p style="margin-top:14px">${esc(tf('wiki.guide.published', { date: fmtDate(e.date) }))}</p>`);
+    if (isGuide) {
+      const summary = (e.extra && e.extra.summary) || '';
+      const ytId = (e.extra && e.extra.youtube_id) || '';
+      const metaBits = [e.extra && e.extra.author, e.date ? tf('wiki.guide.published', { date: fmtDate(e.date) }) : ''].filter(Boolean).map(esc);
+      addSec('descrizione', t('wiki.section.video'), `
+        ${guidePlayerHtml(e)}
+        ${summary ? `<p class="guide-summary">${esc(summary)}</p>` : ''}
+        <div class="guide-meta">
+          <span>${metaBits.join(' &middot; ')}</span>
+          ${ytId ? `<a class="guide-yt" href="https://www.youtube.com/watch?v=${esc(ytId)}" target="_blank" rel="noopener">${esc(t('guide.watch'))} ${I.external}</a>` : ''}
+        </div>`);
     } else if (bodyText) {
       addSec('descrizione', sectionNames[e.type] || t('wiki.section.descrizione'),
         `${lead ? `<p class="lead">${esc(lead)}</p>` : ''}${rest ? `<p>${esc(rest)}</p>` : ''}`);
@@ -3059,17 +3107,18 @@ function renderEntry(type, slug) {
     const rel = relatedEntries(e, 6);
     if (rel.length) addSec('correlati', t('wiki.section.correlati'), `<div class="rel-grid">${rel.map(relCardHtml).join('')}</div>`);
   }
-  const bl = backlinksOf(e);
-  addSec('backlink', t('wiki.section.backlink'), bl.length
-    ? `<div class="backlink-list">${bl.map(o => `<a href="${entryHash(o)}">${esc(o.title)}<span class="k">${esc(o.typeLabel)}</span></a>`).join('')}</div>`
-    : `<p class="muted-line">${esc(tf('wiki.backlinks.empty', { title: e.title }))}</p>`);
+  if (!isGuide) {
+    const bl = backlinksOf(e);
+    addSec('backlink', t('wiki.section.backlink'), bl.length
+      ? `<div class="backlink-list">${bl.map(o => `<a href="${entryHash(o)}">${esc(o.title)}<span class="k">${esc(o.typeLabel)}</span></a>`).join('')}</div>`
+      : `<p class="muted-line">${esc(tf('wiki.backlinks.empty', { title: e.title }))}</p>`);
+  }
 
   const facts = [];
   if (e.type === 'personaggio') { if (e.extra.role) facts.push([t('wiki.fact.role'), e.extra.role]); if (e.extra.faction) facts.push([t('wiki.fact.faction'), e.extra.faction]); facts.push([t('wiki.fact.art'), String(e.gallery.length)]); }
   if (e.type === 'fazione' && e.extra.alias) facts.push([t('wiki.fact.alias'), e.extra.alias]);
   if (e.type === 'termine' && e.extra.category) facts.push([t('wiki.fact.category'), catLabel(e.extra.category)]);
   if (e.type === 'dispaccio' && e.extra.kind) facts.push([t('wiki.fact.type'), e.extra.kind]);
-  if (e.type === 'guida') facts.push([t('wiki.fact.stage'), String(e.extra.tappa || '—')]);
   if (e.type === 'npc') facts.push([t('wiki.fact.type'), t('wiki.type.npc')]);
   if (isStory) { facts.push([t('wiki.fact.images'), String(e.extra.imageCount)]); facts.push([t('wiki.fact.reading'), tf('wiki.reading.min', { n: e.extra.readingMin })]); }
   if (e.tags && e.tags.length) facts.push([t('wiki.fact.tag'), String(e.tags.length)]);
@@ -3080,10 +3129,8 @@ function renderEntry(type, slug) {
       <img class="img-fade" src="${esc(midUrl(e.img))}" srcset="${esc(srcsetFor(e.img))}" sizes="(max-width: 680px) 92vw, (max-width: 1080px) 280px, 300px" alt="${esc(e.title)}" decoding="async">
       <span class="zoom-hint">${I.zoom} ${esc(t('wiki.zoom'))}</span>
     </div>` : '';
-  const ibVideo = e.type === 'guida' && e.extra.youtube_id
-    ? `<div class="ib-cta"><a class="ib-btn gold" href="https://www.youtube.com/watch?v=${esc(e.extra.youtube_id)}" target="_blank" rel="noopener">${I.external} ${esc(t('wiki.guide.watchYoutube'))}</a></div>` : '';
   const storyLinks = isStory ? storyLinkedEntries(e) : [];
-  const infobox = isStory ? `
+  const infobox = isGuide ? '' : isStory ? `
     <aside class="infobox story-aside" aria-label="${esc(t('wiki.entry.storyAria'))}">
       <div class="ib-head">
         <div class="k">${esc(e.typeLabel)} · <span class="mono">${esc(e.code || '')}</span></div>
@@ -3103,13 +3150,12 @@ function renderEntry(type, slug) {
       </div>
       <div class="ib-facts">${facts.map(([k, v]) => `<div class="ib-fact"><span class="fk">${esc(k)}</span><span class="fv">${esc(v)}</span></div>`).join('')}</div>
       ${e.tags && e.tags.length ? `<div class="ib-tags">${e.tags.map(t => `<a href="#/cerca?q=${encodeURIComponent(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
-      ${ibVideo}
     </aside>`;
 
   const entryBase = entryHash(e);
   const requestedSez = new URLSearchParams((location.hash.split('?')[1] || '')).get('sez') || '';
   const activeSez = sections.some(s => s.id === requestedSez) ? requestedSez : (sections[0] ? sections[0].id : '');
-  const toc = isStory ? '' : sections.map(s => `<a href="${entryBase}?sez=${encodeURIComponent(s.id)}" data-toc="${s.id}" class="${s.id === activeSez ? 'on' : ''}">${esc(s.label)}</a>`).join('');
+  const toc = (isStory || isGuide) ? '' : sections.map(s => `<a href="${entryBase}?sez=${encodeURIComponent(s.id)}" data-toc="${s.id}" class="${s.id === activeSez ? 'on' : ''}">${esc(s.label)}</a>`).join('');
   tocPin = sections.some(s => s.id === requestedSez) ? { id: requestedSez, until: Date.now() + 1500 } : null;
   const refMeta = [e.typeLabel, isStory && e.extra.readingMin ? tf('wiki.reading.minutes', { n: e.extra.readingMin }) : '', tf('wiki.entry.lastModified', { date: fmtDate(e.date) })].filter(Boolean).map(esc).join(' · ');
 
@@ -3124,8 +3170,8 @@ function renderEntry(type, slug) {
         </div>
         <div class="entry-rule"></div>
       </div>
-      <div class="wiki-grid${isStory ? ' no-toc' : ''}">
-        ${isStory ? '' : `<nav class="toc" aria-label="${esc(t('wiki.entry.tocAria'))}"><div class="toc-title">${esc(t('wiki.entry.tocTitle'))}</div>${toc}</nav>`}
+      <div class="wiki-grid${isGuide ? ' single' : (isStory ? ' no-toc' : '')}">
+        ${(isStory || isGuide) ? '' : `<nav class="toc" aria-label="${esc(t('wiki.entry.tocAria'))}"><div class="toc-title">${esc(t('wiki.entry.tocTitle'))}</div>${toc}</nav>`}
         <article class="article${isStory ? ' story' : ''}">
           ${isStory ? `<div class="story-body">${storyBlocksHtml(e)}</div>` : ''}
           ${sections.map(s => `<section id="${s.id}"><h2>${esc(s.label)}</h2>${s.html}</section>`).join('')}
@@ -3277,12 +3323,6 @@ function relCardHtml(o) {
 }
 
 function galleryHtml(e, single) {
-  if (e.type === 'guida' && e.extra.youtube_id) {
-    return `<figure class="gallery-item" style="cursor:default">
-      <img src="${esc(midUrl(e.img))}" alt="${esc(e.title)}" decoding="async">
-      <figcaption><span>${esc(e.title)}</span><a class="zoom" href="https://www.youtube.com/watch?v=${esc(e.extra.youtube_id)}" target="_blank" rel="noopener">${esc(t('wiki.guide.openYoutube'))} ${I.external}</a></figcaption>
-    </figure>`;
-  }
   return e.gallery.map((g, i) => `
     <figure class="gallery-item ${(!single && e.gallery.length === 3 && i === 0) ? 'wide' : ''}" data-src="${esc(g.src)}" data-cap="${esc(g.label || e.title)}">
       <img class="img-fade" src="${esc(midUrl(g.src))}" srcset="${esc(srcsetFor(g.src))}" sizes="(max-width: 680px) 46vw, 330px" alt="${esc(g.label || e.title)}" loading="lazy" decoding="async">
