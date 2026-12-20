@@ -11875,28 +11875,116 @@ const I = {
 };
 
 // ---------- home ----------
-// ---------- home ----------
-// "In evidenza" cambia a ogni accesso: la scelta resta stabile mentre si naviga.
+// "In evidenza": scelta automatica per importanza dai dati del vault.
+// Punteggio: categoria, collegamenti, contenuto, ufficialità e un piccolo bonus recency.
+// Le voci senza testo sono escluse. La scelta resta stabile mentre si naviga.
 let featuredKeys = null;
-function pickOne(list) { return list.length ? list[Math.floor(Math.random() * list.length)] : null; }
-function shuffle(list) {
-  const a = list.slice();
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
+let featuredRankCache = null;
+let featuredRankData = null;
+
+function entryPlain(e) {
+  const text = String(e.text || '').trim();
+  if (text) return text;
+  const blocks = Array.isArray(e.blocks) ? e.blocks : [];
+  return blocks.filter(b => b.type === 'p' || b.type === 'heading' || b.type === 'list')
+    .map(b => b.type === 'list' ? (b.items || []).join(' ') : (b.text || '')).join(' ').trim();
 }
+
+function importanceScores(all) {
+  const live = all.filter(e => entryPlain(e));
+  const plain = new Map(live.map(e => [e.key, normKey(entryPlain(e))]));
+  // wikilink uscenti dai racconti
+  const storyLinks = new Map();
+  const wlCount = {};
+  live.forEach(e => {
+    if (!Array.isArray(e.blocks)) return;
+    const targets = new Set();
+    let total = 0;
+    const self = normKey(e.title);
+    e.blocks.forEach(b => {
+      const src = b.type === 'list' ? (b.items || []).join(' ') : (b.text || '');
+      const re = /\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g;
+      let m;
+      while ((m = re.exec(src))) {
+        const k = normKey(m[1]);
+        if (!k || k === self) continue;
+        targets.add(k); total++;
+      }
+    });
+    storyLinks.set(e.key, { distinct: targets.size, total });
+    targets.forEach(k => { wlCount[k] = (wlCount[k] || 0) + 1; });
+  });
+
+  const scores = new Map();
+  live.forEach(e => {
+    const type = e.type;
+    const cat = (e.extra && e.extra.category) || '';
+    const kind = String((e.extra && e.extra.kind) || '');
+    let s = { racconto: 30, fazione: 14, dispaccio: 14, personaggio: 12, npc: 10, guida: 10, termine: 8 }[type] || 0;
+    if (type === 'racconto') {
+      if (cat === 'Storia') s += 50;
+      else if (cat === 'Eventi importanti') s += 22;
+    }
+    // ufficialità
+    if (type === 'dispaccio') {
+      if (/Annuncio Ufficiale/i.test(kind)) s += 6;
+      else if (/Ufficiale|Trailer/i.test(kind)) s += 3;
+    }
+    // contenuto
+    const body = entryPlain(e);
+    s += Math.min(30, body.length / 220);
+    s += Math.min(14, (e.tags || []).length * 1.3);
+    const imgs = Math.max(e.gallery ? e.gallery.length : 0, e.img ? 1 : 0);
+    s += Math.min(10, imgs * 0.8);
+    if (type === 'racconto') {
+      const blocks = Array.isArray(e.blocks) ? e.blocks : [];
+      const heads = blocks.filter(b => b.type === 'heading').length;
+      const lists = blocks.filter(b => b.type === 'list').length;
+      const sl = storyLinks.get(e.key) || { distinct: 0, total: 0 };
+      s += Math.min(30, sl.distinct * 0.9);
+      s += Math.min(10, heads * 0.5);
+      s += Math.min(10, sl.total * 0.1);
+      s += Math.min(6, lists * 0.5);
+    }
+    // collegamenti in entrata: menzioni in altre voci + wikilink dai racconti
+    const titleKey = normKey(e.title);
+    let inbound = 0;
+    if (titleKey.length >= 3) {
+      const re = new RegExp('(^|[^a-z0-9])' + titleKey.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '([^a-z0-9]|$)');
+      plain.forEach((txt, key) => { if (key !== e.key && re.test(txt)) inbound++; });
+    }
+    s += Math.min(18, inbound * 2);
+    s += Math.min(20, (wlCount[titleKey] || 0) * 1.5);
+    // bonus recency piccolo
+    if (e.date) {
+      const ts = Date.parse(e.date);
+      if (!isNaN(ts)) {
+        const age = Math.max(0, (Date.now() - ts) / 86400000);
+        s += Math.max(0, 10 - age * 0.35);
+      }
+    }
+    scores.set(e.key, Math.round(s * 10) / 10);
+  });
+  return scores;
+}
+
+function featuredRank() {
+  if (featuredRankData !== DATA || !featuredRankCache) {
+    const scores = importanceScores(DATA.entries);
+    featuredRankCache = DATA.entries.filter(e => scores.has(e.key))
+      .sort((a, b) => (scores.get(b.key) - scores.get(a.key)) || a.title.localeCompare(b.title, 'it'));
+    featuredRankData = DATA;
+  }
+  return featuredRankCache;
+}
+
 function featuredPick() {
-  if (!featuredKeys) {
-    const withImg = DATA.entries.filter(e => e.img);
-    const heroPool = withImg.filter(e => e.type === 'personaggio' && e.quote) || [];
-    const hero = pickOne(heroPool.length ? heroPool : (withImg.length ? withImg : DATA.entries));
-    const widePool = withImg.filter(e => e.key !== (hero && hero.key));
-    const wide = pickOne(widePool.length ? widePool : DATA.entries.filter(e => e.key !== (hero && hero.key)));
+  if (!featuredKeys || featuredRankData !== DATA) {
+    const ranked = featuredRank();
+    const hero = ranked.find(e => e.img) || ranked[0] || null;
+    const wide = ranked.find(e => e.img && e.key !== (hero && hero.key)) || ranked.find(e => e.key !== (hero && hero.key)) || null;
     const used = new Set([hero && hero.key, wide && wide.key]);
-    const textPool = DATA.entries.filter(e => e.text && !used.has(e.key));
-    const texts = shuffle(textPool.length ? textPool : DATA.entries.filter(e => !used.has(e.key))).slice(0, 3);
+    const texts = ranked.filter(e => !used.has(e.key)).slice(0, 3);
     featuredKeys = { hero: hero ? hero.key : '', wide: wide ? wide.key : '', texts: texts.map(e => e.key) };
   }
   const find = (k) => DATA.entries.find(e => e.key === k);
