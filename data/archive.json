@@ -1,16 +1,16 @@
 {
-  "version": "spvault_sync_adbb946faa3c",
-  "vault_sha": "00a317d5df20c43f0f2961c665a1e4e5949b6ebe",
-  "generated_at": "2026-12-20T00:14:08.379Z",
-  "drift_count": 10,
+  "version": "spvault_sync_ab18f117a60b",
+  "vault_sha": "3035e8ef270da4e857b785e6f90d06060adbbf54",
+  "generated_at": "2026-12-20T07:26:41.137Z",
+  "drift_count": 13,
   "counts": {
     "cases": 21,
-    "npcs": 3,
+    "npcs": 18,
     "dispatches": 30,
     "factions": 12,
-    "lexicon": 30,
-    "stories": 3,
-    "multimedia": 307,
+    "lexicon": 39,
+    "stories": 4,
+    "multimedia": 347,
     "guides": 18
   },
   "cases": [
@@ -861,14 +861,14 @@
       "profile_img": "_multimedia/Personaggi/Profile Art/Tinsley Profile Art.webp",
       "thumb": "_thumbs/Personaggi/Profile Art/Tinsley Profile Art.jpg",
       "thumb_hidden": "",
-      "thumb_official": "",
+      "thumb_official": "_thumbs/Personaggi/Official Art/Tinsley Launch Celebration.jpg",
       "hidden_img": "",
       "hidden_imgs": [],
       "intel_img": "_multimedia/Personaggi/Acquaintance Intel/Tinsley Acquaintance Intel.webp",
       "intel_imgs": [
         "_multimedia/Personaggi/Acquaintance Intel/Tinsley Acquaintance Intel.webp"
       ],
-      "official_art": "",
+      "official_art": "_multimedia/Personaggi/Official Art/Tinsley Launch Celebration.webp",
       "trailer_url": "",
       "extra_videos": [],
       "x_url": "",
@@ -881,6 +881,64 @@
     }
   ],
   "npcs": [
+    {
+      "id": "npc_bryony",
+      "name": "Bryony",
+      "bio_it": "Fioraia dai capelli rosa della Greenhouse vicino all'ufficio del Detective. Sembra sempre molto assonnata ed è sonnambula: continua a lavorare perfino mentre dorme. Aveva dato al Detective dei fiori da regalare ad Ashley.",
+      "bio_en": "",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "detective",
+        "sleepingbeauty",
+        "ashley"
+      ],
+      "links": [
+        {
+          "kind": "character",
+          "label": "Detective",
+          "tags": [
+            "detective"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Bryony.md"
+    },
+    {
+      "id": "npc_emily",
+      "name": "Emily",
+      "bio_it": "Operaia della United Vermentum Works sopravvissuta e portata in infermeria; viene salvata dal Detective e affidata alle cure di Firtho.",
+      "bio_en": "",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "umi",
+        "silverium",
+        "firtho",
+        "cinderellacase"
+      ],
+      "links": [
+        {
+          "kind": "character",
+          "label": "Firtho",
+          "tags": [
+            "firtho"
+          ]
+        },
+        {
+          "kind": "faction",
+          "label": "UMI",
+          "tags": [
+            "umi"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Emily.md"
+    },
     {
       "id": "npc_erwing",
       "name": "Erwing",
@@ -904,6 +962,55 @@
         }
       ],
       "source_file": "NPC & Menzionati/Erwing.md"
+    },
+    {
+      "id": "npc_lead-chief",
+      "name": "Lead & Chief",
+      "bio_it": "Robot in Silverium affrontati all'interno della fabbrica della United Vermentum Works.",
+      "bio_en": "",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "silverium",
+        "umi"
+      ],
+      "links": [
+        {
+          "kind": "faction",
+          "label": "UMI",
+          "tags": [
+            "umi"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Lead & Chief.md"
+    },
+    {
+      "id": "npc_pixy",
+      "name": "Pixy",
+      "bio_it": "Ragazzina che salviamo appena torniamo a Silvernia, usata da Grimm per avvisarci di aver nascosto le prove del Cinderella Case nel nostro ufficio.",
+      "bio_en": "",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "silvernia",
+        "grimm",
+        "cinderellacase"
+      ],
+      "links": [
+        {
+          "kind": "character",
+          "label": "Grimm",
+          "tags": [
+            "grimm"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Pixy.md"
     },
     {
       "id": "npc_queen-auguria",
@@ -973,6 +1080,312 @@
         }
       ],
       "source_file": "NPC & Menzionati/Queen Feliana.md"
+    },
+    {
+      "id": "npc_queen-rosemary",
+      "name": "Queen Rosemary",
+      "bio_it": "Prima Regina di Silvernia\n\nLa Queen's Tower ospita un Art Festival in onore della Queen Rosemary\n\nUna donna Nobile ci dice che regnava durante un era in cui vivevano i Vampiri\ne che i loro antenati sono sopravvissuti solo grazie a lei\n\nEra una leader Perspicace ed offriva rifiugio nei momenti di pericolo\n\nRiuscì a proteggere gli antenati dell'attuale popolo di Silvernia e permise a loro di espandere i loro territori e quindi far esistere Silvernia, lei è la fondatrice di Silvernia\nchiamata anche sacred mother (madre sacra).\n\n\"La Brillantezza di Silvernia deriva dalla sua Grazia\"\n\nLe giovani donne hanno ritratti della regina Rosemary e la prima cosa che gli viene in mente pensando a lei è quanto fosse bella,\n\nDifatti credono che abbia avuto più relazioni con i cavalieri, e si raccontano storie (probabilmente false) di cavalieri che cadono all suo cospetto.\nComunque pensare a lei fa pensare anche al romanticismo ed alla bellezza\n\nSembra che ai Werewolf non piaccia la Regina, anzi, Quando la vedono, qualcosa nel loro sangue inizia a pulsare, irrequieto e selvaggio.",
+      "bio_en": "",
+      "images": [
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711182627.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711257691.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711324004.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711389621.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711475038.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711505195.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711535841.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711650846.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711662390.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712171001.webp",
+        "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712176589.webp"
+      ],
+      "image": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "queenrosemary",
+        "silvernia",
+        "artfestival",
+        "royaltyandaristocracy",
+        "sacredmother",
+        "vampiri",
+        "werewolf"
+      ],
+      "links": [
+        {
+          "kind": "faction",
+          "label": "Casa Reale & Nobiltà",
+          "tags": [
+            "royaltyandaristocracy"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Queen Rosemary.md"
+    },
+    {
+      "id": "npc_sorella-o-fratello-del-detective",
+      "name": "Sorella o Fratello del Detective",
+      "bio_it": "Sorella o fratello gemello/a del Detective, creduto/a morto/a durante l'Assassinio di Auguria nel tentativo di proteggere il protagonista dal proiettile con il Marchio. In realtà sopravvive grazie a un esperimento proibito di Firtho e continua a operare nell'ombra aiutandolo attraverso il Mind Palace.",
+      "bio_en": "",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "detective",
+        "queenassassination",
+        "mindpalace",
+        "firtho",
+        "reactor"
+      ],
+      "links": [
+        {
+          "kind": "character",
+          "label": "Detective",
+          "tags": [
+            "detective"
+          ]
+        },
+        {
+          "kind": "character",
+          "label": "Firtho",
+          "tags": [
+            "firtho"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Sorella o Fratello del Detective.md"
+    },
+    {
+      "id": "npc_extorter-bluffer",
+      "name": "Extorter Bluffer",
+      "bio_it": "Debt Collector Knocker: il braccio destro della banda responsabile di avvicinare le vittime e chiedere denaro per protezione. Usa la mazza per minacciare chi non paga, da qua il soprannome.\nNonostante l'atteggiamento arrogante in realtà è un codarso che se la prende coi deboli e fugge appena compaiono River Constabulary  e i Cavalieri dell Order of the Tide\n\nExtorter Bluffer: Leader della banda che estorce denaro nella zona, anche se non si direbbe visto l'aspettorispettabile e ben vestito.\nNon si sofferma sui dettagli, ma si inventa somme sul momento e da li deriva quel nome.\n\nNon è un Werewolf anche se le voci in merito lo divertono molto. Può essere che siano parte dei suoi piani per fuggire però.",
+      "bio_en": "",
+      "images": [
+        "_multimedia/Knocker Debt Collector-1797714897047.webp",
+        "_multimedia/Extorter Bluffer-1797714932721.webp"
+      ],
+      "image": "_multimedia/Knocker Debt Collector-1797714897047.webp",
+      "thumb": "_thumbs/Knocker Debt Collector-1797714897047.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [],
+      "links": [],
+      "source_file": "NPC & Menzionati/Taglie/Extorter Bluffer.md"
+    },
+    {
+      "id": "npc_harmant-the-lender",
+      "name": "Harmant the Lender",
+      "bio_it": "Harmant L'usuraio\nUn noto trafficante di essere umani, arrestarlo aiuterebbe a rovesciare la rete clandestina di usurai in Silvernia\n\nDiverse persone sono finite in bancarotta a causa delle sue Riscossioni di debiti. Le sue mani sono macchiate del sangue di molti ma sembra imperturbabile.\nè sempre circondato di guardie del corpo visti tutti i nemici che si è fatto.",
+      "bio_en": "",
+      "images": [
+        "_multimedia/Harmant the Lender-1797713739591.webp",
+        "_multimedia/Harmant the Lender-1797713820534.webp"
+      ],
+      "image": "_multimedia/Harmant the Lender-1797713739591.webp",
+      "thumb": "_thumbs/Harmant the Lender-1797713739591.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "humantrafficking"
+      ],
+      "links": [],
+      "source_file": "NPC & Menzionati/Taglie/Harmant the Lender.md"
+    },
+    {
+      "id": "npc_heart-longblade-specialist",
+      "name": "Heart Longblade Specialist",
+      "bio_it": "Membro del MISS. Questa donna non sa fare altro che brandire una spada ed ha il coraggio di definirsi un esperta. è ora che impari il vero potere delle armi da fuoco.\nChiunque disposto ad accettare l'incarico è pregato di visitare la filiale in Botique dei Miss\n\nMaid Numero 8345 vista anche nella battaglia durante la storia principale ingaggiata da Daniel Boulden\n\nUna specialista di spade lunghe proveniente da una terra lontana.\nIl suo numero da maid a quattro cifre testimonia la sua abilità, mentre le sue tattiche insolite colgono di sorpresa gli avversari, non si può fare a meno di chiedersi, quanto costi ingaggiarla",
+      "bio_en": "",
+      "images": [
+        "_multimedia/Heart Longblade Specialist-1797716485114.webp",
+        "_multimedia/Heart Longblade Specialist-1797716793201.webp"
+      ],
+      "image": "_multimedia/Heart Longblade Specialist-1797716485114.webp",
+      "thumb": "_thumbs/Heart Longblade Specialist-1797716485114.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "miss",
+        "cinderellacase"
+      ],
+      "links": [
+        {
+          "kind": "faction",
+          "label": "MISS",
+          "tags": [
+            "miss"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Taglie/Heart Longblade Specialist.md"
+    },
+    {
+      "id": "npc_revolver-rose",
+      "name": "Revolver Rose",
+      "bio_it": "Un'addetta alla sicurezza che indossa una maschera di metallo, abile utilizzatrice di Revolver. Ha lavorato a lungo nell'office of security operations (nell'ufficio delle operazioni di sicurezza) della UMI dove si dimostrò una personla di talento, ma per ragioni ancora non chiare è caduta in disgrazia a seguito di una violazione di sicurezza.",
+      "bio_en": "",
+      "images": [
+        "_multimedia/Revolver Rose-1797713612459.webp"
+      ],
+      "image": "_multimedia/Revolver Rose-1797713612459.webp",
+      "thumb": "_thumbs/Revolver Rose-1797713612459.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "umi",
+        "securitybreach"
+      ],
+      "links": [
+        {
+          "kind": "faction",
+          "label": "UMI",
+          "tags": [
+            "umi"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Taglie/Revolver Rose.md"
+    },
+    {
+      "id": "npc_spider-eye",
+      "name": "Spider Eye",
+      "bio_it": "Una soffiata da una fonte anonima ha rivelato la presenza di qualcuno che osserva e riferisce dalle ombre: qualcuno mutato dal Silverium, che si integra nella popolazione, e potrebbe essere ovunque in qualsiasi momento.\n\nLo Spider Eye è un automa con occhi simili a quelli di un ragno sviluppato dall' UMI come dispositivo di monitoraggio. Molti informatori lo considerano un superiore cattivo, a cui fare rapporto. Se il suo bersaglio le rileva la presenza, non perde tempo ed entra in modalità di combattimento",
+      "bio_en": "",
+      "images": [
+        "_multimedia/Spider Eye-1797714027722.webp",
+        "_multimedia/Spider Eye-1797714039754.webp"
+      ],
+      "image": "_multimedia/Spider Eye-1797714027722.webp",
+      "thumb": "_thumbs/Spider Eye-1797714027722.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "umi",
+        "silverium",
+        "silveriummutations"
+      ],
+      "links": [
+        {
+          "kind": "faction",
+          "label": "UMI",
+          "tags": [
+            "umi"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Taglie/Spider Eye.md"
+    },
+    {
+      "id": "npc_the-devourer-glutton",
+      "name": "The Devourer Glutton",
+      "bio_it": "Glutton è un Werewolf (Lupo Mannaro) recidivo, in passato membro di una banda di Gravelkin ed ha orchestrato molteplici brutali omicidi.\nNegli ultimi giorni è stata segnalata la sua presenza in Morgue Street\nè sospettato di essere coinvolto nella recente sommossa di Theriomania.\n\nLa taglia viene dal River Constabulary Che chiede aiuto per arrestarlo/eliminarlo.\n\nUn tempo Glutton era membro della banda chimata Crag Edgers che lasciò per ragioni sconosciute arrivando in Morgue Street ed iniziando una serie di crimini, con bersagli sia umani che Werewolf",
+      "bio_en": "",
+      "images": [
+        "_multimedia/The Devourer Glutton-1797716071411.webp",
+        "_multimedia/The Devourer Glutton-1797716309621.webp"
+      ],
+      "image": "_multimedia/The Devourer Glutton-1797716071411.webp",
+      "thumb": "_thumbs/The Devourer Glutton-1797716071411.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "theriomania",
+        "cragedgers",
+        "gravelkin"
+      ],
+      "links": [
+        {
+          "kind": "faction",
+          "label": "Crag Edgers",
+          "tags": [
+            "cragedgers"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Taglie/The Devourer Glutton.md"
+    },
+    {
+      "id": "npc_the-kingping-silverblade",
+      "name": "The Kingping Silverblade",
+      "bio_it": "UMI ha ricevuto segnalazioni che la accusano di collusione con bande criminali, ed hanno scoperto che il loro automa Goods Guardian (Guardiano di merci) è stato sequestrato da criminali e modificato per agevolare i loro affari.\n\nQuesto è un colpo pesante all'immagine pubblica della UMI e quindi hanno pubblicato questa taglia.\n\nLa leader della Gang è una Maid spietata chiamata Silverblade. Dopo aver perso la sua affiliazione alla MISS per via delle lamentele dei datori di lavoro, intraprese una lunga strada di vendetta. Per finanziarla, guidò la sua banda in una serie di piccoli furti, per poi passare alla merce della UMI.\n\nAiutanti: Goods Guardian e The Gunner \"Calibre\"\n\nGoods Guardian: è l'automa che è stato rapito ed ha subito una serie di modifiche dalla banda che lo hanno portato fuori controllo. Chiunque si avvicina viene attaccato.\n\nCalibre: è il pezzo grosso della banda. Era noto come Pebble precedentemente quando era ancora un delinquente. Ma da quando riusci, attraverso una rapina a mettere le mani su un cannone, divenne una forza da non sottovalutare e il suo soprannome cambiò.",
+      "bio_en": "",
+      "images": [
+        "_multimedia/The Kingping Silverblade-1797712997542.webp",
+        "_multimedia/The Kingping Silverblade-1797713262603.webp",
+        "_multimedia/The Kingping Silverblade-1797713197734.webp",
+        "_multimedia/The Kingping Silverblade-1797713210404.webp"
+      ],
+      "image": "_multimedia/The Kingping Silverblade-1797712997542.webp",
+      "thumb": "_thumbs/The Kingping Silverblade-1797712997542.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "silverblade",
+        "umi",
+        "miss"
+      ],
+      "links": [
+        {
+          "kind": "faction",
+          "label": "UMI",
+          "tags": [
+            "umi"
+          ]
+        },
+        {
+          "kind": "faction",
+          "label": "MISS",
+          "tags": [
+            "miss"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Taglie/The Kingping Silverblade.md"
+    },
+    {
+      "id": "npc_the-vanquisher",
+      "name": "The Vanquisher",
+      "bio_it": "Un maggiordomo in pensione ex membro del MISS è stato costretto a fare da Cavia trattato come sacco da Boxe dal Vanquisher (Conquistatore)",
+      "bio_en": "",
+      "images": [
+        "_multimedia/The Vanquisher-1797712817907.webp",
+        "_multimedia/The Vanquisher-1797712941238.webp"
+      ],
+      "image": "_multimedia/The Vanquisher-1797712817907.webp",
+      "thumb": "_thumbs/The Vanquisher-1797712817907.jpg",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "miss"
+      ],
+      "links": [
+        {
+          "kind": "faction",
+          "label": "MISS",
+          "tags": [
+            "miss"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/Taglie/The Vanquisher.md"
+    },
+    {
+      "id": "npc_the-rogue",
+      "name": "The Rogue",
+      "bio_it": "Famoso ladro di Silvernia, il cui nome viene sfruttato da Daniel Boulden per tentare di inscenare un furto alla Royal Bank.",
+      "bio_en": "",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "tags": [
+        "silvernia",
+        "detective"
+      ],
+      "links": [
+        {
+          "kind": "character",
+          "label": "Detective",
+          "tags": [
+            "detective"
+          ]
+        }
+      ],
+      "source_file": "NPC & Menzionati/The Rogue.md"
     }
   ],
   "dispatches": [
@@ -980,14 +1393,15 @@
       "id": "disp_13",
       "title": "Silver Palace launch celebration",
       "type": "Annuncio Ufficiale",
-      "date": "2026-12-18",
+      "date": "2026-12-20",
       "desc_en": "",
       "desc_it": "",
-      "changed_at": "2026-12-18",
+      "changed_at": "2026-12-20",
       "images": [
         "_multimedia/Personaggi/Official Art/Ashley Launch Celebration.webp",
         "_multimedia/Personaggi/Official Art/Gratia Launch Celeb.webp",
-        "_multimedia/Personaggi/Official Art/Rex Launch Celebration.webp"
+        "_multimedia/Personaggi/Official Art/Rex Launch Celebration.webp",
+        "_multimedia/Personaggi/Official Art/Tinsley Launch Celebration.webp"
       ],
       "cover_img": "_multimedia/Personaggi/Official Art/Ashley Launch Celebration.webp",
       "thumb": "_thumbs/Personaggi/Official Art/Ashley Launch Celebration.jpg",
@@ -997,6 +1411,20 @@
         "gratia",
         "rex"
       ]
+    },
+    {
+      "id": "disp_15",
+      "title": "Sticker Collection",
+      "type": "Extra Multimediali",
+      "date": "2026-12-20",
+      "desc_en": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1\n\nSticker Pack Vol. 3",
+      "desc_it": "",
+      "changed_at": "2026-12-20",
+      "images": [],
+      "cover_img": "",
+      "thumb": "",
+      "link": "https://x.com/SilverPalace_EN/status/2100057090899558681",
+      "tags": []
     },
     {
       "id": "disp_21",
@@ -1312,20 +1740,6 @@
       "cover_img": "_multimedia/Post Ufficiali Eventi/Official Launch Special Preview.webp",
       "thumb": "_thumbs/Post Ufficiali Eventi/Official Launch Special Preview.jpg",
       "link": "",
-      "tags": []
-    },
-    {
-      "id": "disp_15",
-      "title": "Sticker Collection",
-      "type": "Extra Multimediali",
-      "date": "2026-11-22",
-      "desc_en": "Sticker Pack Vol. 2\n\nSticker Pack Vol 1",
-      "desc_it": "",
-      "changed_at": "2026-11-22",
-      "images": [],
-      "cover_img": "",
-      "thumb": "",
-      "link": "https://x.com/SilverPalace_EN/status/2100057090899558681",
       "tags": []
     },
     {
@@ -1687,30 +2101,6 @@
   ],
   "lexicon": [
     {
-      "term": "The Incinerator's Abyss",
-      "category": "Mappe & Ambientazione",
-      "def_it": "L'abisso dell'inceneritore\nLe strutture sotterranee dell'inceneritore, situato in periferia, sono collegate alla rete fognaria dell'impianto di fusione. Anni di abbandono hanno ridotto ogni cosa sull'orlo del crollo. Fanghi metallici scorrono in cicli infiniti di raffreddamento e riaccensione. Da qualche parte, lontano da sguardi indiscreti, un fiume silenzioso erompe con furia bruciante, rispecchiando la verità che viene a galla. \"Questa è la notte... in cui tutto finisce.\"",
-      "def_en": "Footnotes // The Incinerator's Abyss\n\nThe underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
-      "images": [
-        "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg"
-      ],
-      "image": "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg",
-      "thumb": "_thumbs/Mappe/Silvernia/Incinerator Abyss.jpg",
-      "changed_at": "2026-12-18",
-      "source_file": "Mappe/Incynerator Abyss/Footnotes.md"
-    },
-    {
-      "term": "Incynerator Abyss",
-      "category": "Distretti & Aree Notabili",
-      "def_it": "Distretto censito negli atti ufficiali del database.",
-      "def_en": "District registered in official database records.",
-      "images": [],
-      "image": "",
-      "thumb": "",
-      "changed_at": "2026-12-18",
-      "source_file": "Mappe/Incynerator Abyss/Incynerator Abyss.md"
-    },
-    {
       "term": "Middensea",
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
@@ -1733,6 +2123,17 @@
       "source_file": "Mappe/Middensea/Shadow's End.md"
     },
     {
+      "term": "Bridgehead",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Area di Silvernia dove si trova il rifugio di Evan King e dove Ashley aveva eliminato qualcuno prima di incontrare Red Rose.",
+      "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead.md"
+    },
+    {
       "term": "Evermore",
       "category": "Distretti & Aree Notabili",
       "def_it": "Dirigibile costruito dall'UMI per celebrare eventi importanti.\n\nIn Questo evento viene consegnato un nuovo modello di Reactor fatto da UMI e Royalty and Aristocracy al detective per premiarli delle loro imprese\n\nIl reactor della Evermore viene corrotto da un entità fatta di Silverium, evento che porta all'Assassinio di Auguria e la morte del fratello sorella del Detective",
@@ -1752,6 +2153,30 @@
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore.md"
     },
     {
+      "term": "Crematorium",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Area industriale nella periferia di Gravelkin (nota anche come The Incinerator's Abyss), destinazione del treno carico dei corpi delle operaie della United Vermentum Works e luogo centrale del Cinderella Case.",
+      "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Crematorium.md"
+    },
+    {
+      "term": "The Incinerator's Abyss",
+      "category": "Mappe & Ambientazione",
+      "def_it": "L'abisso dell'inceneritore\nLe strutture sotterranee dell'inceneritore, situato in periferia, sono collegate alla rete fognaria dell'impianto di fusione. Anni di abbandono hanno ridotto ogni cosa sull'orlo del crollo. Fanghi metallici scorrono in cicli infiniti di raffreddamento e riaccensione. Da qualche parte, lontano da sguardi indiscreti, un fiume silenzioso erompe con furia bruciante, rispecchiando la verità che viene a galla. \"Questa è la notte... in cui tutto finisce.\"",
+      "def_en": "Footnotes // The Incinerator's Abyss\n\nThe underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
+      "images": [
+        "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg"
+      ],
+      "image": "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg",
+      "thumb": "_thumbs/Mappe/Silvernia/Incinerator Abyss.jpg",
+      "changed_at": "2026-12-20",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes.md"
+    },
+    {
       "term": "Gravelkin",
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto a valle lungo il fiume che scorre verso il nord di High Peers\nche viene ancora usato come mezzo di trasporto da molti.\n\nRispetto ad High Peers, Gravelkin si trova più a valle rispetto alle fabbriche, che la inquinano in misura notevole.",
@@ -1766,6 +2191,28 @@
       "thumb": "_thumbs/Mappe/Gravelkin/Gravelkin Live 1.jpg",
       "changed_at": "2026-12-18",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Gravelkin.md"
+    },
+    {
+      "term": "Greenhouse",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Serra situata vicino all'ufficio del Detective, dove lavora Bryony e dove appare una versione adulta del protagonista.",
+      "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse.md"
+    },
+    {
+      "term": "Botique",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto censito negli atti ufficiali del database.",
+      "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Botique.md"
     },
     {
       "term": "High Peers & Spinotrode",
@@ -1870,6 +2317,17 @@
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Preton Villas.md"
     },
     {
+      "term": "Queen's Tower",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Distretto censito negli atti ufficiali del database.",
+      "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Queen's Tower.md"
+    },
+    {
       "term": "Sparrow Post",
       "category": "Distretti & Aree Notabili",
       "def_it": "Distretto censito negli atti ufficiali del database.",
@@ -1903,6 +2361,17 @@
       "thumb": "_thumbs/Mappe/Silvernia/Toroid Spine Traid Fair.jpg",
       "changed_at": "2026-12-09",
       "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair.md"
+    },
+    {
+      "term": "Royal Bank",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Banca di Silvernia legata agli intrighi e al contrabbando di Daniel Boulden.",
+      "def_en": "District registered in official database records.",
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-20",
+      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank.md"
     },
     {
       "term": "Verdant Vale",
@@ -1965,21 +2434,6 @@
       "source_file": "NPC & Menzionati/Moira.md"
     },
     {
-      "term": "Queen Rosemary",
-      "category": "NPC & Menzionati",
-      "def_it": "",
-      "def_en": "",
-      "tags": [
-        "queenrosemary"
-      ],
-      "images": [],
-      "image": "",
-      "thumb": "",
-      "date": "2026-12-19",
-      "changed_at": "2026-12-19",
-      "source_file": "NPC & Menzionati/Queen Rosemary.md"
-    },
-    {
       "term": "Queen's Herald",
       "category": "NPC & Menzionati",
       "def_it": "",
@@ -1996,6 +2450,60 @@
       "date": "2026-12-19",
       "changed_at": "2026-12-19",
       "source_file": "NPC & Menzionati/Queen's Herald.md"
+    },
+    {
+      "term": "Security Captain Sigma",
+      "category": "NPC & Menzionati",
+      "def_it": "",
+      "def_en": "",
+      "tags": [
+        "securitybreach"
+      ],
+      "images": [
+        "_multimedia/Security Captain Sigma-1797714589979.webp",
+        "_multimedia/Security Captain Sigma-1797714600782.webp",
+        "_multimedia/Security Captain Sigma-1797714619048.webp"
+      ],
+      "image": "_multimedia/Security Captain Sigma-1797714589979.webp",
+      "thumb": "_thumbs/Security Captain Sigma-1797714589979.jpg",
+      "date": "2026-12-20",
+      "changed_at": "2026-12-20",
+      "source_file": "NPC & Menzionati/Taglie/Security Captain Sigma.md"
+    },
+    {
+      "term": "The Eradicator",
+      "category": "NPC & Menzionati",
+      "def_it": "",
+      "def_en": "",
+      "tags": [],
+      "images": [
+        "_multimedia/The Eradicator-1797714283464.webp",
+        "_multimedia/The Eradicator-1797714412150.webp"
+      ],
+      "image": "_multimedia/The Eradicator-1797714283464.webp",
+      "thumb": "_thumbs/The Eradicator-1797714283464.jpg",
+      "date": "2026-12-20",
+      "changed_at": "2026-12-20",
+      "source_file": "NPC & Menzionati/Taglie/The Eradicator.md"
+    },
+    {
+      "term": "UMI Branch Manager Mark",
+      "category": "NPC & Menzionati",
+      "def_it": "",
+      "def_en": "",
+      "tags": [
+        "umi"
+      ],
+      "images": [
+        "_multimedia/UMI Branch Manager Mark-1797715299312.webp",
+        "_multimedia/UMI Branch Manager Mark-1797715479621.webp",
+        "_multimedia/UMI Branch Manager Mark-1797715486009.webp"
+      ],
+      "image": "_multimedia/UMI Branch Manager Mark-1797715299312.webp",
+      "thumb": "_thumbs/UMI Branch Manager Mark-1797715299312.jpg",
+      "date": "2026-12-20",
+      "changed_at": "2026-12-20",
+      "source_file": "NPC & Menzionati/Taglie/UMI Branch Manager Mark.md"
     },
     {
       "term": "Cognito Sea",
@@ -2026,9 +2534,27 @@
       ],
       "image": "_multimedia/Concetti/Collective Nightmares/Nightmare 3.webp",
       "thumb": "_thumbs/Concetti/Collective Nightmares/Nightmare 3.jpg",
-      "date": "2026-12-18",
-      "changed_at": "2026-12-18",
+      "date": "2026-12-20",
+      "changed_at": "2026-12-20",
       "source_file": "Concetti Chiave/Collective Nightmares/Collective Nightmares.md"
+    },
+    {
+      "term": "Infezione da Silverium",
+      "category": "Concetti Chiave",
+      "def_it": "Condizione causata dall'esposizione o iniezione di Silverium (infezione da metalli), che provoca il gonfiore degli arti e conduce alla morte — oppure, in casi eccezionali come Ashley, alla sostituzione di parti del corpo e al controllo del metallo.",
+      "def_en": "",
+      "tags": [
+        "silverium",
+        "cinderella",
+        "cinderellacase",
+        "purists"
+      ],
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "date": "2026-12-20",
+      "changed_at": "2026-12-20",
+      "source_file": "Concetti Chiave/Infezione da Silverium.md"
     },
     {
       "term": "Marchio",
@@ -2070,6 +2596,24 @@
       "date": "2026-12-09",
       "changed_at": "2026-12-09",
       "source_file": "Concetti Chiave/Mind Palace.md"
+    },
+    {
+      "term": "Reactor",
+      "category": "Concetti Chiave",
+      "def_it": "Dispositivo alimentato a Silverium alla base dell'equipaggiamento in Silvernia, reso pubblico grazie alla collaborazione tra famiglia reale e UMI.",
+      "def_en": "",
+      "tags": [
+        "reactor",
+        "silverium",
+        "umi",
+        "royaltyandaristocracy"
+      ],
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "date": "2026-12-20",
+      "changed_at": "2026-12-20",
+      "source_file": "Concetti Chiave/Reactor.md"
     },
     {
       "term": "Art Nouveau",
@@ -2136,6 +2680,25 @@
       "date": "2026-12-18",
       "changed_at": "2026-12-18",
       "source_file": "Eventi Importanti/Assassinio di Auguria.md"
+    },
+    {
+      "id": "racconto-cinderella-case",
+      "title": "Cinderella Case",
+      "category": "Eventi importanti",
+      "folder": "Eventi Importanti",
+      "raw_en": "",
+      "raw_it": "*Conosciuto inizialmente come **Ashen Case** (caso dei corpi carbonizzati), prima di trovare gli appunti di [[Grimm]].*",
+      "tags": [
+        "cinderellacase",
+        "cinderella",
+        "ashley",
+        "grimm",
+        "silvernia"
+      ],
+      "links": [],
+      "date": "2026-12-20",
+      "changed_at": "2026-12-20",
+      "source_file": "Eventi Importanti/Casi/Cinderella Case.md"
     },
     {
       "id": "racconto-the-new-moon-s-secret-friends-quest",
@@ -2762,6 +3325,24 @@
     },
     {
       "id": "mm_34",
+      "title": "Extorter Bluffer-1797714932721",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Extorter Bluffer-1797714932721.webp",
+      "thumb": "_thumbs/Extorter Bluffer-1797714932721.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "extorter",
+        "bluffer",
+        "1797714932721"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_35",
       "title": "Logo River Constabulary",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2779,7 +3360,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_35",
+      "id": "mm_36",
       "title": "Logo STATS",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2796,7 +3377,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_36",
+      "id": "mm_37",
       "title": "Oz School of Metallurgy Art",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2814,7 +3395,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_37",
+      "id": "mm_38",
       "title": "River Constabulary Art",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2832,7 +3413,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_38",
+      "id": "mm_39",
       "title": "Sede STATS",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2849,7 +3430,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_39",
+      "id": "mm_40",
       "title": "Stats Faction Art",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2867,7 +3448,102 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_40",
+      "id": "mm_41",
+      "title": "Harmant the Lender-1797713739591",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Harmant the Lender-1797713739591.webp",
+      "thumb": "_thumbs/Harmant the Lender-1797713739591.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "harmant",
+        "the",
+        "lender",
+        "1797713739591"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_42",
+      "title": "Harmant the Lender-1797713820534",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Harmant the Lender-1797713820534.webp",
+      "thumb": "_thumbs/Harmant the Lender-1797713820534.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "harmant",
+        "the",
+        "lender",
+        "1797713820534"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_43",
+      "title": "Heart Longblade Specialist-1797716485114",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Heart Longblade Specialist-1797716485114.webp",
+      "thumb": "_thumbs/Heart Longblade Specialist-1797716485114.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "heart",
+        "longblade",
+        "specialist",
+        "1797716485114"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_44",
+      "title": "Heart Longblade Specialist-1797716793201",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Heart Longblade Specialist-1797716793201.webp",
+      "thumb": "_thumbs/Heart Longblade Specialist-1797716793201.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "heart",
+        "longblade",
+        "specialist",
+        "1797716793201"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_45",
+      "title": "Knocker Debt Collector-1797714897047",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Knocker Debt Collector-1797714897047.webp",
+      "thumb": "_thumbs/Knocker Debt Collector-1797714897047.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "knocker",
+        "debt",
+        "collector",
+        "1797714897047"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_46",
       "title": "Evermore-1797326935575",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2884,7 +3560,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_41",
+      "id": "mm_47",
       "title": "Evermore-1797326954328",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2901,7 +3577,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_42",
+      "id": "mm_48",
       "title": "Evermore-1797326958864",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2918,7 +3594,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_43",
+      "id": "mm_49",
       "title": "Evermore-1797327095392",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2935,7 +3611,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_44",
+      "id": "mm_50",
       "title": "Evermore-1797327165630",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2952,7 +3628,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_45",
+      "id": "mm_51",
       "title": "Evermore-1797327185250",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2969,7 +3645,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_46",
+      "id": "mm_52",
       "title": "Gravelkin Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -2986,7 +3662,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_47",
+      "id": "mm_53",
       "title": "Gravelkin Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3003,7 +3679,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_48",
+      "id": "mm_54",
       "title": "Gravelkin Live 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3020,7 +3696,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_49",
+      "id": "mm_55",
       "title": "Gravelkin Live 4",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3037,7 +3713,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_50",
+      "id": "mm_56",
       "title": "High Peers Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3055,7 +3731,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_51",
+      "id": "mm_57",
       "title": "High Peers Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3073,7 +3749,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_52",
+      "id": "mm_58",
       "title": "High Peers Live 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3091,7 +3767,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_53",
+      "id": "mm_59",
       "title": "High Peers Live 5",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3109,7 +3785,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_54",
+      "id": "mm_60",
       "title": "High Peers live 7",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3127,7 +3803,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_55",
+      "id": "mm_61",
       "title": "High Peers live 8",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3145,7 +3821,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_56",
+      "id": "mm_62",
       "title": "High Peers live 9",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3163,7 +3839,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_57",
+      "id": "mm_63",
       "title": "Gourmet Market",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3180,7 +3856,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_58",
+      "id": "mm_64",
       "title": "High Peers e Spinotrodes",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3198,7 +3874,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_59",
+      "id": "mm_65",
       "title": "Incinerator Abyss",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3215,7 +3891,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_60",
+      "id": "mm_66",
       "title": "Ispirazione Silvernia",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3232,7 +3908,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_61",
+      "id": "mm_67",
       "title": "Silvernia Map 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3249,7 +3925,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_62",
+      "id": "mm_68",
       "title": "Silvernia Map 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3266,7 +3942,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_63",
+      "id": "mm_69",
       "title": "Silvernia Map 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3283,7 +3959,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_64",
+      "id": "mm_70",
       "title": "Silvernia Map 4",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3300,7 +3976,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_65",
+      "id": "mm_71",
       "title": "Toroid Spine Traid Fair",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3319,7 +3995,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_66",
+      "id": "mm_72",
       "title": "Verdant Vale Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3337,7 +4013,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_67",
+      "id": "mm_73",
       "title": "Verdant Vale Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -3355,7 +4031,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_68",
+      "id": "mm_74",
       "title": "Bunsen Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3373,7 +4049,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_69",
+      "id": "mm_75",
       "title": "Cinderella Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3391,7 +4067,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_70",
+      "id": "mm_76",
       "title": "Cordelia Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3409,7 +4085,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_71",
+      "id": "mm_77",
       "title": "Feys Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3427,7 +4103,7 @@
       "changed_at": "2026-11-24"
     },
     {
-      "id": "mm_72",
+      "id": "mm_78",
       "title": "Morgane Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3445,7 +4121,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_73",
+      "id": "mm_79",
       "title": "Red Rose Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3464,7 +4140,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_74",
+      "id": "mm_80",
       "title": "Skink Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3482,7 +4158,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_75",
+      "id": "mm_81",
       "title": "Susan Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3500,7 +4176,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_76",
+      "id": "mm_82",
       "title": "Tinsley Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -3518,7 +4194,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_77",
+      "id": "mm_83",
       "title": "Detective Concept Design 1",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3536,7 +4212,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_78",
+      "id": "mm_84",
       "title": "Detective Concept Design 2",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3554,7 +4230,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_79",
+      "id": "mm_85",
       "title": "Detective Concept Design 3",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3572,7 +4248,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_80",
+      "id": "mm_86",
       "title": "Detective Concept Design",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -3590,7 +4266,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_81",
+      "id": "mm_87",
       "title": "Alf Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3608,7 +4284,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_82",
+      "id": "mm_88",
       "title": "Argos Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3626,7 +4302,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_83",
+      "id": "mm_89",
       "title": "Bentham Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3644,7 +4320,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_84",
+      "id": "mm_90",
       "title": "Bunsen Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3662,7 +4338,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_85",
+      "id": "mm_91",
       "title": "Captain Kaboom Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3681,7 +4357,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_86",
+      "id": "mm_92",
       "title": "Cinderella Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3699,7 +4375,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_87",
+      "id": "mm_93",
       "title": "Cordelia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3717,7 +4393,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_88",
+      "id": "mm_94",
       "title": "Cynthia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3735,7 +4411,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_89",
+      "id": "mm_95",
       "title": "Detective F Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3753,7 +4429,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_90",
+      "id": "mm_96",
       "title": "Detective M Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3771,7 +4447,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_91",
+      "id": "mm_97",
       "title": "Detective Primo Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3790,7 +4466,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_92",
+      "id": "mm_98",
       "title": "Feys Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3808,7 +4484,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_93",
+      "id": "mm_99",
       "title": "Firtho Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3826,7 +4502,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_94",
+      "id": "mm_100",
       "title": "Gratia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3844,7 +4520,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_95",
+      "id": "mm_101",
       "title": "Grimm Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3862,7 +4538,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_96",
+      "id": "mm_102",
       "title": "Gucia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3880,7 +4556,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_97",
+      "id": "mm_103",
       "title": "Lorin Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3898,7 +4574,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_98",
+      "id": "mm_104",
       "title": "Morgane Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3916,7 +4592,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_99",
+      "id": "mm_105",
       "title": "Red Rose Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3935,7 +4611,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_100",
+      "id": "mm_106",
       "title": "Rex Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3953,7 +4629,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_101",
+      "id": "mm_107",
       "title": "Sking Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3971,7 +4647,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_102",
+      "id": "mm_108",
       "title": "Susan Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -3989,7 +4665,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_103",
+      "id": "mm_109",
       "title": "Tinsley Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -4007,7 +4683,7 @@
       "changed_at": "2026-11-18"
     },
     {
-      "id": "mm_104",
+      "id": "mm_110",
       "title": "Alf Hidden pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -4025,7 +4701,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_105",
+      "id": "mm_111",
       "title": "Cynthia Hidden Pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -4043,7 +4719,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_106",
+      "id": "mm_112",
       "title": "Detective Hidden Pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -4061,7 +4737,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_107",
+      "id": "mm_113",
       "title": "Detective Hidden page 2",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -4079,7 +4755,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_108",
+      "id": "mm_114",
       "title": "Queen's Herald-1797648501094",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -4097,7 +4773,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_109",
+      "id": "mm_115",
       "title": "Queen's Herald-1797648506501",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -4115,7 +4791,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_110",
+      "id": "mm_116",
       "title": "Queen's Herald-1797648526639",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -4133,7 +4809,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_111",
+      "id": "mm_117",
       "title": "Queen's Herald-1797648533044",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -4151,7 +4827,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_112",
+      "id": "mm_118",
       "title": "Ashley Launch Celebration",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4166,10 +4842,10 @@
         "launch",
         "celebration"
       ],
-      "changed_at": "2026-12-18"
+      "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_113",
+      "id": "mm_119",
       "title": "Cynthia Sky Art",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4187,7 +4863,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_114",
+      "id": "mm_120",
       "title": "Detective Field Manual 2",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4205,7 +4881,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_115",
+      "id": "mm_121",
       "title": "Detective Field Manual",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4223,7 +4899,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_116",
+      "id": "mm_122",
       "title": "Gratia Launch Celeb",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4241,7 +4917,7 @@
       "changed_at": "2026-12-16"
     },
     {
-      "id": "mm_117",
+      "id": "mm_123",
       "title": "Gratia Moonlight Post",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4259,7 +4935,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_118",
+      "id": "mm_124",
       "title": "Rex Launch Celebration",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4277,7 +4953,25 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_119",
+      "id": "mm_125",
+      "title": "Tinsley Launch Celebration",
+      "category": "personaggi_official",
+      "category_label_it": "Official Art Personaggi",
+      "category_label_en": "Official Character Art",
+      "type": "image",
+      "src": "_multimedia/Personaggi/Official Art/Tinsley Launch Celebration.webp",
+      "thumb": "_thumbs/Personaggi/Official Art/Tinsley Launch Celebration.jpg",
+      "format": "WEBP",
+      "tags": [
+        "personaggi_official",
+        "tinsley",
+        "launch",
+        "celebration"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_126",
       "title": "Ashley Night of Enchantment",
       "category": "personaggi_outfit",
       "category_label_it": "Outfit Art",
@@ -4295,7 +4989,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_120",
+      "id": "mm_127",
       "title": "Alf Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4313,7 +5007,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_121",
+      "id": "mm_128",
       "title": "Argos Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4331,7 +5025,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_122",
+      "id": "mm_129",
       "title": "Bentham Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4349,7 +5043,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_123",
+      "id": "mm_130",
       "title": "Bunsen Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4367,7 +5061,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_124",
+      "id": "mm_131",
       "title": "Captain Kaboom Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4386,7 +5080,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_125",
+      "id": "mm_132",
       "title": "Cinderella Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4404,7 +5098,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_126",
+      "id": "mm_133",
       "title": "Cordelia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4422,7 +5116,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_127",
+      "id": "mm_134",
       "title": "Cynthia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4440,7 +5134,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_128",
+      "id": "mm_135",
       "title": "Detective F Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4458,7 +5152,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_129",
+      "id": "mm_136",
       "title": "Detective M Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4476,7 +5170,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_130",
+      "id": "mm_137",
       "title": "Feys Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4494,7 +5188,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_131",
+      "id": "mm_138",
       "title": "Firtho Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4512,7 +5206,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_132",
+      "id": "mm_139",
       "title": "Gratia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4530,7 +5224,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_133",
+      "id": "mm_140",
       "title": "Grimm Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4548,7 +5242,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_134",
+      "id": "mm_141",
       "title": "Gucia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4566,7 +5260,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_135",
+      "id": "mm_142",
       "title": "Lorin Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4584,7 +5278,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_136",
+      "id": "mm_143",
       "title": "Morgane Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4602,7 +5296,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_137",
+      "id": "mm_144",
       "title": "Red Rose Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4621,7 +5315,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_138",
+      "id": "mm_145",
       "title": "Rex Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4639,7 +5333,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_139",
+      "id": "mm_146",
       "title": "Skink Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4657,7 +5351,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_140",
+      "id": "mm_147",
       "title": "Susan Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4675,7 +5369,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_141",
+      "id": "mm_148",
       "title": "Tinsley Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -4693,7 +5387,7 @@
       "changed_at": "2026-11-18"
     },
     {
-      "id": "mm_142",
+      "id": "mm_149",
       "title": "Alf",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4709,7 +5403,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_143",
+      "id": "mm_150",
       "title": "Argos",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4725,7 +5419,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_144",
+      "id": "mm_151",
       "title": "Bentham",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4741,7 +5435,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_145",
+      "id": "mm_152",
       "title": "Captain Kaboom",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4758,7 +5452,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_146",
+      "id": "mm_153",
       "title": "Cinderella",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4774,7 +5468,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_147",
+      "id": "mm_154",
       "title": "Cinthia II",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4790,7 +5484,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_148",
+      "id": "mm_155",
       "title": "Cordelia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4806,7 +5500,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_149",
+      "id": "mm_156",
       "title": "Detective F",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4822,7 +5516,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_150",
+      "id": "mm_157",
       "title": "Detective M",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4838,7 +5532,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_151",
+      "id": "mm_158",
       "title": "Feys",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4854,7 +5548,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_152",
+      "id": "mm_159",
       "title": "Firtho",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4870,7 +5564,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_153",
+      "id": "mm_160",
       "title": "Gratia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4886,7 +5580,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_154",
+      "id": "mm_161",
       "title": "Grimm",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4902,7 +5596,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_155",
+      "id": "mm_162",
       "title": "Gucia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4918,7 +5612,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_156",
+      "id": "mm_163",
       "title": "Lorin",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4934,7 +5628,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_157",
+      "id": "mm_164",
       "title": "Morgane",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4950,7 +5644,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_158",
+      "id": "mm_165",
       "title": "Red Rose",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4967,7 +5661,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_159",
+      "id": "mm_166",
       "title": "Rex",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4983,7 +5677,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_160",
+      "id": "mm_167",
       "title": "Skink",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -4999,7 +5693,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_161",
+      "id": "mm_168",
       "title": "Susan",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -5015,7 +5709,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_162",
+      "id": "mm_169",
       "title": "Tinsley",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -5031,7 +5725,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_163",
+      "id": "mm_170",
       "title": "20 Milioni Pre REG",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5049,7 +5743,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_164",
+      "id": "mm_171",
       "title": "4 Milioni PRE REG",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5067,7 +5761,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_165",
+      "id": "mm_172",
       "title": "Anime EXPO 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5085,7 +5779,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_166",
+      "id": "mm_173",
       "title": "Beta Test Artwork Clean",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5104,7 +5798,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_167",
+      "id": "mm_174",
       "title": "Beta Test Artwork",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5122,7 +5816,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_168",
+      "id": "mm_175",
       "title": "Beta Test End",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5140,7 +5834,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_169",
+      "id": "mm_176",
       "title": "Gamescom 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5157,7 +5851,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_170",
+      "id": "mm_177",
       "title": "Global Pre Reg Art",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5176,7 +5870,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_171",
+      "id": "mm_178",
       "title": "Japan EXPO 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5194,7 +5888,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_172",
+      "id": "mm_179",
       "title": "Official Launch Special Preview",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5213,7 +5907,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_173",
+      "id": "mm_180",
       "title": "Pre Download",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5230,7 +5924,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_174",
+      "id": "mm_181",
       "title": "10 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5246,7 +5940,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_175",
+      "id": "mm_182",
       "title": "3 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5262,7 +5956,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_176",
+      "id": "mm_183",
       "title": "5 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5278,7 +5972,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_177",
+      "id": "mm_184",
       "title": "7 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5294,7 +5988,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_178",
+      "id": "mm_185",
       "title": "Annuncio Live 1.0",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5312,7 +6006,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_179",
+      "id": "mm_186",
       "title": "Thailand Gameshow 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -5330,7 +6024,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_180",
+      "id": "mm_187",
       "title": "April Fool Alf",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -5348,7 +6042,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_181",
+      "id": "mm_188",
       "title": "Halloween 2026",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -5365,7 +6059,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_182",
+      "id": "mm_189",
       "title": "Morgue Street-1797617605990",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5383,7 +6077,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_183",
+      "id": "mm_190",
       "title": "The New Moon's Secret Friends (Quest)-1797613008358",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5405,7 +6099,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_184",
+      "id": "mm_191",
       "title": "The New Moon's Secret Friends (Quest)-1797613008360",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5427,7 +6121,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_185",
+      "id": "mm_192",
       "title": "The New Moon's Secret Friends (Quest)-1797613139036",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5449,7 +6143,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_186",
+      "id": "mm_193",
       "title": "The New Moon's Secret Friends (Quest)-1797613172798",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5471,7 +6165,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_187",
+      "id": "mm_194",
       "title": "The New Moon's Secret Friends (Quest)-1797613268822",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5493,7 +6187,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_188",
+      "id": "mm_195",
       "title": "The New Moon's Secret Friends (Quest)-1797613753046",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5515,7 +6209,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_189",
+      "id": "mm_196",
       "title": "The New Moon's Secret Friends (Quest)-1797614503447",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5537,7 +6231,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_190",
+      "id": "mm_197",
       "title": "The New Moon's Secret Friends (Quest)-1797614525935",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5559,7 +6253,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_191",
+      "id": "mm_198",
       "title": "The New Moon's Secret Friends (Quest)-1797614715693",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5581,7 +6275,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_192",
+      "id": "mm_199",
       "title": "The New Moon's Secret Friends (Quest)-1797614724302",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5603,7 +6297,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_193",
+      "id": "mm_200",
       "title": "The New Moon's Secret Friends (Quest)-1797614821427",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5625,7 +6319,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_194",
+      "id": "mm_201",
       "title": "The New Moon's Secret Friends (Quest)-1797614845696",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5647,7 +6341,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_195",
+      "id": "mm_202",
       "title": "The New Moon's Secret Friends (Quest)-1797614990902",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5669,7 +6363,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_196",
+      "id": "mm_203",
       "title": "The New Moon's Secret Friends (Quest)-1797615318386",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5691,7 +6385,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_197",
+      "id": "mm_204",
       "title": "The New Moon's Secret Friends (Quest)-1797615569603",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5713,7 +6407,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_198",
+      "id": "mm_205",
       "title": "The New Moon's Secret Friends (Quest)-1797615580430",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5735,7 +6429,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_199",
+      "id": "mm_206",
       "title": "The New Moon's Secret Friends (Quest)-1797615778105",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5757,7 +6451,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_200",
+      "id": "mm_207",
       "title": "The New Moon's Secret Friends (Quest)-1797615785172",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5779,7 +6473,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_201",
+      "id": "mm_208",
       "title": "The New Moon's Secret Friends (Quest)-1797616077234",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5801,7 +6495,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_202",
+      "id": "mm_209",
       "title": "The New Moon's Secret Friends (Quest)-1797616084327",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5823,7 +6517,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_203",
+      "id": "mm_210",
       "title": "The New Moon's Secret Friends (Quest)-1797616095188",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5845,7 +6539,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_204",
+      "id": "mm_211",
       "title": "The New Moon's Secret Friends (Quest)-1797616128047",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5867,7 +6561,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_205",
+      "id": "mm_212",
       "title": "The New Moon's Secret Friends (Quest)-1797616173086",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5889,7 +6583,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_206",
+      "id": "mm_213",
       "title": "The New Moon's Secret Friends (Quest)-1797616338349",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5911,7 +6605,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_207",
+      "id": "mm_214",
       "title": "The New Moon's Secret Friends (Quest)-1797616346305",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5933,7 +6627,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_208",
+      "id": "mm_215",
       "title": "The New Moon's Secret Friends (Quest)-1797616517567",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5955,7 +6649,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_209",
+      "id": "mm_216",
       "title": "The New Moon's Secret Friends (Quest)-1797616517568",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5977,7 +6671,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_210",
+      "id": "mm_217",
       "title": "The New Moon's Secret Friends (Quest)-1797617137644",
       "category": "quest",
       "category_label_it": "Quest",
@@ -5999,7 +6693,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_211",
+      "id": "mm_218",
       "title": "The New Moon's Secret Friends (Quest)-1797617147105",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6021,7 +6715,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_212",
+      "id": "mm_219",
       "title": "The New Moon's Secret Friends (Quest)-1797617160069",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6043,7 +6737,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_213",
+      "id": "mm_220",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645405188",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6064,7 +6758,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_214",
+      "id": "mm_221",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645416329",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6085,7 +6779,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_215",
+      "id": "mm_222",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645426075",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6106,7 +6800,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_216",
+      "id": "mm_223",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645434287",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6127,7 +6821,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_217",
+      "id": "mm_224",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645641478",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6148,7 +6842,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_218",
+      "id": "mm_225",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645648138",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6169,7 +6863,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_219",
+      "id": "mm_226",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645661140",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6190,7 +6884,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_220",
+      "id": "mm_227",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645671586",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6211,7 +6905,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_221",
+      "id": "mm_228",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646352473",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6232,7 +6926,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_222",
+      "id": "mm_229",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646371803",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6253,7 +6947,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_223",
+      "id": "mm_230",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646391383",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6274,7 +6968,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_224",
+      "id": "mm_231",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646406904",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6295,7 +6989,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_225",
+      "id": "mm_232",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646503920",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6316,7 +7010,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_226",
+      "id": "mm_233",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646520121",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6337,7 +7031,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_227",
+      "id": "mm_234",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646528385",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6358,7 +7052,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_228",
+      "id": "mm_235",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646543941",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6379,7 +7073,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_229",
+      "id": "mm_236",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646639026",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6400,7 +7094,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_230",
+      "id": "mm_237",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646650376",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6421,7 +7115,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_231",
+      "id": "mm_238",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646664995",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6442,7 +7136,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_232",
+      "id": "mm_239",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646680820",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6463,7 +7157,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_233",
+      "id": "mm_240",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646934502",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6484,7 +7178,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_234",
+      "id": "mm_241",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646943088",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6505,7 +7199,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_235",
+      "id": "mm_242",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646951335",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6526,7 +7220,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_236",
+      "id": "mm_243",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646963123",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6547,7 +7241,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_237",
+      "id": "mm_244",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647111752",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6568,7 +7262,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_238",
+      "id": "mm_245",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647132986",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6589,7 +7283,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_239",
+      "id": "mm_246",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647141268",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6610,7 +7304,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_240",
+      "id": "mm_247",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647149407",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6631,7 +7325,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_241",
+      "id": "mm_248",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647363815",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6652,7 +7346,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_242",
+      "id": "mm_249",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647371523",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6673,7 +7367,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_243",
+      "id": "mm_250",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647379020",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6694,7 +7388,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_244",
+      "id": "mm_251",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647386967",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6715,7 +7409,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_245",
+      "id": "mm_252",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647402162",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6736,7 +7430,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_246",
+      "id": "mm_253",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647410156",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6757,7 +7451,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_247",
+      "id": "mm_254",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647564442",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6778,7 +7472,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_248",
+      "id": "mm_255",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647573431",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6799,7 +7493,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_249",
+      "id": "mm_256",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647577870",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6820,7 +7514,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_250",
+      "id": "mm_257",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647582259",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6841,7 +7535,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_251",
+      "id": "mm_258",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797648022133",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6862,7 +7556,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_252",
+      "id": "mm_259",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797648071682",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6883,7 +7577,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_253",
+      "id": "mm_260",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797648089554",
       "category": "quest",
       "category_label_it": "Quest",
@@ -6904,7 +7598,316 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_254",
+      "id": "mm_261",
+      "title": "Queen Rosemary-1797711025739",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711025739"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_262",
+      "title": "Queen Rosemary-1797711182627",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711182627.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711182627.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711182627"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_263",
+      "title": "Queen Rosemary-1797711257691",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711257691.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711257691.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711257691"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_264",
+      "title": "Queen Rosemary-1797711324004",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711324004.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711324004.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711324004"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_265",
+      "title": "Queen Rosemary-1797711389621",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711389621.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711389621.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711389621"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_266",
+      "title": "Queen Rosemary-1797711475038",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711475038.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711475038.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711475038"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_267",
+      "title": "Queen Rosemary-1797711505195",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711505195.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711505195.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711505195"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_268",
+      "title": "Queen Rosemary-1797711535841",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711535841.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711535841.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711535841"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_269",
+      "title": "Queen Rosemary-1797711650846",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711650846.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711650846.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711650846"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_270",
+      "title": "Queen Rosemary-1797711662390",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711662390.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711662390.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797711662390"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_271",
+      "title": "Queen Rosemary-1797712171001",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712171001.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797712171001.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797712171001"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_272",
+      "title": "Queen Rosemary-1797712176589",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712176589.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797712176589.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "queen",
+        "rosemary",
+        "1797712176589"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_273",
+      "title": "Un messaggio ai visitatori-1797711823115",
+      "category": "quest",
+      "category_label_it": "Quest",
+      "category_label_en": "Quest",
+      "type": "image",
+      "src": "_multimedia/Quest/Rosemary Art Festival/Un messaggio ai visitatori-1797711823115.webp",
+      "thumb": "_thumbs/Quest/Rosemary Art Festival/Un messaggio ai visitatori-1797711823115.jpg",
+      "format": "WEBP",
+      "tags": [
+        "quest",
+        "messaggio",
+        "visitatori",
+        "1797711823115"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_274",
+      "title": "Revolver Rose-1797713612459",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Revolver Rose-1797713612459.webp",
+      "thumb": "_thumbs/Revolver Rose-1797713612459.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "revolver",
+        "rose",
+        "1797713612459"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_275",
+      "title": "Security Captain Sigma-1797714589979",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Security Captain Sigma-1797714589979.webp",
+      "thumb": "_thumbs/Security Captain Sigma-1797714589979.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "security",
+        "captain",
+        "sigma",
+        "1797714589979"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_276",
+      "title": "Security Captain Sigma-1797714600782",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Security Captain Sigma-1797714600782.webp",
+      "thumb": "_thumbs/Security Captain Sigma-1797714600782.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "security",
+        "captain",
+        "sigma",
+        "1797714600782"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_277",
+      "title": "Security Captain Sigma-1797714619048",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Security Captain Sigma-1797714619048.webp",
+      "thumb": "_thumbs/Security Captain Sigma-1797714619048.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "security",
+        "captain",
+        "sigma",
+        "1797714619048"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_278",
       "title": "Sintesi 1.0 Parte 1",
       "category": "eventi",
       "category_label_it": "Sintesi Patch",
@@ -6919,10 +7922,250 @@
         "1.0",
         "parte"
       ],
-      "changed_at": "2026-12-19"
+      "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_255",
+      "id": "mm_279",
+      "title": "Spider Eye-1797714027722",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Spider Eye-1797714027722.webp",
+      "thumb": "_thumbs/Spider Eye-1797714027722.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "spider",
+        "eye",
+        "1797714027722"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_280",
+      "title": "Spider Eye-1797714039754",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/Spider Eye-1797714039754.webp",
+      "thumb": "_thumbs/Spider Eye-1797714039754.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "spider",
+        "eye",
+        "1797714039754"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_281",
+      "title": "The Devourer Glutton-1797716071411",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Devourer Glutton-1797716071411.webp",
+      "thumb": "_thumbs/The Devourer Glutton-1797716071411.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "devourer",
+        "glutton",
+        "1797716071411"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_282",
+      "title": "The Devourer Glutton-1797716309621",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Devourer Glutton-1797716309621.webp",
+      "thumb": "_thumbs/The Devourer Glutton-1797716309621.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "devourer",
+        "glutton",
+        "1797716309621"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_283",
+      "title": "The Eradicator-1797714277410",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Eradicator-1797714277410.webp",
+      "thumb": "_thumbs/The Eradicator-1797714277410.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "eradicator",
+        "1797714277410"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_284",
+      "title": "The Eradicator-1797714283464",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Eradicator-1797714283464.webp",
+      "thumb": "_thumbs/The Eradicator-1797714283464.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "eradicator",
+        "1797714283464"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_285",
+      "title": "The Eradicator-1797714412150",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Eradicator-1797714412150.webp",
+      "thumb": "_thumbs/The Eradicator-1797714412150.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "eradicator",
+        "1797714412150"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_286",
+      "title": "The Kingping Silverblade-1797712997542",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Kingping Silverblade-1797712997542.webp",
+      "thumb": "_thumbs/The Kingping Silverblade-1797712997542.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "kingping",
+        "silverblade",
+        "1797712997542"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_287",
+      "title": "The Kingping Silverblade-1797713197734",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Kingping Silverblade-1797713197734.webp",
+      "thumb": "_thumbs/The Kingping Silverblade-1797713197734.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "kingping",
+        "silverblade",
+        "1797713197734"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_288",
+      "title": "The Kingping Silverblade-1797713210404",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Kingping Silverblade-1797713210404.webp",
+      "thumb": "_thumbs/The Kingping Silverblade-1797713210404.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "kingping",
+        "silverblade",
+        "1797713210404"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_289",
+      "title": "The Kingping Silverblade-1797713262603",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Kingping Silverblade-1797713262603.webp",
+      "thumb": "_thumbs/The Kingping Silverblade-1797713262603.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "kingping",
+        "silverblade",
+        "1797713262603"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_290",
+      "title": "The Vanquisher-1797712817907",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Vanquisher-1797712817907.webp",
+      "thumb": "_thumbs/The Vanquisher-1797712817907.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "vanquisher",
+        "1797712817907"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_291",
+      "title": "The Vanquisher-1797712941238",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/The Vanquisher-1797712941238.webp",
+      "thumb": "_thumbs/The Vanquisher-1797712941238.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "the",
+        "vanquisher",
+        "1797712941238"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_292",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087263283",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -6944,7 +8187,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_256",
+      "id": "mm_293",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087267692",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -6966,7 +8209,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_257",
+      "id": "mm_294",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087271267",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -6988,7 +8231,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_258",
+      "id": "mm_295",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087274574",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7010,7 +8253,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_259",
+      "id": "mm_296",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087278060",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7032,7 +8275,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_260",
+      "id": "mm_297",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087280227",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7054,7 +8297,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_261",
+      "id": "mm_298",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087282649",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7076,7 +8319,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_262",
+      "id": "mm_299",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087284766",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7098,7 +8341,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_263",
+      "id": "mm_300",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087288245",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7120,7 +8363,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_264",
+      "id": "mm_301",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087292281",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7142,7 +8385,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_265",
+      "id": "mm_302",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087295708",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7164,7 +8407,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_266",
+      "id": "mm_303",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087298276",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7186,7 +8429,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_267",
+      "id": "mm_304",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087301993",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7208,7 +8451,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_268",
+      "id": "mm_305",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087304718",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7230,7 +8473,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_269",
+      "id": "mm_306",
       "title": "Cinderella DEMO-1797087825008",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7248,7 +8491,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_270",
+      "id": "mm_307",
       "title": "Cinderella DEMO-1797087829962",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7266,7 +8509,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_271",
+      "id": "mm_308",
       "title": "Cinderella DEMO-1797087829963",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7284,7 +8527,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_272",
+      "id": "mm_309",
       "title": "Cinderella DEMO-1797087840584",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7302,7 +8545,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_273",
+      "id": "mm_310",
       "title": "Cinderella DEMO-1797087846149",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7320,7 +8563,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_274",
+      "id": "mm_311",
       "title": "Cinderella DEMO-1797087846150",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7338,7 +8581,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_275",
+      "id": "mm_312",
       "title": "Cinderella DEMO-1797087851786",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7356,7 +8599,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_276",
+      "id": "mm_313",
       "title": "Cinderella DEMO-1797087859765",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7374,7 +8617,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_277",
+      "id": "mm_314",
       "title": "Cinderella DEMO-1797087859766",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7392,7 +8635,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_278",
+      "id": "mm_315",
       "title": "Cinderella DEMO-1797087877827",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7410,7 +8653,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_279",
+      "id": "mm_316",
       "title": "Cinderella DEMO-1797087891505",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7428,7 +8671,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_280",
+      "id": "mm_317",
       "title": "Cinderella DEMO-1797087893564",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7446,7 +8689,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_281",
+      "id": "mm_318",
       "title": "Cinderella DEMO-1797087895684",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7464,7 +8707,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_282",
+      "id": "mm_319",
       "title": "Cinderella DEMO-1797087899694",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7482,7 +8725,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_283",
+      "id": "mm_320",
       "title": "Cinderella DEMO-1797087903222",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7500,7 +8743,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_284",
+      "id": "mm_321",
       "title": "Cinderella DEMO-1797087905750",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7518,7 +8761,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_285",
+      "id": "mm_322",
       "title": "Cinderella DEMO-1797087908501",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7536,7 +8779,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_286",
+      "id": "mm_323",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089989197",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7560,7 +8803,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_287",
+      "id": "mm_324",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089991626",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7584,7 +8827,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_288",
+      "id": "mm_325",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089993807",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7608,7 +8851,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_289",
+      "id": "mm_326",
       "title": "Secret Trailer-1",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7625,7 +8868,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_290",
+      "id": "mm_327",
       "title": "Secret Trailer-2",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7642,7 +8885,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_291",
+      "id": "mm_328",
       "title": "Secret Trailer-3",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7659,7 +8902,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_292",
+      "id": "mm_329",
       "title": "Secret Trailer-4",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7676,7 +8919,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_293",
+      "id": "mm_330",
       "title": "Secret Trailer-5",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -7693,7 +8936,67 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_294",
+      "id": "mm_331",
+      "title": "UMI Branch Manager Mark-1797715299312",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/UMI Branch Manager Mark-1797715299312.webp",
+      "thumb": "_thumbs/UMI Branch Manager Mark-1797715299312.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "umi",
+        "branch",
+        "manager",
+        "mark",
+        "1797715299312"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_332",
+      "title": "UMI Branch Manager Mark-1797715479621",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/UMI Branch Manager Mark-1797715479621.webp",
+      "thumb": "_thumbs/UMI Branch Manager Mark-1797715479621.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "umi",
+        "branch",
+        "manager",
+        "mark",
+        "1797715479621"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_333",
+      "title": "UMI Branch Manager Mark-1797715486009",
+      "category": "altro",
+      "category_label_it": "Altro",
+      "category_label_en": "Other",
+      "type": "image",
+      "src": "_multimedia/UMI Branch Manager Mark-1797715486009.webp",
+      "thumb": "_thumbs/UMI Branch Manager Mark-1797715486009.jpg",
+      "format": "WEBP",
+      "tags": [
+        "altro",
+        "umi",
+        "branch",
+        "manager",
+        "mark",
+        "1797715486009"
+      ],
+      "changed_at": "2026-12-20"
+    },
+    {
+      "id": "mm_334",
       "title": "benthamcard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -7709,7 +9012,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_295",
+      "id": "mm_335",
       "title": "cinderellacard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -7725,7 +9028,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_296",
+      "id": "mm_336",
       "title": "firthocard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -7741,7 +9044,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_297",
+      "id": "mm_337",
       "title": "gratiacard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -7757,7 +9060,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_298",
+      "id": "mm_338",
       "title": "lorincard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -7773,7 +9076,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_299",
+      "id": "mm_339",
       "title": "redcard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -7789,7 +9092,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_300",
+      "id": "mm_340",
       "title": "redrosecard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -7805,7 +9108,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_301",
+      "id": "mm_341",
       "title": "webeventbackground",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -7821,7 +9124,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_302",
+      "id": "mm_342",
       "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -7840,7 +9143,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_303",
+      "id": "mm_343",
       "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -7859,7 +9162,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_304",
+      "id": "mm_344",
       "title": "Monotype Beta Test Trailer",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -7878,7 +9181,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_305",
+      "id": "mm_345",
       "title": "TGA 2026 Special Trailer - Through the Flames",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -7897,7 +9200,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_306",
+      "id": "mm_346",
       "title": "The Golden Age of Detectives",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -7916,7 +9219,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_307",
+      "id": "mm_347",
       "title": "gamescom 2026 Special Trailer - The Price of Truth",
       "category": "trailers",
       "category_label_it": "Trailer & Video",

@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_adbb946faa3c",
-  "generated_at": "2026-12-20T00:14:08.379Z",
-  "count": 10,
+  "version": "spvault_sync_ab18f117a60b",
+  "generated_at": "2026-12-20T07:26:41.137Z",
+  "count": 13,
   "items": [
     {
       "type": "nota-vuota",
@@ -28,6 +28,13 @@
       "type": "nota-vuota",
       "title": "Evan King: nota senza prosa",
       "location": "vault/content/NPC & Menzionati/Evan King.md",
+      "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
+      "preview": ""
+    },
+    {
+      "type": "nota-vuota",
+      "title": "Goods Guardian: nota senza prosa",
+      "location": "vault/content/NPC & Menzionati/Goods Guardian.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
@@ -71,6 +78,20 @@
       "title": "Werewolf: nota senza prosa",
       "location": "vault/content/Concetti Chiave/Specie/Werewolf.md",
       "why": "La nota non ha né prosa né tag: niente da mostrare.",
+      "preview": ""
+    },
+    {
+      "type": "cartella-vault",
+      "title": "Nuova cartella nel vault: Oggetti e Documenti",
+      "location": "content/Oggetti e Documenti",
+      "why": "Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.",
+      "preview": ""
+    },
+    {
+      "type": "cartella-vault",
+      "title": "Nuova cartella nel vault: Storia",
+      "location": "content/Storia",
+      "why": "Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.",
       "preview": ""
     }
   ]

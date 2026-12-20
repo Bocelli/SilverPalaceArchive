@@ -1436,9 +1436,15 @@ if (prevArchive) {
     if (!Array.isArray(prevArchive[k])) continue;
     const now = new Set((archive[k] || []).map(r => prevKeyOf(k, r)));
     const storyTitles = new Set((archive.stories || []).map(s => s.title));
+    const npcNames = new Set((archive.npcs || []).map(n => n.name));
     // Gli Eventi Importanti passano dal glossario ai Racconti: non sono voci perse.
+    // Le note NPC senza prosa stanno nel glossario e passano alla tab NPC quando
+    // il vault aggiunge il testo: stessa voce, sezione diversa.
     // I vecchi Motives nei Racconti sono stati rimossi apposta (solo Eventi Importanti).
-    const moved = (r) => k === 'lexicon' && (r.category === 'Misteri' || r.category === 'Eventi Importanti') && storyTitles.has(r.term);
+    const moved = (r) => k === 'lexicon' && (
+      ((r.category === 'Misteri' || r.category === 'Eventi Importanti') && storyTitles.has(r.term))
+      || (r.category === 'NPC & Menzionati' && npcNames.has(r.term))
+    );
     const dropOldMotive = (r) => k === 'stories' && (r.category === 'Misteri' || r.folder === 'Motives');
     const gone = prevArchive[k].filter(r => !moved(r) && !dropOldMotive(r)).map(r => prevKeyOf(k, r)).filter(x => x && !now.has(x));
     if (gone.length) lost.push(k + ': -' + gone.length + ' (' + gone.slice(0, 6).join(', ') + (gone.length > 6 ? ', ...' : '') + ')');

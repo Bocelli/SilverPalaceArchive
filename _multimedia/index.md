@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (300 file in 32 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (340 file in 34 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -550,7 +550,7 @@ Raccolta organizzata dei file multimediali presenti nel database (300 file in 32
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Personaggi/Official Art</span><span class="sp-media-count">7 file</span></summary>
+  <summary><span class="sp-media-folder-name">Personaggi/Official Art</span><span class="sp-media-count">8 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/personaggi/official-art/ashley-launch-celebration.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/ashley-launch-celebration.webp" alt="Ashley Launch Celebration.webp" loading="lazy" /></div>
@@ -579,6 +579,10 @@ Raccolta organizzata dei file multimediali presenti nel database (300 file in 32
     <a href="/_multimedia/personaggi/official-art/rex-launch-celebration.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/rex-launch-celebration.webp" alt="Rex Launch Celebration.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Rex Launch Celebration.webp">Rex Launch Celebration.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/official-art/tinsley-launch-celebration.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/official-art/tinsley-launch-celebration.webp" alt="Tinsley Launch Celebration.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Tinsley Launch Celebration.webp">Tinsley Launch Celebration.webp</div>
     </a>
   </div>
 </details>
@@ -1159,6 +1163,172 @@ Raccolta organizzata dei file multimediali presenti nel database (300 file in 32
     <a href="/_multimedia/quest/gratia/bewildered-bunny-and-mr-horse-(quest)-1797648089554.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/quest/gratia/bewildered-bunny-and-mr-horse-(quest)-1797648089554.webp" alt="Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp">Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Quest/Rosemary Art Festival</span><span class="sp-media-count">13 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711025739.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711025739.webp" alt="Queen Rosemary-1797711025739.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711025739.webp">Queen Rosemary-1797711025739.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711182627.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711182627.webp" alt="Queen Rosemary-1797711182627.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711182627.webp">Queen Rosemary-1797711182627.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711257691.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711257691.webp" alt="Queen Rosemary-1797711257691.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711257691.webp">Queen Rosemary-1797711257691.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711324004.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711324004.webp" alt="Queen Rosemary-1797711324004.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711324004.webp">Queen Rosemary-1797711324004.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711389621.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711389621.webp" alt="Queen Rosemary-1797711389621.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711389621.webp">Queen Rosemary-1797711389621.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711475038.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711475038.webp" alt="Queen Rosemary-1797711475038.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711475038.webp">Queen Rosemary-1797711475038.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711505195.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711505195.webp" alt="Queen Rosemary-1797711505195.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711505195.webp">Queen Rosemary-1797711505195.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711535841.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711535841.webp" alt="Queen Rosemary-1797711535841.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711535841.webp">Queen Rosemary-1797711535841.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711650846.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711650846.webp" alt="Queen Rosemary-1797711650846.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711650846.webp">Queen Rosemary-1797711650846.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711662390.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797711662390.webp" alt="Queen Rosemary-1797711662390.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797711662390.webp">Queen Rosemary-1797711662390.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797712171001.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797712171001.webp" alt="Queen Rosemary-1797712171001.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797712171001.webp">Queen Rosemary-1797712171001.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797712176589.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/queen-rosemary-1797712176589.webp" alt="Queen Rosemary-1797712176589.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen Rosemary-1797712176589.webp">Queen Rosemary-1797712176589.webp</div>
+    </a>
+    <a href="/_multimedia/quest/rosemary-art-festival/un-messaggio-ai-visitatori-1797711823115.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/un-messaggio-ai-visitatori-1797711823115.webp" alt="Un messaggio ai visitatori-1797711823115.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Un messaggio ai visitatori-1797711823115.webp">Un messaggio ai visitatori-1797711823115.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Radice Multimedia</span><span class="sp-media-count">26 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/extorter-bluffer-1797714932721.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/extorter-bluffer-1797714932721.webp" alt="Extorter Bluffer-1797714932721.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Extorter Bluffer-1797714932721.webp">Extorter Bluffer-1797714932721.webp</div>
+    </a>
+    <a href="/_multimedia/harmant-the-lender-1797713739591.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/harmant-the-lender-1797713739591.webp" alt="Harmant the Lender-1797713739591.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Harmant the Lender-1797713739591.webp">Harmant the Lender-1797713739591.webp</div>
+    </a>
+    <a href="/_multimedia/harmant-the-lender-1797713820534.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/harmant-the-lender-1797713820534.webp" alt="Harmant the Lender-1797713820534.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Harmant the Lender-1797713820534.webp">Harmant the Lender-1797713820534.webp</div>
+    </a>
+    <a href="/_multimedia/heart-longblade-specialist-1797716485114.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/heart-longblade-specialist-1797716485114.webp" alt="Heart Longblade Specialist-1797716485114.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Heart Longblade Specialist-1797716485114.webp">Heart Longblade Specialist-1797716485114.webp</div>
+    </a>
+    <a href="/_multimedia/heart-longblade-specialist-1797716793201.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/heart-longblade-specialist-1797716793201.webp" alt="Heart Longblade Specialist-1797716793201.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Heart Longblade Specialist-1797716793201.webp">Heart Longblade Specialist-1797716793201.webp</div>
+    </a>
+    <a href="/_multimedia/knocker-debt-collector-1797714897047.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/knocker-debt-collector-1797714897047.webp" alt="Knocker Debt Collector-1797714897047.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Knocker Debt Collector-1797714897047.webp">Knocker Debt Collector-1797714897047.webp</div>
+    </a>
+    <a href="/_multimedia/revolver-rose-1797713612459.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/revolver-rose-1797713612459.webp" alt="Revolver Rose-1797713612459.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Revolver Rose-1797713612459.webp">Revolver Rose-1797713612459.webp</div>
+    </a>
+    <a href="/_multimedia/security-captain-sigma-1797714589979.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/security-captain-sigma-1797714589979.webp" alt="Security Captain Sigma-1797714589979.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Security Captain Sigma-1797714589979.webp">Security Captain Sigma-1797714589979.webp</div>
+    </a>
+    <a href="/_multimedia/security-captain-sigma-1797714600782.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/security-captain-sigma-1797714600782.webp" alt="Security Captain Sigma-1797714600782.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Security Captain Sigma-1797714600782.webp">Security Captain Sigma-1797714600782.webp</div>
+    </a>
+    <a href="/_multimedia/security-captain-sigma-1797714619048.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/security-captain-sigma-1797714619048.webp" alt="Security Captain Sigma-1797714619048.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Security Captain Sigma-1797714619048.webp">Security Captain Sigma-1797714619048.webp</div>
+    </a>
+    <a href="/_multimedia/spider-eye-1797714027722.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/spider-eye-1797714027722.webp" alt="Spider Eye-1797714027722.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spider Eye-1797714027722.webp">Spider Eye-1797714027722.webp</div>
+    </a>
+    <a href="/_multimedia/spider-eye-1797714039754.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/spider-eye-1797714039754.webp" alt="Spider Eye-1797714039754.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spider Eye-1797714039754.webp">Spider Eye-1797714039754.webp</div>
+    </a>
+    <a href="/_multimedia/the-devourer-glutton-1797716071411.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-devourer-glutton-1797716071411.webp" alt="The Devourer Glutton-1797716071411.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Devourer Glutton-1797716071411.webp">The Devourer Glutton-1797716071411.webp</div>
+    </a>
+    <a href="/_multimedia/the-devourer-glutton-1797716309621.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-devourer-glutton-1797716309621.webp" alt="The Devourer Glutton-1797716309621.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Devourer Glutton-1797716309621.webp">The Devourer Glutton-1797716309621.webp</div>
+    </a>
+    <a href="/_multimedia/the-eradicator-1797714277410.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-eradicator-1797714277410.webp" alt="The Eradicator-1797714277410.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Eradicator-1797714277410.webp">The Eradicator-1797714277410.webp</div>
+    </a>
+    <a href="/_multimedia/the-eradicator-1797714283464.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-eradicator-1797714283464.webp" alt="The Eradicator-1797714283464.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Eradicator-1797714283464.webp">The Eradicator-1797714283464.webp</div>
+    </a>
+    <a href="/_multimedia/the-eradicator-1797714412150.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-eradicator-1797714412150.webp" alt="The Eradicator-1797714412150.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Eradicator-1797714412150.webp">The Eradicator-1797714412150.webp</div>
+    </a>
+    <a href="/_multimedia/the-kingping-silverblade-1797712997542.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-kingping-silverblade-1797712997542.webp" alt="The Kingping Silverblade-1797712997542.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Kingping Silverblade-1797712997542.webp">The Kingping Silverblade-1797712997542.webp</div>
+    </a>
+    <a href="/_multimedia/the-kingping-silverblade-1797713197734.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-kingping-silverblade-1797713197734.webp" alt="The Kingping Silverblade-1797713197734.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Kingping Silverblade-1797713197734.webp">The Kingping Silverblade-1797713197734.webp</div>
+    </a>
+    <a href="/_multimedia/the-kingping-silverblade-1797713210404.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-kingping-silverblade-1797713210404.webp" alt="The Kingping Silverblade-1797713210404.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Kingping Silverblade-1797713210404.webp">The Kingping Silverblade-1797713210404.webp</div>
+    </a>
+    <a href="/_multimedia/the-kingping-silverblade-1797713262603.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-kingping-silverblade-1797713262603.webp" alt="The Kingping Silverblade-1797713262603.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Kingping Silverblade-1797713262603.webp">The Kingping Silverblade-1797713262603.webp</div>
+    </a>
+    <a href="/_multimedia/the-vanquisher-1797712817907.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-vanquisher-1797712817907.webp" alt="The Vanquisher-1797712817907.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Vanquisher-1797712817907.webp">The Vanquisher-1797712817907.webp</div>
+    </a>
+    <a href="/_multimedia/the-vanquisher-1797712941238.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/the-vanquisher-1797712941238.webp" alt="The Vanquisher-1797712941238.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Vanquisher-1797712941238.webp">The Vanquisher-1797712941238.webp</div>
+    </a>
+    <a href="/_multimedia/umi-branch-manager-mark-1797715299312.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/umi-branch-manager-mark-1797715299312.webp" alt="UMI Branch Manager Mark-1797715299312.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715299312.webp">UMI Branch Manager Mark-1797715299312.webp</div>
+    </a>
+    <a href="/_multimedia/umi-branch-manager-mark-1797715479621.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/umi-branch-manager-mark-1797715479621.webp" alt="UMI Branch Manager Mark-1797715479621.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715479621.webp">UMI Branch Manager Mark-1797715479621.webp</div>
+    </a>
+    <a href="/_multimedia/umi-branch-manager-mark-1797715486009.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/umi-branch-manager-mark-1797715486009.webp" alt="UMI Branch Manager Mark-1797715486009.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715486009.webp">UMI Branch Manager Mark-1797715486009.webp</div>
     </a>
   </div>
 </details>
