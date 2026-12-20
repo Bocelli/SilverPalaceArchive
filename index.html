@@ -11531,6 +11531,14 @@ const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
 
 
 const imgUrl = (p) => !p ? '' : (/^(https?:)?\/\//.test(p) ? p : IMG_BASE + String(p).split('/').map(encodeURIComponent).join('/'));
+// Card leggere: gli originali in _multimedia restano per le voci e il lightbox.
+const thumbUrl = (p) => !p ? '' : (/^_multimedia\//.test(p) ? '_thumbs/' + p.slice('_multimedia/'.length).replace(/\.[a-z0-9]+$/i, '.jpg') : p);
+const cardImgUrl = (p) => imgUrl(thumbUrl(p));
+// Copertina 16:9 per la card grande "In evidenza" (tools/thumbs.py la crea per Storia, Sintesi Patch e Fazioni).
+const wideCardImgUrl = (p) => {
+  if (!p || !/^_multimedia\/(Storia|Sintesi Patch|Fazioni)\//.test(p)) return cardImgUrl(p);
+  return imgUrl('_thumbs/' + p.slice('_multimedia/'.length).replace(/\.[a-z0-9]+$/i, '.w.jpg'));
+};
 const entryHash = (e) => '#/voce/' + e.type + '/' + e.slug;
 const fmtDate = (d) => {
   if (!d) return '—';
@@ -11733,7 +11741,7 @@ function renderHome() {
 
   const featuredWide = featured.wide ? `
     <a class="feat-wide" href="${entryHash(featured.wide)}">
-      <div class="fw-art"><img src="${esc(imgUrl(featured.wide.img))}" alt="${esc(featured.wide.title)}" loading="lazy"></div>
+      <div class="fw-art"><img src="${esc(wideCardImgUrl(featured.wide.img))}" alt="${esc(featured.wide.title)}" loading="lazy" decoding="async"></div>
       <div class="fw-cap">
         <div class="fw-kicker">${esc(featured.wide.typeLabel)} · ${esc(featured.wide.sub || '')} · <span class="mono">${esc(featured.wide.code)}</span></div>
         <div class="fw-title">${esc(featured.wide.title)}</div>
@@ -11819,7 +11827,7 @@ function renderHome() {
 // ---------- portal / list views ----------
 function vociLabel(n) { return n === 1 ? t('wiki.voices.one') : tf('wiki.voices.many', { n }); }
 function entryRowHtml(e) {
-  const thumb = e.img ? `<span class="ec-thumb${e.type === 'racconto' ? ' wide' : ''}"><img src="${esc(imgUrl(e.img))}" alt="" loading="lazy"></span>` : '';
+  const thumb = e.img ? `<span class="ec-thumb${e.type === 'racconto' ? ' wide' : ''}"><img src="${esc(cardImgUrl(e.img))}" alt="" loading="lazy" decoding="async"></span>` : '';
   const meta = [e.typeLabel, e.sub && e.sub !== e.typeLabel ? e.sub : '', e.date ? fmtDate(e.date) : ''].filter(Boolean).join(' · ');
   return `<a class="entry-row" href="${entryHash(e)}">
     <span class="ec-code mono">${esc(e.code || '')}</span>
@@ -12475,7 +12483,7 @@ function storyBlocksHtml(e) {
 }
 
 function relCardHtml(o) {
-  const thumb = o.img ? `<img src="${esc(imgUrl(o.img))}" alt="" loading="lazy">` : esc((o.title[0] || '?').toUpperCase());
+  const thumb = o.img ? `<img src="${esc(cardImgUrl(o.img))}" alt="" loading="lazy" decoding="async">` : esc((o.title[0] || '?').toUpperCase());
   return `<a class="rel-card" href="${entryHash(o)}"><span class="thumb">${thumb}</span><span><span class="rt">${esc(o.title)}</span><span class="rs">${esc(o.sub || o.typeLabel)}</span></span></a>`;
 }
 
@@ -12631,7 +12639,7 @@ function renderSearch() {
     return;
   }
   const rowHtml = (it, idx) => {
-    const thumb = it.img ? `<img src="${esc(imgUrl(it.img))}" alt="" loading="lazy">` : esc((it.title[0] || '?').toUpperCase());
+    const thumb = it.img ? `<img src="${esc(cardImgUrl(it.img))}" alt="" loading="lazy" decoding="async">` : esc((it.title[0] || '?').toUpperCase());
     const snip = snippetFor(it, tokens);
     const tags = (it.tags || []).slice(0, 4).map(tg => `<span>#${esc(tg)}</span>`).join('');
     return `<div class="sr-item ${idx === searchActive ? 'active' : ''}" data-si="${idx}" role="option" aria-selected="${idx === searchActive}">
