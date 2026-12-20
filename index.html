@@ -12466,7 +12466,7 @@ function scoreItem(it, q, tokens) {
     if (nsub.includes(t)) score += 7;
     if (ntext.includes(t)) score += 4;
   }
-  if (it.type === 'personaggio') score += 2;
+  if (it.type === 'personaggio' && score > 0) score += 2;
   return score;
 }
 function highlight(text, tokens) {
@@ -12562,6 +12562,13 @@ function renderSearch() {
   }
   let list = matched;
   if (searchFilter !== 'all') list = list.filter(it => it.type === searchFilter);
+  const groups = [['personaggio', 'wiki.types.personaggio'], ['npc', 'wiki.types.npc'], ['fazione', 'wiki.types.fazione'], ['racconto', 'wiki.types.racconto'], ['termine', 'wiki.search.group.termine'], ['dispaccio', 'wiki.types.dispaccio'], ['guida', 'wiki.types.guida'], ['media', 'wiki.types.media']];
+  // L'ordine mostrato (gruppi per tipo) è lo stesso usato da click e tastiera.
+  if (searchFilter === 'all') {
+    const ordered = [];
+    groups.forEach(([tid]) => list.forEach(it => { if (it.type === tid) ordered.push(it); }));
+    list = ordered;
+  }
   searchResultsList = list;
   if (searchActive >= list.length) searchActive = 0;
   if (!list.length) {
@@ -12585,7 +12592,6 @@ function renderSearch() {
   let html = '';
   if (searchFilter === 'all') {
     let idx = 0;
-    const groups = [['personaggio', 'wiki.types.personaggio'], ['npc', 'wiki.types.npc'], ['fazione', 'wiki.types.fazione'], ['racconto', 'wiki.types.racconto'], ['termine', 'wiki.search.group.termine'], ['dispaccio', 'wiki.types.dispaccio'], ['guida', 'wiki.types.guida'], ['media', 'wiki.types.media']];
     for (const [tid, labelKey] of groups) {
       const items = list.filter(it => it.type === tid);
       if (!items.length) continue;
