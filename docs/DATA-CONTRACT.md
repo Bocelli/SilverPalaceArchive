@@ -10,14 +10,14 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 | `content/Personaggi/<Nome>/<Nome> Drip Marketing.md` | scheda pubblica | obbligatorio; contiene testo EN, `###### Traduzione` (IT), `###### Tags` |
 | `content/Personaggi/<Nome>/<Nome> Hidden Page.md` | lore segreta | opzionale |
 | `content/Fazioni/<NOME>/*.md` | fazione | primo file o file che inizia con `ATOTS` |
-| `content/Dizionario/*.md` | termine | un termine per file, nome file = termine |
-| `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; senza prosa **e** senza tag resta `drift` `nota-vuota` |
-| `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami |
+| `content/Dizionario/*.md` | termine | un termine per file, nome file = termine; embed `![[immagine]]` opzionali |
+| `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; senza prosa **e** senza tag resta `drift` `nota-vuota`; embed `![[immagine]]` opzionali |
+| `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami; embed `![[immagine]]` opzionali |
 | `content/Eventi Importanti/**/*.md` | racconto | sempre nei Racconti, anche senza immagini; nota vuota = `drift` `nota-vuota` |
 | `content/Motives/**/*.md` | escluso | non entra nei Racconti: i Racconti contengono solo Eventi Importanti |
 | Altra nota con prosa + strisce di immagini | racconto automatico | se contiene almeno 2 righe con 2+ embed `![[...]]`, 4+ immagini e 300+ caratteri di prosa, va nei Racconti (es. le note `(Quest)` in `Personaggi/<Nome>/`); restano esclusi i file Drip Marketing, Acquaintance Intel, Hidden, Concept Design, Profile Art e le raccolte già mappate |
 | `content/Mappe/Footnotes/*.md` | luogo | embed `![[immagine]]` per la mappa |
-| `content/Mappe/Distretti ed Aree Menzionate/*.md` | distretto | testo semplice |
+| `content/Mappe/Distretti ed Aree Menzionate/*.md` | distretto | testo semplice; embed `![[immagine]]` opzionali |
 | `content/Post Ufficiali/**/*.md` | dispatch | la cartella padre determina il tipo |
 | `content/_Multimedia/**` | immagini | copiate in `_multimedia/`, indicizzate per cartella |
 
@@ -97,8 +97,10 @@ popola da `type`).
 `id` (`npc_<slug>`), `name`, `bio_it`, `bio_en` (vuota quando la nota non ha il blocco `Traduzione`:
 la prosa monolingua resta in `bio_it` e la UI la mostra con l'etichetta della lingua), `tags[]`,
 `links[]` = `{ kind: 'character'|'faction', label }` ricavati dai tag (`#firtho` → personaggio,
-`#queen`/`#royaltyandaristocracy` → Casa Reale & Nobiltà). Un tag non censito resta in `tags[]`
-ma non diventa un legame. Nota senza prosa ma con immagine o tag → card nel Glossario (`category: 'NPC & Menzionati'`); nota del tutto vuota → `drift` `nota-vuota`, nessuna voce.
+`#queen`/`#royaltyandaristocracy` → Casa Reale & Nobiltà), `images[]`, `image`, `thumb`.
+`images[]` contiene tutte le immagini incorporate nella nota (`![[file.ext]]`, in ordine e senza duplicati),
+`image` è la prima (copertina) e `thumb` la sua miniatura in `_thumbs/`; vuoti se la nota non ha embed.
+Un tag non censito resta in `tags[]` ma non diventa un legame. Nota senza prosa ma con immagine o tag → card nel Glossario (`category: 'NPC & Menzionati'`), con gli stessi campi `images[]`, `image`, `thumb`; nota del tutto vuota → `drift` `nota-vuota`, nessuna voce.
 
 ### lexicon[]
 | Campo | Tipo | Obbligatorio | Note |
@@ -107,9 +109,16 @@ ma non diventa un legame. Nota senza prosa ma con immagine o tag → card nel Gl
 | `category` | string | sì | `Terminologia & Concetti`, `Mappe & Ambientazione`, `Distretti & Aree Notabili`, `Concetti Chiave`, `Eventi Importanti`, `Sintesi Patch`, `Misteri`, `NPC & Menzionati` |
 | `def_it` / `def_en` | string | no | vuote su una nota di soli tag |
 | `tags[]` | string | no | nel Glossario sono chip cliccabili (`openTagDrawer`) |
+| `images[]` | path[] | no | tutte le immagini incorporate nella nota (`![[file.ext]]` con eventuale larghezza), in ordine e senza duplicati; risolte in `_multimedia/`; vuoto se assenti. Alimenta copertina e galleria |
+| `image` | path | no | prima voce di `images[]` (copertina); vuoto se assente |
+| `thumb` | path | no | miniatura in `_thumbs/` della copertina; vuoto se assente |
 | `date`, `source_file` | string | no | |
 
 Una nota di `Concetti Chiave` senza prosa ma con tag produce comunque la card (solo tag).
+Per tutte le voci del Glossario (Dizionario, Mappe/Distretti, Concetti Chiave, NPC senza prosa, Sintesi Patch)
+ogni embed `![[file.ext]]` con estensione immagine viene risolto in `_multimedia/` e salvato in `images[]`;
+`image` e `thumb` sono la copertina e la sua miniatura. Il sito mostra `image` nell'infobox e tutte le
+voci di `images[]` nella galleria della voce.
 
 ### multimedia[]
 `multimedia[].thumb` punta a `_thumbs/`.
