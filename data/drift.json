@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_ab18f117a60b",
-  "generated_at": "2026-12-20T07:26:41.137Z",
-  "count": 13,
+  "version": "spvault_sync_5cec77314977",
+  "generated_at": "2026-12-20T07:35:52.310Z",
+  "count": 11,
   "items": [
     {
       "type": "nota-vuota",
@@ -78,20 +78,6 @@
       "title": "Werewolf: nota senza prosa",
       "location": "vault/content/Concetti Chiave/Specie/Werewolf.md",
       "why": "La nota non ha né prosa né tag: niente da mostrare.",
-      "preview": ""
-    },
-    {
-      "type": "cartella-vault",
-      "title": "Nuova cartella nel vault: Oggetti e Documenti",
-      "location": "content/Oggetti e Documenti",
-      "why": "Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.",
-      "preview": ""
-    },
-    {
-      "type": "cartella-vault",
-      "title": "Nuova cartella nel vault: Storia",
-      "location": "content/Storia",
-      "why": "Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.",
       "preview": ""
     }
   ]

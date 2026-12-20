@@ -401,7 +401,7 @@ if (fs.existsSync(mmSrc)) {
       const full = path.join(dir, f.name);
       const relPath = path.relative(mmDest, full);
       if (f.isDirectory()) {
-        if (relPath === 'Sintesi Patch') return;
+        if (relPath === 'Sintesi Patch' || relPath === 'Storia') return;
         prune(full);
         if (ls(full).length === 0) fs.rmdirSync(full);
         return;
@@ -423,6 +423,20 @@ if (fs.existsSync(patchSrc)) {
     const to = path.join(patchDest, f);
     if (!fs.existsSync(to) || fs.statSync(to).size !== fs.statSync(from).size) fs.copyFileSync(from, to);
   });
+}
+// Storia: le immagini (es. Appunti 1.0.png) stanno accanto ai capitoli, non in _Multimedia
+const storiaAttachSrc = path.join(repoContent, 'Storia');
+if (fs.existsSync(storiaAttachSrc)) {
+  (function copyStoriaAttachments(srcDir, destDir) {
+    fs.mkdirSync(destDir, { recursive: true });
+    ls(srcDir, { withFileTypes: true }).forEach(e => {
+      const from = path.join(srcDir, e.name);
+      const to = path.join(destDir, e.name);
+      if (e.isDirectory()) return copyStoriaAttachments(from, to);
+      if (!/\.(jpe?g|png|webp|gif)$/i.test(e.name)) return;
+      if (!fs.existsSync(to) || fs.statSync(to).size !== fs.statSync(from).size) fs.copyFileSync(from, to);
+    });
+  })(storiaAttachSrc, path.join(mmDest, 'Storia'));
 }
 const charBase = path.join(repoContent, 'Personaggi');
 
@@ -965,6 +979,57 @@ if (fs.existsSync(eventiDir)) {
   noteFiles(eventiDir).forEach(({ full, term }) => addStory('Eventi Importanti', full, term, fs.readFileSync(full, 'utf8'), 'Eventi importanti'));
 }
 
+// 4d-ter. Storia: ogni cartella sotto content/Storia (es. Patch 1.0) e' un
+// racconto a capitoli. index.md e' l'introduzione, i file numerati diventano
+// i capitoli in ordine; i tag si uniscono in quelli del racconto.
+const storiaDir = path.join(repoContent, 'Storia');
+if (fs.existsSync(storiaDir)) {
+  ls(storiaDir, { withFileTypes: true }).filter(e => e.isDirectory()).forEach(entry => {
+    const title = entry.name;
+    const dir = path.join(storiaDir, title);
+    const mdFiles = ls(dir).filter(f => f.endsWith('.md'))
+      .sort((a, b) => a.localeCompare(b, 'it', { numeric: true, sensitivity: 'base' }));
+    const indexFile = mdFiles.find(f => /^index$/i.test(path.basename(f, '.md')));
+    const chapters = mdFiles.filter(f => f !== indexFile);
+    const noFront = (s) => String(s || '').replace(/^---\r?\n[\s\S]*?\r?\n---[ \t]*\r?\n?/, '');
+    const introRaw = indexFile ? noFront(fs.readFileSync(path.join(dir, indexFile), 'utf8')) : '';
+    const introSeg = introRaw ? bilingualSegments(introRaw) : { en: '', it: '' };
+    const intro = introRaw ? storyProse(introSeg.it || introSeg.en).trim() : '';
+    const parts = [], tags = [], links = [], sources = [];
+    chapters.forEach(f => {
+      const full = path.join(dir, f);
+      const raw = noFront(fs.readFileSync(full, 'utf8'));
+      const seg = bilingualSegments(raw);
+      const body = storyProse(seg.it || seg.en).trim();
+      if (!body) return;
+      parts.push('## ' + path.basename(f, '.md') + '\n' + body);
+      noteTags(raw).forEach(tg => { if (!tags.includes(tg)) tags.push(tg); });
+      (raw.match(/https?:\/\/[^\s)"'>\]]+/g) || []).forEach(u => {
+        u = u.replace(/[.,;]+$/, '');
+        if (!links.includes(u)) links.push(u);
+      });
+      sources.push(full);
+    });
+    if (!parts.length) return;
+    const rawIt = [intro, ...parts].filter(Boolean).join('\n\n');
+    const dates = sources.map(f => changedAt(f)).filter(Boolean).sort();
+    const changed = dates[dates.length - 1] || gitIsoDate(sources[0]);
+    stories.push({
+      id: 'racconto-' + slugify(title),
+      title: title,
+      category: 'Storia',
+      folder: 'Storia',
+      raw_en: '',
+      raw_it: rawIt,
+      tags: tags,
+      links: links,
+      date: changed,
+      changed_at: changed,
+      source_file: path.relative(repoContent, dir).replace(/\\/g, '/')
+    });
+  });
+}
+
 // 4d-bis. Regola racconti automatici: una nota del vault con prosa e strisce
 // di immagini (piu' embed sulla stessa riga, alternate a paragrafi) va nei
 // Racconti anche fuori da Eventi Importanti. I Motives e le raccolte gia'
@@ -994,7 +1059,7 @@ function looksLikeStoryDocument(raw) {
 const STORY_AUTO_SKIP_ROOTS = new Set([
   '_Multimedia', 'Template', 'Tag', 'Note Recenti', '!Indici', 'Post Ufficiali',
   'Motives', 'Eventi Importanti', 'Dizionario', 'Fazioni', 'Mappe',
-  'NPC & Menzionati', 'Concetti Chiave', 'Sintesi Patch'
+  'NPC & Menzionati', 'Concetti Chiave', 'Sintesi Patch', 'Storia', 'Oggetti e Documenti'
 ]);
 const STORY_AUTO_SKIP_FILE = /drip marketing|acquaintance intel|hidden|concept design|profile art/i;
 const storySlugs = new Set(stories.map(s => slugify(s.title)));
@@ -1052,6 +1117,42 @@ if (autoStories) log(`Racconti automatici da note con testo e immagini: ${autoSt
     });
   });
 });
+
+// 4f. Oggetti e Documenti: manifesti, lettere e oggetti. Una voce del Glossario
+// per nota con prosa, immagine o tag; l'indice segnaposto ("Nessuna nota
+// presente in questa sezione.") resta fuori senza drift.
+const oggettiDir = path.join(repoContent, 'Oggetti e Documenti');
+if (fs.existsSync(oggettiDir)) {
+  noteFiles(oggettiDir).forEach(({ full, term }) => {
+    const raw = fs.readFileSync(full, 'utf8');
+    const bare = raw.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '')
+      .replace(/\*?Nessuna nota presente in questa sezione\.?\*?/i, '').trim();
+    if (!bare) return;
+    const p = splitBilingual(raw);
+    const it = p.it || p.en;
+    const tags = noteTags(raw);
+    if (!it && tags.length === 0) {
+      drift('nota-vuota', `${term}: nota senza prosa`, rel(full),
+        'La nota non ha ne prosa ne tag: niente da mostrare.', '');
+      return;
+    }
+    const images = noteImages(raw);
+    const image = images[0] || '';
+    lexicon.push({
+      term: term,
+      category: 'Oggetti e Documenti',
+      def_it: it || '',
+      def_en: p.it ? (p.en || '') : '',
+      tags: tags,
+      images: images,
+      image: image,
+      thumb: image ? thumbPath(image) : '',
+      date: gitIsoDate(full),
+      changed_at: changedAt(full),
+      source_file: path.relative(repoContent, full).replace(/\\/g, '/')
+    });
+  });
+}
 
 // le mappe del glossario hanno gia' la loro date: niente seconda passata git
 lexicon.forEach(l => { if (!l.changed_at) l.changed_at = l.date || ''; });
@@ -1194,6 +1295,7 @@ const MM_FOLDERS = {
   'calendario eventi': ['eventi', 'Calendario Eventi', 'Patch Calendar'],
   'avvenimenti': ['eventi', 'Avvenimenti', 'Lore Events'],
   'sintesi patch': ['eventi', 'Sintesi Patch', 'Patch Summaries'],
+  'storia': ['eventi', 'Storia', 'Story'],
   'festivita': ['festivita', 'Festività', 'Holiday Art'],
   'fazioni': ['fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps'],
   'mappe': ['fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps'],
@@ -1324,7 +1426,7 @@ function rootHasContent(dir) {
     return raw.replace(/\*?Nessuna nota presente in questa sezione\.?\*?/i, '').trim().length > 0;
   });
 }
-const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives', 'Eventi Importanti', 'Sintesi Patch']);
+const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives', 'Eventi Importanti', 'Sintesi Patch', 'Storia', 'Oggetti e Documenti']);
 ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()).forEach(r => {
   if (!knownRoots.has(r) && rootHasContent(path.join(repoContent, r))) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });

@@ -15,6 +15,8 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 | `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami; embed `![[immagine]]` opzionali |
 | `content/Eventi Importanti/**/*.md` | racconto | sempre nei Racconti, anche senza immagini; nota vuota = `drift` `nota-vuota` |
 | `content/Motives/**/*.md` | escluso | non entra nei Racconti: i Racconti contengono solo Eventi Importanti |
+| `content/Storia/<Patch>/*.md` | racconto a capitoli | ogni cartella sotto `Storia/` è un racconto (titolo = nome cartella, categoria `Storia`): `index.md` è l'introduzione e gli altri `.md` diventano capitoli in ordine naturale; i tag si uniscono nel racconto; le immagini accanto ai capitoli sono copiate in `_multimedia/Storia/` |
+| `content/Oggetti e Documenti/**/*.md` | termine (Glossario) | una voce per nota, categoria `Oggetti e Documenti`; embed `![[immagine]]` opzionali; una nota segnaposto (`*Nessuna nota presente in questa sezione.*`) resta fuori senza drift |
 | Altra nota con prosa + strisce di immagini | racconto automatico | se contiene almeno 2 righe con 2+ embed `![[...]]`, 4+ immagini e 300+ caratteri di prosa, va nei Racconti (es. le note `(Quest)` in `Personaggi/<Nome>/`); restano esclusi i file Drip Marketing, Acquaintance Intel, Hidden, Concept Design, Profile Art e le raccolte già mappate |
 | `content/Mappe/Footnotes/*.md` | luogo | embed `![[immagine]]` per la mappa |
 | `content/Mappe/Distretti ed Aree Menzionate/*.md` | distretto | testo semplice; embed `![[immagine]]` opzionali |
@@ -113,7 +115,7 @@ Un tag non censito resta in `tags[]` ma non diventa un legame. Nota senza prosa 
 | Campo | Tipo | Obbligatorio | Note |
 |---|---|---|---|
 | `term` | string | sì | nome del file |
-| `category` | string | sì | `Terminologia & Concetti`, `Mappe & Ambientazione`, `Distretti & Aree Notabili`, `Concetti Chiave`, `Eventi Importanti`, `Sintesi Patch`, `Misteri`, `NPC & Menzionati` |
+| `category` | string | sì | `Terminologia & Concetti`, `Mappe & Ambientazione`, `Distretti & Aree Notabili`, `Concetti Chiave`, `Eventi Importanti`, `Sintesi Patch`, `Misteri`, `NPC & Menzionati`, `Oggetti e Documenti` |
 | `def_it` / `def_en` | string | no | vuote su una nota di soli tag |
 | `tags[]` | string | no | nel Glossario sono chip cliccabili (`openTagDrawer`) |
 | `images[]` | path[] | no | tutte le immagini incorporate nella nota (`![[file.ext]]` con eventuale larghezza), in ordine e senza duplicati; risolte in `_multimedia/`; vuoto se assenti. Alimenta copertina e galleria |
@@ -122,13 +124,13 @@ Un tag non censito resta in `tags[]` ma non diventa un legame. Nota senza prosa 
 | `date`, `source_file` | string | no | |
 
 Una nota di `Concetti Chiave` senza prosa ma con tag produce comunque la card (solo tag).
-Per tutte le voci del Glossario (Dizionario, Mappe/Distretti, Concetti Chiave, NPC senza prosa, Sintesi Patch)
+Per tutte le voci del Glossario (Dizionario, Mappe/Distretti, Concetti Chiave, NPC senza prosa, Sintesi Patch, Oggetti e Documenti)
 ogni embed `![[file.ext]]` con estensione immagine viene risolto in `_multimedia/` e salvato in `images[]`;
 `image` e `thumb` sono la copertina e la sua miniatura. Il sito mostra `image` nell'infobox e tutte le
 voci di `images[]` nella galleria della voce.
 
 ### multimedia[]
-`multimedia[].thumb` punta a `_thumbs/`.
+`multimedia[].thumb` punta a `_thumbs/`. Le immagini accanto ai capitoli di `Storia/` sono copiate in `_multimedia/Storia/` e indicizzate con categoria `eventi` ed etichette `Storia` / `Story` (usate nei Racconti tramite il nome file dell'embed).
 
 ## Derivazione fazione dai tag
 
@@ -145,7 +147,7 @@ Aggiungere una fazione = aggiungere una riga a `FACTION_TAGS` in `sync_spvault.j
 Il vault non dichiara la lingua di una nota. La regola e' per collezione:
 
 - **schede personaggio, post, fazioni**: l'inglese e' l'originale, `Traduzione` produce l'italiano;
-- **note** (NPC & Menzionati, Dizionario, Mappe, Distretti, Concetti Chiave, Eventi Importanti, Racconti automatici): il testo senza `Traduzione` e' italiano.
+- **note** (NPC & Menzionati, Dizionario, Mappe, Distretti, Concetti Chiave, Eventi Importanti, Storia, Oggetti e Documenti, Racconti automatici): il testo senza `Traduzione` e' italiano.
 
 Un campo non viene mai copiato nell'altra lingua per riempire un vuoto: se manca la
 traduzione resta vuoto e la UI mostra il testo originale con l'etichetta della lingua
