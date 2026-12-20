@@ -1241,7 +1241,7 @@
       factions.forEach(f => put('faction', f.name, f.alias || '', f.changed_at, null, '#/voce/fazione/' + slugifyClient(f.name)));
       dispatches.forEach(d => put('post', d.title, d.type || '', d.changed_at, () => focusInView('timeline', 'post-' + d.id)));
       lexicon.forEach(l => put('term', l.term, categoryLabel(l.category), l.changed_at, null, '#/voce/termine/' + slugifyClient(l.term)));
-      (typeof GUIDES !== 'undefined' ? GUIDES : []).forEach(g => put('guide', g.title, g.author || '', g.published_at, () => openGuideCard(g.id)));
+      (typeof GUIDES !== 'undefined' ? GUIDES : []).forEach(g => put('guide', g.title, g.author || '', g.published_at, null, '#/voce/guida/' + slugifyClient(g.id || g.title)));
       (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => put('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), m.changed_at, null, '#/portale/media'));
       const rank = k => WHATSNEW_ORDER.indexOf(k);
       return rows.sort((a, b) => b.date.localeCompare(a.date)
@@ -1437,16 +1437,6 @@
       el.scrollIntoView({ behavior: 'smooth', block: 'center' });
       el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
       setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
-    }
-
-    function openGuideCard(id) {
-      const g = (typeof GUIDES !== 'undefined' ? GUIDES : []).find(x => String(x.id) === String(id));
-      if (g) markSeenKey('guide', g.title, g.published_at);
-      routeSilent = true;
-      setView('guide');
-      routeSilent = false;
-      history.replaceState(null, '', '#/guida/' + encodeURIComponent(id));
-      focusGuideStep(id);
     }
 
     // Un post si puo' linkare: #/timeline/<id>. Il filtro si azzera se lo nasconde.
