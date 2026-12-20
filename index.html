@@ -296,6 +296,12 @@
 /* Anteprima immagine nel lightbox mentre arriva l'originale */
 #wiki-shell .lightbox img{transition:opacity .18s var(--ease)}
 @media (prefers-reduced-motion: reduce){#wiki-shell .lightbox img{transition:none}}
+/* Arrivo morbido sulle pagine: comparsa in dissolvenza con un piccolo passo verso l'alto */
+@keyframes page-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@keyframes entry-rule-in{from{transform:scaleX(0);opacity:.35}to{transform:scaleX(1);opacity:1}}
+#wiki-shell #app.page-in,#legacy-main.page-in{animation:page-in .34s cubic-bezier(.22,.68,.32,1)}
+#wiki-shell #app.page-in .entry-rule{transform-origin:left center;animation:entry-rule-in .52s cubic-bezier(.22,.68,.32,1)}
+@media (prefers-reduced-motion: reduce){#legacy-main.page-in{animation:none !important}}
 </style>
 </head>
 <body class="min-h-screen flex flex-col antialiased selection:bg-gold/20 selection:text-gold">
@@ -6500,20 +6506,31 @@ function closeLightbox() {
 }
 
 // ---------- routing ----------
+// Riavvia l'animazione d'ingresso anche tra due pagine gia' disegnate: basta
+// togliere la classe, forzare un reflow e rimetterla. Con prefers-reduced-motion
+// la regola globale di #wiki-shell azzera l'animazione.
+function animatePageIn(el) {
+  if (!el) return;
+  el.classList.remove('page-in');
+  void el.offsetWidth;
+  el.classList.add('page-in');
+}
 function renderBaseRoute(hash) {
   const h = hash || '#/';
   const mEntry = h.match(/^#\/voce\/([a-z]+)\/([^/?#]+)/);
+  const app = document.getElementById('app');
   if (mEntry) {
     renderEntry(mEntry[1], decodeURIComponent(mEntry[2]));
     const sez = new URLSearchParams((h.split('?')[1] || '')).get('sez');
     if (!sez) window.scrollTo(0, 0);
+    animatePageIn(app);
     return;
   }
   const mPortal = h.match(/^#\/portale\/([a-z]+)/);
-  if (mPortal) { renderPortal(mPortal[1]); window.scrollTo(0, 0); return; }
-  if (h.startsWith('#/tutte')) { renderAllEntries(); window.scrollTo(0, 0); return; }
-  if (h.startsWith('#/modifiche')) { renderChanges(); window.scrollTo(0, 0); return; }
-  renderHome(); window.scrollTo(0, 0);
+  if (mPortal) { renderPortal(mPortal[1]); window.scrollTo(0, 0); animatePageIn(app); return; }
+  if (h.startsWith('#/tutte')) { renderAllEntries(); window.scrollTo(0, 0); animatePageIn(app); return; }
+  if (h.startsWith('#/modifiche')) { renderChanges(); window.scrollTo(0, 0); animatePageIn(app); return; }
+  renderHome(); window.scrollTo(0, 0); animatePageIn(app);
 }
 function route() {
   const h = location.hash || '#/';
@@ -6700,6 +6717,7 @@ function route() {
     showLegacy();
     legacyRoute();
     window.scrollTo(0, 0);
+    animatePageIn(document.getElementById('legacy-main'));
     syncTopbarSearch();
     return;
   }
