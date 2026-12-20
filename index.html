@@ -226,25 +226,18 @@
   #wiki-shell .top-actions{gap:2px}
   #wiki-shell .lang-switch button{padding:0 5px;font-size:12px}
 }
-/* Zona sticker ufficiali "Only in Silvernia" nell'hero */
+/* Zona sticker ufficiali "Only in Silvernia" nell'hero: uno sticker casuale per visita */
 #wiki-shell .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,30vw,390px);column-gap:clamp(32px,4vw,56px);align-items:start}
 #wiki-shell .hero-copy{min-width:0}
-#wiki-shell .hero-stickers{min-width:0;width:100%;max-width:290px;justify-self:center;display:flex;flex-direction:column;gap:10px}
-#wiki-shell .hero-sticker-stage{position:relative;width:100%;aspect-ratio:1/1;animation:heroStickerFloat 7s ease-in-out infinite}
-#wiki-shell .hero-sticker{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .7s var(--ease);pointer-events:none;-webkit-user-select:none;user-select:none}
-#wiki-shell .hero-sticker.is-on{opacity:1}
-#wiki-shell .hero-sticker-cap{display:flex;align-items:baseline;justify-content:space-between;gap:12px;padding-top:10px;border-top:1px solid var(--line-soft)}
-#wiki-shell .hero-sticker-cap .cap-name{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--muted);letter-spacing:.01em}
-#wiki-shell .hero-sticker-cap .cap-count{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums}
-@keyframes heroStickerFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+#wiki-shell .hero-stickers{min-width:0;width:100%;max-width:290px;justify-self:center}
+#wiki-shell .hero-sticker-stage{width:100%;aspect-ratio:1/1}
+#wiki-shell .hero-sticker{width:100%;height:100%;object-fit:contain;display:block;pointer-events:none;-webkit-user-select:none;user-select:none}
 @media (max-width:900px){
   #wiki-shell .hero-grid{grid-template-columns:minmax(0,1fr);row-gap:26px}
   #wiki-shell .hero-stickers{max-width:280px}
 }
 @media (max-width:680px){
-  #wiki-shell .hero-stickers{max-width:264px;gap:8px}
-  #wiki-shell .hero-sticker-cap{padding-top:8px}
-  #wiki-shell .hero-sticker-cap .cap-name{font-size:13.5px}
+  #wiki-shell .hero-stickers{max-width:264px}
 }
 </style>
 </head>
@@ -11679,45 +11672,9 @@ function featuredPick() {
   const find = (k) => DATA.entries.find(e => e.key === k);
   return { wide: find(featuredKeys.wide), texts: featuredKeys.texts.map(find).filter(Boolean) };
 }
-// Sticker ufficiali "Only in Silvernia": prima i volumi animati, poi le tavole statiche.
+// Sticker ufficiali "Only in Silvernia": uno a caso scelto al caricamento della pagina e fermo fino al refresh.
 const HERO_STICKERS = ['vol-02', 'vol-03', 'vol-01'].flatMap(v => Array.from({ length: 16 }, (_, i) => `_stickers/only-in-silvernia/${v}/${String(i + 1).padStart(2, '0')}.webp`));
-let heroStickerTimer = null;
-function stopHeroStickers() { if (heroStickerTimer) { clearInterval(heroStickerTimer); heroStickerTimer = null; } }
-function startHeroStickers() {
-  stopHeroStickers();
-  const stage = document.getElementById('heroStickerStage');
-  if (!stage) return;
-  const imgs = stage.querySelectorAll('.hero-sticker');
-  const countEl = document.getElementById('heroStickerCount');
-  const list = HERO_STICKERS;
-  if (imgs.length < 2 || list.length < 2) return;
-  let index = 0, front = 0, paused = false;
-  const preload = (n) => { const im = new Image(); im.src = list[n]; };
-  const setCount = () => { if (countEl) countEl.textContent = String(index + 1).padStart(2, '0') + ' / ' + String(list.length).padStart(2, '0'); };
-  setCount();
-  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  preload(1);
-  stage.addEventListener('pointerenter', () => { paused = true; });
-  stage.addEventListener('pointerleave', () => { paused = false; });
-  heroStickerTimer = setInterval(() => {
-    if (paused || document.hidden) return;
-    const next = (index + 1) % list.length;
-    const nextImg = imgs[1 - front];
-    const curImg = imgs[front];
-    const show = () => {
-      nextImg.classList.add('is-on');
-      curImg.classList.remove('is-on');
-      front = 1 - front;
-      index = next;
-      setCount();
-      preload((index + 1) % list.length);
-    };
-    nextImg.onload = () => { nextImg.onload = null; show(); };
-    nextImg.onerror = () => { nextImg.onerror = null; index = next; preload((index + 1) % list.length); };
-    nextImg.src = list[next];
-    if (nextImg.complete && nextImg.naturalWidth > 0) { nextImg.onload = null; show(); }
-  }, 4200);
-}
+const HERO_STICKER = HERO_STICKERS[Math.floor(Math.random() * HERO_STICKERS.length)];
 function renderHome() {
   const total = allEntries().length;
   const recent = [...allEntries()].filter(e => e.date).sort((a, b) => String(b.date).localeCompare(String(a.date))).slice(0, 8);
@@ -11781,11 +11738,7 @@ function renderHome() {
             </div>
           </div>
           <aside class="hero-stickers" aria-hidden="true">
-            <div class="hero-sticker-stage" id="heroStickerStage">
-              <img class="hero-sticker is-on" id="heroStickerA" src="${HERO_STICKERS[0]}" width="512" height="512" alt="" decoding="async" fetchpriority="high">
-              <img class="hero-sticker" id="heroStickerB" width="512" height="512" alt="" decoding="async">
-            </div>
-            <div class="hero-sticker-cap"><span class="cap-name">Only in Silvernia</span><span class="cap-count" id="heroStickerCount">01 / ${HERO_STICKERS.length}</span></div>
+            <div class="hero-sticker-stage"><img class="hero-sticker" src="${esc(HERO_STICKER)}" width="512" height="512" alt="" decoding="async" fetchpriority="high"></div>
           </aside>
         </div>
       </div>
@@ -11821,7 +11774,6 @@ function renderHome() {
     </section>`;
 
   document.getElementById('heroSearchBtn').addEventListener('click', () => openSearch(''));
-  startHeroStickers();
 }
 
 // ---------- portal / list views ----------
@@ -12696,7 +12648,6 @@ function closeLightbox() {
 
 // ---------- routing ----------
 function renderBaseRoute(hash) {
-  stopHeroStickers();
   const h = hash || '#/';
   const mEntry = h.match(/^#\/voce\/([a-z]+)\/([^/?#]+)/);
   if (mEntry) { renderEntry(mEntry[1], decodeURIComponent(mEntry[2])); window.scrollTo(0, 0); return; }
