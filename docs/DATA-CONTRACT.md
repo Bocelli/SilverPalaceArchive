@@ -9,7 +9,7 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 |---|---|---|
 | `content/Personaggi/<Nome>/<Nome> Drip Marketing.md` | scheda pubblica | obbligatorio; contiene testo EN, `###### Traduzione` (IT), `###### Tags` |
 | `content/Personaggi/<Nome>/<Nome> Hidden Page.md` | lore segreta | opzionale |
-| `content/Fazioni/<NOME>/*.md` | fazione | primo file o file che inizia con `ATOTS` |
+| `content/Fazioni/<NOME>/*.md` | fazione | prosa dal primo file o da quello che inizia con `ATOTS`; immagini da tutti i `.md` della cartella |
 | `content/Dizionario/*.md` | termine | un termine per file, nome file = termine; embed `![[immagine]]` opzionali |
 | `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; senza prosa **e** senza tag resta `drift` `nota-vuota`; embed `![[immagine]]` opzionali |
 | `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami; embed `![[immagine]]` opzionali |
@@ -77,7 +77,10 @@ che li annuncia (copertina o video YouTube), altrimenti dal commit del file imma
 | `tags[]` | string | sì | |
 
 ### factions[]
-`name`, `alias`, `desc_it`, `desc_en`, `banner`, `tags`.
+`name`, `alias`, `desc_it`, `desc_en`, `images[]`, `banner`, `thumb`, `tags`.
+`images[]` contiene tutte le immagini incorporate nei `.md` della cartella (file principale/`ATOTS` per primo, poi gli altri,
+in ordine e senza duplicati), risolte in `_multimedia/`; `banner` e `thumb` sono la prima immagine e la sua miniatura,
+con fallback sull'asset della cartella `Fazioni/` se non ci sono embed. Vuoti se la fazione non ha immagini.
 Come le note del fascicolo, la descrizione si mostra nella lingua disponibile: se manca quella dell'interfaccia,
 la card dichiara la lingua originale invece di far passare l'italiano per inglese.
 Con `desc_it` e `desc_en` entrambe vuote la fazione non compare (tab Fazioni, registro in testa, sezione Fazioni del sommario tag):
@@ -86,7 +89,11 @@ Le fazioni senza cartella nel vault ma presenti nei tag dei personaggi esistono 
 **fazione derivata**: la UI mostra comunque la pillola e la card (descrizione vuota).
 
 ### dispatches[]
-`id`, `title`, `type`, `date` (`YYYY-MM-DD`), `desc_it`, `desc_en`, `cover_img`, `link`, `tags[]`.
+`id`, `title`, `type`, `date` (`YYYY-MM-DD`), `desc_it`, `desc_en`, `images[]`, `cover_img`, `thumb`, `link`, `tags[]`.
+`images[]` contiene tutte le immagini incorporate nella nota (`![[file.ext]]` con eventuale larghezza), in ordine e
+senza duplicati, risolte in `_multimedia/`; `cover_img` è la prima voce e `thumb` la sua miniatura in `_thumbs/`.
+Se la nota non ha immagini ma ha un link YouTube, `cover_img` e `thumb` usano la miniatura del video
+(`https://i.ytimg.com/vi/<id>/hqdefault.jpg`); vuoti se mancano sia embed sia video.
 `link` può essere vuoto: in quel caso la UI non mostra un bottone cliccabile.
 `type` viene dalla cartella padre del file, tradotta da `POST_CATEGORY` in `sync_spvault.js`
 (es. `Trailers/Lore` → `Lore Trailer`). Una cartella nuova non mappata produce `drift`

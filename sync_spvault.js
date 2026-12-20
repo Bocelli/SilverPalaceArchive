@@ -654,9 +654,18 @@ factionFolders.forEach(fDirName => {
   const PLACEHOLDER = /nessuna nota presente in questa sezione|no notes? (?:present )?in this section/i;
   const prose = s => PLACEHOLDER.test(s) ? '' : s;
 
+  // immagini da tutti i .md della cartella: il file principale (ATOTS) per primo,
+  // poi logo, sede e gli altri documenti della fazione
+  const images = [];
+  [mainFile, ...files.filter(f => f !== mainFile)].forEach(f => {
+    noteImages(fs.readFileSync(path.join(fPath, f), 'utf8')).forEach(img => {
+      if (!images.includes(img)) images.push(img);
+    });
+  });
+
   // la cartella dell'art cambia nome nel vault ("Art Per Fazioni" -> "Fazioni")
   const cleanFName = fDirName.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
-  const banner = findAssetLike(cleanFName, /(^|\/)(Art Per Fazioni|Fazioni)\//);
+  const banner = images[0] || findAssetLike(cleanFName, /(^|\/)(Art Per Fazioni|Fazioni)\//);
 
   // il vault nuovo nomina le cartelle in maiuscolo: qui si riportano ai nomi canonici dei tag
   const cleanDir = fDirName.toLowerCase().replace(/[^a-z0-9]/g, '');
@@ -671,6 +680,7 @@ factionFolders.forEach(fDirName => {
     alias: labels ? labels[0] : '',
     desc_it: prose(it),
     desc_en: prose(en),
+    images,
     banner,
     thumb: banner ? thumbPath(banner) : '',
     changed_at: changedAt(path.join(fPath, mainFile)),
@@ -1112,18 +1122,18 @@ function parsePost(fullPath, folder) {
   const raw = fs.readFileSync(fullPath, 'utf8');
   const p = splitBilingual(raw);
 
-  let img = '';
+  const images = noteImages(raw);
   const imgMatch = raw.match(/!\[\[(.*?)\]\]/);
-  if (imgMatch) {
-    const imgName = imgMatch[1];
-    img = findAsset(imgName);
-    if (!img) {
-      drift('immagine-mancante', `${fileName}: copertina non trovata`, rel(fullPath), 'Embed `![[…]]` presente ma il file non esiste in nessuna cartella indicizzata.', imgName);
-    }
+  if (imgMatch && !images.length) {
+    const imgName = imgMatch[1].replace(/\|.*$/, '').trim();
+    drift('immagine-mancante', `${fileName}: copertina non trovata`, rel(fullPath), 'Embed `![[…]]` presente ma il file non esiste in nessuna cartella indicizzata.', imgName);
   }
 
   const links = raw.match(/https?:\/\/[^\s)"'>]+/g) || [];
   const yt = links.find(l => l.includes('youtube.com') || l.includes('youtu.be')) || '';
+  const ytId = yt ? ((yt.match(/[?&]v=([A-Za-z0-9_-]{11})/) || [])[1] || '') : '';
+  // senza immagini nel vault, i post con solo video usano la miniatura YouTube
+  const img = images[0] || (ytId ? 'https://i.ytimg.com/vi/' + ytId + '/hqdefault.jpg' : '');
   const tags = [];
   const tagRegex = /(^|\s)#([a-zA-Z0-9_-]+)/g;
   let tm;
@@ -1140,8 +1150,9 @@ function parsePost(fullPath, folder) {
     desc_en: p.en,
     desc_it: p.it,
     changed_at: changedAt(fullPath),
+    images,
     cover_img: img,
-    thumb: img ? thumbPath(img) : '',
+    thumb: img ? (/^https?:/i.test(img) ? img : thumbPath(img)) : '',
     link: yt || (links[0] || ''),
     tags
   });
