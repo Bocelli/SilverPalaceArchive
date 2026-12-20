@@ -320,23 +320,6 @@
       </div>
     </section>
 
-    <!-- ================= VIEW: SINTESI (LA STORIA FINO A ORA) ================= -->
-    <section id="view-sintesi" class="hidden space-y-6">
-      <div id="sintesi-progress" aria-hidden="true" class="fixed top-0 left-0 z-40 h-[3px] w-0 bg-gold shadow-[0_0_12px_rgba(212,175,55,0.55)] transition-[width] duration-100"></div>
-
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-4 border-b border-border max-w-4xl mx-auto w-full">
-        <div class="min-w-0">
-          <p class="text-[11px] font-mono uppercase tracking-[0.2em] text-gold/80" data-i18n="view.sintesi.eyebrow">La cronaca</p>
-          <h2 class="font-serif text-2xl sm:text-3xl font-semibold text-white mt-1" data-i18n="view.sintesi.title">La storia fino a ora</h2>
-          <p class="text-xs sm:text-sm text-muted mt-1.5 max-w-xl leading-relaxed" data-i18n="view.sintesi.subtitle">I riassunti della storia di Silver Palace, scritti da Cata.</p>
-        </div>
-        <span id="sintesi-count" class="self-start px-3 py-1.5 rounded-lg bg-surface border border-border text-xs text-gold font-mono whitespace-nowrap"></span>
-      </div>
-
-      <div id="sintesi-index" class="max-w-4xl mx-auto w-full flex flex-wrap gap-2"></div>
-      <div id="sintesi-list" class="max-w-4xl mx-auto w-full space-y-14"></div>
-    </section>
-
   </main>
 
   <!-- ================= TAG SUMMARY OVERLAY ================= -->
@@ -10064,19 +10047,12 @@
         'guide.watch': 'Guarda su YouTube',
         'guide.end': 'Fine pista — nuove tappe a ogni video di Catalyst.',
         'guide.empty': 'Nessuna guida pubblicata per ora.',
-        'view.sintesi.eyebrow': 'La cronaca',
-        'view.sintesi.title': 'La storia fino a ora',
-        'view.sintesi.subtitle': 'I riassunti della storia di Silver Palace, scritti da Cata.',
-        'view.sintesi.kicker': 'Sintesi',
-        'view.sintesi.one': 'sintesi',
-        'view.sintesi.many': 'sintesi',
         'view.sintesi.open': 'Apri originale',
-        'view.sintesi.credit': 'Testo di Cata · disegno originale',
         'view.sintesi.hint': 'Trascina per spostarti · rotellina o doppio clic per lo zoom',
         'view.sintesi.fit': 'Adatta',
         'view.sintesi.zoomIn': 'Zoom avanti',
         'view.sintesi.zoomOut': 'Zoom indietro',
-        'view.sintesi.empty': 'Nessuna sintesi pubblicata per ora.',
+        'view.sintesi.empty': 'Nessun racconto pubblicato per ora.',
         'ui.back': 'Indietro',
         'lightbox.download': 'Scarica File Originale',
         'lightbox.open': 'Apri in nuova scheda',
@@ -10131,19 +10107,12 @@
         'guide.watch': 'Watch on YouTube',
         'guide.end': 'End of the trail — a new step comes with every Catalyst video.',
         'guide.empty': 'No guides published yet.',
-        'view.sintesi.eyebrow': 'The chronicle',
-        'view.sintesi.title': 'The story so far',
-        'view.sintesi.subtitle': 'Silver Palace story recaps, written by Cata.',
-        'view.sintesi.kicker': 'Summary',
-        'view.sintesi.one': 'summary',
-        'view.sintesi.many': 'summaries',
         'view.sintesi.open': 'Open original',
-        'view.sintesi.credit': 'Text by Cata · original drawing',
         'view.sintesi.hint': 'Drag to pan · wheel or double-click to zoom',
         'view.sintesi.fit': 'Fit',
         'view.sintesi.zoomIn': 'Zoom in',
         'view.sintesi.zoomOut': 'Zoom out',
-        'view.sintesi.empty': 'No summaries published yet.',
+        'view.sintesi.empty': 'No stories published yet.',
         'ui.back': 'Back',
         'lightbox.download': 'Download Original',
         'lightbox.open': 'Open in new tab',
@@ -10196,7 +10165,7 @@
   "wiki.portal.racconti.label": "Racconti",
   "wiki.portal.racconti.desc": "Racconti ed eventi importanti del vault, con testo e immagini in sequenza",
   "wiki.portal.sintesi.label": "Sintesi storia",
-  "wiki.portal.sintesi.desc": "La cronaca illustrata della storia di Silver Palace",
+  "wiki.portal.sintesi.desc": "Il racconto della storia di Silver Palace",
   "wiki.sintesi.alt": "{title}: riassunto illustrato della storia di Silver Palace",
   "wiki.sintesi.loading": "Caricamento immagine…",
   "wiki.sintesi.error": "Immagine non disponibile.",
@@ -10392,7 +10361,7 @@
   "wiki.portal.racconti.label": "Stories",
   "wiki.portal.racconti.desc": "Stories and important events from the vault, with text and images in sequence",
   "wiki.portal.sintesi.label": "Story Summary",
-  "wiki.portal.sintesi.desc": "The illustrated chronicle of Silver Palace's story",
+  "wiki.portal.sintesi.desc": "The story of Silver Palace",
   "wiki.sintesi.alt": "{title}: illustrated summary of the Silver Palace story",
   "wiki.sintesi.loading": "Loading image…",
   "wiki.sintesi.error": "Image not available.",
@@ -10557,8 +10526,8 @@
     }
 
     // --- ROUTER (deep link: #/personaggi/case_alf) ---
-    const VIEW_SLUG = { timeline: 'timeline', guide: 'guida', sintesi: 'sintesi' };
-    const SLUG_VIEW = { timeline: 'timeline', guida: 'guide', sintesi: 'sintesi' };
+    const VIEW_SLUG = { timeline: 'timeline', guide: 'guida' };
+    const SLUG_VIEW = { timeline: 'timeline', guida: 'guide' };
     let routeSilent = false;
     let lastWhatsNewFocus = null;
 
@@ -10608,7 +10577,6 @@
       // #/timeline/<id> e #/guida/<id>: scorrono alla voce indicata.
       if (view === 'timeline' && parts[1]) focusPost(parts[1]);
       if (view === 'guide' && parts[1]) focusGuideStep(parts[1]);
-      if (view === 'sintesi' && parts[1]) focusSintesi(parts[1]);
       routeSilent = false;
     }
 
@@ -10620,7 +10588,6 @@
       applyChrome();
       renderTimeline();
       renderGuides();
-      renderSintesi();
       if (whatsNewOpen) renderWhatsNew();
       refreshWhatsNewBadge();
     }
@@ -10631,11 +10598,9 @@
 
       renderTimeline();
       renderGuides();
-      renderSintesi();
       applyChrome();
       route();
       refreshWhatsNewBadge();
-      window.addEventListener('scroll', updateSintesiProgress, { passive: true });
 
       // Esc chiude un livello per volta: prima il lightbox, poi Novita', poi il sommario tag.
       document.addEventListener('keydown', (e) => {
@@ -10869,7 +10834,7 @@
     }
 
     function focusInView(view, targetId) {
-      if (!['timeline', 'guide', 'sintesi'].includes(view)) { location.hash = '#/'; return; }
+      if (!['timeline', 'guide'].includes(view)) { location.hash = '#/'; return; }
       routeSilent = true;
       setView(view);
       routeSilent = false;
@@ -10936,7 +10901,7 @@
     // --- VIEW SWITCHING ---
     function setView(view) {
       if (window.WikiRouter && window.WikiRouter.showLegacy) window.WikiRouter.showLegacy();
-      const views = ['timeline', 'guide', 'sintesi'];
+      const views = ['timeline', 'guide'];
       if (!views.includes(view)) view = 'timeline';
       closeTagDrawer({ silent: true });
       closeLightbox({ silent: true });
@@ -10945,12 +10910,10 @@
         if (el) el.classList.toggle('hidden', v !== view);
       });
       if (view === 'guide') renderGuides();
-      if (view === 'sintesi') renderSintesi();
       if (!routeSilent) {
         setHash('#/' + VIEW_SLUG[view]);
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
-      updateSintesiProgress();
     }
     // --- HELPERS CONDIVISI ---
     // Testo bilingue con la lingua dichiarata: se il vault ha una sola versione,
@@ -11295,310 +11258,6 @@
       el.scrollIntoView({ behavior: 'smooth', block: 'start' });
       el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
       setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
-    }
-
-    // --- SINTESI: la cronaca della storia (tutti i multimedia che si chiamano "Sintesi ...") ---
-    function sintesiItems() {
-      const items = (typeof DEFAULT_MULTIMEDIA !== 'undefined') ? DEFAULT_MULTIMEDIA : [];
-      return items
-        .filter(m => /^sintesi(\s|$)/i.test(String(m.title || '').trim()) && m.type !== 'video')
-        .sort((a, b) => String(a.title).localeCompare(String(b.title), 'it', { numeric: true, sensitivity: 'base' }));
-    }
-
-    function sintesiTitleParts(title) {
-      const m = String(title || '').match(/^(.*?)\s*(Parte\s+\d+)$/i);
-      return m ? { main: m[1].trim(), part: m[2] } : { main: String(title || ''), part: '' };
-    }
-
-    function renderSintesi() {
-      const listEl = document.getElementById('sintesi-list');
-      if (!listEl) return;
-      const list = sintesiItems();
-      const countEl = document.getElementById('sintesi-count');
-      if (countEl) countEl.textContent = list.length + ' ' + (list.length === 1 ? t('view.sintesi.one') : t('view.sintesi.many'));
-      const idx = document.getElementById('sintesi-index');
-
-      if (!list.length) {
-        listEl.innerHTML = '<p class="py-12 text-center text-sm text-slate-400">' + esc(t('view.sintesi.empty')) + '</p>';
-        if (idx) idx.innerHTML = '';
-        return;
-      }
-
-      listEl.innerHTML = list.map(it => {
-        const { main, part } = sintesiTitleParts(it.title);
-        const date = formatDate(it.changed_at);
-        const alt = currentLocale === 'it'
-          ? it.title + ': riassunto della storia di Silver Palace'
-          : it.title + ': Silver Palace story summary';
-        return `
-          <article id="sintesi-${esc(it.id)}" class="scroll-mt-44">
-            <header class="flex flex-col sm:flex-row sm:items-end justify-between gap-3 sm:gap-4">
-              <div class="min-w-0">
-                <p class="flex items-center gap-2.5 text-[11px] font-mono uppercase tracking-[0.18em] text-gold">
-                  <span>${esc(t('view.sintesi.kicker'))}</span>
-                  <span aria-hidden="true" class="h-px w-8 bg-gold/40"></span>
-                  ${date ? '<span class="text-muted normal-case tracking-normal">' + esc(date) + '</span>' : ''}
-                </p>
-                <h3 class="font-serif text-2xl sm:text-[28px] font-semibold text-white leading-tight mt-1.5">
-                  ${esc(main)}${part ? ' <span class="inline-block align-middle ml-1 px-2 py-0.5 rounded-md border border-gold/40 bg-gold-dim text-gold font-sans text-[11px] sm:text-xs font-semibold uppercase tracking-wider">' + esc(part) + '</span>' : ''}
-                </h3>
-              </div>
-              <div class="flex items-center gap-2 self-start sm:self-auto flex-shrink-0">
-                <a href="${esc(it.src)}" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3.5 py-2 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">
-                  ${esc(t('view.sintesi.open'))}
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                </a>
-              </div>
-            </header>
-
-            <figure class="mt-4">
-              <div class="rounded-2xl border border-gold/15 bg-surface p-1.5 sm:p-2.5 shadow-[0_30px_70px_-40px_rgba(0,0,0,0.95)]">
-                <div id="sintesi-frame-${esc(it.id)}" class="sintesi-frame rounded-xl bg-[#121212] ring-1 ring-black/60" tabindex="0" role="group" aria-label="${esc(alt)}">
-                  <div class="sintesi-stage" style="width:3960px;height:19396px">
-                    <img src="${esc(it.src)}" alt="${esc(alt)}" width="3960" height="19396" decoding="async" draggable="false" onload="if(this.naturalWidth){this.setAttribute('width',this.naturalWidth);this.setAttribute('height',this.naturalHeight);}">
-                  </div>
-                  <div class="sintesi-toolbar absolute bottom-3 right-3 z-10 flex items-center gap-1 rounded-lg bg-canvas/85 backdrop-blur-md border border-border p-1 shadow-lg">
-                    <button type="button" data-sintesi-act="out" aria-label="${esc(t('view.sintesi.zoomOut'))}" title="${esc(t('view.sintesi.zoomOut'))}" class="w-11 h-11 sm:w-9 sm:h-9 rounded-md text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors disabled:opacity-40 disabled:hover:text-slate-200 disabled:hover:bg-transparent">−</button>
-                    <span data-sintesi-pct class="min-w-[3.25rem] text-center text-xs font-mono text-muted tabular-nums">100%</span>
-                    <button type="button" data-sintesi-act="in" aria-label="${esc(t('view.sintesi.zoomIn'))}" title="${esc(t('view.sintesi.zoomIn'))}" class="w-11 h-11 sm:w-9 sm:h-9 rounded-md text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors disabled:opacity-40 disabled:hover:text-slate-200 disabled:hover:bg-transparent">+</button>
-                    <button type="button" data-sintesi-act="fit" class="min-h-[44px] sm:min-h-[36px] px-2.5 rounded-md text-xs text-slate-200 hover:text-gold hover:bg-surface-raised transition-colors">${esc(t('view.sintesi.fit'))}</button>
-                  </div>
-                </div>
-              </div>
-              <figcaption class="mt-3 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1.5 text-[11px] sm:text-xs text-muted">
-                <span>${esc(t('view.sintesi.credit'))}</span>
-                <span class="inline-flex items-center gap-1.5">
-                  <svg class="w-3.5 h-3.5 text-gold/70" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v14m0 0l-4-4m4 4l4-4"/></svg>
-                  ${esc(t('view.sintesi.hint'))}
-                </span>
-              </figcaption>
-            </figure>
-          </article>`;
-      }).join('');
-
-      if (idx) {
-        idx.innerHTML = list.length > 1 ? list.map(it => {
-          const p = sintesiTitleParts(it.title);
-          const label = p.part ? p.main + ' · ' + p.part : p.main;
-          return '<button type="button" onclick="focusSintesi(\'' + esc(it.id) + '\')" class="inline-flex items-center min-h-[44px] px-3.5 rounded-full border border-border bg-surface text-xs text-slate-300 hover:text-gold hover:border-gold/60 transition-colors">' + esc(label) + '</button>';
-        }).join('') : '';
-      }
-      updateSintesiProgress();
-      initSintesiViewers();
-    }
-
-    function initSintesiViewers() {
-      document.querySelectorAll('#sintesi-list .sintesi-frame').forEach(initSintesiViewer);
-    }
-
-    function initSintesiViewer(viewer) {
-      if (!viewer || viewer._sintesi) return;
-      const img = viewer.querySelector('.sintesi-stage img');
-      const stage = viewer.querySelector('.sintesi-stage');
-      if (!img || !stage) return;
-      const state = {
-        viewer: viewer, img: img, stage: stage,
-        natW: Number(img.getAttribute('width')) || 3960,
-        natH: Number(img.getAttribute('height')) || 19396,
-        vw: 0, vh: 0, scale: 1, min: 1, max: 2, tx: 0, ty: 0,
-        drag: null, pinch: null, pointers: new Map()
-      };
-      viewer._sintesi = state;
-      stage.style.width = state.natW + 'px';
-      stage.style.height = state.natH + 'px';
-
-      const apply = () => {
-        stage.style.transform = 'translate3d(' + state.tx + 'px,' + state.ty + 'px,0) scale(' + state.scale + ')';
-        const pct = viewer.querySelector('[data-sintesi-pct]');
-        if (pct) pct.textContent = Math.round(state.scale * 100) + '%';
-        const zin = viewer.querySelector('[data-sintesi-act="in"]');
-        const zout = viewer.querySelector('[data-sintesi-act="out"]');
-        if (zin) zin.disabled = state.scale >= state.max - 0.001;
-        if (zout) zout.disabled = state.scale <= state.min + 0.001;
-      };
-      const clamp = () => {
-        const w = state.natW * state.scale, h = state.natH * state.scale;
-        state.tx = w <= state.vw ? (state.vw - w) / 2 : Math.min(0, Math.max(state.vw - w, state.tx));
-        state.ty = h <= state.vh ? (state.vh - h) / 2 : Math.min(0, Math.max(state.vh - h, state.ty));
-      };
-      const fit = () => {
-        if (!state.vw || !state.natW) return;
-        state.scale = state.vw / state.natW;
-        state.min = state.scale;
-        state.max = Math.max(2, state.scale * 4);
-        state.tx = 0;
-        state.ty = 0;
-        clamp(); apply();
-      };
-      const syncSize = () => {
-        const r = viewer.getBoundingClientRect();
-        if (!r.width || !r.height) return;
-        const wasEmpty = !state.vw;
-        const wasFit = wasEmpty || state.scale <= state.min + 0.001;
-        state.vw = r.width;
-        state.vh = r.height;
-        const newMin = state.vw / state.natW;
-        if (wasFit) {
-          fit();
-        } else {
-          state.min = newMin;
-          state.max = Math.max(2, newMin * 4);
-          state.scale = Math.max(state.scale, state.min);
-          clamp(); apply();
-        }
-      };
-      const zoomAt = (cx, cy, factor) => {
-        const target = Math.min(state.max, Math.max(state.min, state.scale * factor));
-        if (target === state.scale) return;
-        const k = target / state.scale;
-        state.tx = cx - (cx - state.tx) * k;
-        state.ty = cy - (cy - state.ty) * k;
-        state.scale = target;
-        clamp(); apply();
-      };
-      const panBy = (dx, dy) => { state.tx += dx; state.ty += dy; clamp(); apply(); };
-      const centerZoom = factor => zoomAt(state.vw / 2, state.vh / 2, factor);
-      const rel = e => {
-        const r = viewer.getBoundingClientRect();
-        return { x: e.clientX - r.left, y: e.clientY - r.top };
-      };
-
-      const onImgReady = () => {
-        if (!img.naturalWidth || !img.naturalHeight) return;
-        state.natW = img.naturalWidth;
-        state.natH = img.naturalHeight;
-        stage.style.width = state.natW + 'px';
-        stage.style.height = state.natH + 'px';
-        syncSize();
-      };
-      if (img.complete && img.naturalWidth) onImgReady();
-      else img.addEventListener('load', onImgReady);
-
-      viewer.querySelectorAll('[data-sintesi-act]').forEach(btn => {
-        btn.addEventListener('click', e => {
-          e.stopPropagation();
-          const act = btn.getAttribute('data-sintesi-act');
-          if (act === 'in') centerZoom(1.35);
-          else if (act === 'out') centerZoom(1 / 1.35);
-          else if (act === 'fit') fit();
-        });
-      });
-
-      viewer.addEventListener('dblclick', e => {
-        if (e.target.closest('.sintesi-toolbar')) return;
-        if (state.scale > state.min * 1.05) { fit(); return; }
-        const p = rel(e);
-        const target = Math.min(state.max, Math.max(1, state.min));
-        zoomAt(p.x, p.y, target / state.scale);
-      });
-
-      viewer.addEventListener('wheel', e => {
-        if (e.target.closest('.sintesi-toolbar')) return;
-        e.preventDefault();
-        const p = rel(e);
-        const dy = e.deltaMode === 1 ? e.deltaY * 16 : (e.deltaMode === 2 ? e.deltaY * 400 : e.deltaY);
-        zoomAt(p.x, p.y, Math.exp(-dy * 0.0015));
-      }, { passive: false });
-
-      viewer.addEventListener('pointerdown', e => {
-        if (e.target.closest('.sintesi-toolbar')) return;
-        if (e.pointerType === 'mouse' && e.button !== 0) return;
-        e.preventDefault();
-        try { viewer.setPointerCapture(e.pointerId); } catch (err) {}
-        const p = rel(e);
-        state.pointers.set(e.pointerId, p);
-        if (state.pointers.size === 1) {
-          state.drag = { x: p.x, y: p.y, tx: state.tx, ty: state.ty };
-          state.pinch = null;
-          viewer.classList.add('is-dragging');
-        } else if (state.pointers.size === 2) {
-          const pts = [...state.pointers.values()];
-          state.pinch = {
-            dist: Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1,
-            mx: (pts[0].x + pts[1].x) / 2,
-            my: (pts[0].y + pts[1].y) / 2,
-            scale: state.scale, tx: state.tx, ty: state.ty
-          };
-          state.drag = null;
-        }
-      });
-      viewer.addEventListener('pointermove', e => {
-        if (!state.pointers.has(e.pointerId)) return;
-        const p = rel(e);
-        state.pointers.set(e.pointerId, p);
-        if (state.pointers.size === 2 && state.pinch) {
-          const pts = [...state.pointers.values()];
-          const dist = Math.hypot(pts[0].x - pts[1].x, pts[0].y - pts[1].y) || 1;
-          const mx = (pts[0].x + pts[1].x) / 2, my = (pts[0].y + pts[1].y) / 2;
-          const target = Math.min(state.max, Math.max(state.min, state.pinch.scale * (dist / state.pinch.dist)));
-          const k = target / state.pinch.scale;
-          state.scale = target;
-          state.tx = mx - (state.pinch.mx - state.pinch.tx) * k;
-          state.ty = my - (state.pinch.my - state.pinch.ty) * k;
-          clamp(); apply();
-        } else if (state.pointers.size === 1 && state.drag) {
-          state.tx = state.drag.tx + (p.x - state.drag.x);
-          state.ty = state.drag.ty + (p.y - state.drag.y);
-          clamp(); apply();
-        }
-      });
-      const endPointer = e => {
-        if (!state.pointers.has(e.pointerId)) return;
-        state.pointers.delete(e.pointerId);
-        if (state.pointers.size === 1) {
-          const p = [...state.pointers.values()][0];
-          state.pinch = null;
-          state.drag = { x: p.x, y: p.y, tx: state.tx, ty: state.ty };
-        } else if (state.pointers.size === 0) {
-          state.drag = null;
-          state.pinch = null;
-          viewer.classList.remove('is-dragging');
-        }
-      };
-      viewer.addEventListener('pointerup', endPointer);
-      viewer.addEventListener('pointercancel', endPointer);
-      viewer.addEventListener('lostpointercapture', endPointer);
-
-      viewer.addEventListener('keydown', e => {
-        if (e.target.closest('.sintesi-toolbar')) return;
-        if (e.key === '+' || e.key === '=') { e.preventDefault(); centerZoom(1.35); }
-        else if (e.key === '-' || e.key === '_') { e.preventDefault(); centerZoom(1 / 1.35); }
-        else if (e.key === '0') { e.preventDefault(); fit(); }
-        else if (e.key === 'ArrowUp') { e.preventDefault(); panBy(0, 80); }
-        else if (e.key === 'ArrowDown') { e.preventDefault(); panBy(0, -80); }
-        else if (e.key === 'ArrowLeft') { e.preventDefault(); panBy(80, 0); }
-        else if (e.key === 'ArrowRight') { e.preventDefault(); panBy(-80, 0); }
-      });
-
-      if (typeof ResizeObserver !== 'undefined') {
-        new ResizeObserver(syncSize).observe(viewer);
-      } else {
-        window.addEventListener('resize', syncSize);
-      }
-      syncSize();
-    }
-
-    function focusSintesi(id) {
-      const el = document.getElementById('sintesi-' + id);
-      if (!el) return;
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-
-    function updateSintesiProgress() {
-      const bar = document.getElementById('sintesi-progress');
-      const view = document.getElementById('view-sintesi');
-      const list = document.getElementById('sintesi-list');
-      if (!bar) return;
-      if (!view || view.classList.contains('hidden') || !list || !list.offsetHeight) {
-        bar.style.width = '0%';
-        return;
-      }
-      const rect = list.getBoundingClientRect();
-      const top = window.scrollY + rect.top;
-      const total = list.offsetHeight - window.innerHeight * 0.5;
-      if (total <= 0) { bar.style.width = '0%'; return; }
-      const p = Math.max(0, Math.min(1, (window.scrollY + window.innerHeight * 0.5 - top) / total));
-      bar.style.width = (p * 100).toFixed(1) + '%';
     }
 
     function openImageLightbox(it, opts) {
@@ -13064,9 +12723,10 @@ function legacyRedirect(h) {
   if (h === '#/fazioni' || h.startsWith('#/fazioni/')) return '#/portale/fazioni';
   if (h === '#/lessico' || h.startsWith('#/lessico/')) return '#/portale/glossario';
   if (h.startsWith('#/multimedia')) return '#/portale/media';
+  if (h === '#/sintesi' || h.startsWith('#/sintesi/')) return '#/portale/sintesi';
   return null;
 }
-const LEGACY_VIEWS = { '#/timeline': 'timeline', '#/guida': 'guide', '#/sintesi': 'sintesi' };
+const LEGACY_VIEWS = { '#/timeline': 'timeline', '#/guida': 'guide' };
 function syncLangButtons() {
   document.querySelectorAll('[data-w-lang]').forEach(b => {
     const on = b.getAttribute('data-w-lang') === L();
@@ -13085,7 +12745,7 @@ function route() {
     legacyRoute();
     return;
   }
-  // viste legacy mantenute: Timeline, CataZone, Sintesi
+  // viste legacy mantenute: Timeline, CataZone
   const legView = Object.keys(LEGACY_VIEWS).find(k => h === k || h.startsWith(k + '/'));
   if (legView) {
     showLegacy();
