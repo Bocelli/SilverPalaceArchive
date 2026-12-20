@@ -126,6 +126,9 @@
 #wiki-shell .search-chips-wrap.can-scroll::after{opacity:1}
 #wiki-shell .story-body .story-list{max-width:68ch;margin:0 0 20px;padding-left:22px;color:var(--text)}
 #wiki-shell .story-body .story-list li{font-size:17px;line-height:1.75;margin:6px 0}
+#wiki-shell .story-body .sintesi-box{margin:0 0 12px}
+#wiki-shell .sintesi-foot a{display:inline-flex;align-items:center;gap:6px;color:var(--gold);border-bottom:1px solid transparent;transition:border-color .16s var(--ease)}
+#wiki-shell .sintesi-foot a:hover{border-bottom-color:var(--gold-line)}
 #wiki-shell .rail-title{display:flex;align-items:baseline;gap:6px}
 #wiki-shell .rail-count{font-size:12px;color:var(--faint)}
 #wiki-shell .rail-block.is-collapsed .rail-link:nth-child(n+8){display:none}
@@ -188,6 +191,7 @@
   #wiki-shell .rail-link{min-height:44px;align-items:center;padding:10px 0}
   #wiki-shell .rail-toggle{min-height:44px}
   #wiki-shell .story-body .story-list li{font-size:16px}
+  #wiki-shell .sintesi-foot a{min-height:44px}
   #wiki-shell footer a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle}
   #wiki-shell .backlink-list a,#wiki-shell .ib-tags a{display:inline-flex;align-items:center;min-height:44px}
   #wiki-shell .feat-list a{min-height:44px}
@@ -11787,7 +11791,7 @@ function buildData() {
     extra: { youtube_id: g.youtube_id || '', tappa: g.tappa || 0 }
   }));
 
-  // Racconti: solo Eventi Importanti (piu' eventuali note automatiche con prosa e immagini).
+  // Racconti: Eventi Importanti; il racconto Storia va nel portale Sintesi storia.
   a.stories.filter(s => s.category !== 'Misteri').slice().sort((x, y) => String(x.title).localeCompare(String(y.title), 'it')).forEach(s => {
     const pIt = parseStory(s.raw_it || '', mediaByBase);
     const pEn = parseStory(s.raw_en || '', mediaByBase);
@@ -11800,7 +11804,7 @@ function buildData() {
     const sSlug = slugify(s.title);
     const words = (use.plain || '').split(/\s+/).filter(Boolean).length;
     add({
-      key: 'r-' + sSlug, type: 'racconto', typeLabel: t('wiki.type.racconto'), portal: 'racconti', slug: sSlug,
+      key: 'r-' + sSlug, type: 'racconto', typeLabel: t('wiki.type.racconto'), portal: s.category === 'Storia' ? 'sintesi' : 'racconti', slug: sSlug,
       title: s.title, sub: catLabel(s.category) || t('wiki.type.racconto'), text: use.plain || '', quote: '', tags: s.tags || [],
       date: s.changed_at || s.date || '', img: images[0] ? images[0].src : '',
       gallery: images.map(it => ({ src: it.src, label: it.alt })),
@@ -11849,7 +11853,7 @@ const fmtDate = (d) => {
 
 function portalEntries(pid) {
   if (pid === 'media') return DATA.media;
-  if (pid === 'sintesi') return DATA.media.filter(m => /^sintesi(\s|$)/i.test(String(m.title || '').trim()) && m.mediaType !== 'video');
+  if (pid === 'sintesi') return DATA.entries.filter(e => e.portal === 'sintesi');
   if (pid === 'luoghi') return DATA.entries.filter(e => e.type === 'termine' && /^(Distretti|Mappe)/.test(e.extra.category || ''));
   return DATA.entries.filter(e => e.portal === pid);
 }
@@ -12029,7 +12033,7 @@ function renderPortal(pid) {
   const list = portalEntries(pid);
   const isMedia = pid === 'media';
 
-  if (pid === 'sintesi') { renderSintesiPortal(portal, list); return; }
+  if (pid === 'sintesi') { renderStoriaPortal(portal, list); return; }
 
   if (isMedia) {
     document.getElementById('app').innerHTML = `
@@ -12060,45 +12064,15 @@ function renderPortal(pid) {
   });
 }
 
-function renderSintesiPortal(portal, list) {
-  const sorted = list.slice().sort((a, b) => String(a.title).localeCompare(String(b.title), 'it', { numeric: true, sensitivity: 'base' }));
-  const items = sorted.map(it => {
-    const date = it.date ? fmtDate(it.date) : '';
-    const alt = tf('wiki.sintesi.alt', { title: it.title });
-    const src = imgUrl(it.src || it.img);
-    return `<article class="sintesi-item">
-      <div class="sintesi-head">
-        <div>
-          <div class="sintesi-kicker">${esc(t('view.sintesi.kicker'))}${date ? ' · ' + esc(date) : ''}${it.format ? ' · ' + esc(it.format) : ''}</div>
-          <h2>${esc(it.title)}</h2>
-        </div>
-        <a class="btn btn-ghost sintesi-open" href="${esc(src)}" target="_blank" rel="noopener">${esc(t('view.sintesi.open'))} ${I.external}</a>
-      </div>
-      <div class="sintesi-box">
-        <div class="sintesi-frame" tabindex="0" role="group" aria-label="${esc(alt)}">
-          <span class="sintesi-loading">${esc(t('wiki.sintesi.loading'))}</span>
-          <div class="sintesi-stage"><img src="${esc(src)}" alt="${esc(alt)}" decoding="async" draggable="false"></div>
-          <div class="sintesi-toolbar">
-            <button type="button" data-sintesi-act="out" aria-label="${esc(t('view.sintesi.zoomOut'))}" title="${esc(t('view.sintesi.zoomOut'))}">−</button>
-            <span data-sintesi-pct>—</span>
-            <button type="button" data-sintesi-act="in" aria-label="${esc(t('view.sintesi.zoomIn'))}" title="${esc(t('view.sintesi.zoomIn'))}">+</button>
-            <button type="button" data-sintesi-act="fit" aria-label="${esc(t('view.sintesi.fit'))}" title="${esc(t('view.sintesi.fit'))}">${esc(t('view.sintesi.fit'))}</button>
-          </div>
-        </div>
-      </div>
-      <div class="sintesi-foot">
-        <span>${esc(t('view.sintesi.credit'))}</span>
-        <span>${esc(t('view.sintesi.hint'))}</span>
-      </div>
-    </article>`;
-  }).join('');
+function renderStoriaPortal(portal, list) {
+  const story = list.filter(e => e.type === 'racconto').sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')))[0];
+  if (story) { renderEntry('racconto', story.slug); return; }
   document.getElementById('app').innerHTML = `
     ${crumbs([['#/', t('wiki.crumb.home')], [null, portal.label]])}
     <div class="wrap">
-      <div class="page-head"><h1>${esc(portal.label)}</h1><p>${esc(portal.desc)} · ${vociLabel(sorted.length)}</p></div>
-      ${items || `<div class="empty">${esc(t('view.sintesi.empty'))}</div>`}
+      <div class="page-head"><h1>${esc(portal.label)}</h1><p>${esc(portal.desc)}</p></div>
+      <div class="empty">${esc(t('view.sintesi.empty'))}</div>
     </div>`;
-  document.querySelectorAll('#app .sintesi-frame').forEach(initSintesiViewer);
 }
 
 function initSintesiViewer(viewer) {
@@ -12602,6 +12576,7 @@ function renderEntry(type, slug) {
     btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
     btn.textContent = collapsed ? tf('wiki.entry.railAll', { n: storyLinks.length }) : t('wiki.entry.railLess');
   }));
+  document.querySelectorAll('#app .sintesi-frame').forEach(initSintesiViewer);
   const tocLinks = [...document.querySelectorAll('[data-toc]')];
   if (tocLinks.length && 'IntersectionObserver' in window) {
     const obs = new IntersectionObserver(entries => {
@@ -12656,6 +12631,27 @@ function storyBlocksHtml(e) {
     if (b.type === 'heading') return `<h3 class="story-h">${esc(b.text)}</h3>`;
     if (b.type === 'list') return '<ul class="story-list">' + (b.items || []).map(it => `<li>${renderRich(it)}</li>`).join('') + '</ul>';
     if (b.type === 'images') {
+      if (b.items.length === 1 && e.extra && e.extra.category === 'Storia') {
+        const it = b.items[0];
+        const src = imgUrl(it.src);
+        const alt = tf('wiki.sintesi.alt', { title: e.title });
+        return `<div class="sintesi-box story-viewer">
+          <div class="sintesi-frame" tabindex="0" role="group" aria-label="${esc(alt)}">
+            <span class="sintesi-loading">${esc(t('wiki.sintesi.loading'))}</span>
+            <div class="sintesi-stage"><img src="${esc(src)}" alt="${esc(alt)}" decoding="async" draggable="false"></div>
+            <div class="sintesi-toolbar">
+              <button type="button" data-sintesi-act="out" aria-label="${esc(t('view.sintesi.zoomOut'))}" title="${esc(t('view.sintesi.zoomOut'))}">−</button>
+              <span data-sintesi-pct>—</span>
+              <button type="button" data-sintesi-act="in" aria-label="${esc(t('view.sintesi.zoomIn'))}" title="${esc(t('view.sintesi.zoomIn'))}">+</button>
+              <button type="button" data-sintesi-act="fit" aria-label="${esc(t('view.sintesi.fit'))}" title="${esc(t('view.sintesi.fit'))}">${esc(t('view.sintesi.fit'))}</button>
+            </div>
+          </div>
+        </div>
+        <div class="sintesi-foot">
+          <a href="${esc(src)}" target="_blank" rel="noopener">${esc(t('view.sintesi.open'))} ${I.external}</a>
+          <span>${esc(t('view.sintesi.hint'))}</span>
+        </div>`;
+      }
       const count = Math.min(b.items.length, 4);
       return `<div class="story-strip count-${count}">` + b.items.map(it => {
         imgNo++;
