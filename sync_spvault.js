@@ -1012,9 +1012,11 @@ function addStory(folder, full, term, raw, category, opts) {
     source_file: path.relative(repoContent, full).replace(/\\/g, '/')
   });
 }
-const eventiDir = path.join(repoContent, 'Eventi Importanti');
-if (fs.existsSync(eventiDir)) {
-  noteFiles(eventiDir).forEach(({ full, term }) => addStory('Eventi Importanti', full, term, fs.readFileSync(full, 'utf8'), 'Eventi importanti'));
+// Il vault ha rinominato la cartella (Eventi Importanti -> Avvenimenti e Casi):
+// si legge quella nuova, con la vecchia come ripiego.
+const eventiDir = ['Avvenimenti e Casi', 'Eventi Importanti'].map(f => path.join(repoContent, f)).find(d => fs.existsSync(d)) || '';
+if (eventiDir) {
+  noteFiles(eventiDir).forEach(({ full, term }) => addStory(path.basename(eventiDir), full, term, fs.readFileSync(full, 'utf8'), 'Eventi importanti'));
 }
 
 // 4d-ter. Storia: ogni cartella sotto content/Storia (es. Patch 1.0) e' un
@@ -1096,7 +1098,7 @@ function looksLikeStoryDocument(raw) {
 }
 const STORY_AUTO_SKIP_ROOTS = new Set([
   '_Multimedia', 'Template', 'Tag', 'Note Recenti', '!Indici', 'Post Ufficiali',
-  'Motives', 'Eventi Importanti', 'Dizionario', 'Fazioni', 'Mappe',
+  'Motives', 'Eventi Importanti', 'Avvenimenti e Casi', 'Dizionario', 'Fazioni', 'Mappe',
   'NPC & Menzionati', 'Concetti Chiave', 'Sintesi Patch', 'Storia', 'Oggetti e Documenti'
 ]);
 const STORY_AUTO_SKIP_FILE = /drip marketing|acquaintance intel|hidden|concept design|profile art/i;
@@ -1464,7 +1466,7 @@ function rootHasContent(dir) {
     return raw.replace(/\*?Nessuna nota presente in questa sezione\.?\*?/i, '').trim().length > 0;
   });
 }
-const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives', 'Eventi Importanti', 'Sintesi Patch', 'Storia', 'Oggetti e Documenti']);
+const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives', 'Eventi Importanti', 'Avvenimenti e Casi', 'Sintesi Patch', 'Storia', 'Oggetti e Documenti']);
 ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()).forEach(r => {
   if (!knownRoots.has(r) && rootHasContent(path.join(repoContent, r))) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });
