@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_d7a27cd7bced",
-  "vault_sha": "81a86739211c7b988b6b9a01b23d84d38ae86295",
-  "generated_at": "2026-12-21T02:42:13.195Z",
+  "version": "spvault_sync_886b4a6db0d8",
+  "vault_sha": "c74259643f19d1ce8b0d3fb967a2997118a0912f",
+  "generated_at": "2026-12-21T09:13:51.101Z",
   "drift_count": 11,
   "counts": {
     "cases": 21,
@@ -2879,7 +2879,7 @@
       "id": "racconto-assassinio-di-auguria",
       "title": "Assassinio di Auguria",
       "category": "Eventi importanti",
-      "folder": "Eventi Importanti",
+      "folder": "Avvenimenti e Casi",
       "raw_en": "",
       "raw_it": "[[Queen Auguria]] viene assassinata durante il banchetto fatto in collaborazione con [[UMI]] sulla [[Evermore]]\n\n![[Assassinio di Auguria-1797327462389.webp|493]]\n\n\nI detective trovano un Reactor modificato pianificato per far cadere il lampadario\n\n![[Assassinio di Auguria-1797328056939.webp|249]]![[Assassinio di Auguria-1797328056938.webp|247x143]]\n\n![[Assassinio di Auguria-1797328122997.webp|240]]\n\nScopriamo chi è il primo assassino della regina, un nobile molto vicino alla corona, e la proteggiamo in tempo\n\n![[Assassinio di Auguria-1797328155010.webp|260]]![[Assassinio di Auguria-1797328155011.webp|261]]\n\nMentre viene arrestato dice \"Only the [[Purists]] can protect the Founts\".\nMa dal suo corpo esce del Silverium, che corrompe l'Evermore, da cui escono 2 creature che si affrontano tra loro, nel processo, la regina muore.\n\n![[Assassinio di Auguria-1797328232881.webp|268]]![[Assassinio di Auguria-1797328232880.webp|266]]![[Assassinio di Auguria-1797328242749.webp|271]]![[Assassinio di Auguria-1797328255365.webp|267]]\n\nDopo aver affrontato l'evermore corrotto, un'entità fatta di Silverium spara con un proiettile con un [[Marchio]] speciale al detective, e suo fratello/sorella muore per proteggerci prendendo il colpo al suo posto\n\n![[Assassinio di Auguria-1797328622826.webp|270]]![[Assassinio di Auguria-1797328626023.webp|267]]\n![[Assassinio di Auguria-1797328639222.webp|270]]",
       "tags": [
@@ -2890,15 +2890,15 @@
         "umi"
       ],
       "links": [],
-      "date": "2026-12-18",
-      "changed_at": "2026-12-18",
-      "source_file": "Eventi Importanti/Assassinio di Auguria.md"
+      "date": "2026-12-21",
+      "changed_at": "2026-12-21",
+      "source_file": "Avvenimenti e Casi/Assassinio di Auguria.md"
     },
     {
       "id": "racconto-cinderella-case",
       "title": "Cinderella Case",
       "category": "Eventi importanti",
-      "folder": "Eventi Importanti",
+      "folder": "Avvenimenti e Casi",
       "raw_en": "",
       "raw_it": "*Conosciuto inizialmente come **Ashen Case** (caso dei corpi carbonizzati), prima di trovare gli appunti di [[Grimm]].*",
       "tags": [
@@ -2909,9 +2909,9 @@
         "silvernia"
       ],
       "links": [],
-      "date": "2026-12-20",
-      "changed_at": "2026-12-20",
-      "source_file": "Eventi Importanti/Casi/Cinderella Case.md"
+      "date": "2026-12-21",
+      "changed_at": "2026-12-21",
+      "source_file": "Avvenimenti e Casi/Casi/Cinderella Case.md"
     },
     {
       "id": "racconto-patch-1-0",
