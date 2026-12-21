@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (340 file in 34 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (365 file in 35 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -89,8 +89,20 @@ Raccolta organizzata dei file multimediali presenti nel database (340 file in 34
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Concetti/Collective Nightmares</span><span class="sp-media-count">3 file</span></summary>
+  <summary><span class="sp-media-folder-name">Concetti/Collective Nightmares</span><span class="sp-media-count">6 file</span></summary>
   <div class="sp-media-grid">
+    <a href="/_multimedia/concetti/collective-nightmares/collective-nightmares-1797805141281.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/collective-nightmares-1797805141281.webp" alt="Collective Nightmares-1797805141281.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Collective Nightmares-1797805141281.webp">Collective Nightmares-1797805141281.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/collective-nightmares-1797805215442.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/collective-nightmares-1797805215442.webp" alt="Collective Nightmares-1797805215442.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Collective Nightmares-1797805215442.webp">Collective Nightmares-1797805215442.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/collective-nightmares-1797805291908.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/collective-nightmares-1797805291908.webp" alt="Collective Nightmares-1797805291908.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Collective Nightmares-1797805291908.webp">Collective Nightmares-1797805291908.webp</div>
+    </a>
     <a href="/_multimedia/concetti/collective-nightmares/nightmare-1.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/nightmare-1.webp" alt="Nightmare 1.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Nightmare 1.webp">Nightmare 1.webp</div>
@@ -102,6 +114,83 @@ Raccolta organizzata dei file multimediali presenti nel database (340 file in 34
     <a href="/_multimedia/concetti/collective-nightmares/nightmare-3.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/nightmare-3.webp" alt="Nightmare 3.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Nightmare 3.webp">Nightmare 3.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Concetti/Collective Nightmares/Reliving The Past</span><span class="sp-media-count">18 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797805529613.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797805529613.webp" alt="Reliving The Past-1797805529613.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797805529613.webp">Reliving The Past-1797805529613.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806326391.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806326391.webp" alt="Reliving The Past-1797806326391.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797806326391.webp">Reliving The Past-1797806326391.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806326392.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806326392.webp" alt="Reliving The Past-1797806326392.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797806326392.webp">Reliving The Past-1797806326392.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806546435.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806546435.webp" alt="Reliving The Past-1797806546435.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797806546435.webp">Reliving The Past-1797806546435.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806546437.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806546437.webp" alt="Reliving The Past-1797806546437.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797806546437.webp">Reliving The Past-1797806546437.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806546438.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806546438.webp" alt="Reliving The Past-1797806546438.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797806546438.webp">Reliving The Past-1797806546438.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806555056.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806555056.webp" alt="Reliving The Past-1797806555056.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797806555056.webp">Reliving The Past-1797806555056.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806843051.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806843051.webp" alt="Reliving The Past-1797806843051.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797806843051.webp">Reliving The Past-1797806843051.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806843052.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797806843052.webp" alt="Reliving The Past-1797806843052.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797806843052.webp">Reliving The Past-1797806843052.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797807647462.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797807647462.webp" alt="Reliving The Past-1797807647462.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797807647462.webp">Reliving The Past-1797807647462.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797807661626.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797807661626.webp" alt="Reliving The Past-1797807661626.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797807661626.webp">Reliving The Past-1797807661626.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797807667165.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797807667165.webp" alt="Reliving The Past-1797807667165.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797807667165.webp">Reliving The Past-1797807667165.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808199361.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808199361.webp" alt="Reliving The Past-1797808199361.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797808199361.webp">Reliving The Past-1797808199361.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808417340.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808417340.webp" alt="Reliving The Past-1797808417340.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797808417340.webp">Reliving The Past-1797808417340.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808462165.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808462165.webp" alt="Reliving The Past-1797808462165.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797808462165.webp">Reliving The Past-1797808462165.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808462166.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808462166.webp" alt="Reliving The Past-1797808462166.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797808462166.webp">Reliving The Past-1797808462166.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808622117.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808622117.webp" alt="Reliving The Past-1797808622117.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797808622117.webp">Reliving The Past-1797808622117.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808622118.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808622118.webp" alt="Reliving The Past-1797808622118.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797808622118.webp">Reliving The Past-1797808622118.webp</div>
     </a>
   </div>
 </details>
@@ -546,6 +635,131 @@ Raccolta organizzata dei file multimediali presenti nel database (340 file in 34
     <a href="/_multimedia/personaggi/npc/queen's-herald-1797648533044.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queen's-herald-1797648533044.webp" alt="Queen&#x27;s Herald-1797648533044.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Queen&#x27;s Herald-1797648533044.webp">Queen&#x27;s Herald-1797648533044.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/NPC/Taglie</span><span class="sp-media-count">30 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/npc/taglie/extorter-bluffer-1797714932721.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/extorter-bluffer-1797714932721.webp" alt="Extorter Bluffer-1797714932721.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Extorter Bluffer-1797714932721.webp">Extorter Bluffer-1797714932721.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/harmant-the-lender-1797713739591.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/harmant-the-lender-1797713739591.webp" alt="Harmant the Lender-1797713739591.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Harmant the Lender-1797713739591.webp">Harmant the Lender-1797713739591.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/harmant-the-lender-1797713820534.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/harmant-the-lender-1797713820534.webp" alt="Harmant the Lender-1797713820534.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Harmant the Lender-1797713820534.webp">Harmant the Lender-1797713820534.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/heart-longblade-specialist-1797716485114.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/heart-longblade-specialist-1797716485114.webp" alt="Heart Longblade Specialist-1797716485114.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Heart Longblade Specialist-1797716485114.webp">Heart Longblade Specialist-1797716485114.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/heart-longblade-specialist-1797716793201.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/heart-longblade-specialist-1797716793201.webp" alt="Heart Longblade Specialist-1797716793201.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Heart Longblade Specialist-1797716793201.webp">Heart Longblade Specialist-1797716793201.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/knocker-debt-collector-1797714897047.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/knocker-debt-collector-1797714897047.webp" alt="Knocker Debt Collector-1797714897047.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Knocker Debt Collector-1797714897047.webp">Knocker Debt Collector-1797714897047.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/reliving-the-past-1797805352763.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/reliving-the-past-1797805352763.webp" alt="Reliving The Past-1797805352763.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797805352763.webp">Reliving The Past-1797805352763.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/reliving-the-past-1797805361480.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/reliving-the-past-1797805361480.webp" alt="Reliving The Past-1797805361480.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797805361480.webp">Reliving The Past-1797805361480.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/reliving-the-past-1797805420605.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/reliving-the-past-1797805420605.webp" alt="Reliving The Past-1797805420605.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797805420605.webp">Reliving The Past-1797805420605.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/reliving-the-past-1797805462119.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/reliving-the-past-1797805462119.webp" alt="Reliving The Past-1797805462119.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797805462119.webp">Reliving The Past-1797805462119.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/revolver-rose-1797713612459.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/revolver-rose-1797713612459.webp" alt="Revolver Rose-1797713612459.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Revolver Rose-1797713612459.webp">Revolver Rose-1797713612459.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/security-captain-sigma-1797714589979.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/security-captain-sigma-1797714589979.webp" alt="Security Captain Sigma-1797714589979.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Security Captain Sigma-1797714589979.webp">Security Captain Sigma-1797714589979.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/security-captain-sigma-1797714600782.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/security-captain-sigma-1797714600782.webp" alt="Security Captain Sigma-1797714600782.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Security Captain Sigma-1797714600782.webp">Security Captain Sigma-1797714600782.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/security-captain-sigma-1797714619048.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/security-captain-sigma-1797714619048.webp" alt="Security Captain Sigma-1797714619048.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Security Captain Sigma-1797714619048.webp">Security Captain Sigma-1797714619048.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/spider-eye-1797714027722.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/spider-eye-1797714027722.webp" alt="Spider Eye-1797714027722.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spider Eye-1797714027722.webp">Spider Eye-1797714027722.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/spider-eye-1797714039754.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/spider-eye-1797714039754.webp" alt="Spider Eye-1797714039754.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spider Eye-1797714039754.webp">Spider Eye-1797714039754.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-devourer-glutton-1797716071411.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-devourer-glutton-1797716071411.webp" alt="The Devourer Glutton-1797716071411.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Devourer Glutton-1797716071411.webp">The Devourer Glutton-1797716071411.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-devourer-glutton-1797716309621.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-devourer-glutton-1797716309621.webp" alt="The Devourer Glutton-1797716309621.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Devourer Glutton-1797716309621.webp">The Devourer Glutton-1797716309621.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-eradicator-1797714277410.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-eradicator-1797714277410.webp" alt="The Eradicator-1797714277410.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Eradicator-1797714277410.webp">The Eradicator-1797714277410.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-eradicator-1797714283464.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-eradicator-1797714283464.webp" alt="The Eradicator-1797714283464.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Eradicator-1797714283464.webp">The Eradicator-1797714283464.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-eradicator-1797714412150.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-eradicator-1797714412150.webp" alt="The Eradicator-1797714412150.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Eradicator-1797714412150.webp">The Eradicator-1797714412150.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-kingping-silverblade-1797712997542.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-kingping-silverblade-1797712997542.webp" alt="The Kingping Silverblade-1797712997542.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Kingping Silverblade-1797712997542.webp">The Kingping Silverblade-1797712997542.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-kingping-silverblade-1797713197734.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-kingping-silverblade-1797713197734.webp" alt="The Kingping Silverblade-1797713197734.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Kingping Silverblade-1797713197734.webp">The Kingping Silverblade-1797713197734.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-kingping-silverblade-1797713210404.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-kingping-silverblade-1797713210404.webp" alt="The Kingping Silverblade-1797713210404.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Kingping Silverblade-1797713210404.webp">The Kingping Silverblade-1797713210404.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-kingping-silverblade-1797713262603.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-kingping-silverblade-1797713262603.webp" alt="The Kingping Silverblade-1797713262603.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Kingping Silverblade-1797713262603.webp">The Kingping Silverblade-1797713262603.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-vanquisher-1797712817907.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-vanquisher-1797712817907.webp" alt="The Vanquisher-1797712817907.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Vanquisher-1797712817907.webp">The Vanquisher-1797712817907.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/the-vanquisher-1797712941238.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/the-vanquisher-1797712941238.webp" alt="The Vanquisher-1797712941238.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Vanquisher-1797712941238.webp">The Vanquisher-1797712941238.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/umi-branch-manager-mark-1797715299312.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/umi-branch-manager-mark-1797715299312.webp" alt="UMI Branch Manager Mark-1797715299312.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715299312.webp">UMI Branch Manager Mark-1797715299312.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/umi-branch-manager-mark-1797715479621.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/umi-branch-manager-mark-1797715479621.webp" alt="UMI Branch Manager Mark-1797715479621.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715479621.webp">UMI Branch Manager Mark-1797715479621.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/taglie/umi-branch-manager-mark-1797715486009.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/taglie/umi-branch-manager-mark-1797715486009.webp" alt="UMI Branch Manager Mark-1797715486009.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715486009.webp">UMI Branch Manager Mark-1797715486009.webp</div>
     </a>
   </div>
 </details>
@@ -1220,115 +1434,6 @@ Raccolta organizzata dei file multimediali presenti nel database (340 file in 34
     <a href="/_multimedia/quest/rosemary-art-festival/un-messaggio-ai-visitatori-1797711823115.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/quest/rosemary-art-festival/un-messaggio-ai-visitatori-1797711823115.webp" alt="Un messaggio ai visitatori-1797711823115.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Un messaggio ai visitatori-1797711823115.webp">Un messaggio ai visitatori-1797711823115.webp</div>
-    </a>
-  </div>
-</details>
-<details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Radice Multimedia</span><span class="sp-media-count">26 file</span></summary>
-  <div class="sp-media-grid">
-    <a href="/_multimedia/extorter-bluffer-1797714932721.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/extorter-bluffer-1797714932721.webp" alt="Extorter Bluffer-1797714932721.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Extorter Bluffer-1797714932721.webp">Extorter Bluffer-1797714932721.webp</div>
-    </a>
-    <a href="/_multimedia/harmant-the-lender-1797713739591.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/harmant-the-lender-1797713739591.webp" alt="Harmant the Lender-1797713739591.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Harmant the Lender-1797713739591.webp">Harmant the Lender-1797713739591.webp</div>
-    </a>
-    <a href="/_multimedia/harmant-the-lender-1797713820534.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/harmant-the-lender-1797713820534.webp" alt="Harmant the Lender-1797713820534.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Harmant the Lender-1797713820534.webp">Harmant the Lender-1797713820534.webp</div>
-    </a>
-    <a href="/_multimedia/heart-longblade-specialist-1797716485114.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/heart-longblade-specialist-1797716485114.webp" alt="Heart Longblade Specialist-1797716485114.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Heart Longblade Specialist-1797716485114.webp">Heart Longblade Specialist-1797716485114.webp</div>
-    </a>
-    <a href="/_multimedia/heart-longblade-specialist-1797716793201.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/heart-longblade-specialist-1797716793201.webp" alt="Heart Longblade Specialist-1797716793201.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Heart Longblade Specialist-1797716793201.webp">Heart Longblade Specialist-1797716793201.webp</div>
-    </a>
-    <a href="/_multimedia/knocker-debt-collector-1797714897047.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/knocker-debt-collector-1797714897047.webp" alt="Knocker Debt Collector-1797714897047.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Knocker Debt Collector-1797714897047.webp">Knocker Debt Collector-1797714897047.webp</div>
-    </a>
-    <a href="/_multimedia/revolver-rose-1797713612459.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/revolver-rose-1797713612459.webp" alt="Revolver Rose-1797713612459.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Revolver Rose-1797713612459.webp">Revolver Rose-1797713612459.webp</div>
-    </a>
-    <a href="/_multimedia/security-captain-sigma-1797714589979.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/security-captain-sigma-1797714589979.webp" alt="Security Captain Sigma-1797714589979.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Security Captain Sigma-1797714589979.webp">Security Captain Sigma-1797714589979.webp</div>
-    </a>
-    <a href="/_multimedia/security-captain-sigma-1797714600782.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/security-captain-sigma-1797714600782.webp" alt="Security Captain Sigma-1797714600782.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Security Captain Sigma-1797714600782.webp">Security Captain Sigma-1797714600782.webp</div>
-    </a>
-    <a href="/_multimedia/security-captain-sigma-1797714619048.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/security-captain-sigma-1797714619048.webp" alt="Security Captain Sigma-1797714619048.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Security Captain Sigma-1797714619048.webp">Security Captain Sigma-1797714619048.webp</div>
-    </a>
-    <a href="/_multimedia/spider-eye-1797714027722.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/spider-eye-1797714027722.webp" alt="Spider Eye-1797714027722.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Spider Eye-1797714027722.webp">Spider Eye-1797714027722.webp</div>
-    </a>
-    <a href="/_multimedia/spider-eye-1797714039754.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/spider-eye-1797714039754.webp" alt="Spider Eye-1797714039754.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="Spider Eye-1797714039754.webp">Spider Eye-1797714039754.webp</div>
-    </a>
-    <a href="/_multimedia/the-devourer-glutton-1797716071411.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-devourer-glutton-1797716071411.webp" alt="The Devourer Glutton-1797716071411.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Devourer Glutton-1797716071411.webp">The Devourer Glutton-1797716071411.webp</div>
-    </a>
-    <a href="/_multimedia/the-devourer-glutton-1797716309621.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-devourer-glutton-1797716309621.webp" alt="The Devourer Glutton-1797716309621.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Devourer Glutton-1797716309621.webp">The Devourer Glutton-1797716309621.webp</div>
-    </a>
-    <a href="/_multimedia/the-eradicator-1797714277410.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-eradicator-1797714277410.webp" alt="The Eradicator-1797714277410.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Eradicator-1797714277410.webp">The Eradicator-1797714277410.webp</div>
-    </a>
-    <a href="/_multimedia/the-eradicator-1797714283464.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-eradicator-1797714283464.webp" alt="The Eradicator-1797714283464.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Eradicator-1797714283464.webp">The Eradicator-1797714283464.webp</div>
-    </a>
-    <a href="/_multimedia/the-eradicator-1797714412150.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-eradicator-1797714412150.webp" alt="The Eradicator-1797714412150.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Eradicator-1797714412150.webp">The Eradicator-1797714412150.webp</div>
-    </a>
-    <a href="/_multimedia/the-kingping-silverblade-1797712997542.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-kingping-silverblade-1797712997542.webp" alt="The Kingping Silverblade-1797712997542.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Kingping Silverblade-1797712997542.webp">The Kingping Silverblade-1797712997542.webp</div>
-    </a>
-    <a href="/_multimedia/the-kingping-silverblade-1797713197734.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-kingping-silverblade-1797713197734.webp" alt="The Kingping Silverblade-1797713197734.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Kingping Silverblade-1797713197734.webp">The Kingping Silverblade-1797713197734.webp</div>
-    </a>
-    <a href="/_multimedia/the-kingping-silverblade-1797713210404.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-kingping-silverblade-1797713210404.webp" alt="The Kingping Silverblade-1797713210404.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Kingping Silverblade-1797713210404.webp">The Kingping Silverblade-1797713210404.webp</div>
-    </a>
-    <a href="/_multimedia/the-kingping-silverblade-1797713262603.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-kingping-silverblade-1797713262603.webp" alt="The Kingping Silverblade-1797713262603.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Kingping Silverblade-1797713262603.webp">The Kingping Silverblade-1797713262603.webp</div>
-    </a>
-    <a href="/_multimedia/the-vanquisher-1797712817907.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-vanquisher-1797712817907.webp" alt="The Vanquisher-1797712817907.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Vanquisher-1797712817907.webp">The Vanquisher-1797712817907.webp</div>
-    </a>
-    <a href="/_multimedia/the-vanquisher-1797712941238.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/the-vanquisher-1797712941238.webp" alt="The Vanquisher-1797712941238.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="The Vanquisher-1797712941238.webp">The Vanquisher-1797712941238.webp</div>
-    </a>
-    <a href="/_multimedia/umi-branch-manager-mark-1797715299312.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/umi-branch-manager-mark-1797715299312.webp" alt="UMI Branch Manager Mark-1797715299312.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715299312.webp">UMI Branch Manager Mark-1797715299312.webp</div>
-    </a>
-    <a href="/_multimedia/umi-branch-manager-mark-1797715479621.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/umi-branch-manager-mark-1797715479621.webp" alt="UMI Branch Manager Mark-1797715479621.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715479621.webp">UMI Branch Manager Mark-1797715479621.webp</div>
-    </a>
-    <a href="/_multimedia/umi-branch-manager-mark-1797715486009.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/umi-branch-manager-mark-1797715486009.webp" alt="UMI Branch Manager Mark-1797715486009.webp" loading="lazy" /></div>
-      <div class="sp-media-name" title="UMI Branch Manager Mark-1797715486009.webp">UMI Branch Manager Mark-1797715486009.webp</div>
     </a>
   </div>
 </details>

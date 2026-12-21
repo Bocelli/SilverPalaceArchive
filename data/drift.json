@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_5cec77314977",
-  "generated_at": "2026-12-20T07:35:52.310Z",
-  "count": 11,
+  "version": "spvault_sync_b1d24a903948",
+  "generated_at": "2026-12-21T02:01:29.697Z",
+  "count": 12,
   "items": [
     {
       "type": "nota-vuota",
@@ -57,6 +57,13 @@
       "title": "Vorsch: nota senza prosa",
       "location": "vault/content/NPC & Menzionati/Vorsch.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
+      "preview": ""
+    },
+    {
+      "type": "nota-vuota",
+      "title": "Crimson Covenant: nota senza prosa",
+      "location": "vault/content/Concetti Chiave/Crimson Covenant.md",
+      "why": "La nota non ha né prosa né tag: niente da mostrare.",
       "preview": ""
     },
     {
