@@ -637,13 +637,14 @@ const DEFAULT_CASES = [
     "extra_videos": [],
     "x_url": "",
     "x_post_url": "",
-    "changed_at": "2026-11-29",
+    "changed_at": "2026-12-21",
     "tags": [
       "detective",
       "stats",
       "queen",
       "queenassassination",
-      "raven"
+      "raven",
+      "munin"
     ]
   },
   {
@@ -1126,6 +1127,32 @@ const DEFAULT_CASES = [
 
 const DEFAULT_DISPATCHES = [
   {
+    "id": "disp_20",
+    "title": "Secret Trailer",
+    "type": "Lore Trailer",
+    "date": "2026-12-21",
+    "desc_en": "Nella Live 1.0 era nascosto un sito web segreto con un indovinello da risolvere, prendendo riferimento da \"The Gold Bug\" di Edgar Allan Poe.\n\nhttps://silverpalace.elementagames.com/special/achallengefromthegoldbug/\n\nLa traduzione del codice è: the golden age of detectives is about to begin stay tuned",
+    "desc_it": "",
+    "changed_at": "2026-12-21",
+    "images": [
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-3.webp",
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-1.webp",
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-2.webp",
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-4.webp",
+      "_multimedia/Trailers/Secret Trailer/Secret Trailer-5.webp"
+    ],
+    "cover_img": "_multimedia/Trailers/Secret Trailer/Secret Trailer-3.webp",
+    "thumb": "_thumbs/Trailers/Secret Trailer/Secret Trailer-3.jpg",
+    "link": "https://www.youtube.com/watch?v=AqvVUfi-YPs",
+    "tags": [
+      "edgarallanpoe",
+      "thegoldbug",
+      "detective",
+      "fables",
+      "trailer"
+    ]
+  },
+  {
     "id": "disp_13",
     "title": "Silver Palace launch celebration",
     "type": "Annuncio Ufficiale",
@@ -1277,32 +1304,6 @@ const DEFAULT_DISPATCHES = [
     "link": "https://www.youtube.com/watch?v=-we0_Pa-39o",
     "tags": [
       "pegasus"
-    ]
-  },
-  {
-    "id": "disp_20",
-    "title": "Secret Trailer",
-    "type": "Lore Trailer",
-    "date": "2026-12-11",
-    "desc_en": "Nella Live 1.0 era nascosto un sito web segreto con un indovinello da risolvere, prendendo riferimento da \"The Gold Bug\" di Edgar Allan Poe.\n\nhttps://silverpalace.elementagames.com/special/achallengefromthegoldbug/\n\nLa traduzione del codice è: the golden age of detectives is about to begin stay tuned",
-    "desc_it": "",
-    "changed_at": "2026-12-11",
-    "images": [
-      "_multimedia/Trailers/Secret Trailer/Secret Trailer-3.webp",
-      "_multimedia/Trailers/Secret Trailer/Secret Trailer-1.webp",
-      "_multimedia/Trailers/Secret Trailer/Secret Trailer-2.webp",
-      "_multimedia/Trailers/Secret Trailer/Secret Trailer-4.webp",
-      "_multimedia/Trailers/Secret Trailer/Secret Trailer-5.webp"
-    ],
-    "cover_img": "_multimedia/Trailers/Secret Trailer/Secret Trailer-3.webp",
-    "thumb": "_thumbs/Trailers/Secret Trailer/Secret Trailer-3.jpg",
-    "link": "https://www.youtube.com/watch?v=AqvVUfi-YPs",
-    "tags": [
-      "edgarallanpoe",
-      "thegoldbug",
-      "detective",
-      "fables",
-      "trailer"
     ]
   },
   {
@@ -1861,6 +1862,23 @@ const DEFAULT_LEXICON = [
     "source_file": "Mappe/Middensea/Shadow's End.md"
   },
   {
+    "term": "Hilbert's Hotel",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Solo coloro che condividono una certa affinità possono ricevere un invito dal Master dell'Hilberts Hotel\n\nNemmeno la Maid che ci porta li sa l'identità del Master.\nCi viene detto che sarà il Detective a rivelarla un giorno.\n\nC'è una \"verità inaspettata\" che ci attende\n\nNon prende.. soldi come pagamento.\nPrende i segreti degli invitati e li annota tra le pagine del suo libro degli ospiti",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/Hilbert Hotel/Hilbert's Hotel-1797816453332.webp",
+      "_multimedia/Mappe/Hilbert Hotel/Hilbert's Hotel-1797816466404.webp",
+      "_multimedia/Mappe/Hilbert Hotel/Hilbert's Hotel-1797816518905.webp",
+      "_multimedia/Mappe/Hilbert Hotel/Hilbert's Hotel-1797816566443.webp",
+      "_multimedia/Mappe/Hilbert Hotel/Hilbert's Hotel-1797816617762.webp"
+    ],
+    "image": "_multimedia/Mappe/Hilbert Hotel/Hilbert's Hotel-1797816453332.webp",
+    "thumb": "_thumbs/Mappe/Hilbert Hotel/Hilbert's Hotel-1797816453332.jpg",
+    "changed_at": "2026-12-21",
+    "source_file": "Mappe/Non Definite/Hilbert's Hotel.md"
+  },
+  {
     "term": "Bridgehead",
     "category": "Distretti & Aree Notabili",
     "def_it": "Area di Silvernia dove si trova il rifugio di Evan King e dove Ashley aveva eliminato qualcuno prima di incontrare Red Rose.",
@@ -2066,6 +2084,25 @@ const DEFAULT_LEXICON = [
     "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Queen's Tower.md"
   },
   {
+    "term": "Secret Underground Hideout",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Nei sotterranei di High Peers troviamo diverse basi segrete di bande criminali con\nmerci di contrabbando provenienti da diversi paesi: tè, porcellana e metalli speciali dai paesi limitrofi.\nSenza tasse e controlli, si possono realizzare solo profitti esorbitanti\n\nMa anche Droghe illegali\nPolveri di composizione sconosciuta e fiale di vari colori ammucchiate alla rinfusa.\n\nSembra che manifesti di Silverfist siano ovunque...",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817435746.webp",
+      "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817439457.webp",
+      "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817670513.webp",
+      "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817517775.webp",
+      "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817521469.webp",
+      "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817662248.webp",
+      "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817682169.webp"
+    ],
+    "image": "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817435746.webp",
+    "thumb": "_thumbs/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817435746.jpg",
+    "changed_at": "2026-12-21",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Secret Underground Hideout.md"
+  },
+  {
     "term": "Sparrow Post",
     "category": "Distretti & Aree Notabili",
     "def_it": "Distretto censito negli atti ufficiali del database.",
@@ -2128,7 +2165,7 @@ const DEFAULT_LEXICON = [
   {
     "term": "Silvernia",
     "category": "Distretti & Aree Notabili",
-    "def_it": "Informazioni\n\nTHE CITY'S SILVER LIFEBLOOD\nSilvernia is a living, breathing metropolis; Silverium flows through the veins of the city and its people.\n\nMaggiorparte delle infrastrutture di Silvernia vengono fatte grazie al Silverium.",
+    "def_it": "Informazioni\n\nTHE CITY'S SILVER LIFEBLOOD\nSilvernia is a living, breathing metropolis; Silverium flows through the veins of the city and its people.\n\n\u003e[!quote]- Traduzione\nLA LINFA ARGENTEA DELLA CITTÀ\nSilvernia è una metropoli viva e pulsante; il Silverium scorre nelle vene della città e dei suoi abitanti.\n\nSilvernia è la metropoli su cui si basa la storia di Silver Palace.\nMaggiorparte delle infrastrutture di Silvernia vengono fatte grazie al Silverium.",
     "def_en": "District registered in official database records.",
     "images": [
       "_multimedia/Mappe/Silvernia/Silvernia Map 1.webp",
@@ -2138,7 +2175,7 @@ const DEFAULT_LEXICON = [
     ],
     "image": "_multimedia/Mappe/Silvernia/Silvernia Map 1.webp",
     "thumb": "_thumbs/Mappe/Silvernia/Silvernia Map 1.jpg",
-    "changed_at": "2026-12-09",
+    "changed_at": "2026-12-21",
     "source_file": "Mappe/Silvernia/Silvernia.md"
   },
   {
@@ -2152,9 +2189,9 @@ const DEFAULT_LEXICON = [
     ],
     "image": "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp",
     "thumb": "_thumbs/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.jpg",
-    "date": "2026-12-19",
-    "changed_at": "2026-12-19",
-    "source_file": "NPC & Menzionati/Baron Barton.md"
+    "date": "2026-12-21",
+    "changed_at": "2026-12-21",
+    "source_file": "NPC & Menzionati/Comparse/Baron Barton.md"
   },
   {
     "term": "Moira",
@@ -2167,9 +2204,9 @@ const DEFAULT_LEXICON = [
     ],
     "image": "_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp",
     "thumb": "_thumbs/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.jpg",
-    "date": "2026-12-19",
-    "changed_at": "2026-12-19",
-    "source_file": "NPC & Menzionati/Moira.md"
+    "date": "2026-12-21",
+    "changed_at": "2026-12-21",
+    "source_file": "NPC & Menzionati/Maid ed Assistenti/Moira.md"
   },
   {
     "term": "Queen's Herald",
@@ -2178,16 +2215,16 @@ const DEFAULT_LEXICON = [
     "def_en": "",
     "tags": [],
     "images": [
-      "_multimedia/Personaggi/NPC/Queen's Herald-1797648501094.webp",
-      "_multimedia/Personaggi/NPC/Queen's Herald-1797648506501.webp",
-      "_multimedia/Personaggi/NPC/Queen's Herald-1797648526639.webp",
-      "_multimedia/Personaggi/NPC/Queen's Herald-1797648533044.webp"
+      "_multimedia/Personaggi/NPC/Queens/Queen's Herald-1797648501094.webp",
+      "_multimedia/Personaggi/NPC/Queens/Queen's Herald-1797648506501.webp",
+      "_multimedia/Personaggi/NPC/Queens/Queen's Herald-1797648526639.webp",
+      "_multimedia/Personaggi/NPC/Queens/Queen's Herald-1797648533044.webp"
     ],
-    "image": "_multimedia/Personaggi/NPC/Queen's Herald-1797648501094.webp",
-    "thumb": "_thumbs/Personaggi/NPC/Queen's Herald-1797648501094.jpg",
-    "date": "2026-12-19",
-    "changed_at": "2026-12-19",
-    "source_file": "NPC & Menzionati/Queen's Herald.md"
+    "image": "_multimedia/Personaggi/NPC/Queens/Queen's Herald-1797648501094.webp",
+    "thumb": "_thumbs/Personaggi/NPC/Queens/Queen's Herald-1797648501094.jpg",
+    "date": "2026-12-21",
+    "changed_at": "2026-12-21",
+    "source_file": "NPC & Menzionati/Royals/Queen's Herald.md"
   },
   {
     "term": "Security Captain Sigma",
@@ -2285,22 +2322,22 @@ const DEFAULT_LEXICON = [
   {
     "term": "Reliving The Past",
     "category": "Concetti Chiave",
-    "def_it": "All'ingresso vediamo delle specie di \"fantasmi\" probabilmente immagini residue del passato. Una di queste è un Sacerdote dei Purists\n\nL'interno è pieno di simboli e monumenti religiosi, e documenti che ne fanno riferimento\n\nAnonymous Handwritten Poem\n\nA bloodline flows from her, not like a river, not by chance,\nbut a crimson covenant. A mark bestowed by the stars above.\nCrowned with mercy and bearing a staff of justice,\nthe queen's rule descends from divinity, a dazzling and benevolent light.\nThough constellations drift, streams meander, and clouds scatter,\nher purity and leadership shall forever be sung in praise.\nAnd so, a mother's love shall be rekindled anew beneath the fullness of the moon.\n\n\u003e[!quote]- Traduzione\nPoema Anonimo scritto a mano\nDa lei scorre una stirpe, non come un fiume, non per caso, ma un Patto Cremisi.\nUn  segno donato dalle stelle.\nIncoronata di misericordia e con in mano uno scettro di giustizia, il regno della regina discende dalla divinità, una luce abbagliante e benevola.\nSebbene le costellazioni si spostino, i ruscelli serpeggiano e le nuvole si disperdano, la sua purezza e la sua leadership saranno per sempre cantate in lode.\nE cosi, l'amore di una madre si riaccenderà sotto la pienezza della luna.\n\n\"The Order's Light\" - The Ones Radiant Golden Light has now began to setting\n\n\u003e [!quote]- Traduzione\n\u003eLa Luce dell'Ordine: La Luce dorata, un tempo radiosa, ha iniziato a tramontare\n\nTroviamo una vecchia residenza probabilmente dei puristi visto il manifesto con l'occhio come simbolo. Oltre a questo, poster e quadri relativi a medicina e studio del corpo.\nTra uno dei messaggi appesi compare:\n\nRegister of the Ancient\nPoison. Assassination. Exile. Sacrifice.\nEvery name upon the list was erased from history before.\n\n\u003e [!quote]- Traduzione\n\u003eRegistro dell'antico ordine\n\u003eVeleno. Assassinio. Esilio. Sacrificio.\n\u003e Ogni nome sulla lista è stato cancellato dalla storia prima del tramonto\n\nTroviamo un'altra statua vicina ad una scrivania con Studi Medici ed un poema appeso alla statua:\n\nPoems of Yore: Fragment 3\nYou awaken they who gaze upon you.\nYou give growth to those withing the soil.\nAll life rejoices in your embrace.\nYou teach us wisdom:\nThat life need not remain Stooped low forever.\nThat Darkness Reign is never eternal.\nGates open wide.\nWhen you arise,\nFor with your blinding authority\nYou reach down to mark the dawn of each day.\n\n\u003e[!quote]- Traduzione\nPoemi d'altri tempi: Frammento 3\nTu risvegli coloro che ti contemplano.\nTu dai crescita a coloro che sono nel suolo.\nTutta la vita gioisce nel tuo abbraccio.\nTu ci insegni la saggezza:\nChe la vita non deve rimanere ad un livello cosi basso (abbassarsi) per sempre.\nChe il regno delle tenebre non è mai eterno.\nI cancelli si spalancano quando ti alzi,\nperchè con la tua autorità accecante,\nti chini per segnare l'alba di ogni giorno.\n\nContinuando troviamo un'altra scrivania con un libro sospeso in aria ed una nota\n\nFinal Note: Author Unknown\n\nThis is where our struggle ends.\nRapid flows of silver have driven us to where we now stand, yet still we hold to our vows: to never let that source of dark evil corrupt our spirits.\nNow, we shall fall with the setting sun. We shall leap into oblivion...\nMay we entrust our hope to the future, to the day when the sun rises once more!\n\n\u003e [!Quote]- Traduzione\nNota finale: Autore Sconosciuto\nè qui che finisce la nostra lotta.\nRapide correnti d'argento Silverium ci hanno condotto dove ora ci troviamo,\neppure manteniamo i nostri giuramenti: non permettere mai che quella fonte di male oscuro corrompa i nostri spiriti.\nOra, cadremo con il sole che tramonta, ci tufferemo nell'oblio...\nPossiamo affidare la nostra speranza al futuro, al giorno in cui il sole sorgerà ancora una volta!\n\nRaggiungendo la conclusione / il fulcro del Collective Nightmare troviamo una specie di rituale per le offerte pieno di ossa di diverso tipo\n\nEliminando il Marchio dei puristi, lo sostituiamo con il nostro, il simbolo dello STATS e dei due corvi Hugin e Munin",
+    "def_it": "All'ingresso vediamo delle specie di \"fantasmi\" probabilmente immagini residue del passato. Una di queste è un Sacerdote dei Purists\n\nL'interno è pieno di simboli e monumenti religiosi, e documenti che ne fanno riferimento\n\nAnonymous Handwritten Poem\n\nA bloodline flows from her, not like a river, not by chance,\nbut a crimson covenant. A mark bestowed by the stars above.\nCrowned with mercy and bearing a staff of justice,\nthe queen's rule descends from divinity, a dazzling and benevolent light.\nThough constellations drift, streams meander, and clouds scatter,\nher purity and leadership shall forever be sung in praise.\nAnd so, a mother's love shall be rekindled anew beneath the fullness of the moon.\n\n\u003e[!quote]- Traduzione\nPoema Anonimo scritto a mano\nDa lei scorre una stirpe, non come un fiume, non per caso, ma un Patto Cremisi.\nUn  segno donato dalle stelle.\nIncoronata di misericordia e con in mano uno scettro di giustizia, il regno della regina discende dalla divinità, una luce abbagliante e benevola.\nSebbene le costellazioni si spostino, i ruscelli serpeggiano e le nuvole si disperdano, la sua purezza e la sua leadership saranno per sempre cantate in lode.\nE cosi, l'amore di una madre si riaccenderà sotto la pienezza della luna.\n\n\"The Order's Light\" - The Ones Radiant Golden Light has now began to setting\n\n\u003e [!quote]- Traduzione\n\u003eLa Luce dell'Ordine: La Luce dorata, un tempo radiosa, ha iniziato a tramontare\n\nTroviamo una vecchia residenza probabilmente dei puristi visto il manifesto con l'occhio come simbolo. Oltre a questo, poster e quadri relativi a medicina e studio del corpo.\nTra uno dei messaggi appesi compare:\n\nRegister of the Ancient\nPoison. Assassination. Exile. Sacrifice.\nEvery name upon the list was erased from history before.\n\n\u003e [!quote]- Traduzione\n\u003eRegistro dell'antico ordine\n\u003eVeleno. Assassinio. Esilio. Sacrificio.\n\u003e Ogni nome sulla lista è stato cancellato dalla storia prima del tramonto\n\nTroviamo un'altra statua vicina ad una scrivania con Studi Medici ed un poema appeso alla statua:\n\nPoems of Yore: Fragment 3\nYou awaken they who gaze upon you.\nYou give growth to those withing the soil.\nAll life rejoices in your embrace.\nYou teach us wisdom:\nThat life need not remain Stooped low forever.\nThat Darkness Reign is never eternal.\nGates open wide.\nWhen you arise,\nFor with your blinding authority\nYou reach down to mark the dawn of each day.\n\n\u003e[!quote]- Traduzione\nPoemi d'altri tempi: Frammento 3\nTu risvegli coloro che ti contemplano.\nTu dai crescita a coloro che sono nel suolo.\nTutta la vita gioisce nel tuo abbraccio.\nTu ci insegni la saggezza:\nChe la vita non deve rimanere ad un livello cosi basso (abbassarsi) per sempre.\nChe il regno delle tenebre non è mai eterno.\nI cancelli si spalancano quando ti alzi,\nperchè con la tua autorità accecante,\nti chini per segnare l'alba di ogni giorno.\n\nContinuando troviamo un'altra scrivania con un libro sospeso in aria ed una nota\n\nFinal Note: Author Unknown\n\nThis is where our struggle ends.\nRapid flows of silver have driven us to where we now stand, yet still we hold to our vows: to never let that source of dark evil corrupt our spirits.\nNow, we shall fall with the setting sun. We shall leap into oblivion...\nMay we entrust our hope to the future, to the day when the sun rises once more!\n\n\u003e [!Quote]- Traduzione\nNota finale: Autore Sconosciuto\nè qui che finisce la nostra lotta.\nRapide correnti d'argento Silverium ci hanno condotto dove ora ci troviamo,\neppure manteniamo i nostri giuramenti: non permettere mai che quella fonte di male oscuro corrompa i nostri spiriti.\nOra, cadremo con il sole che tramonta, ci tufferemo nell'oblio...\nPossiamo affidare la nostra speranza al futuro, al giorno in cui il sole sorgerà ancora una volta!\n\nIl riferimento a Flows of Silver mi ricorda questa scena del Monotype Beta Test Trailer\n\nDove silvernia sta letteralmente sprofondando\n\nRaggiungendo la conclusione / il fulcro del Collective Nightmare troviamo una specie di rituale per le offerte pieno di ossa di diverso tipo\n\nEliminando il Marchio dei puristi, lo sostituiamo con il nostro, il simbolo dello STATS e dei due corvi Hugin e Munin",
     "def_en": "",
     "tags": [
       "queen",
       "purists",
       "marchio",
       "fullmoon",
-      "goldenlight",
-      "orderslight",
+      "theorderslight",
       "ancientorder",
       "poemsofyore",
       "edgarallanpoe",
       "sunset",
       "silvernia",
       "silverium",
-      "oblivion"
+      "oblivion",
+      "sun"
     ],
     "images": [
       "_multimedia/Personaggi/NPC/Taglie/Reliving The Past-1797805352763.webp",
@@ -2318,6 +2355,7 @@ const DEFAULT_LEXICON = [
       "_multimedia/Concetti/Collective Nightmares/Reliving The Past/Reliving The Past-1797807661626.webp",
       "_multimedia/Concetti/Collective Nightmares/Reliving The Past/Reliving The Past-1797807667165.webp",
       "_multimedia/Concetti/Collective Nightmares/Reliving The Past/Reliving The Past-1797808199361.webp",
+      "_multimedia/Concetti/Collective Nightmares/Reliving The Past/Reliving The Past-1797818761550.webp",
       "_multimedia/Concetti/Collective Nightmares/Reliving The Past/Reliving The Past-1797808417340.webp",
       "_multimedia/Concetti/Collective Nightmares/Reliving The Past/Reliving The Past-1797808462166.webp",
       "_multimedia/Concetti/Collective Nightmares/Reliving The Past/Reliving The Past-1797808462165.webp",
@@ -2453,6 +2491,56 @@ const DEFAULT_LEXICON = [
     "source_file": "Concetti Chiave/Silverium.md"
   },
   {
+    "term": "Spinotrodes",
+    "category": "Concetti Chiave",
+    "def_it": "Gli Spinotrodes costeggiano le nostre strade. Trasportano Voltacell e sono collegati a vari cavi per supportare l'intera rete elettrica della città.\n\nE quando sono attivi, i Voltoroid su di essi rifrangono la luce in un caleidoscopio di colori brillanti...\n\nGli Spinotrodes sono il fiore all'occhiello della tecnologia industriale di Silvernia! L'apice della tecnologia umana.\n\nSono un enorme complesso di reattori interconnessi costruito dall'UMI.\nÈ pieno di innumerevoli Voltacell, che sono Silverillia simili a meduse...\n\nQueste celle sono impilate una sull'altra a formare una torre di spinotrodes... e innumerevoli spinotrodes costituiscono la rete, l'indispensabile infrastruttura elettrica che mantiene in funzione la città.",
+    "def_en": "",
+    "tags": [
+      "spinotrodes",
+      "voltacell",
+      "voltoroid",
+      "silverillia",
+      "silvernia"
+    ],
+    "images": [
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797816990606.webp",
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797816827319.webp",
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797816892806.webp",
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797816940513.webp",
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797817158141.webp",
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797817273824.webp"
+    ],
+    "image": "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797816990606.webp",
+    "thumb": "_thumbs/Concetti/Spinotrodes/Spinotrodes-1797816990606.jpg",
+    "date": "2026-12-21",
+    "changed_at": "2026-12-21",
+    "source_file": "Concetti Chiave/Spinotrodes.md"
+  },
+  {
+    "term": "The Order's Light",
+    "category": "Concetti Chiave",
+    "def_it": "Sembra che molti venerino questo ordine del passato, dove la/le regine vengono paragonate al sole, troviamo anche diversi quadri/vetrate in Silvernia.\n\nChe sia la religione di Silvernia? ma sembra che ci siano diverse fazioni che la venerano in modo diverso Reliving The Past\n\nVengono fatte vedere anche nel Secret Trailer sembrano essere 7 in totale\nTra i simboli compare sempre la testa di un toro ed un sole\n\nAnche le icone dei due volti che associavamo ai Detective guardano rivolti al loro simbolo\n\nIl simbolo del sole è stato messo anche tra 2 Silvernia simmetriche nel trailer",
+    "def_en": "",
+    "tags": [
+      "theorderslight",
+      "ancientorder",
+      "sunset",
+      "sun"
+    ],
+    "images": [
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818013867.webp",
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818214111.webp",
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818403596.webp",
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818594521.webp",
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818603712.webp"
+    ],
+    "image": "_multimedia/Concetti/The Orders Light/The Order's Light-1797818013867.webp",
+    "thumb": "_thumbs/Concetti/The Orders Light/The Order's Light-1797818013867.jpg",
+    "date": "2026-12-21",
+    "changed_at": "2026-12-21",
+    "source_file": "Concetti Chiave/The Order's Light.md"
+  },
+  {
     "term": "Un messaggio ai visitatori",
     "category": "Oggetti e Documenti",
     "def_it": "Un messaggio a tutti i visitatori:\n\nNonostante il passare degli anni, la nostra città rimane splendente come sempre. La Queen Rosemary donò grande pace e prosperità a Silvernia, e per questo motivo abbiamo chiamato questa torre, la Queen's Tower (Torre della Regina), in suo onore. Fin dal primo giorno della sua apertura, è fiorita con la vivacità del suo regno, testimone dell'infinita meraviglia che rende la nostra città la nostra casa.\n\nUna serie di lavori di ristrutturazione e generosi contributi nel corso degli anni hanno permesso a questo edificio storico di continuare ad aprire le sue porte a tutti voi, maestoso come sempre.\n\nL'ultimo ciclo di ristrutturazioni è completo, durante il glorioso regno della Queen Auguria (regina Auguria). Le strutture portanti sono più solide che mai e l'esterno è stato completamente ridipinto.\n\nLa Torre della Regina rinasce, pronta per i decenni a venire. È costruita per resistere alla prova del tempo e per essere all'altezza degli elevati standard che tutti voi meritate.\n\nVi auguriamo un piacevole shopping al suo interno.\n\nAvviso affisso: Auguria 27",
@@ -2475,31 +2563,6 @@ const DEFAULT_LEXICON = [
 
 const DEFAULT_NPCS = [
   {
-    "id": "npc_bryony",
-    "name": "Bryony",
-    "bio_it": "Fioraia dai capelli rosa della Greenhouse vicino all'ufficio del Detective. Sembra sempre molto assonnata ed è sonnambula: continua a lavorare perfino mentre dorme. Aveva dato al Detective dei fiori da regalare ad Ashley.",
-    "bio_en": "",
-    "images": [],
-    "image": "",
-    "thumb": "",
-    "changed_at": "2026-12-20",
-    "tags": [
-      "detective",
-      "sleepingbeauty",
-      "ashley"
-    ],
-    "links": [
-      {
-        "kind": "character",
-        "label": "Detective",
-        "tags": [
-          "detective"
-        ]
-      }
-    ],
-    "source_file": "NPC & Menzionati/Bryony.md"
-  },
-  {
     "id": "npc_emily",
     "name": "Emily",
     "bio_it": "Operaia della United Vermentum Works sopravvissuta e portata in infermeria; viene salvata dal Detective e affidata alle cure di Firtho.",
@@ -2507,7 +2570,7 @@ const DEFAULT_NPCS = [
     "images": [],
     "image": "",
     "thumb": "",
-    "changed_at": "2026-12-20",
+    "changed_at": "2026-12-21",
     "tags": [
       "umi",
       "silverium",
@@ -2530,55 +2593,7 @@ const DEFAULT_NPCS = [
         ]
       }
     ],
-    "source_file": "NPC & Menzionati/Emily.md"
-  },
-  {
-    "id": "npc_erwing",
-    "name": "Erwing",
-    "bio_it": "Studioso della Royal Academy, padre di Firtho.",
-    "bio_en": "",
-    "images": [],
-    "image": "",
-    "thumb": "",
-    "changed_at": "2026-11-23",
-    "tags": [
-      "firtho",
-      "royalacademy"
-    ],
-    "links": [
-      {
-        "kind": "character",
-        "label": "Firtho",
-        "tags": [
-          "firtho"
-        ]
-      }
-    ],
-    "source_file": "NPC & Menzionati/Erwing.md"
-  },
-  {
-    "id": "npc_lead-chief",
-    "name": "Lead & Chief",
-    "bio_it": "Robot in Silverium affrontati all'interno della fabbrica della United Vermentum Works.",
-    "bio_en": "",
-    "images": [],
-    "image": "",
-    "thumb": "",
-    "changed_at": "2026-12-20",
-    "tags": [
-      "silverium",
-      "umi"
-    ],
-    "links": [
-      {
-        "kind": "faction",
-        "label": "UMI",
-        "tags": [
-          "umi"
-        ]
-      }
-    ],
-    "source_file": "NPC & Menzionati/Lead & Chief.md"
+    "source_file": "NPC & Menzionati/Comparse/Emily.md"
   },
   {
     "id": "npc_pixy",
@@ -2588,7 +2603,7 @@ const DEFAULT_NPCS = [
     "images": [],
     "image": "",
     "thumb": "",
-    "changed_at": "2026-12-20",
+    "changed_at": "2026-12-21",
     "tags": [
       "silvernia",
       "grimm",
@@ -2603,36 +2618,46 @@ const DEFAULT_NPCS = [
         ]
       }
     ],
-    "source_file": "NPC & Menzionati/Pixy.md"
+    "source_file": "NPC & Menzionati/Comparse/Pixy.md"
   },
   {
-    "id": "npc_queen-auguria",
-    "name": "Queen Auguria",
-    "bio_it": "Regina di Silvernia\n\nGrazie ad una serie di politiche ed in collaborazione con UMI organizza un banchetto per inaugurare l'uso comune e pubblico del Silverium tramite i Reactor, sfruttando la UMI stessa, dandogli diritti sulle lavorazioni del Silverium\n\nQuesto succede togliendo il diritto esclusivo alla nobiltà sull'uso del Silverium, che porta la nobiltà stessa, ormai abituata a quell'esclusività, a scontrarsi con lei.",
+    "id": "npc_erwing",
+    "name": "Erwing",
+    "bio_it": "Studioso della Royal Academy, padre di Firtho.",
     "bio_en": "",
-    "images": [
-      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326380126.webp",
-      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326723277.webp",
-      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326731695.webp",
-      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326741784.webp"
-    ],
-    "image": "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326380126.webp",
-    "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Auguria-1797326380126.jpg",
-    "changed_at": "2026-12-18",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-21",
     "tags": [
-      "queenauguria",
-      "evermore",
-      "royaltyandaristocracy",
-      "umi"
+      "firtho",
+      "royalacademy"
     ],
     "links": [
       {
-        "kind": "faction",
-        "label": "Casa Reale & Nobiltà",
+        "kind": "character",
+        "label": "Firtho",
         "tags": [
-          "royaltyandaristocracy"
+          "firtho"
         ]
-      },
+      }
+    ],
+    "source_file": "NPC & Menzionati/Menzionati e Familiari/Erwing.md"
+  },
+  {
+    "id": "npc_lead-chief",
+    "name": "Lead & Chief",
+    "bio_it": "Robot in Silverium affrontati all'interno della fabbrica della United Vermentum Works.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-21",
+    "tags": [
+      "silverium",
+      "umi"
+    ],
+    "links": [
       {
         "kind": "faction",
         "label": "UMI",
@@ -2641,80 +2666,84 @@ const DEFAULT_NPCS = [
         ]
       }
     ],
-    "source_file": "NPC & Menzionati/Queen Auguria.md"
+    "source_file": "NPC & Menzionati/Nemici/Lead & Chief.md"
   },
   {
-    "id": "npc_queen-feliana",
-    "name": "Queen Feliana",
-    "bio_it": "Regina di Silvernia, cugina di Cynthia.\nÈ ancora giovane e sta per arrivare al potere dopo l'assassinio della precedente Queen Auguria",
+    "id": "npc_silverfist",
+    "name": "Silverfist",
+    "bio_it": "\u003e[!quote]- Traduzione\nMolti anni fa, durante la sua leggendaria battaglia, Lord Silverfist eresse un santuario proprio in questa zona. Questo santuario ospita non solo i numerosi tesori che ha lasciato, ma anche un magnifico murale che incarna appieno lo spirito di Silverfist!\nAhimè, quei ricchi vecchi dinosauri ci hanno derubato della terra proprio sotto il naso e hanno nascosto il santuario...\nDobbiamo trovarlo a tutti i costi! Chiunque troverà per primo il murale sarà unto come successore scelto personalmente da Silverfist!\nForza! Lunga vita a Silverfist!\n\n\u003e[!quote]- Traduzione\n\u003eLord Silverfist è una leggenda, in tutto e per tutto! Non abbiamo bisogno di \"ragioni\" per venerarlo; seguire le sue orme è il modo in cui dimostriamo la nostra fede sconfinata! Intraprendete il pellegrinaggio, studiate il suo spirito, radunate fratelli che la pensano come voi per la nostra causa e, nel nome di Lord Silverfist, la vittoria sarà sempre dalla nostra parte giusta!",
     "bio_en": "",
     "images": [
-      "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
-      "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271436.webp"
+      "_multimedia/Personaggi/NPC/Silverfist/Silverfist-1797817404331.webp",
+      "_multimedia/Personaggi/NPC/Silverfist/Silverfist-1797817065434.webp",
+      "_multimedia/Personaggi/NPC/Silverfist/Silverfist-1797817776451.webp"
     ],
-    "image": "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
-    "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Feliana-1797326271434.jpg",
-    "changed_at": "2026-12-18",
+    "image": "_multimedia/Personaggi/NPC/Silverfist/Silverfist-1797817404331.webp",
+    "thumb": "_thumbs/Personaggi/NPC/Silverfist/Silverfist-1797817404331.jpg",
+    "changed_at": "2026-12-21",
     "tags": [
-      "silvernia",
-      "queen",
-      "royaltyandaristocracy",
-      "queenassassination",
-      "queenfeliana"
+      "silverfist",
+      "pilgrimage"
+    ],
+    "links": [],
+    "source_file": "NPC & Menzionati/Nemici/Silverfist.md"
+  },
+  {
+    "id": "npc_andersen",
+    "name": "Andersen",
+    "bio_it": "Lo scrittore di inizio trama con lo stesso aspetto del nostro Detective protagonista.\n\nThe Golden Age of Detectives\nNessuno può scappare al destino, a meno che, tu non sia l'autore",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Personaggi/NPC/Protagonisti/Andersen-1797819045045.webp",
+      "_multimedia/Personaggi/NPC/Protagonisti/Andersen-1797819059885.webp",
+      "_multimedia/Personaggi/NPC/Protagonisti/Andersen-1797819190287.webp"
+    ],
+    "image": "_multimedia/Personaggi/NPC/Protagonisti/Andersen-1797819045045.webp",
+    "thumb": "_thumbs/Personaggi/NPC/Protagonisti/Andersen-1797819045045.jpg",
+    "changed_at": "2026-12-21",
+    "tags": [
+      "fables",
+      "detective",
+      "hugin",
+      "munin",
+      "author",
+      "fate"
     ],
     "links": [
       {
-        "kind": "faction",
-        "label": "Casa Reale & Nobiltà",
+        "kind": "character",
+        "label": "Detective",
         "tags": [
-          "queen",
-          "royaltyandaristocracy"
+          "detective"
         ]
       }
     ],
-    "source_file": "NPC & Menzionati/Queen Feliana.md"
+    "source_file": "NPC & Menzionati/Protagonisti/Andersen.md"
   },
   {
-    "id": "npc_queen-rosemary",
-    "name": "Queen Rosemary",
-    "bio_it": "Prima Regina di Silvernia\n\nLa Queen's Tower ospita un Art Festival in onore della Queen Rosemary\n\nUna donna Nobile ci dice che regnava durante un era in cui vivevano i Vampiri\ne che i loro antenati sono sopravvissuti solo grazie a lei\n\nEra una leader Perspicace ed offriva rifiugio nei momenti di pericolo\n\nRiuscì a proteggere gli antenati dell'attuale popolo di Silvernia e permise a loro di espandere i loro territori e quindi far esistere Silvernia, lei è la fondatrice di Silvernia\nchiamata anche sacred mother (madre sacra).\n\n\"La Brillantezza di Silvernia deriva dalla sua Grazia\"\n\nLe giovani donne hanno ritratti della regina Rosemary e la prima cosa che gli viene in mente pensando a lei è quanto fosse bella,\n\nDifatti credono che abbia avuto più relazioni con i cavalieri, e si raccontano storie (probabilmente false) di cavalieri che cadono all suo cospetto.\nComunque pensare a lei fa pensare anche al romanticismo ed alla bellezza\n\nSembra che ai Werewolf non piaccia la Regina, anzi, Quando la vedono, qualcosa nel loro sangue inizia a pulsare, irrequieto e selvaggio.",
+    "id": "npc_bryony",
+    "name": "Bryony",
+    "bio_it": "Fioraia dai capelli rosa della Greenhouse vicino all'ufficio del Detective. Sembra sempre molto assonnata ed è sonnambula: continua a lavorare perfino mentre dorme. Aveva dato al Detective dei fiori da regalare ad Ashley.",
     "bio_en": "",
-    "images": [
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711182627.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711257691.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711324004.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711389621.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711475038.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711505195.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711535841.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711650846.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711662390.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712171001.webp",
-      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712176589.webp"
-    ],
-    "image": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
-    "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.jpg",
-    "changed_at": "2026-12-20",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-21",
     "tags": [
-      "queenrosemary",
-      "silvernia",
-      "artfestival",
-      "royaltyandaristocracy",
-      "sacredmother",
-      "vampiri",
-      "werewolf"
+      "detective",
+      "sleepingbeauty",
+      "ashley"
     ],
     "links": [
       {
-        "kind": "faction",
-        "label": "Casa Reale & Nobiltà",
+        "kind": "character",
+        "label": "Detective",
         "tags": [
-          "royaltyandaristocracy"
+          "detective"
         ]
       }
     ],
-    "source_file": "NPC & Menzionati/Queen Rosemary.md"
+    "source_file": "NPC & Menzionati/Protagonisti/Bryony.md"
   },
   {
     "id": "npc_sorella-o-fratello-del-detective",
@@ -2724,7 +2753,7 @@ const DEFAULT_NPCS = [
     "images": [],
     "image": "",
     "thumb": "",
-    "changed_at": "2026-12-20",
+    "changed_at": "2026-12-21",
     "tags": [
       "detective",
       "queenassassination",
@@ -2748,7 +2777,142 @@ const DEFAULT_NPCS = [
         ]
       }
     ],
-    "source_file": "NPC & Menzionati/Sorella o Fratello del Detective.md"
+    "source_file": "NPC & Menzionati/Protagonisti/Sorella o Fratello del Detective.md"
+  },
+  {
+    "id": "npc_the-rogue",
+    "name": "The Rogue",
+    "bio_it": "Famoso ladro di Silvernia, il cui nome viene sfruttato da Daniel Boulden per tentare di inscenare un furto alla Royal Bank.",
+    "bio_en": "",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-21",
+    "tags": [
+      "silvernia",
+      "detective"
+    ],
+    "links": [
+      {
+        "kind": "character",
+        "label": "Detective",
+        "tags": [
+          "detective"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Protagonisti/The Rogue.md"
+  },
+  {
+    "id": "npc_queen-auguria",
+    "name": "Queen Auguria",
+    "bio_it": "Regina di Silvernia\n\nGrazie ad una serie di politiche ed in collaborazione con UMI organizza un banchetto per inaugurare l'uso comune e pubblico del Silverium tramite i Reactor, sfruttando la UMI stessa, dandogli diritti sulle lavorazioni del Silverium\n\nQuesto succede togliendo il diritto esclusivo alla nobiltà sull'uso del Silverium, che porta la nobiltà stessa, ormai abituata a quell'esclusività, a scontrarsi con lei.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326380126.webp",
+      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326723277.webp",
+      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326731695.webp",
+      "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326741784.webp"
+    ],
+    "image": "_multimedia/Concetti/Politica di Auguria/Queen Auguria-1797326380126.webp",
+    "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Auguria-1797326380126.jpg",
+    "changed_at": "2026-12-21",
+    "tags": [
+      "queenauguria",
+      "evermore",
+      "royaltyandaristocracy",
+      "umi"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "Casa Reale & Nobiltà",
+        "tags": [
+          "royaltyandaristocracy"
+        ]
+      },
+      {
+        "kind": "faction",
+        "label": "UMI",
+        "tags": [
+          "umi"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Royals/Queen Auguria.md"
+  },
+  {
+    "id": "npc_queen-feliana",
+    "name": "Queen Feliana",
+    "bio_it": "Regina di Silvernia, cugina di Cynthia.\nÈ ancora giovane e sta per arrivare al potere dopo l'assassinio della precedente Queen Auguria",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
+      "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271436.webp"
+    ],
+    "image": "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
+    "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Feliana-1797326271434.jpg",
+    "changed_at": "2026-12-21",
+    "tags": [
+      "silvernia",
+      "queen",
+      "royaltyandaristocracy",
+      "queenassassination",
+      "queenfeliana"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "Casa Reale & Nobiltà",
+        "tags": [
+          "queen",
+          "royaltyandaristocracy"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Royals/Queen Feliana.md"
+  },
+  {
+    "id": "npc_queen-rosemary",
+    "name": "Queen Rosemary",
+    "bio_it": "Prima Regina di Silvernia\n\nLa Queen's Tower ospita un Art Festival in onore della Queen Rosemary\n\nUna donna Nobile ci dice che regnava durante un era in cui vivevano i Vampiri\ne che i loro antenati sono sopravvissuti solo grazie a lei\n\nEra una leader Perspicace ed offriva rifiugio nei momenti di pericolo\n\nRiuscì a proteggere gli antenati dell'attuale popolo di Silvernia e permise a loro di espandere i loro territori e quindi far esistere Silvernia, lei è la fondatrice di Silvernia\nchiamata anche sacred mother (madre sacra).\n\n\"La Brillantezza di Silvernia deriva dalla sua Grazia\"\n\nLe giovani donne hanno ritratti della regina Rosemary e la prima cosa che gli viene in mente pensando a lei è quanto fosse bella,\n\nDifatti credono che abbia avuto più relazioni con i cavalieri, e si raccontano storie (probabilmente false) di cavalieri che cadono all suo cospetto.\nComunque pensare a lei fa pensare anche al romanticismo ed alla bellezza\n\nSembra che ai Werewolf non piaccia la Regina, anzi, Quando la vedono, qualcosa nel loro sangue inizia a pulsare, irrequieto e selvaggio.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711182627.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711257691.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711324004.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711389621.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711475038.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711505195.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711535841.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711650846.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711662390.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712171001.webp",
+      "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797712176589.webp"
+    ],
+    "image": "_multimedia/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.webp",
+    "thumb": "_thumbs/Quest/Rosemary Art Festival/Queen Rosemary-1797711025739.jpg",
+    "changed_at": "2026-12-21",
+    "tags": [
+      "queenrosemary",
+      "silvernia",
+      "artfestival",
+      "royaltyandaristocracy",
+      "sacredmother",
+      "vampiri",
+      "werewolf"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "Casa Reale & Nobiltà",
+        "tags": [
+          "royaltyandaristocracy"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Royals/Queen Rosemary.md"
   },
   {
     "id": "npc_extorter-bluffer",
@@ -2955,36 +3119,12 @@ const DEFAULT_NPCS = [
       }
     ],
     "source_file": "NPC & Menzionati/Taglie/The Vanquisher.md"
-  },
-  {
-    "id": "npc_the-rogue",
-    "name": "The Rogue",
-    "bio_it": "Famoso ladro di Silvernia, il cui nome viene sfruttato da Daniel Boulden per tentare di inscenare un furto alla Royal Bank.",
-    "bio_en": "",
-    "images": [],
-    "image": "",
-    "thumb": "",
-    "changed_at": "2026-12-20",
-    "tags": [
-      "silvernia",
-      "detective"
-    ],
-    "links": [
-      {
-        "kind": "character",
-        "label": "Detective",
-        "tags": [
-          "detective"
-        ]
-      }
-    ],
-    "source_file": "NPC & Menzionati/The Rogue.md"
   }
 ];
 
 const DEFAULT_MULTIMEDIA = [];
 
-const MEDIA_META = {"count":373,"samples":["Assassinio di Auguria-1797327462389","Assassinio di Auguria-1797328056938","Assassinio di Auguria-1797328056939"],"base":{"Assassinio di Auguria-1797327462389.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.webp","Assassinio di Auguria-1797328056938.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056938.webp","Assassinio di Auguria-1797328056939.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056939.webp","Assassinio di Auguria-1797328122997.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328122997.webp","Assassinio di Auguria-1797328155010.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155010.webp","Assassinio di Auguria-1797328155011.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155011.webp","Assassinio di Auguria-1797328232880.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232880.webp","Assassinio di Auguria-1797328232881.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232881.webp","Assassinio di Auguria-1797328242749.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328242749.webp","Assassinio di Auguria-1797328255365.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328255365.webp","Assassinio di Auguria-1797328622826.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328622826.webp","Assassinio di Auguria-1797328626023.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328626023.webp","Assassinio di Auguria-1797328639222.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328639222.webp","The New Moon's Secret Friends (Quest)-1797613008358.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008358.webp","The New Moon's Secret Friends (Quest)-1797613008360.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008360.webp","The New Moon's Secret Friends (Quest)-1797613139036.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613139036.webp","The New Moon's Secret Friends (Quest)-1797613172798.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613172798.webp","The New Moon's Secret Friends (Quest)-1797613268822.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613268822.webp","The New Moon's Secret Friends (Quest)-1797613753046.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613753046.webp","The New Moon's Secret Friends (Quest)-1797614503447.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp","The New Moon's Secret Friends (Quest)-1797614525935.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614525935.webp","The New Moon's Secret Friends (Quest)-1797614715693.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614715693.webp","The New Moon's Secret Friends (Quest)-1797614724302.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614724302.webp","The New Moon's Secret Friends (Quest)-1797614821427.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614821427.webp","The New Moon's Secret Friends (Quest)-1797614845696.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614845696.webp","The New Moon's Secret Friends (Quest)-1797614990902.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614990902.webp","The New Moon's Secret Friends (Quest)-1797615318386.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615318386.webp","The New Moon's Secret Friends (Quest)-1797615569603.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615569603.webp","The New Moon's Secret Friends (Quest)-1797615580430.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615580430.webp","The New Moon's Secret Friends (Quest)-1797615778105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615778105.webp","The New Moon's Secret Friends (Quest)-1797615785172.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp","The New Moon's Secret Friends (Quest)-1797616084327.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616084327.webp","The New Moon's Secret Friends (Quest)-1797616095188.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616095188.webp","The New Moon's Secret Friends (Quest)-1797616128047.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616128047.webp","The New Moon's Secret Friends (Quest)-1797616173086.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616173086.webp","The New Moon's Secret Friends (Quest)-1797616338349.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616338349.webp","The New Moon's Secret Friends (Quest)-1797616346305.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616346305.webp","The New Moon's Secret Friends (Quest)-1797616517567.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517567.webp","The New Moon's Secret Friends (Quest)-1797616517568.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517568.webp","The New Moon's Secret Friends (Quest)-1797617137644.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617137644.webp","The New Moon's Secret Friends (Quest)-1797617147105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617147105.webp","The New Moon's Secret Friends (Quest)-1797617160069.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617160069.webp","Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp","Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp","Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp","Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp","Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp","Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp","Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp","Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp","Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp","Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp","Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp","Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp","Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp","Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp","Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp","Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp","Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp","Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp","Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp","Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp","Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp","Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp","Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp","Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp","Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp","Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp","Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp","Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp","Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp","Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp","Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp","Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp","Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp","Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp","Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp","Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp","Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp","Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp","Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp","Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp","Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp","Appunti 1.0.png":"_multimedia/Storia/Patch 1.0/Appunti 1.0.png"},"dims":{"Assassinio di Auguria-1797327462389.webp":[1920,1080],"Assassinio di Auguria-1797328056938.webp":[1920,1080],"Assassinio di Auguria-1797328056939.webp":[1920,1080],"Assassinio di Auguria-1797328122997.webp":[1920,1080],"Assassinio di Auguria-1797328155010.webp":[1920,1080],"Assassinio di Auguria-1797328155011.webp":[1920,1080],"Assassinio di Auguria-1797328232880.webp":[1920,1080],"Assassinio di Auguria-1797328232881.webp":[1920,1080],"Assassinio di Auguria-1797328242749.webp":[1920,1080],"Assassinio di Auguria-1797328255365.webp":[1920,1080],"Assassinio di Auguria-1797328622826.webp":[1920,1080],"Assassinio di Auguria-1797328626023.webp":[1920,1080],"Assassinio di Auguria-1797328639222.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008358.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008360.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613139036.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613172798.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613268822.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613753046.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614503447.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614525935.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614715693.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614724302.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614821427.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614845696.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614990902.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615318386.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615569603.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615580430.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615778105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615785172.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616084327.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616095188.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616128047.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616173086.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616338349.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616346305.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517567.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517568.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617137644.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617147105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617160069.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":[1920,1080],"Appunti 1.0.png":[3960,19396]}};
+const MEDIA_META = {"count":403,"samples":["Assassinio di Auguria-1797327462389","Assassinio di Auguria-1797328056938","Assassinio di Auguria-1797328056939"],"base":{"Assassinio di Auguria-1797327462389.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.webp","Assassinio di Auguria-1797328056938.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056938.webp","Assassinio di Auguria-1797328056939.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056939.webp","Assassinio di Auguria-1797328122997.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328122997.webp","Assassinio di Auguria-1797328155010.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155010.webp","Assassinio di Auguria-1797328155011.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155011.webp","Assassinio di Auguria-1797328232880.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232880.webp","Assassinio di Auguria-1797328232881.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232881.webp","Assassinio di Auguria-1797328242749.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328242749.webp","Assassinio di Auguria-1797328255365.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328255365.webp","Assassinio di Auguria-1797328622826.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328622826.webp","Assassinio di Auguria-1797328626023.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328626023.webp","Assassinio di Auguria-1797328639222.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328639222.webp","The New Moon's Secret Friends (Quest)-1797613008358.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008358.webp","The New Moon's Secret Friends (Quest)-1797613008360.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008360.webp","The New Moon's Secret Friends (Quest)-1797613139036.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613139036.webp","The New Moon's Secret Friends (Quest)-1797613172798.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613172798.webp","The New Moon's Secret Friends (Quest)-1797613268822.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613268822.webp","The New Moon's Secret Friends (Quest)-1797613753046.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613753046.webp","The New Moon's Secret Friends (Quest)-1797614503447.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp","The New Moon's Secret Friends (Quest)-1797614525935.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614525935.webp","The New Moon's Secret Friends (Quest)-1797614715693.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614715693.webp","The New Moon's Secret Friends (Quest)-1797614724302.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614724302.webp","The New Moon's Secret Friends (Quest)-1797614821427.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614821427.webp","The New Moon's Secret Friends (Quest)-1797614845696.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614845696.webp","The New Moon's Secret Friends (Quest)-1797614990902.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614990902.webp","The New Moon's Secret Friends (Quest)-1797615318386.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615318386.webp","The New Moon's Secret Friends (Quest)-1797615569603.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615569603.webp","The New Moon's Secret Friends (Quest)-1797615580430.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615580430.webp","The New Moon's Secret Friends (Quest)-1797615778105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615778105.webp","The New Moon's Secret Friends (Quest)-1797615785172.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp","The New Moon's Secret Friends (Quest)-1797616084327.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616084327.webp","The New Moon's Secret Friends (Quest)-1797616095188.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616095188.webp","The New Moon's Secret Friends (Quest)-1797616128047.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616128047.webp","The New Moon's Secret Friends (Quest)-1797616173086.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616173086.webp","The New Moon's Secret Friends (Quest)-1797616338349.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616338349.webp","The New Moon's Secret Friends (Quest)-1797616346305.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616346305.webp","The New Moon's Secret Friends (Quest)-1797616517567.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517567.webp","The New Moon's Secret Friends (Quest)-1797616517568.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517568.webp","The New Moon's Secret Friends (Quest)-1797617137644.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617137644.webp","The New Moon's Secret Friends (Quest)-1797617147105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617147105.webp","The New Moon's Secret Friends (Quest)-1797617160069.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617160069.webp","Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp","Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp","Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp","Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp","Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp","Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp","Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp","Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp","Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp","Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp","Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp","Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp","Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp","Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp","Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp","Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp","Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp","Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp","Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp","Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp","Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp","Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp","Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp","Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp","Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp","Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp","Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp","Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp","Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp","Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp","Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp","Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp","Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp","Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp","Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp","Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp","Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp","Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp","Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp","Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp","Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp","Appunti 1.0.png":"_multimedia/Storia/Patch 1.0/Appunti 1.0.png"},"dims":{"Assassinio di Auguria-1797327462389.webp":[1920,1080],"Assassinio di Auguria-1797328056938.webp":[1920,1080],"Assassinio di Auguria-1797328056939.webp":[1920,1080],"Assassinio di Auguria-1797328122997.webp":[1920,1080],"Assassinio di Auguria-1797328155010.webp":[1920,1080],"Assassinio di Auguria-1797328155011.webp":[1920,1080],"Assassinio di Auguria-1797328232880.webp":[1920,1080],"Assassinio di Auguria-1797328232881.webp":[1920,1080],"Assassinio di Auguria-1797328242749.webp":[1920,1080],"Assassinio di Auguria-1797328255365.webp":[1920,1080],"Assassinio di Auguria-1797328622826.webp":[1920,1080],"Assassinio di Auguria-1797328626023.webp":[1920,1080],"Assassinio di Auguria-1797328639222.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008358.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008360.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613139036.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613172798.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613268822.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613753046.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614503447.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614525935.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614715693.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614724302.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614821427.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614845696.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614990902.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615318386.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615569603.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615580430.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615778105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615785172.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616084327.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616095188.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616128047.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616173086.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616338349.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616346305.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517567.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517568.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617137644.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617147105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617160069.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":[1920,1080],"Appunti 1.0.png":[3960,19396]}};
 
 const DEFAULT_STORIES = [
   {
@@ -3031,7 +3171,7 @@ const DEFAULT_STORIES = [
     "category": "Storia",
     "folder": "Storia",
     "raw_en": "",
-    "raw_it": "Riassunto completo diviso per capitoli della trama della Versione 1.0.\n\n## 01 - Detective Invitati al banchetto della regina\nLa storia inizia con qualcuno che inizia a scrivere una favola su un libro.\n\nSi festeggia la collaborazione tra la famiglia reale e la [[UMI]] perché il [[Silverium]] diventa di dominio pubblico tramite i [[Reactor]], resi disponibili a tutti e non più solo ai nobili.\n\n## 02 - Assassinio della regina\nA parte tentativi inutili e semplici fatti da nobili che lavorano per la [[Queen Auguria|Regina]], il [[Silverium]] viene usato per manomettere l'[[Evermore]] (il dirigibile creato dall'[[UMI]] per la cerimonia).\n\nMuore la regina e muore anche [[Sorella o Fratello del Detective|nostra sorella/fratello]], colpiti da un'entità che sembra fatta di Silverium con un proiettile recante un [[Marchio]] speciale.\n\n## 03 - 3 anni dopo torniamo a Silvernia\n[[Lorin]] ci parla del [[Cinderella Case|caso Ashen]] (corpi carbonizzati), sui quali troviamo lo stesso [[Marchio]] del proiettile dell'assassinio. Ci chiede di aiutarlo sul caso e ci propone di cercare un assistente: conosciamo [[Alf]] e [[Cinderella|Ashley]], mentre [[Red Rose]] si infiltra nel nostro ufficio mascherandosi da presunta assistente mandata da Lorin.\n\nSalutiamo la bara di [[Sorella o Fratello del Detective|nostra sorella/fratello]] e partiamo per [[Silvernia]]. La prima notte in cui collassiamo a letto entriamo in un incubo stranissimo, dove incontriamo il fantasma della sorella/fratello che ci aiuta a sfuggire da lì. Ogni volta che avremo incubi o sogni da lì in poi incontreremo quel fantasma, sempre per aiutarci.\n\nAlf diventa la nostra Maid, mentre Ashley sembra super intelligente e la accettiamo come assistente. Durante il colloquio con Ashley, [[Grimm]] fotografa l'avvenimento e ci avvisa che sta lavorando su un caso e che dovremmo scegliere lui come assistente.\n\n## 04 - Il caso di Ashley e Grimm\nDopo esserci organizzati con [[Cinderella|Ashley]], il giorno dopo lei arriva in ritardo e ci presenta un caso irrisolto: a un nobile è stato rubato il contenuto di una cassaforte, ma la chiave l'aveva solo lui e il [[River Constabulary|Constabulary]] non ha trovato risposte.\n\nNel corso dell'analisi del caso ci viene comunicata la morte di [[Grimm]] in un vicolo, dove avrebbe preso fuoco. Troviamo un testimone che dice di averlo visto bruciare e raccogliamo diverse prove (tra cui un liquido ignifugo) e un corpo carbonizzato.\n\nInvestighiamo e grazie a [[Firtho]] scopriamo che il cadavere non può essere quello di Grimm, ma appartiene a un trentenne che aveva subito un'operazione al braccio sinistro; inoltre vengono trovati resti del liquido ignifugo sia sulla scarpa sia sul corpo. Questo ci porta a dedurre che sia stato tutto preparato per fargli fingere la propria morte. Aveva una complice, che nella fuga ha perso una scarpetta con i tacchi.\n\nGrimm fa sapere a [[Pixy]] (la ragazzina che salviamo appena torniamo a [[Silvernia]]) di aver nascosto le prove chiave del caso nel posto più sicuro di tutti: il nostro ufficio. Qui troviamo il suo diario degli appunti e scopriamo che stava lavorando al nostro stesso caso, ma chiamandolo con un nome diverso: [[Cinderella Case|Cinderella]].\n\nUn membro di una gang ci osserva; lo inseguiamo per interrogarlo e ci rivela che una donna nobile lo aveva picchiato, perdendo però una sua scarpetta con i tacchi. Nel frattempo arriva [[Rex]], che prende il corpo carbonizzato e le prove e li porta al Constabulary. Ci infiltriamo grazie a [[Lorin]] per riprenderci il materiale: Rex ci scopre, ma [[Red Rose]] libera dei [[Werewolf]] per distrarlo e permetterci di scappare.\n\n## 05 - Royal Bank\nIn una delle foto del diario di [[Grimm]] compariva un uomo nobile. [[Alf]] riconosce dove è stata scattata la foto (alla [[Royal Bank]]) e andiamo a investigare.\n\nSi scopre che si tratta di un banchiere, [[Daniel Boulden]], che sta approfittando dei nobili che hanno perso soldi negli investimenti per l'[[Evermore|dirigibile]] del banchetto della regina, promettendo ritorni assicurati su investimenti all'estero mentre fa contrabbando di [[Silverium]]. Sembra inoltre avere connessioni con la [[United Vermentum Works]] (fabbrica associata all'[[UMI]]), dato che lo vediamo stringere accordi con il loro capo, Mr. [[Vorsch]], prima di incontrarlo.\n\nIl banchiere aveva pianificato di inscenare un furto ai propri danni sfruttando il nome di un famoso ladro (*[[The Rogue]]*) e la forza militare delle maid a 3 cifre del [[MISS]] (qui scopriamo l'esistenza di una maid a 4 cifre e che le cifre indicano il numero di recensioni/lavori svolti dalle maid, tutte armate di [[Reactor]]).\n\nLo fermiamo e lo facciamo arrestare da [[Rex]]: avendo rifiutato il tentativo di corruzione del banchiere, entriamo nelle grazie di Rex.\n\n## 06 - Post Royal Bank\nIntanto [[Lorin]] era incaricato di indagare sulla scarpetta trovata dopo lo scontro con il nobile e anche su un altro uomo presente tra le foto di [[Grimm]], che si scopre essere un [[Detective]] di nome [[Evan King]], diventato famoso nei 3 anni in cui eravamo spariti e poi scomparso a sua volta (il suo nome compariva nella lista delle persone scomparse al [[River Constabulary|Constabulary]]). Lorin riesce però a risalire al negozio che ha realizzato quelle scarpe coi tacchi su misura.\n\nNel frattempo portiamo [[Cinderella|Ashley]] a comprarsi un abito nuovo (dato che durante l'episodio della banca aveva ricevuto rifiuti per la sua povertà e la provenienza da [[Gravelkin]]) e le facciamo passare una serata tranquilla, anche in vista dell'evento straordinario in cui il [[Silverium]] si raccoglie una volta all'anno.\n\nDurante quell'evento il Detective collassa e sogna l'incubo di una persona trascinata via con la forza; ci risvegliamo poi nella clinica di [[Firtho]], dove ci ha portati Ashley.\n\n## 07 - La Ricerca di Firtho\nA [[Firtho]] avevamo chiesto di indagare sulla terza persona delle foto e ci rivela che si tratta del [[Dr Romme|dottor Romme]], un medico che fa visite soprattutto alla gente dei quartieri poveri ed era scomparso da un po'.\n\nPrima di andarcene, Firtho ci fa capire due cose: che avremmo dovuto scegliere lei come assistente e che non si fida di [[Cinderella|Ashley]], poiché quest'ultima non vuole farle vedere le sue cicatrici e non si sa nulla del suo passato.\n\nAndiamo a trovare il dottore al suo ospedale, ma appena vede Ashley scappa immediatamente dicendo che è lei la donna coi tacchi che sta per eliminarli tutti. Lo inseguiamo e, proprio mentre scopriamo che anche lui ha legami con la [[United Vermentum Works]], Ashley ci raggiunge; Romme va nel panico, degli assassini lo fanno fuori e noi scappiamo. Chiediamo ad Ashley di chiamare il [[River Constabulary|Constabulary]], ma al loro posto arriva [[Red Rose]], che ci salva e ci invita a fare coppia con lei d'ora in avanti.\n\n## 08 - Ashley è SUS\nDalle indagini sui negozi di scarpe, [[Lorin]] scopre che ad acquistare quelle scarpe era stata una persona dai capelli blu e nota tantissimi elementi che rendono [[Cinderella|Ashley]] estremamente sospetta: la sua paura per gli ospedali, il ritardo al momento della finta morte di [[Grimm]], il contatto con [[Red Rose]] e il negozio di scarpe stesso. Lorin minaccia quindi di arrestarla.\n\nDecidiamo allora di farle provare la scarpetta trovata, per capire se sia davvero lei la complice di Grimm e la probabile assassina del corpo carbonizzato usato da Grimm come sostituto. La scarpa però non le entra; ciò nonostante Ashley sembra perdere fiducia in noi per aver dubitato di lei e ci lascia come assistente, confermandoci però che sta custodendo molti segreti che non può rivelarci per il nostro bene.\n\n## 09 - Red Rose\nAccettiamo l'invito di [[Red Rose]] e andiamo alla [[Midsummer Night's Ballroom]]. Dopo un ballo insieme ci rivela la verità: incontrò [[Cinderella|Ashley]] subito dopo che questa aveva eliminato qualcuno a [[Bridgehead]] ed era sporca di sangue e ridotta male.\n\nLì Red Rose la salvò da alcuni gangster e avrebbe voluto farla entrare in [[House Flora]], che tra le famiglie nobili è famosa per avere nobili assassine. Ashley però le chiese invece di eliminare qualcuno per conto suo e Red Rose accettò solo dietro pagamento.\n\nNon avendo abbastanza soldi per pagare l'omicidio di un pezzo grosso dell'[[UMI]] (presumibilmente [[Vorsch]]), Ashley paga di tanto in tanto Red Rose per salvare il [[Detective]]: ogni volta che Red Rose è intervenuta, lo ha fatto perché pagata da Ashley per aiutarci.\n\nRicordiamo comunque che a Bridgehead si trova anche il rifugio di cui parlava il [[Dr Romme]] e andiamo lì a indagare su cosa stia succedendo.\n\n## 10 - Evan King\nTroviamo il rifugio di [[Evan King]] a [[Bridgehead]], dove notiamo macchie di sangue e una lavagna per la raccolta delle prove investigative. Scopriamo che stava facendo sparire le prove relative ad alcune operaie fuggite da una fabbrica: 7 risultano morte e 1 si crede sia carbonizzata. Troviamo inoltre un assegno emesso dalla [[Royal Bank]] da parte di [[Vorsch]].\n\nDopo aver dedotto che Evan King è stato ucciso (in modo non premeditato) durante la visita di qualcuno usando il suo stesso coltello, arriva proprio Vorsch al rifugio con due guardie della sua fabbrica. Vorsch ci mente praticamente su tutto, così lo convinciamo a farci visitare lo stabilimento per chiarire e smentire le voci negative sul suo conto.\n\nAlla fabbrica iniziano subito i controlli di sicurezza, che non lasciano passare oggetti in [[Silverium]]. Sentiamo voci secondo cui del Silverium sarebbe stato rubato dallo stabilimento, ma loro negano viste le misure di sicurezza. Lì incontriamo [[Bentham]], mandato dall'[[UMI]] proprio per indagare sulla vicenda.\n\nUna volta entrati troviamo una sola operaia rimasta, che lavorava lì da almeno 6 mesi, ferita a un braccio e spaventata anche solo a parlare; sul polso aveva il [[Marchio]] del proiettile, ma coperto. Da lì è chiaro che Vorsch stia nascondendo qualcosa, e ci manda via.\n\n## 11 - La Fabbrica di Vorsch (United Vermentum Works)\nDecidiamo di intrufolarci nella fabbrica di [[Vorsch]] ([[United Vermentum Works]]) attraverso il nastro trasportatore della merce, usando un [[Reactor]] *Glacies* costruito da noi.\n\nAll'interno scopriamo:\n- Che producono [[Silverium]] raffinato fino al 91%, materiale che dovrebbe essere militare e illegale.\n- Turni notturni non autorizzati che non dovrebbero esistere.\n- L'ufficio di Vorsch, dove troviamo una lettera in cui capiamo che sospetta dei nostri dubbi su di lui e chiede a *\"Sua Eccellenza\"* aiuto per eliminarci.\n- Riferimenti a trasporti via acqua dal porto tramite la società di [[Daniel Boulden|Boulden]].\n\nMentre siamo lì sentiamo due guardie che portano l'operaia vista prima ([[Emily]]) in infermeria perché si sente male; secondo una delle guardie *\"ora servirà ad almeno una cosa\"*. Avanzando verso l'infermeria troviamo condizioni di lavoro terribili, con gas di scarico tossici nell'aria mentre le operaie continuano a lavorare.\n\nPrima di arrivare all'infermeria veniamo fermati da dei robot di Silverium ([[Lead & Chief]]), ma riusciamo ad abbatterli. Ne arriva un terzo, ma è controllato a distanza da [[Bentham]] che ci lascia passare.\n\nIn infermeria scopriamo che iniettano il Silverium nei corpi delle operaie morenti per poi rivenderlo illegalmente, trasportando direttamente i corpi sulle navi. Tramite un altro incubo vediamo questa stessa scena accadere ad [[Cinderella|Ashley]] e capiamo come stanno le cose. Salviamo Emily e la portiamo da [[Firtho]]. A quanto pare, riusciamo a vedere il passato degli altri tramite gli incubi.\n\n## 12 - Il Treno\nDecidiamo di andare al porto per investigare sulle casse e sulla merce trasportata dall'azienda di [[Vorsch]] durante i viaggi extra non registrati. Lì troviamo [[Cinderella|Ashley]], che ci inietta un sedativo per non farci rischiare la vita e se ne va. Prima di collassare riusciamo però a chiuderci dentro una cassa e a farci caricare sul treno.\n\nMentre siamo svenuti rivediamo [[Sorella o Fratello del Detective|nostro fratello/sorella]] in sogno, che ci aiuta a svegliarci. Ci riprendiamo durante il viaggio e incontriamo finalmente [[Grimm]]: stava seguendo le stesse tracce ma senza rendersi conto della gravità della situazione; comunque è vivo e si stava solo nascondendo.\n\nSul treno scopriamo che nelle casse stanno trasportando i corpi delle operaie pieni di [[Silverium]], oltre a grandi quantità di armamenti in Silverium. In qualche modo riusciamo a collegarci al [[Mind Palace]] di Ashley, dove risolviamo finalmente lo *[[The Stolen Silver Mystery|Stolen Silver Mystery]]*: l'enigma è praticamente una metafora della vita di Ashley e delle sue amiche:\n- Le monete d'argento (*Silver Coin*) rubate al ricco sono il Silverium.\n- Il ricco è Vorsch.\n- Le formiche che entrano nelle fessure della cassaforte, sciolgono le monete e le portano fuori divora­ndole sono le operaie con il Silverium ad alta purezza dentro i loro corpi. Vengono sfruttate per il furto e poi mandate a bruciare, perché dopo la combustione resta solo il Silverium puro al loro interno, resistente alle fiamme.\n\nLa destinazione del treno è quindi un [[Crematorium|crematorio]]. Decidiamo di fermarlo, eliminiamo gran parte del personale di Vorsch fino a raggiungerlo e gli spariamo a una gamba. Lui ci implora di proteggerlo da Ashley, che è lì per vendicarsi, promettendoci in cambio informazioni sull'assassinio della [[Queen Auguria|regina]] e di nostra sorella. Accettiamo e cerchiamo di fermare Ashley sparandole con un proiettile indebolito e sfiorandola.\n\n## 13 - Cinderella\n[[Cinderella|Ashley]] vive il nostro intervento per fermarla come un tradimento e manipola il [[Silverium]] per trasformarsi in colei che chiamiamo Cinderella. Nel processo fa esplodere il treno sopra il [[Crematorium|crematorio]] ed entriamo nel suo [[Mind Palace]], dove vediamo tutto il suo passato:\n- La morte della madre la costrinse a lavorare fin da giovane proprio nelle fabbriche di [[Vorsch]].\n- Lei e le sue colleghe operaie venivano abusate e costrette ai lavori forzati nell'ambiente tossico creato dall'esposizione al Silverium.\n- Vedendole indebolite, Vorsch creò un'infermeria con il dottor [[Dr Romme|Romme]], non per curarle ma per iniettare loro il Silverium.\n- Le operaie capirono che le stavano uccidendo e provarono a denunciare, senza essere ascoltate da nessuno.\n- Consegnarono tutte le prove a un detective privato, [[Evan King]], che però era stato comprato da Vorsch e le vendette.\n\n*(Da qui nasce la serie di tradimenti subiti da Cinderella, motivo per cui non si fida di nessuno e mente continuamente anche a noi.)*\n\n- Dopo la vendita delle informazioni da parte di Evan King, scapparono in un'altra fabbrica dove, ormai quasi morenti, tutte le sue amiche decisero di darsi fuoco così che i corpi carbonizzati non permettessero di riconoscerne i volti, salvando solo Ashley. Lei però rifiutò di restare sola e si gettò tra le fiamme: invece di morire carbonizzata, il Silverium dentro di lei le assorbì e sostituì parti del suo corpo, permettendole ora di controllarlo.\n\nScopriamo così anche perché la scarpetta non le entrava: l'[[Infezione da Silverium|infezione da metalli]] le fa gonfiare gli arti. Quando la scarpa non le andava era disperata perché pensava le restasse poco da vivere a causa dell'infezione, e decise di andarsene per compiere la sua vendetta il prima possibile. Quelle scarpe, inoltre, erano frutto del sacrificio delle sue colleghe: l'unico modo per distrarsi era fingere di prepararsi al ballo di un principe che le avrebbe portate via da quell'inferno, confezionando abiti e scarpe appositamente per quello.\n\n## 14 - I Puristi\n[[Cinderella|Ashley]], ancora furiosa per il tradimento, ci attacca, ma alla fine la abbracciamo e crolla dalla stanchezza.\n\nArriva allora l'assassino di nostra sorella e della regina: [[Paraffin]], uno dei capi dei [[Purists|Puristi]], mascherato da [[Vorsch]]. Ce ne accorgiamo subito perché il falso Vorsch non ha la ferita alla gamba che gli avevamo inflitto.\n\nScopriamo che i Puristi sono un gruppo immortale che trasforma gli umani tramite il [[Silverium]] e lo venera: solo chi ritengono meritevole riceve il dono di controllarlo. Tutti gli esperimenti e i marchi sulle operaie erano opera loro: le operaie erano cavie, e Ashley è l'unico esperimento riuscito.\n\nCombattiamo Paraffin e all'improvviso arriva [[Sorella o Fratello del Detective|nostra sorella/fratello]] a salvarci: è ancora viva, o quasi. Scopriremo poi che, su richiesta del protagonista, [[Firtho]] aveva eseguito un esperimento proibito per condividere parte della vita del protagonista con lei, tagliando molti anni di vita pur di farla tornare: ora sono come luce e ombra, due corpi e una sola mente, ma al protagonista restano solo circa 2 anni di vita (5 iniziali meno i 3 dell'assenza).\n\nRiusciamo a indebolire Paraffin e facciamo esplodere il [[Crematorium|crematorio]]. Sia Paraffin sia Cinderella risultano apparentemente immortali: secondo Firtho, Ashley non è più considerabile umana per la quantità interna di Silverium, che le garantisce un'altissima autoguarigione (ed è anche per questo — oltre al trauma con i medici e all'infezione — che rifiutava di farsi visitare negli ospedali).\n\nTerminato lo scontro ci risvegliamo da Firtho:\n- [[Grimm]] ha pubblicato un articolo sulla vicenda.\n- La [[UMI]], dato che l'azienda di Vorsch era una sua affiliata indipendente, perde reputazione e i coinvolti temono che Vorsch parli dopo l'arresto, spingendo per fargli ottenere la libertà vigilata.\n- [[Rex]] vuole arrestare Ashley per il presunto omicidio di Evan King, ma [[Lorin]] lo frena per darci tempo.\n\nAshley scopre che Vorsch è ancora vivo e che stanno per scagionarlo addossando tutta la colpa al dottore; va quindi in prigione e gli dà fuoco per vendicarsi. Dopo l'accaduto la portiamo via, ma ora è ricercata sia dai Puristi sia dal [[River Constabulary|Constabulary]] e decide di partire fuori da [[Silvernia]] per proseguire la sua crociata contro i Puristi in nome delle *\"formiche\"*. Al [[Detective]] dispiace moltissimo sapendo quanto abbia sofferto e prova a trattenerla, ma lei promette che tornerà, ci bacia e se ne va.\n\n## 15 - La Bella Addormentata\n[[Sorella o Fratello del Detective|Nostra sorella/fratello]] ci saluta e continua a operare nell'ombra come negli ultimi anni, aiutandoci attraverso il [[Mind Palace]] che ci collega. Sembra possedere un [[Reactor]] speciale rosso ricevuto da una fonte anonima che la aiuta a combattere, ma nessuno può sapere che è ancora viva perché l'esperimento di [[Firtho]] è proibito.\n\nCi ritroviamo davanti alla bara di nostra sorella/fratello e scopriamo di essere nel Mind Palace di [[Morgane]], la quale ci spiega che:\n- Ogni persona ha un proprio Mind Palace.\n- Il [[Detective]] ha il potere di connettersi al Mind Palace degli altri: quelli che vede non sono incubi, ma il vero passato delle persone con cui entra in contatto, anche se non riesce ancora a controllarlo.\n- Le bare nel Mind Palace di Morgane sono per i morti, ma il Detective le aveva già fatto preparare quella di loro due perché è ciò che gli dà la forza di andare avanti: quella morte è stata insieme una fine e un nuovo inizio, che lo ha spinto a indagare sui [[Purists|Puristi]] per scoprire la verità.\n\nNel Mind Palace di Morgane vediamo anche altre bare i cui nomi sono stati cancellati dal tempo, perché il tempo scorre anche lì dentro. È stata Morgane a insegnarci come funziona il Mind Palace e continua a guidarci. Prima di salutarci ci consiglia di visitare la [[Greenhouse]] (Serra) vicino al nostro ufficio, dove ha percepito qualcosa.\n\nArrivati alla Greenhouse incontriamo una versione adulta di noi stessi, a cui cade il libro in cui scrive le sue favole — lo stesso dell'inizio della storia. Ha sia gli occhi rossi sia il Reactor: potrebbe essere la persona che lo ha regalato a nostra sorella/fratello, oppure un indizio legato al fatto che sia morto anche lui (dato che anche i suoi occhi sono rossi).\n\nSubito dopo parte il titolo **[[The Sleeping Beauty Mystery|Sleeping Beauty]]**, annunciando la conclusione del caso [[Cinderella Case|Cinderella]] e anticipando che la prossima indagine riguarderà la Bella Addormentata. Alla Greenhouse incontriamo anche [[Bryony]], la fioraia dai capelli rosa che ci aveva dato dei fiori da regalare ad [[Cinderella|Ashley]] durante la storia: sembra sempre molto assonnata, e tornando lì di notte scopriamo che è sonnambula e continua a lavorare perfino mentre dorme.\n\n## Appunti 1.0\nSchema visivo originale creato con Excalidraw per la trama della Versione 1.0.\n\n![[Appunti 1.0.png]]",
+    "raw_it": "Riassunto completo diviso per capitoli della trama della Versione 1.0.\n\n## 01 - Detective Invitati al banchetto della regina\nLa storia inizia con qualcuno che inizia a scrivere una favola su un libro.\n\nSi festeggia la collaborazione tra la famiglia reale e la [[UMI]] perché il [[Silverium]] diventa di dominio pubblico tramite i [[Reactor]], resi disponibili a tutti e non più solo ai nobili.\n\n## 02 - Assassinio della regina\nA parte tentativi inutili e semplici fatti da nobili che lavorano per la [[Queen Auguria|Regina]], il [[Silverium]] viene usato per manomettere l'[[Evermore]] (il dirigibile creato dall'[[UMI]] per la cerimonia).\n\nMuore la regina e muore anche [[Sorella o Fratello del Detective|nostra sorella/fratello]], colpiti da un'entità che sembra fatta di Silverium con un proiettile recante un [[Marchio]] speciale.\n\n## 03 - 3 anni dopo torniamo a Silvernia\n[[Lorin]] ci parla del [[Cinderella Case|caso Ashen]] (corpi carbonizzati), sui quali troviamo lo stesso [[Marchio]] del proiettile dell'assassinio. Ci chiede di aiutarlo sul caso e ci propone di cercare un assistente: conosciamo [[Alf]] e [[Cinderella|Ashley]], mentre [[Red Rose]] si infiltra nel nostro ufficio mascherandosi da presunta assistente mandata da Lorin.\n\nSalutiamo la bara di [[Sorella o Fratello del Detective|nostra sorella/fratello]] e partiamo per [[Silvernia]]. La prima notte in cui collassiamo a letto entriamo in un incubo stranissimo, dove incontriamo il fantasma della sorella/fratello che ci aiuta a sfuggire da lì. Ogni volta che avremo incubi o sogni da lì in poi incontreremo quel fantasma, sempre per aiutarci.\n\nAlf diventa la nostra Maid, mentre Ashley sembra super intelligente e la accettiamo come assistente. Durante il colloquio con Ashley, [[Grimm]] fotografa l'avvenimento e ci avvisa che sta lavorando su un caso e che dovremmo scegliere lui come assistente.\n\n## 04 - Il caso di Ashley e Grimm\nDopo esserci organizzati con [[Cinderella|Ashley]], il giorno dopo lei arriva in ritardo e ci presenta un caso irrisolto: a un nobile è stato rubato il contenuto di una cassaforte, ma la chiave l'aveva solo lui e il [[River Constabulary|Constabulary]] non ha trovato risposte.\n\nNel corso dell'analisi del caso ci viene comunicata la morte di [[Grimm]] in un vicolo, dove avrebbe preso fuoco. Troviamo un testimone che dice di averlo visto bruciare e raccogliamo diverse prove (tra cui un liquido ignifugo) e un corpo carbonizzato.\n\nInvestighiamo e grazie a [[Firtho]] scopriamo che il cadavere non può essere quello di Grimm, ma appartiene a un trentenne che aveva subito un'operazione al braccio sinistro; inoltre vengono trovati resti del liquido ignifugo sia sulla scarpa sia sul corpo. Questo ci porta a dedurre che sia stato tutto preparato per fargli fingere la propria morte. Aveva una complice, che nella fuga ha perso una scarpetta con i tacchi.\n\nGrimm fa sapere a [[Pixy]] (la ragazzina che salviamo appena torniamo a [[Silvernia]]) di aver nascosto le prove chiave del caso nel posto più sicuro di tutti: il nostro ufficio. Qui troviamo il suo diario degli appunti e scopriamo che stava lavorando al nostro stesso caso, ma chiamandolo con un nome diverso: [[Cinderella Case|Cinderella]].\n\nUn membro di una gang ci osserva; lo inseguiamo per interrogarlo e ci rivela che una donna nobile lo aveva picchiato, perdendo però una sua scarpetta con i tacchi. Nel frattempo arriva [[Rex]], che prende il corpo carbonizzato e le prove e li porta al Constabulary. Ci infiltriamo grazie a [[Lorin]] per riprenderci il materiale: Rex ci scopre, ma [[Red Rose]] libera dei [[Werewolf]] per distrarlo e permetterci di scappare.\n\n## 05 - Royal Bank\nIn una delle foto del diario di [[Grimm]] compariva un uomo nobile. [[Alf]] riconosce dove è stata scattata la foto (alla [[Royal Bank]]) e andiamo a investigare.\n\nSi scopre che si tratta di un banchiere, [[Daniel Boulden]], che sta approfittando dei nobili che hanno perso soldi negli investimenti per l'[[Evermore|dirigibile]] del banchetto della regina, promettendo ritorni assicurati su investimenti all'estero mentre fa contrabbando di [[Silverium]]. Sembra inoltre avere connessioni con la [[United Vermentum Works]] (fabbrica associata all'[[UMI]]), dato che lo vediamo stringere accordi con il loro capo, Mr. [[Vorsch]], prima di incontrarlo.\n\nIl banchiere aveva pianificato di inscenare un furto ai propri danni sfruttando il nome di un famoso ladro (*[[The Rogue]]*) e la forza militare delle maid a 3 cifre del [[MISS]] (qui scopriamo l'esistenza di una maid a 4 cifre e che le cifre indicano il numero di recensioni/lavori svolti dalle maid, tutte armate di [[Reactor]]).\n\nLo fermiamo e lo facciamo arrestare da [[Rex]]: avendo rifiutato il tentativo di corruzione del banchiere, entriamo nelle grazie di Rex.\n\n## 06 - Post Royal Bank\nIntanto [[Lorin]] era incaricato di indagare sulla scarpetta trovata dopo lo scontro con il nobile e anche su un altro uomo presente tra le foto di [[Grimm]], che si scopre essere un [[Detective]] di nome [[Evan King]], diventato famoso nei 3 anni in cui eravamo spariti e poi scomparso a sua volta (il suo nome compariva nella lista delle persone scomparse al [[River Constabulary|Constabulary]]). Lorin riesce però a risalire al negozio che ha realizzato quelle scarpe coi tacchi su misura.\n\nNel frattempo portiamo [[Cinderella|Ashley]] a comprarsi un abito nuovo (dato che durante l'episodio della banca aveva ricevuto rifiuti per la sua povertà e la provenienza da [[Gravelkin]]) e le facciamo passare una serata tranquilla, anche in vista dell'evento straordinario in cui il [[Silverium]] si raccoglie una volta all'anno.\n\nDurante quell'evento il Detective collassa e sogna l'incubo di una persona trascinata via con la forza; ci risvegliamo poi nella clinica di [[Firtho]], dove ci ha portati Ashley.\n\n## 07 - La Ricerca di Firtho\nA [[Firtho]] avevamo chiesto di indagare sulla terza persona delle foto e ci rivela che si tratta del [[Dr Romme|dottor Romme]], un medico che fa visite soprattutto alla gente dei quartieri poveri ed era scomparso da un po'.\n\nPrima di andarcene, Firtho ci fa capire due cose: che avremmo dovuto scegliere lei come assistente e che non si fida di [[Cinderella|Ashley]], poiché quest'ultima non vuole farle vedere le sue cicatrici e non si sa nulla del suo passato.\n\nAndiamo a trovare il dottore al suo ospedale, ma appena vede Ashley scappa immediatamente dicendo che è lei la donna coi tacchi che sta per eliminarli tutti. Lo inseguiamo e, proprio mentre scopriamo che anche lui ha legami con la [[United Vermentum Works]], Ashley ci raggiunge; Romme va nel panico, degli assassini lo fanno fuori e noi scappiamo. Chiediamo ad Ashley di chiamare il [[River Constabulary|Constabulary]], ma al loro posto arriva [[Red Rose]], che ci salva e ci invita a fare coppia con lei d'ora in avanti.\n\n## 08 - Ashley è SUS\nDalle indagini sui negozi di scarpe, [[Lorin]] scopre che ad acquistare quelle scarpe era stata una persona dai capelli blu e nota tantissimi elementi che rendono [[Cinderella|Ashley]] estremamente sospetta: la sua paura per gli ospedali, il ritardo al momento della finta morte di [[Grimm]], il contatto con [[Red Rose]] e il negozio di scarpe stesso. Lorin minaccia quindi di arrestarla.\n\nDecidiamo allora di farle provare la scarpetta trovata, per capire se sia davvero lei la complice di Grimm e la probabile assassina del corpo carbonizzato usato da Grimm come sostituto. La scarpa però non le entra; ciò nonostante Ashley sembra perdere fiducia in noi per aver dubitato di lei e ci lascia come assistente, confermandoci però che sta custodendo molti segreti che non può rivelarci per il nostro bene.\n\n## 09 - Red Rose\nAccettiamo l'invito di [[Red Rose]] e andiamo alla [[Midsummer Night's Ballroom]]. Dopo un ballo insieme ci rivela la verità: incontrò [[Cinderella|Ashley]] subito dopo che questa aveva eliminato qualcuno a [[Bridgehead]] ed era sporca di sangue e ridotta male.\n\nLì Red Rose la salvò da alcuni gangster e avrebbe voluto farla entrare in [[House Flora]], che tra le famiglie nobili è famosa per avere nobili assassine. Ashley però le chiese invece di eliminare qualcuno per conto suo e Red Rose accettò solo dietro pagamento.\n\nNon avendo abbastanza soldi per pagare l'omicidio di un pezzo grosso dell'[[UMI]] (presumibilmente [[Vorsch]]), Ashley paga di tanto in tanto Red Rose per salvare il [[Detective]]: ogni volta che Red Rose è intervenuta, lo ha fatto perché pagata da Ashley per aiutarci.\n\nRicordiamo comunque che a Bridgehead si trova anche il rifugio di cui parlava il [[Dr Romme]] e andiamo lì a indagare su cosa stia succedendo.\n\n## 10 - Evan King\nTroviamo il rifugio di [[Evan King]] a [[Bridgehead]], dove notiamo macchie di sangue e una lavagna per la raccolta delle prove investigative. Scopriamo che stava facendo sparire le prove relative ad alcune operaie fuggite da una fabbrica: 7 risultano morte e 1 si crede sia carbonizzata. Troviamo inoltre un assegno emesso dalla [[Royal Bank]] da parte di [[Vorsch]].\n\nDopo aver dedotto che Evan King è stato ucciso (in modo non premeditato) durante la visita di qualcuno usando il suo stesso coltello, arriva proprio Vorsch al rifugio con due guardie della sua fabbrica. Vorsch ci mente praticamente su tutto, così lo convinciamo a farci visitare lo stabilimento per chiarire e smentire le voci negative sul suo conto.\n\nAlla fabbrica iniziano subito i controlli di sicurezza, che non lasciano passare oggetti in [[Silverium]]. Sentiamo voci secondo cui del Silverium sarebbe stato rubato dallo stabilimento, ma loro negano viste le misure di sicurezza. Lì incontriamo [[Bentham]], mandato dall'[[UMI]] proprio per indagare sulla vicenda.\n\nUna volta entrati troviamo una sola operaia rimasta, che lavorava lì da almeno 6 mesi, ferita a un braccio e spaventata anche solo a parlare; sul polso aveva il [[Marchio]] del proiettile, ma coperto. Da lì è chiaro che Vorsch stia nascondendo qualcosa, e ci manda via.\n\n## 11 - La Fabbrica di Vorsch (United Vermentum Works)\nDecidiamo di intrufolarci nella fabbrica di [[Vorsch]] ([[United Vermentum Works]]) attraverso il nastro trasportatore della merce, usando un [[Reactor]] *Glacies* costruito da noi.\n\nAll'interno scopriamo:\n- Che producono [[Silverium]] raffinato fino al 91%, materiale che dovrebbe essere militare e illegale.\n- Turni notturni non autorizzati che non dovrebbero esistere.\n- L'ufficio di Vorsch, dove troviamo una lettera in cui capiamo che sospetta dei nostri dubbi su di lui e chiede a *\"Sua Eccellenza\"* aiuto per eliminarci.\n- Riferimenti a trasporti via acqua dal porto tramite la società di [[Daniel Boulden|Boulden]].\n\nMentre siamo lì sentiamo due guardie che portano l'operaia vista prima ([[Emily]]) in infermeria perché si sente male; secondo una delle guardie *\"ora servirà ad almeno una cosa\"*. Avanzando verso l'infermeria troviamo condizioni di lavoro terribili, con gas di scarico tossici nell'aria mentre le operaie continuano a lavorare.\n\nPrima di arrivare all'infermeria veniamo fermati da dei robot di Silverium ([[Lead & Chief]]), ma riusciamo ad abbatterli. Ne arriva un terzo, ma è controllato a distanza da [[Bentham]] che ci lascia passare.\n\nIn infermeria scopriamo che iniettano il Silverium nei corpi delle operaie morenti per poi rivenderlo illegalmente, trasportando direttamente i corpi sulle navi. Tramite un altro incubo vediamo questa stessa scena accadere ad [[Cinderella|Ashley]] e capiamo come stanno le cose. Salviamo Emily e la portiamo da [[Firtho]]. A quanto pare, riusciamo a vedere il passato degli altri tramite gli incubi.\n\n## 12 - Il Treno\nDecidiamo di andare al porto per investigare sulle casse e sulla merce trasportata dall'azienda di [[Vorsch]] durante i viaggi extra non registrati. Lì troviamo [[Cinderella|Ashley]], che ci inietta un sedativo per non farci rischiare la vita e se ne va. Prima di collassare riusciamo però a chiuderci dentro una cassa e a farci caricare sul treno.\n\nMentre siamo svenuti rivediamo [[Sorella o Fratello del Detective|nostro fratello/sorella]] in sogno, che ci aiuta a svegliarci. Ci riprendiamo durante il viaggio e incontriamo finalmente [[Grimm]]: stava seguendo le stesse tracce ma senza rendersi conto della gravità della situazione; comunque è vivo e si stava solo nascondendo.\n\nSul treno scopriamo che nelle casse stanno trasportando i corpi delle operaie pieni di [[Silverium]], oltre a grandi quantità di armamenti in Silverium. In qualche modo riusciamo a collegarci al [[Mind Palace]] di Ashley, dove risolviamo finalmente lo *[[The Stolen Silver Mystery|Stolen Silver Mystery]]*: l'enigma è praticamente una metafora della vita di Ashley e delle sue amiche:\n- Le monete d'argento (*Silver Coin*) rubate al ricco sono il Silverium.\n- Il ricco è Vorsch.\n- Le formiche che entrano nelle fessure della cassaforte, sciolgono le monete e le portano fuori divora­ndole sono le operaie con il Silverium ad alta purezza dentro i loro corpi. Vengono sfruttate per il furto e poi mandate a bruciare, perché dopo la combustione resta solo il Silverium puro al loro interno, resistente alle fiamme.\n\nLa destinazione del treno è quindi un [[Crematorium|crematorio]]. Decidiamo di fermarlo, eliminiamo gran parte del personale di Vorsch fino a raggiungerlo e gli spariamo a una gamba. Lui ci implora di proteggerlo da Ashley, che è lì per vendicarsi, promettendoci in cambio informazioni sull'assassinio della [[Queen Auguria|regina]] e di nostra sorella. Accettiamo e cerchiamo di fermare Ashley sparandole con un proiettile indebolito e sfiorandola.\n\n## 13 - Cinderella\n[[Cinderella|Ashley]] vive il nostro intervento per fermarla come un tradimento e manipola il [[Silverium]] per trasformarsi in colei che chiamiamo Cinderella. Nel processo fa esplodere il treno sopra il [[Crematorium|crematorio]] ed entriamo nel suo [[Mind Palace]], dove vediamo tutto il suo passato:\n- La morte della madre la costrinse a lavorare fin da giovane proprio nelle fabbriche di [[Vorsch]].\n- Lei e le sue colleghe operaie venivano abusate e costrette ai lavori forzati nell'ambiente tossico creato dall'esposizione al Silverium.\n- Vedendole indebolite, Vorsch creò un'infermeria con il dottor [[Dr Romme|Romme]], non per curarle ma per iniettare loro il Silverium.\n- Le operaie capirono che le stavano uccidendo e provarono a denunciare, senza essere ascoltate da nessuno.\n- Consegnarono tutte le prove a un detective privato, [[Evan King]], che però era stato comprato da Vorsch e le vendette.\n\n*(Da qui nasce la serie di tradimenti subiti da Cinderella, motivo per cui non si fida di nessuno e mente continuamente anche a noi.)*\n\n- Dopo la vendita delle informazioni da parte di Evan King, scapparono in un'altra fabbrica dove, ormai quasi morenti, tutte le sue amiche decisero di darsi fuoco così che i corpi carbonizzati non permettessero di riconoscerne i volti, salvando solo Ashley. Lei però rifiutò di restare sola e si gettò tra le fiamme: invece di morire carbonizzata, il Silverium dentro di lei le assorbì e sostituì parti del suo corpo, permettendole ora di controllarlo.\n\nScopriamo così anche perché la scarpetta non le entrava: l'[[Infezione da Silverium|infezione da metalli]] le fa gonfiare gli arti. Quando la scarpa non le andava era disperata perché pensava le restasse poco da vivere a causa dell'infezione, e decise di andarsene per compiere la sua vendetta il prima possibile. Quelle scarpe, inoltre, erano frutto del sacrificio delle sue colleghe: l'unico modo per distrarsi era fingere di prepararsi al ballo di un principe che le avrebbe portate via da quell'inferno, confezionando abiti e scarpe appositamente per quello.\n\n## 14 - I Puristi\n[[Cinderella|Ashley]], ancora furiosa per il tradimento, ci attacca, ma alla fine la abbracciamo e crolla dalla stanchezza.\n\nArriva allora l'assassino di nostra sorella e della regina: [[Paraffin]], uno dei capi dei [[Purists|Puristi]], mascherato da [[Vorsch]]. Ce ne accorgiamo subito perché il falso Vorsch non ha la ferita alla gamba che gli avevamo inflitto.\n\nScopriamo che i Puristi sono un gruppo immortale che trasforma gli umani tramite il [[Silverium]] e lo venera: solo chi ritengono meritevole riceve il dono di controllarlo. Tutti gli esperimenti e i marchi sulle operaie erano opera loro: le operaie erano cavie, e Ashley è l'unico esperimento riuscito.\n\nCombattiamo Paraffin e all'improvviso arriva [[Sorella o Fratello del Detective|nostra sorella/fratello]] a salvarci: è ancora viva, o quasi. Scopriremo poi che, su richiesta del protagonista, [[Firtho]] aveva eseguito un esperimento proibito per condividere parte della vita del protagonista con lei, tagliando molti anni di vita pur di farla tornare: ora sono come luce e ombra, due corpi e una sola mente, ma al protagonista restano solo circa 2 anni di vita (5 iniziali meno i 3 dell'assenza).\n\nRiusciamo a indebolire Paraffin e facciamo esplodere il [[Crematorium|crematorio]]. Sia Paraffin sia Cinderella risultano apparentemente immortali: secondo Firtho, Ashley non è più considerabile umana per la quantità interna di Silverium, che le garantisce un'altissima autoguarigione (ed è anche per questo — oltre al trauma con i medici e all'infezione — che rifiutava di farsi visitare negli ospedali).\n\nTerminato lo scontro ci risvegliamo da Firtho:\n- [[Grimm]] ha pubblicato un articolo sulla vicenda.\n- La [[UMI]], dato che l'azienda di Vorsch era una sua affiliata indipendente, perde reputazione e i coinvolti temono che Vorsch parli dopo l'arresto, spingendo per fargli ottenere la libertà vigilata.\n- [[Rex]] vuole arrestare Ashley per il presunto omicidio di Evan King, ma [[Lorin]] lo frena per darci tempo.\n\nAshley scopre che Vorsch è ancora vivo e che stanno per scagionarlo addossando tutta la colpa al dottore; va quindi in prigione e gli dà fuoco per vendicarsi. Dopo l'accaduto la portiamo via, ma ora è ricercata sia dai Puristi sia dal [[River Constabulary|Constabulary]] e decide di partire fuori da [[Silvernia]] per proseguire la sua crociata contro i Puristi in nome delle *\"formiche\"*. Al [[Detective]] dispiace moltissimo sapendo quanto abbia sofferto e prova a trattenerla, ma lei promette che tornerà, ci bacia e se ne va.\n\n## 15 - La Bella Addormentata\n[[Sorella o Fratello del Detective|Nostra sorella/fratello]] ci saluta e continua a operare nell'ombra come negli ultimi anni, aiutandoci attraverso il [[Mind Palace]] che ci collega. Sembra possedere un [[Reactor]] speciale rosso ricevuto da una fonte anonima che la aiuta a combattere, ma nessuno può sapere che è ancora viva perché l'esperimento di [[Firtho]] è proibito.\n\nCi ritroviamo davanti alla bara di nostra sorella/fratello e scopriamo di essere nel Mind Palace di [[Morgane]], la quale ci spiega che:\n- Ogni persona ha un proprio Mind Palace.\n- Il [[Detective]] ha il potere di connettersi al Mind Palace degli altri: quelli che vede non sono incubi, ma il vero passato delle persone con cui entra in contatto, anche se non riesce ancora a controllarlo.\n- Le bare nel Mind Palace di Morgane sono per i morti, ma il Detective le aveva già fatto preparare quella di loro due perché è ciò che gli dà la forza di andare avanti: quella morte è stata insieme una fine e un nuovo inizio, che lo ha spinto a indagare sui [[Purists|Puristi]] per scoprire la verità.\n\nNel Mind Palace di Morgane vediamo anche altre bare i cui nomi sono stati cancellati dal tempo, perché il tempo scorre anche lì dentro. È stata Morgane a insegnarci come funziona il Mind Palace e continua a guidarci. Prima di salutarci ci consiglia di visitare la [[Greenhouse]] (Serra) vicino al nostro ufficio, dove ha percepito qualcosa.\n\nArrivati alla Greenhouse incontriamo una versione adulta di noi stessi, a cui cade il libro in cui scrive le sue favole — lo stesso dell'inizio della storia. Ha sia gli occhi rossi sia il Reactor: potrebbe essere la persona che lo ha regalato a nostra sorella/fratello, oppure un indizio legato al fatto che sia morto anche lui (dato che anche i suoi occhi sono rossi), leggiamo il nome [[Andersen]].\n\nSubito dopo parte il titolo **[[The Sleeping Beauty Mystery|Sleeping Beauty]]**, annunciando la conclusione del caso [[Cinderella Case|Cinderella]] e anticipando che la prossima indagine riguarderà la Bella Addormentata. Alla Greenhouse incontriamo anche [[Bryony]], la fioraia dai capelli rosa che ci aveva dato dei fiori da regalare ad [[Cinderella|Ashley]] durante la storia: sembra sempre molto assonnata, e tornando lì di notte scopriamo che è sonnambula e continua a lavorare perfino mentre dorme.\n\n## Appunti 1.0\nSchema visivo originale creato con Excalidraw per la trama della Versione 1.0.\n\n![[Appunti 1.0.png]]",
     "tags": [
       "umi",
       "silverium",
@@ -3066,8 +3206,8 @@ const DEFAULT_STORIES = [
       "sleepingbeauty"
     ],
     "links": [],
-    "date": "2026-12-20",
-    "changed_at": "2026-12-20",
+    "date": "2026-12-21",
+    "changed_at": "2026-12-21",
     "source_file": "Storia/Patch 1.0"
   },
   {

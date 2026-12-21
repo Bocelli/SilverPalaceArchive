@@ -1,61 +1,54 @@
 {
-  "version": "spvault_sync_b1d24a903948",
-  "generated_at": "2026-12-21T02:01:29.697Z",
-  "count": 12,
+  "version": "spvault_sync_d7a27cd7bced",
+  "generated_at": "2026-12-21T02:42:13.195Z",
+  "count": 11,
   "items": [
     {
       "type": "nota-vuota",
-      "title": "Cassina: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Cassina.md",
-      "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
-      "preview": ""
-    },
-    {
-      "type": "nota-vuota",
       "title": "Daniel Boulden: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Daniel Boulden.md",
+      "location": "vault/content/NPC & Menzionati/Comparse/Daniel Boulden.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Dr Romme: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Dr Romme.md",
+      "location": "vault/content/NPC & Menzionati/Comparse/Dr Romme.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Evan King: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Evan King.md",
+      "location": "vault/content/NPC & Menzionati/Comparse/Evan King.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Goods Guardian: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Goods Guardian.md",
+      "location": "vault/content/NPC & Menzionati/Creazioni UMI/Goods Guardian.md",
+      "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
+      "preview": ""
+    },
+    {
+      "type": "nota-vuota",
+      "title": "Cassina: nota senza prosa",
+      "location": "vault/content/NPC & Menzionati/Maid ed Assistenti/Cassina.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Paraffin: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Paraffin.md",
-      "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
-      "preview": ""
-    },
-    {
-      "type": "nota-vuota",
-      "title": "Silverfist: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Silverfist.md",
+      "location": "vault/content/NPC & Menzionati/Nemici/Paraffin.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },
     {
       "type": "nota-vuota",
       "title": "Vorsch: nota senza prosa",
-      "location": "vault/content/NPC & Menzionati/Vorsch.md",
+      "location": "vault/content/NPC & Menzionati/Nemici/Vorsch.md",
       "why": "La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.",
       "preview": ""
     },

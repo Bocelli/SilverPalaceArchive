@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (365 file in 35 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (395 file in 41 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -118,7 +118,7 @@ Raccolta organizzata dei file multimediali presenti nel database (365 file in 35
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Concetti/Collective Nightmares/Reliving The Past</span><span class="sp-media-count">18 file</span></summary>
+  <summary><span class="sp-media-folder-name">Concetti/Collective Nightmares/Reliving The Past</span><span class="sp-media-count">19 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797805529613.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797805529613.webp" alt="Reliving The Past-1797805529613.webp" loading="lazy" /></div>
@@ -192,6 +192,10 @@ Raccolta organizzata dei file multimediali presenti nel database (365 file in 35
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797808622118.webp" alt="Reliving The Past-1797808622118.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Reliving The Past-1797808622118.webp">Reliving The Past-1797808622118.webp</div>
     </a>
+    <a href="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797818761550.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/collective-nightmares/reliving-the-past/reliving-the-past-1797818761550.webp" alt="Reliving The Past-1797818761550.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Reliving The Past-1797818761550.webp">Reliving The Past-1797818761550.webp</div>
+    </a>
   </div>
 </details>
 <details class="sp-media-group">
@@ -258,6 +262,60 @@ Raccolta organizzata dei file multimediali presenti nel database (365 file in 35
     <a href="/_multimedia/concetti/politica-di-auguria/queen-feliana-1797326271436.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/politica-di-auguria/queen-feliana-1797326271436.webp" alt="Queen Feliana-1797326271436.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Queen Feliana-1797326271436.webp">Queen Feliana-1797326271436.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Concetti/Spinotrodes</span><span class="sp-media-count">6 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1797816827319.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1797816827319.webp" alt="Spinotrodes-1797816827319.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spinotrodes-1797816827319.webp">Spinotrodes-1797816827319.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1797816892806.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1797816892806.webp" alt="Spinotrodes-1797816892806.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spinotrodes-1797816892806.webp">Spinotrodes-1797816892806.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1797816940513.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1797816940513.webp" alt="Spinotrodes-1797816940513.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spinotrodes-1797816940513.webp">Spinotrodes-1797816940513.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1797816990606.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1797816990606.webp" alt="Spinotrodes-1797816990606.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spinotrodes-1797816990606.webp">Spinotrodes-1797816990606.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1797817158141.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1797817158141.webp" alt="Spinotrodes-1797817158141.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spinotrodes-1797817158141.webp">Spinotrodes-1797817158141.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1797817273824.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1797817273824.webp" alt="Spinotrodes-1797817273824.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spinotrodes-1797817273824.webp">Spinotrodes-1797817273824.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Concetti/The Orders Light</span><span class="sp-media-count">5 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/concetti/the-orders-light/the-order's-light-1797818013867.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/the-orders-light/the-order's-light-1797818013867.webp" alt="The Order&#x27;s Light-1797818013867.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Order&#x27;s Light-1797818013867.webp">The Order&#x27;s Light-1797818013867.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/the-orders-light/the-order's-light-1797818214111.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/the-orders-light/the-order's-light-1797818214111.webp" alt="The Order&#x27;s Light-1797818214111.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Order&#x27;s Light-1797818214111.webp">The Order&#x27;s Light-1797818214111.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/the-orders-light/the-order's-light-1797818403596.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/the-orders-light/the-order's-light-1797818403596.webp" alt="The Order&#x27;s Light-1797818403596.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Order&#x27;s Light-1797818403596.webp">The Order&#x27;s Light-1797818403596.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/the-orders-light/the-order's-light-1797818594521.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/the-orders-light/the-order's-light-1797818594521.webp" alt="The Order&#x27;s Light-1797818594521.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Order&#x27;s Light-1797818594521.webp">The Order&#x27;s Light-1797818594521.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/the-orders-light/the-order's-light-1797818603712.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/the-orders-light/the-order's-light-1797818603712.webp" alt="The Order&#x27;s Light-1797818603712.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Order&#x27;s Light-1797818603712.webp">The Order&#x27;s Light-1797818603712.webp</div>
     </a>
   </div>
 </details>
@@ -393,6 +451,64 @@ Raccolta organizzata dei file multimediali presenti nel database (365 file in 35
     <a href="/_multimedia/mappe/high-peers/high-peers-live-9.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/high-peers-live-9.webp" alt="High Peers live 9.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="High Peers live 9.webp">High Peers live 9.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Underground Hideout</span><span class="sp-media-count">7 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817435746.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817435746.webp" alt="Secret Underground Hideout-1797817435746.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Underground Hideout-1797817435746.webp">Secret Underground Hideout-1797817435746.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817439457.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817439457.webp" alt="Secret Underground Hideout-1797817439457.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Underground Hideout-1797817439457.webp">Secret Underground Hideout-1797817439457.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817517775.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817517775.webp" alt="Secret Underground Hideout-1797817517775.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Underground Hideout-1797817517775.webp">Secret Underground Hideout-1797817517775.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817521469.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817521469.webp" alt="Secret Underground Hideout-1797817521469.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Underground Hideout-1797817521469.webp">Secret Underground Hideout-1797817521469.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817662248.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817662248.webp" alt="Secret Underground Hideout-1797817662248.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Underground Hideout-1797817662248.webp">Secret Underground Hideout-1797817662248.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817670513.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817670513.webp" alt="Secret Underground Hideout-1797817670513.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Underground Hideout-1797817670513.webp">Secret Underground Hideout-1797817670513.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817682169.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/underground-hideout/secret-underground-hideout-1797817682169.webp" alt="Secret Underground Hideout-1797817682169.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Secret Underground Hideout-1797817682169.webp">Secret Underground Hideout-1797817682169.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/Hilbert Hotel</span><span class="sp-media-count">5 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816453332.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816453332.webp" alt="Hilbert&#x27;s Hotel-1797816453332.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Hilbert&#x27;s Hotel-1797816453332.webp">Hilbert&#x27;s Hotel-1797816453332.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816466404.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816466404.webp" alt="Hilbert&#x27;s Hotel-1797816466404.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Hilbert&#x27;s Hotel-1797816466404.webp">Hilbert&#x27;s Hotel-1797816466404.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816518905.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816518905.webp" alt="Hilbert&#x27;s Hotel-1797816518905.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Hilbert&#x27;s Hotel-1797816518905.webp">Hilbert&#x27;s Hotel-1797816518905.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816566443.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816566443.webp" alt="Hilbert&#x27;s Hotel-1797816566443.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Hilbert&#x27;s Hotel-1797816566443.webp">Hilbert&#x27;s Hotel-1797816566443.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816617762.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/hilbert-hotel/hilbert's-hotel-1797816617762.webp" alt="Hilbert&#x27;s Hotel-1797816617762.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Hilbert&#x27;s Hotel-1797816617762.webp">Hilbert&#x27;s Hotel-1797816617762.webp</div>
     </a>
   </div>
 </details>
@@ -618,23 +734,57 @@ Raccolta organizzata dei file multimediali presenti nel database (365 file in 35
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Personaggi/NPC</span><span class="sp-media-count">4 file</span></summary>
+  <summary><span class="sp-media-folder-name">Personaggi/NPC/Protagonisti</span><span class="sp-media-count">3 file</span></summary>
   <div class="sp-media-grid">
-    <a href="/_multimedia/personaggi/npc/queen's-herald-1797648501094.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queen's-herald-1797648501094.webp" alt="Queen&#x27;s Herald-1797648501094.webp" loading="lazy" /></div>
+    <a href="/_multimedia/personaggi/npc/protagonisti/andersen-1797819045045.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/protagonisti/andersen-1797819045045.webp" alt="Andersen-1797819045045.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Andersen-1797819045045.webp">Andersen-1797819045045.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/protagonisti/andersen-1797819059885.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/protagonisti/andersen-1797819059885.webp" alt="Andersen-1797819059885.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Andersen-1797819059885.webp">Andersen-1797819059885.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/protagonisti/andersen-1797819190287.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/protagonisti/andersen-1797819190287.webp" alt="Andersen-1797819190287.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Andersen-1797819190287.webp">Andersen-1797819190287.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/NPC/Queens</span><span class="sp-media-count">4 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/npc/queens/queen's-herald-1797648501094.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queens/queen's-herald-1797648501094.webp" alt="Queen&#x27;s Herald-1797648501094.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Queen&#x27;s Herald-1797648501094.webp">Queen&#x27;s Herald-1797648501094.webp</div>
     </a>
-    <a href="/_multimedia/personaggi/npc/queen's-herald-1797648506501.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queen's-herald-1797648506501.webp" alt="Queen&#x27;s Herald-1797648506501.webp" loading="lazy" /></div>
+    <a href="/_multimedia/personaggi/npc/queens/queen's-herald-1797648506501.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queens/queen's-herald-1797648506501.webp" alt="Queen&#x27;s Herald-1797648506501.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Queen&#x27;s Herald-1797648506501.webp">Queen&#x27;s Herald-1797648506501.webp</div>
     </a>
-    <a href="/_multimedia/personaggi/npc/queen's-herald-1797648526639.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queen's-herald-1797648526639.webp" alt="Queen&#x27;s Herald-1797648526639.webp" loading="lazy" /></div>
+    <a href="/_multimedia/personaggi/npc/queens/queen's-herald-1797648526639.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queens/queen's-herald-1797648526639.webp" alt="Queen&#x27;s Herald-1797648526639.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Queen&#x27;s Herald-1797648526639.webp">Queen&#x27;s Herald-1797648526639.webp</div>
     </a>
-    <a href="/_multimedia/personaggi/npc/queen's-herald-1797648533044.webp" class="sp-media-card" data-no-popover="true">
-      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queen's-herald-1797648533044.webp" alt="Queen&#x27;s Herald-1797648533044.webp" loading="lazy" /></div>
+    <a href="/_multimedia/personaggi/npc/queens/queen's-herald-1797648533044.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/queens/queen's-herald-1797648533044.webp" alt="Queen&#x27;s Herald-1797648533044.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Queen&#x27;s Herald-1797648533044.webp">Queen&#x27;s Herald-1797648533044.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/NPC/Silverfist</span><span class="sp-media-count">3 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/npc/silverfist/silverfist-1797817065434.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/silverfist/silverfist-1797817065434.webp" alt="Silverfist-1797817065434.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Silverfist-1797817065434.webp">Silverfist-1797817065434.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/silverfist/silverfist-1797817404331.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/silverfist/silverfist-1797817404331.webp" alt="Silverfist-1797817404331.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Silverfist-1797817404331.webp">Silverfist-1797817404331.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/npc/silverfist/silverfist-1797817776451.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/silverfist/silverfist-1797817776451.webp" alt="Silverfist-1797817776451.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Silverfist-1797817776451.webp">Silverfist-1797817776451.webp</div>
     </a>
   </div>
 </details>
