@@ -231,6 +231,9 @@ const TRAILING_SECTION = /(?:^|\n)(?:#{1,6}\s*)?(?:Post|Video|Immagin[ie].*|Medi
 // Il confine fra la parte inglese e quella italiana del vault: definito una volta sola,
 // lo usano sia la prosa (splitBilingual) sia l'estrazione delle note.
 const TRADUZIONE_SPLIT = /(?:^|\n)(?:#{1,6}\s*)?Traduzion[ie](?:\s+Italian[ae])?\s*(?:\n|$)/i;
+// Callout Obsidian con l'etichetta Traduzione (`>[!quote]- Traduzione`): a volte il
+// vault mette la traduzione italiana in un callout invece che sotto `###### Traduzione`.
+const CALLOUT_TRADUZIONE = /^[ \t]*>[ \t]*\[![^\]\n]+\][+-]?[ \t]*Traduzion[ie](?:\s+Italian[ae])?[ \t]*$/gim;
 
 function cleanObsidianProse(text) {
   if (!text) return '';
@@ -240,8 +243,14 @@ function cleanObsidianProse(text) {
   t = t.replace(/!\[.*?\]\(.*?\)/g, '');
   t = t.replace(/!\[\[.*?\]\]/g, '');
   t = t.replace(/\[\[(?:[^|\]]*\|)?([^\]]+)\]\]/g, '$1');
+  // Il template del vault apre con "#### Informazioni": etichetta di sezione, non prosa.
+  t = t.replace(/^#{1,6}[ \t]*Informazioni[ \t]*$/gim, '');
   t = t.replace(/^#{1,6}\s+/gm, '');
   t = t.replace(/^#+\s*$/gm, '');
+  // Callout e citazioni Obsidian (`> [!quote]- Traduzione`): l'intestazione sparisce,
+  // il `>` davanti alle righe e' sintassi di citazione e non si mostra.
+  t = t.replace(/^[ \t]*(?:>[ \t]*)+\[![^\]\n]+\][+-]?[^\n]*$/gm, '');
+  t = t.replace(/^(?:[ \t]*>[ \t]?)+/gm, '');
   t = t.replace(/==(.*?)==/g, '$1');
   t = t.replace(/\*\*(.*?)\*\*/g, '$1');
   t = t.replace(/\*(.*?)\*/g, '$1');
@@ -255,9 +264,17 @@ function cleanObsidianProse(text) {
 function bilingualSegments(raw) {
   if (!raw) return { en: '', it: '' };
   const split = raw.match(TRADUZIONE_SPLIT);
-  return split
-    ? { en: raw.slice(0, split.index), it: raw.slice(split.index + split[0].length) }
-    : { en: raw, it: '' };
+  if (split) return { en: raw.slice(0, split.index), it: raw.slice(split.index + split[0].length) };
+  // Un solo callout "Traduzione", senza immagini prima: vale come separatore EN/IT
+  // (es. Mappe/Silvernia). Le note italiane con piu' citazioni tradotte (es. Reliving
+  // The Past, Silverfist) non si spezzano: li' il callout e' solo un'intestazione.
+  const marks = [...raw.matchAll(CALLOUT_TRADUZIONE)];
+  if (marks.length === 1) {
+    const before = raw.slice(0, marks[0].index);
+    const after = raw.slice(marks[0].index + marks[0][0].length);
+    if (!/!\[\[/.test(before) && before.trim() && after.trim()) return { en: before, it: after };
+  }
+  return { en: raw, it: '' };
 }
 
 function splitBilingual(raw) {

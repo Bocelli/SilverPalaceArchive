@@ -45,6 +45,16 @@ Il parser **scarta**: titolo, sottotitolo `—— … ——`, citazione, ripeti
 sezione `###### Immagini` (equivalenti: `###### Immagine`, `###### Immagini e Link`), `###### Tags`, link markdown, `==evidenziazioni==`, `**grassetti**`.
 Le date non sono nel markdown: vengono prese dal commit git del file.
 
+Anche i callout e le citazioni Obsidian non compaiono nella prosa: l'intestazione `> [!quote]`
+(o `> [!quote]- Traduzione`) sparisce e il `>` davanti alle righe si toglie. Un callout con etichetta
+`Traduzione` vale come separatore EN/IT al posto di `###### Traduzione` quando è l'unico della nota e
+prima non ci sono immagini (es. `Mappe/Silvernia/Silvernia.md`); nelle note italiane con più citazioni
+tradotte (es. `Reliving The Past`, `Silverfist`) resta un'intestazione e la nota non si spezza.
+L'etichetta di sezione `#### Informazioni` del template del vault si toglie dalla prosa.
+
+Nei Racconti il sito rende i wikilink, il grassetto (`**…**`) e il corsivo (`*…*`); le anteprime
+(home, portali, ricerca) usano testo semplice senza segni di markdown.
+
 L'estrazione delle immagini **non dipende dal titolo della sezione**: si cercano i pattern di nome file
 (`*Drip Marketing*` → `drip_img`, `*Profile Art*` → `profile_img`) in tutto il documento. Un titolo
 `###### Immagini e Link` non aggiunge né toglie nulla alla scheda, quindi non serve una UI dedicata:

@@ -1657,7 +1657,11 @@ function parseStory(raw, mediaByBase) {
   const plain = blocks.filter(b => b.type === 'p' || b.type === 'heading' || b.type === 'list')
     .map(b => b.type === 'list' ? b.items.join(' ') : b.text)
     .join(' ')
-    .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, target, label) => label || target);
+    .replace(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g, (_, target, label) => label || target)
+    // Anteprime (home, portali, ricerca) in testo semplice: via i segni di grassetto, corsivo e evidenziazione.
+    .replace(/\*\*([^*]+)\*\*/g, '$1')
+    .replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, '$1$2')
+    .replace(/==([^=]+)==/g, '$1');
   return { blocks, images, plain };
 }
 
@@ -2882,7 +2886,10 @@ function renderRich(text) {
     last = m.index + m[0].length;
   }
   out += esc(raw.slice(last));
-  return out.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
+  // Grassetto prima, poi corsivo: `*testo*` non deve mangiare gli asterischi di `**testo**`.
+  return out
+    .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
+    .replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>');
 }
 function storyLinkedEntries(e) {
   const seen = new Set(), out = [];
