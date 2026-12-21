@@ -127,6 +127,13 @@ function successMessage() {
     }
   }
 
+  const renames = Array.isArray(current.root_renames) ? current.root_renames : [];
+  if (renames.length) {
+    lines.push('');
+    lines.push('Cartelle rinominate nel vault (lette in automatico):');
+    renames.forEach((r) => lines.push('• ' + r.from + ' → ' + r.to + ' (' + r.items + ' voci riconosciute)'));
+  }
+
   // quello che il vault ha ma il sito non sa mostrare: si legge qui, senza aprire
   // la pagina Stato.
   const drift = readJson(path.join(ROOT, 'data', 'drift.json'));
@@ -164,12 +171,17 @@ function contentChanged() {
 }
 
 function failureMessage() {
-  return [
-    'Sync SPVault fallito — ' + utcNow(),
-    '',
-    'Il sito non e stato aggiornato: guarda il log del run.',
-    runUrl(),
-  ].join('\n');
+  const lines = ['Sync SPVault fallito — ' + utcNow(), ''];
+  // Il messaggio del sync (scritto in .sync-error.json) dice cosa non torna,
+  // compreso un probabile rinomino di cartella nel vault.
+  const err = readJson(path.join(ROOT, '.sync-error.json'));
+  if (err && err.message) {
+    lines.push(...String(err.message).split('\n').slice(0, 12));
+    lines.push('');
+  }
+  lines.push('Il sito non e stato aggiornato: guarda il log del run.');
+  lines.push(runUrl());
+  return lines.join('\n');
 }
 
 // Il fork del vault e' la sorgente del sito: se il merge con l'originale fallisce

@@ -29,6 +29,31 @@ const NO_THUMBS = ARGV.includes('--no-thumbs');
 
 const MISSING = [];
 const DRIFT = [];
+// Note segnaposto del vault (file vuoti): non sono contenuto da mappare.
+const EMPTY_NOTES = [];
+// Cartelle rinominate nel vault: stato riempito da detectRootRenames().
+const ROOT_MAP = {};
+let ROOT_RENAMES = [];
+let ROOT_UNKNOWN = [];
+let ROOT_MISSING = [];
+let ROOT_CANDIDATES = [];
+
+function renameHint() {
+  const lines = [];
+  if (ROOT_RENAMES.length) lines.push('Rinomini gestiti in questo run: ' + ROOT_RENAMES.map(r => `${r.from} -> ${r.to} (${r.items} voci)`).join('; '));
+  if (ROOT_CANDIDATES.length) lines.push('Probabili rinomini: ' + ROOT_CANDIDATES.map(c => `${c.from} -> ${c.to} (${c.items} voci in comune)`).join('; '));
+  if (ROOT_UNKNOWN.length) lines.push('Cartelle nuove non mappate: ' + ROOT_UNKNOWN.join(', '));
+  if (ROOT_MISSING.length) lines.push('Cartelle attese mancanti: ' + ROOT_MISSING.join(', '));
+  return lines.length ? '\n' + lines.join('\n') : '';
+}
+
+// Una nota senza prosa, immagini o tag: nel vault e' un file segnaposto vuoto.
+function isEmptyNote(raw) {
+  return !String(raw || '')
+    .replace(/^\s*---\r?\n[\s\S]*?\r?\n---[ \t]*\r?\n?/, '')
+    .replace(/\*?Nessuna nota presente in questa sezione\.?\*?/i, '')
+    .trim();
+}
 
 function log(msg) {
   const line = `[${new Date().toISOString()}] ${msg}`;
@@ -37,13 +62,17 @@ function log(msg) {
 }
 
 function fail(msg) {
-  log(`ERRORE: ${msg}`);
+  const full = msg + renameHint();
+  log(`ERRORE: ${full}`);
   log('=== INTERROTTO: nessun file è stato scritto ===');
+  // Il messaggio d'errore resta nel workspace per la notifica Telegram
+  // (tools/notify_telegram.js lo legge e lo mette nel messaggio).
+  try { fs.writeFileSync(path.join(SITE_DIR, '.sync-error.json'), JSON.stringify({ at: new Date().toISOString(), message: full }), 'utf8'); } catch (_) {}
   // Notifica di errore: un sync lanciato dalla pianificazione non ha nessuno
   // davanti al terminale, e senza questo il fallimento resta invisibile.
   const notifier = path.join(SITE_DIR, 'notify.ps1');
   if (fs.existsSync(notifier)) {
-    const line = String(msg).split('\n')[0].replace(/"/g, "'").slice(0, 180);
+    const line = String(full).split('\n')[0].replace(/"/g, "'").slice(0, 180);
     try {
       execSync(`powershell -NoProfile -ExecutionPolicy Bypass -File "${notifier}" -Title "Silverium DB: sync interrotto" -Message "${line}"`, { encoding: 'utf8' });
     } catch (_) {}
@@ -399,6 +428,8 @@ const FOLDER_LABELS = {
 // ---------------------------------------------------------------- run
 
 log('=== INIZIO SYNC SPVAULT ===');
+// L'errore del run precedente non vale piu': se questo run fallisce lo riscrive.
+try { fs.rmSync(path.join(SITE_DIR, '.sync-error.json'), { force: true }); } catch (_) {}
 if (!fs.existsSync(VAULT_REPO)) fail(`vault non trovato: ${VAULT_REPO}`);
 
 if (!NO_PULL) {
@@ -451,8 +482,96 @@ if (fs.existsSync(mmSrc)) {
 if (pruned) log(`Asset rimossi (non piu' nel vault): ${pruned}`);
 
 const repoContent = path.join(VAULT_REPO, 'content');
+
+// 0. cartelle rinominate nel vault. Il vault puo' cambiare nome a una cartella
+// di contenuti (es. "Eventi Importanti" -> "Avvenimenti e Casi"): se una cartella
+// attesa manca e una nuova con contenuti ha le stesse voci dell'ultima
+// pubblicazione, il sync la mappa da solo e lo segnala (log, status.html, Telegram).
+const CANONICAL_ROOTS = ['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', 'NPC & Menzionati', 'Concetti Chiave', 'Motives', 'Avvenimenti e Casi', 'Sintesi Patch', 'Storia', 'Oggetti e Documenti', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag'];
+function rootName(name) { return ROOT_MAP[name] || name; }
+function rootPath(name) { return path.join(repoContent, rootName(name)); }
+(function detectRootRenames() {
+  if (!fs.existsSync(repoContent)) return;
+  const actual = ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory());
+  const canonical = new Set(CANONICAL_ROOTS);
+  let prev = null;
+  try { prev = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'archive.json'), 'utf8')); } catch (_) {}
+  // Le rinomine gia' riconosciute restano valide finche' la cartella letta esiste:
+  // la mappa sta in data/archive.json (root_map), cosi' il run dopo la ricorda.
+  const prevMap = (prev && prev.root_map && typeof prev.root_map === 'object') ? prev.root_map : {};
+  Object.keys(prevMap).forEach(c => {
+    if (canonical.has(c) && !actual.includes(c) && prevMap[c]) ROOT_MAP[c] = prevMap[c];
+  });
+  const mappedTargets = () => new Set(Object.values(ROOT_MAP));
+  const present = (r) => actual.includes(r) || (ROOT_MAP[r] && actual.includes(ROOT_MAP[r]));
+  ROOT_MISSING = CANONICAL_ROOTS.filter(r => r !== '_Multimedia' && !present(r));
+  const unknown = actual.filter(r => !canonical.has(r) && !mappedTargets().has(r) && rootHasContent(path.join(repoContent, r)));
+  ROOT_UNKNOWN = unknown;
+  if (!prev) return;
+  const LIST_ROOT = { cases: 'Personaggi', npcs: 'NPC & Menzionati', dispatches: 'Post Ufficiali', factions: 'Fazioni' };
+  const prevByRoot = new Map();
+  ['cases', 'npcs', 'factions', 'lexicon', 'dispatches', 'stories'].forEach(k => (prev[k] || []).forEach(it => {
+    const root = String(it.source_file || '').split('/')[0] || it.folder || LIST_ROOT[k] || '';
+    const key = slugify(it.term || it.title || it.name || '');
+    if (!root || !key) return;
+    if (!prevByRoot.has(root)) prevByRoot.set(root, new Set());
+    prevByRoot.get(root).add(key);
+  }));
+  // Una radice dell'archivio precedente corrisponde a una radice canonica: se stessa,
+  // oppure quella che una rinomina precedente aveva mappato li'.
+  const canonicalOf = (root) => {
+    if (canonical.has(root)) return root;
+    const hit = Object.keys(prevMap).find(c => prevMap[c] === root);
+    return hit || '';
+  };
+  // Nella segnalazione entrano solo le cartelle che l'archivio precedente usava davvero
+  // (Dizionario, !Indici e simili possono non esistere nel vault senza essere un problema).
+  const prevCanon = new Set([...prevByRoot.keys()].map(canonicalOf).filter(Boolean));
+  ROOT_MISSING = ROOT_MISSING.filter(m => prevCanon.has(m));
+  if (!ROOT_MISSING.length || !unknown.length) return;
+  const keysOf = (dir) => {
+    const out = new Set();
+    (function walk(d, depth) {
+      ls(d, { withFileTypes: true }).forEach(e => {
+        const full = path.join(d, e.name);
+        if (e.isDirectory()) { if (depth < 2) out.add(slugify(e.name)); walk(full, depth + 1); }
+        else out.add(slugify(path.basename(e.name, path.extname(e.name))));
+      });
+    })(dir, 0);
+    return out;
+  };
+  const cands = [];
+  unknown.forEach(u => {
+    const keys = [...keysOf(path.join(repoContent, u))].filter(Boolean);
+    prevByRoot.forEach((prevKeys, root) => {
+      const from = canonicalOf(root);
+      if (!from || !ROOT_MISSING.includes(from)) return;
+      let hits = 0;
+      keys.forEach(k => {
+        for (const pk of prevKeys) { if (k === pk || k.startsWith(pk + ' ')) { hits++; break; } }
+      });
+      if (hits <= 0) return;
+      const same = cands.find(c => c.from === from && c.to === u);
+      if (same) same.items = Math.max(same.items, hits);
+      else cands.push({ from, to: u, items: hits });
+    });
+  });
+  cands.sort((a, b) => b.items - a.items || a.from.localeCompare(b.from));
+  const takenFrom = new Set(), takenTo = new Set();
+  cands.forEach(c => {
+    if (takenFrom.has(c.from) || takenTo.has(c.to)) return;
+    takenFrom.add(c.from); takenTo.add(c.to);
+    ROOT_MAP[c.from] = c.to;
+    ROOT_RENAMES.push({ from: c.from, to: c.to, items: c.items });
+  });
+  ROOT_CANDIDATES = cands.filter(c => !takenFrom.has(c.from) && !takenTo.has(c.to));
+  ROOT_UNKNOWN = unknown.filter(u => !takenTo.has(u));
+  ROOT_MISSING = ROOT_MISSING.filter(m => !takenFrom.has(m));
+  ROOT_RENAMES.forEach(r => log(`Cartella rinominata nel vault: ${r.from} -> ${r.to} (${r.items} voci riconosciute)`));
+})();
+
 // Sintesi Patch: le immagini stanno accanto alla nota Excalidraw, non in _Multimedia
-const patchSrc = path.join(repoContent, 'Sintesi Patch');
+const patchSrc = rootPath('Sintesi Patch');
 if (fs.existsSync(patchSrc)) {
   const patchDest = path.join(mmDest, 'Sintesi Patch');
   fs.mkdirSync(patchDest, { recursive: true });
@@ -463,7 +582,7 @@ if (fs.existsSync(patchSrc)) {
   });
 }
 // Storia: le immagini (es. Appunti 1.0.png) stanno accanto ai capitoli, non in _Multimedia
-const storiaAttachSrc = path.join(repoContent, 'Storia');
+const storiaAttachSrc = rootPath('Storia');
 if (fs.existsSync(storiaAttachSrc)) {
   (function copyStoriaAttachments(srcDir, destDir) {
     fs.mkdirSync(destDir, { recursive: true });
@@ -476,7 +595,7 @@ if (fs.existsSync(storiaAttachSrc)) {
     });
   })(storiaAttachSrc, path.join(mmDest, 'Storia'));
 }
-const charBase = path.join(repoContent, 'Personaggi');
+const charBase = rootPath('Personaggi');
 
 // 2. personaggi
 const charFolders = fs.existsSync(charBase)
@@ -684,7 +803,7 @@ charFolders.forEach(name => {
 });
 
 // 3. fazioni
-const factionsBase = path.join(repoContent, 'Fazioni');
+const factionsBase = rootPath('Fazioni');
 const factionFolders = fs.existsSync(factionsBase)
   ? ls(factionsBase).filter(f => fs.statSync(path.join(factionsBase, f)).isDirectory())
   : [];
@@ -808,7 +927,7 @@ function noteFiles(dir) {
   return out;
 }
 
-const dizDir = path.join(repoContent, 'Dizionario');
+const dizDir = rootPath('Dizionario');
 if (fs.existsSync(dizDir)) {
   noteFiles(dizDir).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
@@ -825,14 +944,14 @@ if (fs.existsSync(dizDir)) {
       thumb: image ? thumbPath(image) : '',
       date: gitIsoDate(full),
       changed_at: changedAt(full),
-      source_file: 'Dizionario/' + path.relative(dizDir, full).replace(/\\/g, '/')
+      source_file: rootName('Dizionario') + '/' + path.relative(dizDir, full).replace(/\\/g, '/')
     });
   });
 }
 
 // Mappe: il vault annida le mappe per citta' (Mappe/<Citta>/...). Un walk
 // ricorsivo regge gli spostamenti: prima i percorsi fissi facevano sparire le voci.
-const mapsRoot = path.join(repoContent, 'Mappe');
+const mapsRoot = rootPath('Mappe');
 function mapFiles(dir) {
   const out = [];
   ls(dir, { withFileTypes: true }).forEach(e => {
@@ -870,7 +989,7 @@ if (fs.existsSync(mapsRoot)) {
         image: image,
         thumb: image ? thumbPath(image) : '',
         changed_at: changedAt(full),
-        source_file: 'Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
+        source_file: rootName('Mappe') + '/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
       });
       return;
     }
@@ -883,7 +1002,7 @@ if (fs.existsSync(mapsRoot)) {
       image: image,
       thumb: image ? thumbPath(image) : '',
       changed_at: changedAt(full),
-      source_file: 'Mappe/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
+      source_file: rootName('Mappe') + '/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
     });
   });
 }
@@ -891,7 +1010,7 @@ if (fs.existsSync(mapsRoot)) {
 
 // 4b. NPC & Menzionati: note brevi su personaggi secondari (card compatta, senza art)
 const npcs = [];
-const npcDir = path.join(repoContent, 'NPC & Menzionati');
+const npcDir = rootPath('NPC & Menzionati');
 if (fs.existsSync(npcDir)) {
   noteFiles(npcDir).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
@@ -920,11 +1039,14 @@ if (fs.existsSync(npcDir)) {
           thumb: image ? thumbPath(image) : '',
           date: gitIsoDate(full),
           changed_at: changedAt(full),
-          source_file: 'NPC & Menzionati/' + path.relative(npcDir, full).replace(/\\/g, '/')
+          source_file: rootName('NPC & Menzionati') + '/' + path.relative(npcDir, full).replace(/\\/g, '/')
         });
+      } else if (isEmptyNote(raw)) {
+        // file segnaposto vuoto: nel vault non c'e' ancora niente da mostrare
+        EMPTY_NOTES.push({ title: name, location: rel(full) });
       } else {
         drift('nota-vuota', `${name}: nota senza prosa`, rel(full),
-          'La nota contiene solo tag/metadati: senza descrizione non entra nella tab NPC.', tags.map(t => '#' + t).join(' '));
+          'La nota non contiene prosa, immagini o tag: niente da mostrare.', '');
       }
       return;
     }
@@ -941,14 +1063,14 @@ if (fs.existsSync(npcDir)) {
       changed_at: changedAt(full),
       tags: tags,
       links: resolveLinks(tags),
-      source_file: 'NPC & Menzionati/' + path.relative(npcDir, full).replace(/\\/g, '/')
+      source_file: rootName('NPC & Menzionati') + '/' + path.relative(npcDir, full).replace(/\\/g, '/')
     });
   });
 }
 
 // 4c. Concetti Chiave: card del Glossario. Anche una nota di soli tag è una
 // card (nome e tag sono contenuto): senza prosa si mostrano solo i tag.
-const concettiDir = path.join(repoContent, 'Concetti Chiave');
+const concettiDir = rootPath('Concetti Chiave');
 if (fs.existsSync(concettiDir)) {
   noteFiles(concettiDir).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
@@ -956,6 +1078,7 @@ if (fs.existsSync(concettiDir)) {
     const it = p.it || p.en;
     const tags = noteTags(raw);
     if (!it && tags.length === 0) {
+      if (isEmptyNote(raw)) { EMPTY_NOTES.push({ title: term, location: rel(full) }); return; }
       drift('nota-vuota', `${term}: nota senza prosa`, rel(full),
         'La nota non ha né prosa né tag: niente da mostrare.', '');
       return;
@@ -973,7 +1096,7 @@ if (fs.existsSync(concettiDir)) {
       thumb: image ? thumbPath(image) : '',
       date: gitIsoDate(full),
       changed_at: changedAt(full),
-      source_file: 'Concetti Chiave/' + path.relative(concettiDir, full).replace(/\\/g, '/')
+      source_file: rootName('Concetti Chiave') + '/' + path.relative(concettiDir, full).replace(/\\/g, '/')
     });
   });
 }
@@ -1012,9 +1135,8 @@ function addStory(folder, full, term, raw, category, opts) {
     source_file: path.relative(repoContent, full).replace(/\\/g, '/')
   });
 }
-// Il vault ha rinominato la cartella (Eventi Importanti -> Avvenimenti e Casi):
-// si legge quella nuova, con la vecchia come ripiego.
-const eventiDir = ['Avvenimenti e Casi', 'Eventi Importanti'].map(f => path.join(repoContent, f)).find(d => fs.existsSync(d)) || '';
+// Avvenimenti e Casi (ex Eventi Importanti): il rinomino lo gestisce detectRootRenames().
+const eventiDir = fs.existsSync(rootPath('Avvenimenti e Casi')) ? rootPath('Avvenimenti e Casi') : '';
 if (eventiDir) {
   noteFiles(eventiDir).forEach(({ full, term }) => addStory(path.basename(eventiDir), full, term, fs.readFileSync(full, 'utf8'), 'Eventi importanti'));
 }
@@ -1022,7 +1144,7 @@ if (eventiDir) {
 // 4d-ter. Storia: ogni cartella sotto content/Storia (es. Patch 1.0) e' un
 // racconto a capitoli. index.md e' l'introduzione, i file numerati diventano
 // i capitoli in ordine; i tag si uniscono in quelli del racconto.
-const storiaDir = path.join(repoContent, 'Storia');
+const storiaDir = rootPath('Storia');
 if (fs.existsSync(storiaDir)) {
   ls(storiaDir, { withFileTypes: true }).filter(e => e.isDirectory()).forEach(entry => {
     const title = entry.name;
@@ -1104,8 +1226,10 @@ const STORY_AUTO_SKIP_ROOTS = new Set([
 const STORY_AUTO_SKIP_FILE = /drip marketing|acquaintance intel|hidden|concept design|profile art/i;
 const storySlugs = new Set(stories.map(s => slugify(s.title)));
 let autoStories = 0;
+// anche le cartelle rinominate (es. Avvenimenti e Casi) restano fuori dai racconti automatici
+const STORY_AUTO_SKIP_ACTUAL = new Set([...STORY_AUTO_SKIP_ROOTS, ...Object.values(ROOT_MAP)]);
 ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()).forEach(root => {
-  if (STORY_AUTO_SKIP_ROOTS.has(root)) return;
+  if (STORY_AUTO_SKIP_ACTUAL.has(root)) return;
   (function walkStoryNotes(dir) {
     ls(dir, { withFileTypes: true }).forEach(e => {
       const full = path.join(dir, e.name);
@@ -1128,7 +1252,7 @@ if (autoStories) log(`Racconti automatici da note con testo e immagini: ${autoSt
 // 4e. Sintesi Patch: note di lore con immagini. Sono cartelle
 // nuove del vault: senza questa mappa restavano fuori dal sito.
 ['Sintesi Patch'].forEach(category => {
-  const root = path.join(repoContent, category);
+  const root = rootPath(category);
   if (!fs.existsSync(root)) return;
   noteFiles(root).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
@@ -1161,7 +1285,7 @@ if (autoStories) log(`Racconti automatici da note con testo e immagini: ${autoSt
 // 4f. Oggetti e Documenti: manifesti, lettere e oggetti. Una voce del Glossario
 // per nota con prosa, immagine o tag; l'indice segnaposto ("Nessuna nota
 // presente in questa sezione.") resta fuori senza drift.
-const oggettiDir = path.join(repoContent, 'Oggetti e Documenti');
+const oggettiDir = rootPath('Oggetti e Documenti');
 if (fs.existsSync(oggettiDir)) {
   noteFiles(oggettiDir).forEach(({ full, term }) => {
     const raw = fs.readFileSync(full, 'utf8');
@@ -1307,7 +1431,7 @@ function scanPosts(dir, folder) {
     if (item.endsWith('.md')) parsePost(full, folder);
   });
 }
-scanPosts(path.join(repoContent, 'Post Ufficiali'), '');
+scanPosts(rootPath('Post Ufficiali'), '');
 
 // trailer nelle cartelle personaggio
 charFolders.forEach(cName => {
@@ -1404,7 +1528,7 @@ walkMedia(mmDest, '');
 
 
 // trailer come asset video
-const trailersDir = path.join(repoContent, 'Post Ufficiali/Trailers/Presentazione Gioco');
+const trailersDir = path.join(rootPath('Post Ufficiali'), 'Trailers/Presentazione Gioco');
 if (fs.existsSync(trailersDir)) {
   ls(trailersDir).filter(f => f.endsWith('.md')).forEach(tf => {
     const raw = fs.readFileSync(path.join(trailersDir, tf), 'utf8');
@@ -1466,7 +1590,7 @@ function rootHasContent(dir) {
     return raw.replace(/\*?Nessuna nota presente in questa sezione\.?\*?/i, '').trim().length > 0;
   });
 }
-const knownRoots = new Set(['Personaggi', 'Fazioni', 'Dizionario', 'Mappe', 'Post Ufficiali', '_Multimedia', '!Indici', 'Template', 'Note Recenti', 'Tag', 'NPC & Menzionati', 'Concetti Chiave', 'Motives', 'Eventi Importanti', 'Avvenimenti e Casi', 'Sintesi Patch', 'Storia', 'Oggetti e Documenti']);
+const knownRoots = new Set([...CANONICAL_ROOTS, ...Object.values(ROOT_MAP)]);
 ls(repoContent).filter(f => fs.statSync(path.join(repoContent, f)).isDirectory()).forEach(r => {
   if (!knownRoots.has(r) && rootHasContent(path.join(repoContent, r))) drift('cartella-vault', `Nuova cartella nel vault: ${r}`, `content/${r}`, 'Non è mappata in sync_spvault.js: il contenuto non arriverà nel sito.', '');
 });
@@ -1547,15 +1671,15 @@ if (headFallbacks) log(`Novita: ${headFallbacks} record senza data propria, usat
 
 // Novita: le ultime aggiunte del vault, con il link esatto a ogni contenuto.
 const recent = [
-  ...cases.map(c => ({ kind: 'character', name: c.name, date: c.changed_at, hash: `#/personaggi/${c.id}` })),
-  ...npcs.map(n => ({ kind: 'npc', name: n.name, date: n.changed_at, hash: '#/personaggi/npc' })),
-  ...allFactions.filter(f => !f.derived).map(f => ({ kind: 'faction', name: f.name, date: f.changed_at, hash: '#/fazioni' })),
-  ...dispatches.map(d => ({ kind: 'post', name: d.title, date: d.changed_at, hash: '#/timeline' })),
+  ...cases.map(c => ({ kind: 'character', name: c.name, date: c.changed_at, hash: '#/voce/personaggio/' + slugify(c.name) })),
+  ...npcs.map(n => ({ kind: 'npc', name: n.name, date: n.changed_at, hash: '#/voce/npc/' + slugify(n.name) })),
+  ...allFactions.filter(f => !f.derived).map(f => ({ kind: 'faction', name: f.name, date: f.changed_at, hash: '#/voce/fazione/' + slugify(f.name) })),
+  ...dispatches.map(d => ({ kind: 'post', name: d.title, date: d.changed_at, hash: '#/voce/dispaccio/' + slugify(d.id || d.title) })),
   ...lexicon.map(l => ({ kind: 'term', name: l.term, date: l.changed_at, hash: '#/voce/termine/' + slugify(l.term) })),
   ...stories.map(s => ({ kind: 'story', name: s.title, date: s.changed_at, hash: '#/voce/racconto/' + slugify(s.title) })),
   ...multimedia.map(m => ({ kind: 'multimedia', name: m.title, date: m.changed_at, hash: '#/portale/media' }))
 ].filter(r => r.date).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 30);
-const archive = { version, vault_sha: vaultHeadSha(), generated_at: generatedAt, drift_count: DRIFT.length, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, stories: stories.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, stories, multimedia };
+const archive = { version, vault_sha: vaultHeadSha(), generated_at: generatedAt, drift_count: DRIFT.length, root_map: ROOT_MAP, root_renames: ROOT_RENAMES, counts: { cases: cases.length, npcs: npcs.length, dispatches: dispatches.length, factions: allFactions.length, lexicon: lexicon.length, stories: stories.length, multimedia: multimedia.length }, cases, npcs, dispatches, factions: allFactions, lexicon, stories, multimedia };
 
 // 8b. fermo macchina se il sync perde voci. Un percorso sbagliato o un file
 // letto male svuota una categoria in silenzio: exit 0, zero drift, push verde,
@@ -1637,6 +1761,48 @@ try {
 }
 if (!Array.isArray(guides)) guides = [];
 
+// 9a-bis. wikilink senza pagina: i link dei racconti a voci che il sito non ha
+// (nota non ancora creata, nota vuota nel vault, cartella non mappata). Elenco
+// in status.html: dice al vault quali pagine mancano. Non e' drift: il testo del
+// racconto si vede gia', il link resta grigio.
+const MISSING_LINKS = (function () {
+  const normLink = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  const known = new Set();
+  const addKnown = (value) => { const k = normLink(value); if (k) known.add(k); };
+  const addEntry = (title, slugText, tags) => {
+    addKnown(title); addKnown(slugText); (tags || []).forEach(addKnown);
+  };
+  cases.forEach(c => addEntry(c.name, slugify(c.name).replace(/-/g, ' '), c.tags));
+  npcs.forEach(n => addEntry(n.name, slugify(n.name).replace(/-/g, ' '), n.tags));
+  allFactions.forEach(f => { addEntry(f.name, slugify(f.name).replace(/-/g, ' '), f.tags); addKnown(f.alias || ''); });
+  lexicon.filter(l => l.category !== 'Eventi Importanti' && l.category !== 'Misteri').forEach(l => addEntry(l.term, slugify(l.term).replace(/-/g, ' '), l.tags));
+  dispatches.forEach(d => addEntry(d.title, slugify(d.id || d.title).replace(/-/g, ' '), d.tags));
+  stories.filter(s => s.category !== 'Misteri').forEach(s => addEntry(s.title, slugify(s.title).replace(/-/g, ' '), s.tags));
+  guides.forEach(g => addEntry(g.title, slugify(g.id || g.title).replace(/-/g, ' '), null));
+  const emptyByKey = new Map();
+  EMPTY_NOTES.forEach(e => { const k = normLink(e.title); if (k && !emptyByKey.has(k)) emptyByKey.set(k, e.location); });
+  const missing = new Map();
+  stories.filter(s => s.category !== 'Misteri').forEach(s => {
+    [s.raw_it, s.raw_en].forEach(raw => {
+      const re = /(?<!!)\[\[([^\]|]+)(?:\|[^\]]+)?\]\]/g;
+      let m;
+      while ((m = re.exec(String(raw || '')))) {
+        const target = m[1].trim();
+        if (!target || /\.(png|jpe?g|webp|gif|svg)$/i.test(target)) continue;
+        if (known.has(normLink(target))) continue;
+        if (!missing.has(target)) missing.set(target, { target, from: [], note: emptyByKey.get(normLink(target)) || '' });
+        const rec = missing.get(target);
+        if (!rec.from.includes(s.title)) rec.from.push(s.title);
+      }
+    });
+  });
+  return [...missing.values()]
+    .sort((a, b) => b.from.length - a.from.length || a.target.localeCompare(b.target, 'it'))
+    .map(r => ({ target: r.target, from: r.from.slice(0, 3), note: r.note }));
+})();
+if (MISSING_LINKS.length) log(`Wikilink senza pagina: ${MISSING_LINKS.length} (${MISSING_LINKS.filter(x => x.note).length} verso note vuote nel vault).`);
+if (EMPTY_NOTES.length) log(`Note vuote nel vault (segnaposto, non drift): ${EMPTY_NOTES.length}.`);
+
 const siteData = [
   '// Generato da sync_spvault.js e tools/sync_guides.js. Non modificare a mano.',
   '/*GUIDES_START*/',
@@ -1681,11 +1847,19 @@ if (fs.existsSync(STATUS_HTML)) {
     const ms = st.indexOf('/*META_START*/');
     const me = st.indexOf('/*META_END*/');
     if (ms !== -1 && me !== -1) {
-      const meta = JSON.stringify({ version, generated_at: archive.generated_at, counts: archive.counts, drift_count: DRIFT.length, recent: recent.slice(0, 12) });
+      const meta = JSON.stringify({ version, generated_at: archive.generated_at, counts: archive.counts, drift_count: DRIFT.length, root_map: ROOT_MAP, root_renames: ROOT_RENAMES, recent: recent.slice(0, 12) });
       st = st.slice(0, ms) + '/*META_START*/' + meta + '/*META_END*/' + st.slice(me + '/*META_END*/'.length);
     } else {
       log('ATTENZIONE: marker META non trovati in status.html');
     }
+    const inject = (str, start, end, value) => {
+      const a = str.indexOf(start), b = str.indexOf(end);
+      return a !== -1 && b > a ? str.slice(0, a + start.length) + value + str.slice(b) : null;
+    };
+    const withEmpty = inject(st, '/*EMPTY_START*/', '/*EMPTY_END*/', safeJson(EMPTY_NOTES));
+    if (withEmpty === null) log('ATTENZIONE: marker EMPTY non trovati in status.html'); else st = withEmpty;
+    const withMissing = inject(st, '/*MISSING_START*/', '/*MISSING_END*/', safeJson(MISSING_LINKS));
+    if (withMissing === null) log('ATTENZIONE: marker MISSING non trovati in status.html'); else st = withMissing;
     fs.writeFileSync(STATUS_HTML, st, 'utf8');
     log('status.html aggiornato.');
   } else {
@@ -1732,5 +1906,5 @@ if (DRIFT.length > 0 && fs.existsSync(path.join(SITE_DIR, 'notify.ps1'))) {
   }
 }
 
-log(`Riepilogo: ${cases.length} personaggi, ${npcs.length} NPC, ${allFactions.length} fazioni (${derived.length} derivate), ${lexicon.length} termini, ${dispatches.length} post, ${multimedia.length} asset, ${DRIFT.length} drift.`);
+log(`Riepilogo: ${cases.length} personaggi, ${npcs.length} NPC, ${allFactions.length} fazioni (${derived.length} derivate), ${lexicon.length} termini, ${dispatches.length} post, ${multimedia.length} asset, ${DRIFT.length} drift, ${EMPTY_NOTES.length} note vuote, ${MISSING_LINKS.length} wikilink senza pagina.`);
 log('=== COMPLETATO ===');

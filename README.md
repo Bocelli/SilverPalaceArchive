@@ -9,20 +9,24 @@ Progetto personale, non il sito ufficiale di CatalystOnline (`silveriumdb.cc` è
 ## Come funziona
 
 ```
-SPVault (Obsidian, git)  →  node sync_spvault.js  →  index.html + data/site-data.js + status.html + data/*.json  →  push manuale
+SPVault (Obsidian, git)  →  node sync_spvault.js  →  index.html + data/site-data.js + status.html + data/*.json  →  commit (locale o GitHub Actions)
 ```
 
 Il **vault è l'unica fonte di verità**. Il sito non scrive mai contenuti: nessun editor, nessuna
 password, nessun salvataggio dal browser. I dati vengono rigenerati dal vault.
 
+Lo stesso sync gira in GitHub Actions (`.github/workflows/sync.yml`) a ogni push su `main` e a orari
+fissi: se il vault è cambiato, il workflow rigenera i file e li committa da solo. In locale il sync
+non fa push: controlli il risultato e pubblichi tu.
+
 | File | Ruolo |
 |---|---|
-| `index.html` | wiki completa (home, portali, voci, ricerca, lightbox, Novità, Stato) più le viste legacy Timeline e Guida; guscio con scheletro di avvio e codice dell'app |
+| `index.html` | guscio con scheletro di avvio e codice dell'app; tutte le pagine sono wiki (home, portali, voci, ricerca, lightbox, Novità, tag), generate dai dati |
 | `data/site-data.js` | dati della wiki generati dal sync: `GUIDES`, `DEFAULT_*`, `MEDIA_META` (misure delle immagini incorporate nei racconti); caricato prima del codice dell'app |
-| `status.html` | diagnostica: cosa c'è nel vault e non ha ancora una UI (**drift**) + prompt da copiare |
-| `sync_spvault.js` | estrae il vault, valida, genera dati e pagine |
+| `status.html` | diagnostica: **drift** (contenuto del vault senza UI), note vuote nel vault, wikilink senza pagina, cartelle rinominate nel vault, con prompt da copiare |
+| `sync_spvault.js` | estrae il vault, riconosce le cartelle rinominate, valida, genera dati e pagine |
 | `data/archive.json` `data/drift.json` `data/media.json` | dati generati, leggibili e diffabili; `media.json` è la lista multimediale caricata on demand |
-| `_multimedia/` | asset originali (130 MB) |
+| `_multimedia/` | asset originali (~130 MB) |
 | `_thumbs/` | versioni leggere: card (420 px, q74), WebP piccolo 480 px, medio 960 px, grande 1600 px (lightbox e zoom), copertine 16:9 (1280×720) |
 | `_stickers/` | 48 sticker "Only in Silvernia" (512 px) con varianti telefono 384 px e poster statici |
 | `fonts/` | Playfair Display e Inter in WOFF2, ospitati in locale |
@@ -48,19 +52,32 @@ Il sync non fa push: controlli il risultato su `http://localhost:3000` e pubblic
 
 ## Cosa c'è nel sito
 
-- **Personaggi** — 19 dossier con card 1:2, ricerca live, filtro per fazione, scheda a 5 tab
-  (lore bilingue, pagine segrete, galleria, trailer, note).
-- **Timeline** — 21 dispatch con data reale (dal commit git del file), raggruppati per mese.
-- **Fazioni** — 10 fazioni, incluse quelle presenti nel vault solo tramite tag.
-- **Glossario** — termini, luoghi, distretti.
-- **Multimedia** — 75 asset indicizzati per categoria, con lightbox e player YouTube.
-- **Deep link** — ogni vista e ogni scheda hanno un indirizzo: `#/personaggi/case_alf`, `#/fazioni`, `#/multimedia`.
+- **Wiki a portali e voci** — Home con ricerca, poi i portali: Personaggi (21 dossier), NPC (20),
+  Fazioni (12, comprese le derivate dai tag), Racconti (5 tra Avvenimenti e Casi, Storia e Quest),
+  Sintesi storia, Glossario (45 termini, luoghi, distretti, concetti), Luoghi, Dispacci (30 post
+  ufficiali), Guide (18 video), Media (403 asset). Ogni voce ha la sua pagina con codice (`P-01`,
+  `D-01`, …), scheda, galleria, collegamenti e tag cliccabili.
+- **Novità** — le ultime aggiunte del vault: un post apre la sua voce Dispaccio, una guida la sua
+  voce Guida, un asset il lightbox.
+- **Ricerca globale** e **sommario tag**: ogni risultato porta alla pagina wiki giusta.
+- **Deep link** — `#/voce/<tipo>/<slug>` per le voci, `#/portale/<id>` per i portali. I vecchi
+  indirizzi (`#/timeline`, `#/timeline/<id>`, `#/guida`, `#/guida/<id>`, `#/personaggi…`) reindirizzano
+  alla pagina corrispondente.
 - **Bilingue** — IT/EN salvo in `localStorage`, `<html lang>` aggiornato, chrome tradotta.
+- **Stato** (`status.html`) — protetto da password; dice cosa nel vault non ha ancora una UI.
 
 ## Quando il vault cambia
 
-Apri `status.html`: se compare qualcosa lì, il content creator ha aggiunto un file, una sezione o un
-tag che il sito non mostra ancora. Il bottone **Copia prompt** produce il testo pronto da incollare in
-chat per far mappare la UI; poi si rilancia il sync e il contatore scende.
+Apri `status.html`:
+
+- **Drift**: contenuto del vault che il sito non mostra ancora. Il bottone **Copia prompt** produce il
+  testo pronto da incollare in chat per far mappare la UI; poi si rilancia il sync e il contatore scende.
+- **Cartelle rinominate nel vault**: se il vault cambia nome a una cartella mappata (è successo con
+  `Eventi Importanti` → `Avvenimenti e Casi`), il sync la riconosce dai nomi delle note e la legge lo
+  stesso; la rinomina compare nel log, in `status.html` e su Telegram.
+- **Note vuote nel vault**: file segnaposto senza testo, immagini o tag. Non sono drift: il sito le
+  mostra appena il vault le riempie.
+- **Wikilink senza pagina**: link nei racconti a voci che il sito non ha (nota mancante o vuota),
+  con i racconti che li citano e un prompt da copiare.
 
 Le regole di mappatura stanno in `docs/DATA-CONTRACT.md`.

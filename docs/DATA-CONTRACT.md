@@ -11,9 +11,9 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 | `content/Personaggi/<Nome>/<Nome> Hidden Page.md` | lore segreta | opzionale |
 | `content/Fazioni/<NOME>/*.md` | fazione | prosa dal primo file o da quello che inizia con `ATOTS`; immagini da tutti i `.md` della cartella |
 | `content/Dizionario/*.md` | termine | un termine per file, nome file = termine; embed `![[immagine]]` opzionali |
-| `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; senza prosa **e** senza tag resta `drift` `nota-vuota`; embed `![[immagine]]` opzionali |
-| `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami; embed `![[immagine]]` opzionali |
-| `content/Avvenimenti e Casi/**/*.md` (ex `Eventi Importanti`) | racconto | sempre nei Racconti, anche senza immagini; nota vuota = `drift` `nota-vuota` |
+| `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; file segnaposto vuoto (senza prosa, immagini o tag) → elenco **Note vuote nel vault** in `status.html`, non drift; embed `![[immagine]]` opzionali |
+| `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami; embed `![[immagine]]` opzionali; file segnaposto vuoto → **Note vuote nel vault** (non drift) |
+| `content/Avvenimenti e Casi/**/*.md` (ex `Eventi Importanti`) | racconto | sempre nei Racconti, anche senza immagini; file segnaposto vuoto ignorato; nota senza prosa né tag = `drift` `nota-vuota` |
 | `content/Motives/**/*.md` | escluso | non entra nei Racconti: i Racconti contengono solo Eventi Importanti |
 | `content/Storia/<Patch>/*.md` | racconto a capitoli | ogni cartella sotto `Storia/` è un racconto (titolo = nome cartella, categoria `Storia`): `index.md` è l'introduzione e gli altri `.md` diventano capitoli in ordine naturale; i tag si uniscono nel racconto; le immagini accanto ai capitoli sono copiate in `_multimedia/Storia/` |
 | `content/Oggetti e Documenti/**/*.md` | termine (Glossario) | una voce per nota, categoria `Oggetti e Documenti`; embed `![[immagine]]` opzionali; una nota segnaposto (`*Nessuna nota presente in questa sezione.*`) resta fuori senza drift |
@@ -56,7 +56,17 @@ Ogni record di `cases`, `npcs`, `factions`, `dispatches`, `lexicon` e `multimedi
 data dell'ultimo commit del vault sul file sorgente. È la data usata dal tasto **Novità** e dalla
 pagina di stato (non è la data di pubblicazione del post, che resta in `date`). Per gli asset viene dal post
 che li annuncia (copertina o video YouTube), altrimenti dal commit del file immagine nel vault. Il meta ha
-`version`, `generated_at`, `counts` e `drift_count`; `status.html` riceve anche `recent`.
+`version`, `generated_at`, `counts`, `drift_count`, `root_map` e `root_renames`. `data/archive.json` porta anche
+`root_map` (cartelle canoniche → cartelle lette nel vault dopo un rinomino, es. `{"Avvenimenti e Casi": "Casi e Avvenimenti"}`)
+e `root_renames` (rinomini riconosciuti nell'ultimo run, `{from, to, items}`).
+
+`status.html` riceve anche, iniettati dal sync:
+
+- `SYNC_META` (`recent`, `root_map`, `root_renames`) per le ultime aggiunte e il riquadro delle cartelle rinominate;
+- `EMPTY_NOTES` = `[{ title, location }]`: file segnaposto vuoti del vault (NPC e Concetti Chiave senza prosa, immagini o tag); non sono drift;
+- `MISSING_LINKS` = `[{ target, from, note }]`: wikilink dei racconti che non corrispondono a nessuna voce del sito; `from` elenca fino a 3 racconti che li citano, `note` è il percorso della nota vuota nel vault se esiste (altrimenti stringa vuota).
+
+Se il sync si ferma, scrive `.sync-error.json` (`{ at, message }`, ignorato da git): `tools/notify_telegram.js` lo legge per il messaggio di errore.
 
 ### cases[]
 | Campo | Tipo | Obbligatorio | Note |
@@ -99,8 +109,8 @@ Se la nota non ha immagini ma ha un link YouTube, `cover_img` e `thumb` usano la
 `link` può essere vuoto: in quel caso la UI non mostra un bottone cliccabile.
 `type` viene dalla cartella padre del file, tradotta da `POST_CATEGORY` in `sync_spvault.js`
 (es. `Trailers/Lore` → `Lore Trailer`). Una cartella nuova non mappata produce `drift`
-`categoria-post-nuova`: va aggiunta a `POST_CATEGORY`, non alla UI (il filtro Timeline si
-popola da `type`).
+`categoria-post-nuova`: va aggiunta a `POST_CATEGORY`, non alla UI (`type` compare nella sottovoce
+del dispaccio e nella sua scheda).
 
 ### npcs[]
 `id` (`npc_<slug>`), `name`, `bio_it`, `bio_en` (vuota quando la nota non ha il blocco `Traduzione`:
@@ -109,7 +119,7 @@ la prosa monolingua resta in `bio_it` e la UI la mostra con l'etichetta della li
 `#queen`/`#royaltyandaristocracy` → Casa Reale & Nobiltà), `images[]`, `image`, `thumb`.
 `images[]` contiene tutte le immagini incorporate nella nota (`![[file.ext]]`, in ordine e senza duplicati),
 `image` è la prima (copertina) e `thumb` la sua miniatura in `_thumbs/`; vuoti se la nota non ha embed.
-Un tag non censito resta in `tags[]` ma non diventa un legame. Nota senza prosa ma con immagine o tag → card nel Glossario (`category: 'NPC & Menzionati'`), con gli stessi campi `images[]`, `image`, `thumb`; nota del tutto vuota → `drift` `nota-vuota`, nessuna voce.
+Un tag non censito resta in `tags[]` ma non diventa un legame. Nota senza prosa ma con immagine o tag → card nel Glossario (`category: 'NPC & Menzionati'`), con gli stessi campi `images[]`, `image`, `thumb`; file segnaposto vuoto (senza prosa, immagini o tag) → `EMPTY_NOTES` (riquadro **Note vuote nel vault** in `status.html`), nessuna voce e nessun drift; nota con contenuto che non entra in nessuna categoria → `drift` `nota-vuota`.
 
 ### lexicon[]
 | Campo | Tipo | Obbligatorio | Note |
@@ -150,5 +160,5 @@ Il vault non dichiara la lingua di una nota. La regola e' per collezione:
 - **note** (NPC & Menzionati, Dizionario, Mappe, Distretti, Concetti Chiave, Avvenimenti e Casi, Storia, Oggetti e Documenti, Racconti automatici): il testo senza `Traduzione` e' italiano.
 
 Un campo non viene mai copiato nell'altra lingua per riempire un vuoto: se manca la
-traduzione resta vuoto e la UI mostra il testo originale con l'etichetta della lingua
-(`bilingualText`). Copiare `desc_it = p.it || p.en` faceva passare l'inglese per italiano.
+traduzione resta vuoto e la UI mostra il testo originale dichiarando la lingua. Copiare
+`desc_it = p.it || p.en` faceva passare l'inglese per italiano.

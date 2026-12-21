@@ -302,12 +302,11 @@
 /* Arrivo morbido sulle pagine: comparsa in dissolvenza con un piccolo passo verso l'alto */
 @keyframes page-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
 @keyframes entry-rule-in{from{transform:scaleX(0);opacity:.35}to{transform:scaleX(1);opacity:1}}
-#wiki-shell #app.page-in,#legacy-main.page-in{animation:page-in .34s cubic-bezier(.22,.68,.32,1)}
+#wiki-shell #app.page-in{animation:page-in .34s cubic-bezier(.22,.68,.32,1)}
 #wiki-shell #app.page-in .entry-rule{transform-origin:left center;animation:entry-rule-in .52s cubic-bezier(.22,.68,.32,1)}
-@media (prefers-reduced-motion: reduce){#legacy-main.page-in{animation:none !important}}
 /* Ritorno indietro: comparsa breve senza salto verso il basso */
 @keyframes page-back{from{opacity:.55}to{opacity:1}}
-#wiki-shell #app.page-back,#legacy-main.page-back{animation:page-back .2s ease-out}
+#wiki-shell #app.page-back{animation:page-back .2s ease-out}
 /* Immagini grandi: entrano in dissolvenza appena pronte */
 #wiki-shell img.img-fade{opacity:0;transition:opacity .28s var(--ease)}
 #wiki-shell img.img-fade.is-loaded{opacity:1}
@@ -351,7 +350,7 @@
 @media (prefers-reduced-motion: reduce){
   .bs-line,.bs-card{animation:none !important}
   #wiki-shell img.img-fade{opacity:1;transition:none !important}
-  #wiki-shell #app.page-back,#legacy-main.page-back{animation:none !important}
+  #wiki-shell #app.page-back{animation:none !important}
   ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none !important}
 }
 </style>
@@ -437,42 +436,6 @@
 </div>
 </div>
 
-
-  <!-- ================= MAIN CONTENT ================= -->
-  <main id="legacy-main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
-
-    <!-- ================= VIEW 2: TIMELINE & NEWS ================= -->
-    <section id="view-timeline" class="hidden space-y-6">
-      <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 pb-4 border-b border-border w-full max-w-3xl mx-auto">
-        <div>
-          <h2 class="font-serif text-2xl font-semibold text-white" data-i18n="view.timeline.title">Timeline Ufficiale & Notizie</h2>
-          <p class="text-xs text-muted mt-1" data-i18n="view.timeline.subtitle">Tutti gli annunci, trailer promozionali e traguardi di Silver Palace in ordine cronologico.</p>
-        </div>
-        <select id="timeline-type-filter" onchange="renderTimeline()" data-i18n-aria="timeline.filterAria" aria-label="Filtra per tipo" class="px-3 py-1.5 bg-surface border border-border rounded-lg text-xs text-white focus:outline-none focus:border-gold"></select>
-      </div>
-
-      <div id="timeline-list" class="space-y-4 max-w-3xl mx-auto w-full">
-        <!-- Rendered by JS -->
-      </div>
-    </section>
-
-    <!-- ================= VIEW: GUIDE VIDEO (LE PISTE DI CATALYST) ================= -->
-    <section id="view-guide" class="hidden space-y-6">
-      <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 pb-4 border-b border-border max-w-3xl mx-auto w-full">
-        <div>
-          <h2 class="font-serif text-2xl font-semibold text-white" data-i18n="view.guide.title">Le Piste di Catalyst</h2>
-          <p class="text-xs text-muted mt-1" data-i18n="view.guide.subtitle">Video di CatalystOnline, tappa dopo tappa.</p>
-        </div>
-        <span id="guide-count" class="self-start px-3 py-1.5 rounded-lg bg-surface border border-border text-xs text-gold font-mono whitespace-nowrap"></span>
-      </div>
-
-      <div class="relative max-w-3xl mx-auto w-full">
-        <span aria-hidden="true" class="absolute left-[17px] top-10 bottom-10 border-l border-dashed border-gold/30"></span>
-        <ol id="guide-trail" class="relative w-full space-y-3"></ol>
-      </div>
-    </section>
-
-  </main>
 
   <!-- ================= TAG SUMMARY OVERLAY ================= -->
   <div id="tag-drawer" role="dialog" aria-modal="true" aria-labelledby="tag-drawer-title" class="fixed inset-0 z-[60] flex justify-end opacity-0 pointer-events-none transition-opacity" onclick="if (event.target === this) closeTagDrawer()">
@@ -563,22 +526,6 @@
     let currentLocale = 'it';
     // Ogni stringa che arriva dal vault passa da qui prima di finire in HTML.
     const esc = (v) => String(v ?? '').replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
-    // Un URL dentro la prosa va a capo e si puo aprire: senza questo, su telefono
-    // esce dal riquadro della card e il testo a destra sparisce.
-    function linkify(text) {
-      const s = String(text ?? '');
-      const re = /https?:\/\/[^\s<>"']+/g;
-      let out = '';
-      let last = 0;
-      let m;
-      while ((m = re.exec(s))) {
-        out += esc(s.slice(last, m.index));
-        out += `<a href="${esc(m[0])}" target="_blank" rel="noopener" class="text-gold hover:underline break-all">${esc(m[0])}</a>`;
-        last = m.index + m[0].length;
-      }
-      return out + esc(s.slice(last));
-    }
-
     // --- I18N ---
     const I18N = {
       it: {
@@ -591,7 +538,6 @@
         'whatsnew.unread.one': 'non letta',
         'whatsnew.unread.many': 'non lette',
         'whatsnew.allread': 'tutto letto',
-        'a11y.openimage': 'Apri immagine',
         'whatsnew.empty': 'Nessuna aggiunta registrata.',
         'whatsnew.type.character': 'Personaggio',
         'whatsnew.type.npc': 'NPC',
@@ -602,32 +548,19 @@
         'whatsnew.filter.all': 'Tutti',
         'whatsnew.type.guide': 'Guida',
         'nav.search': 'Cerca',
-        'post.copy': 'Copia link',
-        'post.copied': 'Link copiato',
         'whatsnew.markall': 'Segna tutto come letto',
         'tag.eyebrow': 'Sommario tag',
         'tag.items': 'elementi collegati',
         'tag.section.cases': 'Personaggi',
         'tag.section.npcs': 'NPC & Menzionati',
         'tag.section.factions': 'Fazioni',
-        'tag.section.timeline': 'Timeline & Notizie',
+        'tag.section.timeline': 'Dispacci',
         'tag.section.multimedia': 'Multimedia',
         'tag.section.lexicon': 'Glossario',
         'tag.related': 'Diramazioni del tag',
         'tag.empty': 'Nessun contenuto porta questo tag.',
-        'bilingual.original.it': 'Testo originale in italiano (non tradotto)',
-        'bilingual.original.en': 'Testo originale in inglese (non tradotto)',
-        'view.timeline.title': 'Timeline Ufficiale & Notizie',
-        'view.timeline.subtitle': 'Tutti gli annunci, trailer promozionali e traguardi di Silver Palace in ordine cronologico.',
-        'view.guide.title': 'Le Piste di Catalyst',
-        'view.guide.subtitle': 'Video di CatalystOnline, tappa dopo tappa.',
-        'guide.step': 'Tappa',
-        'guide.step.one': 'tappa',
-        'guide.steps': 'tappe',
         'guide.play': 'Riproduci',
         'guide.watch': 'Guarda su YouTube',
-        'guide.end': 'Fine pista — nuove tappe a ogni video di Catalyst.',
-        'guide.empty': 'Nessuna guida pubblicata per ora.',
         'view.sintesi.open': 'Apri originale',
         'view.sintesi.hint': 'Trascina per spostarti · rotellina o doppio clic per lo zoom',
         'view.sintesi.fit': 'Adatta',
@@ -636,9 +569,7 @@
         'view.sintesi.empty': 'Nessun racconto pubblicato per ora.',
         'ui.back': 'Indietro',
         'lightbox.download': 'Scarica File Originale',
-        'lightbox.open': 'Apri in nuova scheda',
-        'empty.timeline': 'Nessun contenuto per questo filtro.',
-        'timeline.all': 'Tutti i Contenuti'
+        'lightbox.open': 'Apri in nuova scheda'
       },
       en: {
         'doc.title': 'Silverium DB — Silver Palace Database',
@@ -650,7 +581,6 @@
         'whatsnew.unread.one': 'unread',
         'whatsnew.unread.many': 'unread',
         'whatsnew.allread': 'all read',
-        'a11y.openimage': 'Open image',
         'whatsnew.empty': 'No additions recorded yet.',
         'whatsnew.type.character': 'Character',
         'whatsnew.type.npc': 'NPC',
@@ -661,32 +591,19 @@
         'whatsnew.filter.all': 'All',
         'whatsnew.type.guide': 'Guide',
         'nav.search': 'Search',
-        'post.copy': 'Copy link',
-        'post.copied': 'Link copied',
         'whatsnew.markall': 'Mark all as read',
         'tag.eyebrow': 'Tag summary',
         'tag.items': 'linked items',
         'tag.section.cases': 'Characters',
         'tag.section.npcs': 'NPCs & Mentioned',
         'tag.section.factions': 'Factions',
-        'tag.section.timeline': 'Timeline & News',
+        'tag.section.timeline': 'Dispatches',
         'tag.section.multimedia': 'Multimedia',
         'tag.section.lexicon': 'Glossary',
         'tag.related': 'Tag branches',
         'tag.empty': 'No content carries this tag.',
-        'bilingual.original.it': 'Original text in Italian (not translated)',
-        'bilingual.original.en': 'Original text in English (not translated)',
-        'view.timeline.title': 'Official Timeline & News',
-        'view.timeline.subtitle': 'Every announcement, promo trailer and milestone of Silver Palace in chronological order.',
-        'view.guide.title': "Catalyst's Trails",
-        'view.guide.subtitle': 'CatalystOnline\u2019s videos, step by step.',
-        'guide.step': 'Step',
-        'guide.step.one': 'step',
-        'guide.steps': 'steps',
         'guide.play': 'Play',
         'guide.watch': 'Watch on YouTube',
-        'guide.end': 'End of the trail — a new step comes with every Catalyst video.',
-        'guide.empty': 'No guides published yet.',
         'view.sintesi.open': 'Open original',
         'view.sintesi.hint': 'Drag to pan · wheel or double-click to zoom',
         'view.sintesi.fit': 'Fit',
@@ -695,9 +612,7 @@
         'view.sintesi.empty': 'No stories published yet.',
         'ui.back': 'Back',
         'lightbox.download': 'Download Original',
-        'lightbox.open': 'Open in new tab',
-        'empty.timeline': 'Nothing matches this filter yet.',
-        'timeline.all': 'All Content'
+        'lightbox.open': 'Open in new tab'
       }
     };
 
@@ -893,12 +808,7 @@
   "wiki.search.snippet.media": "Asset multimediale",
   "lightbox.label": "Anteprima media",
   "lightbox.fallbackTitle": "Illustrazione Ufficiale",
-  "lightbox.fallbackCategory": "Galleria Art",
-  "timeline.filterAria": "Filtra per tipo",
-  "timeline.watch": "Guarda Video",
-  "timeline.source": "Fonte Ufficiale",
-  "timeline.archiveOnly": "Solo archivio",
-  "timeline.noDate": "Data non registrata"
+  "lightbox.fallbackCategory": "Galleria Art"
 });
     Object.assign(I18N.en, {
   "wiki.searchAria": "Search the whole archive",
@@ -1092,12 +1002,7 @@
   "wiki.search.snippet.media": "Media asset",
   "lightbox.label": "Media preview",
   "lightbox.fallbackTitle": "Official Illustration",
-  "lightbox.fallbackCategory": "Art Gallery",
-  "timeline.filterAria": "Filter by type",
-  "timeline.watch": "Watch Video",
-  "timeline.source": "Official Source",
-  "timeline.archiveOnly": "Archive only",
-  "timeline.noDate": "Date not recorded"
+  "lightbox.fallbackCategory": "Art Gallery"
 });
 
     const t = (key) => (I18N[currentLocale] && I18N[currentLocale][key]) || I18N.it[key] || key;
@@ -1111,16 +1016,9 @@
       document.querySelectorAll('[data-i18n-title]').forEach(el => { el.title = t(el.dataset.i18nTitle); });
     }
 
-    // --- ROUTER (deep link: #/personaggi/case_alf) ---
-    const VIEW_SLUG = { timeline: 'timeline', guide: 'guida' };
-    const SLUG_VIEW = { timeline: 'timeline', guida: 'guide' };
+    // --- ROUTER: overlay (#/art/, #/tag/, #/novita); il resto va al router wiki ---
     let routeSilent = false;
     let lastWhatsNewFocus = null;
-
-    function setHash(hash) {
-      if (location.hash === hash) return;
-      history.pushState(null, '', hash);
-    }
 
     // Chiude un livello consumando la voce di storico solo se l'abbiamo spinta noi.
     // Se il tag/art arriva da un link incollato lo stato non è nostro: si sostituisce
@@ -1160,13 +1058,6 @@
         return;
       }
       if (tagDrawerOpen) closeTagDrawer({ silent: true });
-      const view = SLUG_VIEW[parts[0]] || 'timeline';
-      routeSilent = true;
-      setView(view);
-      // #/timeline/<id> e #/guida/<id>: scorrono alla voce indicata.
-      if (view === 'timeline' && parts[1]) focusPost(parts[1]);
-      if (view === 'guide' && parts[1]) focusGuideStep(parts[1]);
-      routeSilent = false;
     }
 
     function route() { if (window.WikiRouter) window.WikiRouter.route(); else legacyRoute(); }
@@ -1175,8 +1066,6 @@
       currentLocale = lang === 'en' ? 'en' : 'it';
       try { localStorage.setItem('sdb_lang', currentLocale); } catch (_) {}
       applyChrome();
-      renderTimeline();
-      renderGuides();
       if (whatsNewOpen) renderWhatsNew();
       refreshWhatsNewBadge();
     }
@@ -1185,8 +1074,6 @@
     document.addEventListener('DOMContentLoaded', () => {
       try { currentLocale = localStorage.getItem('sdb_lang') === 'en' ? 'en' : 'it'; } catch (_) {}
 
-      renderTimeline();
-      renderGuides();
       applyChrome();
       route();
       refreshWhatsNewBadge();
@@ -1239,10 +1126,10 @@
       cases.forEach(c => put('character', c.name, titleOf(c), c.changed_at, null, '#/voce/personaggio/' + slugifyClient(c.name)));
       npcs.forEach(n => put('npc', n.name, (n.tags || []).slice(0, 3).map(x => '#' + x).join(' '), n.changed_at, null, '#/voce/npc/' + slugifyClient(n.name)));
       factions.forEach(f => put('faction', f.name, f.alias || '', f.changed_at, null, '#/voce/fazione/' + slugifyClient(f.name)));
-      dispatches.forEach(d => put('post', d.title, d.type || '', d.changed_at, () => focusInView('timeline', 'post-' + d.id)));
+      dispatches.forEach(d => put('post', d.title, d.type || '', d.changed_at, null, '#/voce/dispaccio/' + slugifyClient(d.id || d.title)));
       lexicon.forEach(l => put('term', l.term, categoryLabel(l.category), l.changed_at, null, '#/voce/termine/' + slugifyClient(l.term)));
       (typeof GUIDES !== 'undefined' ? GUIDES : []).forEach(g => put('guide', g.title, g.author || '', g.published_at, null, '#/voce/guida/' + slugifyClient(g.id || g.title)));
-      (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => put('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), m.changed_at, null, '#/portale/media'));
+      (Array.isArray(DEFAULT_MULTIMEDIA) ? DEFAULT_MULTIMEDIA : []).forEach(m => put('multimedia', m.title, (currentLocale === 'it' ? m.category_label_it : m.category_label_en) || mmCategoryLabel(m.category), m.changed_at, () => openLightbox(m.src || m.thumb || '', {}), null));
       const rank = k => WHATSNEW_ORDER.indexOf(k);
       return rows.sort((a, b) => b.date.localeCompare(a.date)
         || rank(a.kind) - rank(b.kind)
@@ -1376,8 +1263,6 @@
           else location.hash = row.hash;
           return;
         }
-        const dest = { post: 'timeline', guide: 'guida' }[row.kind];
-        if (dest) history.replaceState(null, '', '#/' + dest);
         if (typeof row.act === 'function') row.act();
       }));
     }
@@ -1427,173 +1312,10 @@
       }
     }
 
-    function focusInView(view, targetId) {
-      if (!['timeline', 'guide'].includes(view)) { location.hash = '#/'; return; }
-      routeSilent = true;
-      setView(view);
-      routeSilent = false;
-      const el = document.getElementById(targetId);
-      if (!el) return;
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
-      setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
-    }
-
-    // Un post si puo' linkare: #/timeline/<id>. Il filtro si azzera se lo nasconde.
-    function focusPost(id) {
-      const sel = document.getElementById('timeline-type-filter');
-      if (sel) { sel.value = 'ALL'; renderTimeline(); }
-      const el = document.getElementById('post-' + id);
-      if (!el) return;
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
-      setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
-    }
-
-    function fallbackCopy(text, done) {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.setAttribute('readonly', '');
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.select();
-      try { document.execCommand('copy'); done(); } catch (_) {}
-      ta.remove();
-    }
-
-    function copyPostLink(id, btn) {
-      const url = location.origin + location.pathname + '#/timeline/' + encodeURIComponent(id);
-      const label = btn ? btn.querySelector('[data-copy-label]') : null;
-      const old = label ? label.textContent : '';
-      const done = () => {
-        if (!btn) return;
-        if (label) label.textContent = t('post.copied');
-        btn.classList.add('text-gold', 'border-gold/60');
-        setTimeout(() => {
-          if (label) label.textContent = old;
-          btn.classList.remove('text-gold', 'border-gold/60');
-        }, 1600);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(url).then(done).catch(() => fallbackCopy(url, done));
-      } else {
-        fallbackCopy(url, done);
-      }
-    }
-
-    // --- VIEW SWITCHING ---
-    function setView(view) {
-      if (window.WikiRouter && window.WikiRouter.showLegacy) window.WikiRouter.showLegacy();
-      const views = ['timeline', 'guide'];
-      if (!views.includes(view)) view = 'timeline';
-      closeTagDrawer({ silent: true });
-      closeLightbox({ silent: true });
-      views.forEach(v => {
-        const el = document.getElementById(`view-${v}`);
-        if (el) el.classList.toggle('hidden', v !== view);
-      });
-      if (view === 'guide') renderGuides();
-      if (!routeSilent) {
-        setHash('#/' + VIEW_SLUG[view]);
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-    }
     // --- HELPERS CONDIVISI ---
-    // Testo bilingue con la lingua dichiarata: se il vault ha una sola versione,
-    // l'etichetta dice in che lingua si sta leggendo.
-    function bilingualText(it, en) {
-      const lang = currentLocale === 'it' ? (it ? 'it' : 'en') : (en ? 'en' : 'it');
-      const text = (lang === 'en' ? en : it) || '';
-      const foreign = !!text && lang !== currentLocale;
-      return { text, lang: text ? lang : '', label: foreign ? t('bilingual.original.' + lang) : '' };
-    }
-
     // Il titolo è un nome: se manca la lingua corrente si usa l'altra, mai una riga vuota.
     const titleOf = (c) => (c ? (currentLocale === 'it' ? (c.title_it || c.title_en) : (c.title_en || c.title_it)) : '') || '';
 
-    // --- TIMELINE RENDERING ---
-    function formatDate(iso) {
-      if (!iso) return '';
-      const d = new Date(iso + 'T00:00:00');
-      if (isNaN(d.getTime())) return iso;
-      return d.toLocaleDateString(currentLocale === 'it' ? 'it-IT' : 'en-GB', { day: '2-digit', month: 'short', year: 'numeric' });
-    }
-
-    function populateTimelineFilter() {
-      const sel = document.getElementById('timeline-type-filter');
-      if (!sel) return;
-      const current = sel.value || 'ALL';
-      const types = [...new Set(dispatches.map(d => d.type))].filter(Boolean);
-      sel.innerHTML = `<option value="ALL">${esc(t('timeline.all'))}</option>` +
-        types.map(ty => `<option value="${esc(ty)}">${esc(ty)}</option>`).join('');
-      sel.value = current === 'ALL' || types.includes(current) ? current : 'ALL';
-    }
-
-    function renderTimeline() {
-      populateTimelineFilter();
-      const container = document.getElementById('timeline-list');
-      const filter = document.getElementById('timeline-type-filter')?.value || 'ALL';
-      const filtered = dispatches.filter(d => filter === 'ALL' || d.type === filter);
-
-      if (filtered.length === 0) {
-        container.innerHTML = `<p class="p-8 text-center text-xs text-muted rounded-xl border border-border bg-surface">${esc(t('empty.timeline'))}</p>`;
-        return;
-      }
-
-      const badgeStyle = () => 'bg-white/[0.03] border-border/70 text-muted';
-
-      let month = '';
-      container.innerHTML = filtered.map(d => {
-        const monthKey = d.date ? d.date.slice(0, 7) : 'nd';
-        const monthLabel = d.date
-          ? new Date(d.date + 'T00:00:00').toLocaleDateString(currentLocale === 'it' ? 'it-IT' : 'en-GB', { month: 'long', year: 'numeric' })
-          : t('timeline.noDate');
-        const heading = monthKey !== month
-          ? `<div class="flex items-center gap-3 pt-6 first:pt-0"><span class="text-xs font-medium text-gold whitespace-nowrap">${esc(monthLabel.charAt(0).toUpperCase() + monthLabel.slice(1))}</span><span class="flex-1 h-px bg-border"></span></div>`
-          : '';
-        month = monthKey;
-
-        const desc = bilingualText(d.desc_it || '', d.desc_en || '');
-        const descLabel = desc.label
-          ? `<p class="text-[11px] uppercase tracking-wider text-muted font-semibold">${esc(desc.label)}</p>`
-          : '';
-        const isVideo = (d.type || '').includes('Trailer') || (d.type || '').includes('Video') || (d.link && d.link.includes('youtube'));
-        const cover = d.thumb || d.cover_img;
-        const sourceCta = d.link
-          ? `<a href="${esc(d.link)}" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1 rounded-md border border-border/80 bg-surface-raised hover:border-gold/60 text-slate-300 hover:text-gold flex items-center gap-1.5 font-medium transition-colors whitespace-nowrap"><span>${isVideo ? t('timeline.watch') : t('timeline.source')}</span><svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg></a>`
-          : `<span class="px-2.5 py-1 rounded-md border border-border/40 text-slate-500 font-medium">${t('timeline.archiveOnly')}</span>`;
-
-        return `${heading}
-          <div id="post-${esc(d.id)}" class="p-5 sm:p-6 rounded-xl bg-surface border border-border hover:border-border-active transition-colors space-y-3.5 shadow-sm">
-            <div class="flex items-center justify-between gap-3 text-xs">
-              <div class="flex items-center gap-2 min-w-0 flex-wrap">
-                <span class="px-2.5 py-0.5 rounded-md border font-semibold ${badgeStyle(d.type)}">${esc(d.type)}</span>
-                ${d.date ? `<span class="font-medium text-slate-400 font-sans whitespace-nowrap">${esc(formatDate(d.date))}</span>` : ''}
-              </div>
-              <div class="flex items-center gap-2 flex-wrap justify-end">
-                <button type="button" data-copy-post="${esc(d.id)}" aria-label="${esc(t('post.copy'))}" title="${esc(t('post.copy'))}"
-                  class="px-2 py-1 rounded-md border border-border/80 bg-surface-raised hover:border-gold/60 text-slate-400 hover:text-gold flex items-center gap-1.5 font-medium transition-colors whitespace-nowrap">
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"/></svg>
-                  <span data-copy-label class="hidden sm:inline">${esc(t('post.copy'))}</span>
-                </button>
-                ${sourceCta}
-              </div>
-            </div>
-            ${cover ? `
-              <div role="button" tabindex="0" aria-label="${esc(t("a11y.openimage"))}" class="media-frame rounded-xl overflow-hidden border border-border aspect-[16/9] sm:aspect-[21/9] cursor-pointer group relative shadow-md" data-src="${esc(d.cover_img)}" data-open-art>
-                <img src="${esc(cover)}" alt="${esc(d.title)}" loading="lazy" decoding="async" class="w-full h-full object-cover transition-opacity">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-70 group-hover:opacity-40 transition-opacity"></div>
-              </div>` : ''}
-            <div class="space-y-1.5">
-              <h3 class="font-serif font-semibold text-xl sm:text-2xl text-white tracking-tight">${esc(d.title)}</h3>
-              ${descLabel}
-              ${desc.text ? `<p class="text-sm text-slate-300 leading-relaxed font-sans whitespace-pre-line [overflow-wrap:anywhere]">${linkify(desc.text)}</p>` : ''}
-            </div>
-            ${d.tags && d.tags.length ? `<div class="flex flex-wrap gap-1.5 pt-1 text-xs">${d.tags.map(tag => `<button type="button" data-tag-open="${esc(tag)}" class="px-2 py-0.5 rounded-full border border-border bg-surface-raised text-muted hover:text-gold hover:border-gold/60 transition-colors">#${esc(tag)}</button>`).join('')}</div>` : ''}
-          </div>`;
-      }).join('');
-    }
     // --- SOMMARIO TAG: dove rientra un tag e le sue diramazioni ---
     function slugifyClient(s) {
       return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
@@ -1657,7 +1379,7 @@
       parts.push(tagSection(t('tag.section.factions'), entry.factions.map(f =>
         tagRow(f.name, f.alias || '', 'data-tag-kind="faction" data-tag-slug="' + esc(slugifyClient(f.name)) + '"'))));
       parts.push(tagSection(t('tag.section.timeline'), entry.dispatches.map(d =>
-        tagRow(d.title, d.date || '', 'data-tag-kind="timeline"'))));
+        tagRow(d.title, d.date || '', 'data-tag-kind="dispaccio" data-tag-slug="' + esc(slugifyClient(d.id || d.title)) + '"'))));
       parts.push(tagSection(t('tag.section.multimedia'), entry.multimedia.slice(0, 8).map(m =>
         tagRow(m.title || m.file || '', mmCategoryLabel(m.category),
           'data-tag-kind="media" data-media-index="' + (typeof DEFAULT_MULTIMEDIA !== 'undefined' ? DEFAULT_MULTIMEDIA.indexOf(m) : -1) + '"'))));
@@ -1735,6 +1457,13 @@
       if (f) { markSeenKey('faction', f.name, f.changed_at); goWikiEntry('fazione', f.name); }
     }
 
+    function openLinkedPost(slug) {
+      closeTagDrawer({ silent: true });
+      const target = '#/voce/dispaccio/' + slug;
+      if (location.hash === target) { if (window.WikiRouter) window.WikiRouter.route(); else route(); }
+      else location.hash = target;
+    }
+
     function openLinkedNpc(id) {
       const n = npcs.find(x => x.id === id);
       if (n) { markSeenKey('npc', n.name, n.changed_at); goWikiEntry('npc', n.name); }
@@ -1756,10 +1485,6 @@
       if (!target) return;
       const art = target.closest('[data-open-art]');
       if (art) { openLightbox(art.dataset.src); return; }
-      const guideBtn = target.closest('[data-guide-play]');
-      if (guideBtn) { playGuide(guideBtn.dataset.guidePlay); return; }
-      const copyBtn = target.closest('[data-copy-post]');
-      if (copyBtn) { copyPostLink(copyBtn.dataset.copyPost, copyBtn); return; }
       const tagBtn = target.closest('[data-tag-open]');
       if (tagBtn) { openTagDrawer(tagBtn.dataset.tagOpen); return; }
       const row = target.closest('[data-tag-kind]');
@@ -1768,7 +1493,7 @@
       if (kind === 'character') openLinkedCharacter(row.dataset.tagId);
       else if (kind === 'npc') openLinkedNpc(row.dataset.tagId);
       else if (kind === 'faction') openLinkedFaction(row.dataset.tagSlug);
-      else if (kind === 'timeline') setView('timeline');
+      else if (kind === 'dispaccio') openLinkedPost(row.dataset.tagSlug);
       else if (kind === 'media') openMediaFromTag(Number(row.dataset.mediaIndex));
       else if (kind === 'termine') openLinkedConcept(row.dataset.tagTerm);
     });
@@ -1789,90 +1514,6 @@
       const m = LEXICON_CATEGORY[cat];
       if (!m) return cat;
       return currentLocale === 'it' ? m.it : m.en;
-    }
-
-    // --- GUIDE VIDEO: la pista, una tappa per video ---
-    function renderGuides() {
-      const trail = document.getElementById('guide-trail');
-      if (!trail) return;
-      const list = (typeof GUIDES !== 'undefined' ? GUIDES : []).slice().sort((a, b) => a.tappa - b.tappa);
-      const countEl = document.getElementById('guide-count');
-      if (countEl) countEl.innerText = list.length + ' ' + (list.length === 1 ? t('guide.step.one') : t('guide.steps'));
-
-      if (!list.length) {
-        trail.innerHTML = `<li class="py-12 text-center text-sm text-slate-400">${esc(t('guide.empty'))}</li>`;
-        return;
-      }
-
-      trail.innerHTML = list.map((g, i) => {
-        const num = String(g.tappa || i + 1);
-        const summary = currentLocale === 'it' ? (g.summary_it || '') : (g.summary_en || g.summary_it || '');
-        const date = formatDate(g.published_at);
-        const yt = esc(g.youtube_id);
-        return `
-          <li id="guide-${esc(g.id)}" class="relative pl-12 sm:pl-14 scroll-mt-56 rounded-xl transition-shadow">
-            <span aria-hidden="true" class="absolute left-0 top-1 w-9 h-9 rounded-full border border-gold/50 bg-surface text-gold font-mono text-xs flex items-center justify-center">${esc(num)}</span>
-
-            <article class="rounded-xl bg-surface border border-border hover:border-gold/60 card-hover-glow transition-[transform,box-shadow,border-color] duration-200 p-3 sm:p-4 space-y-3">
-              <div class="flex flex-wrap items-center justify-between gap-2">
-                <span class="px-2 py-0.5 rounded bg-surface-raised border border-border text-[10px] sm:text-xs font-mono uppercase tracking-wider text-gold">${esc(t('guide.step'))} ${esc(num)}</span>
-                ${date ? `<span class="text-xs text-muted">${esc(date)}</span>` : ''}
-              </div>
-
-              <h3 class="font-serif text-lg sm:text-xl font-semibold text-white leading-snug">${esc(g.title)}</h3>
-
-              <div id="guide-player-${esc(g.id)}" class="aspect-video rounded-lg overflow-hidden border border-border bg-canvas relative">
-                <button type="button" data-guide-play="${esc(g.id)}" class="group absolute inset-0 w-full h-full" aria-label="${esc(t('guide.play'))}: ${esc(g.title)}">
-                  <img src="https://i.ytimg.com/vi/${yt}/maxresdefault.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${yt}/hqdefault.jpg'" alt="" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-85 group-hover:opacity-100 transition-opacity">
-                  <span class="absolute inset-0 flex items-center justify-center">
-                    <span class="w-14 h-14 rounded-full bg-canvas/90 border border-border text-white flex items-center justify-center group-hover:border-gold group-hover:text-gold transition-colors">
-                      <svg class="w-6 h-6 fill-current translate-x-0.5" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-                    </span>
-                  </span>
-                </button>
-              </div>
-
-              ${summary ? `<p class="text-sm text-slate-300 leading-relaxed">${esc(summary)}</p>` : ''}
-
-              <div class="flex flex-wrap items-center justify-between gap-2 pt-0.5">
-                <div class="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted">
-                  <span>${esc(g.author || '')}</span>
-                  ${(g.tags || []).map(tg => `<span class="px-2 py-0.5 rounded bg-surface-raised border border-border">#${esc(tg)}</span>`).join('')}
-                </div>
-                <a href="https://www.youtube.com/watch?v=${yt}" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-raised border border-border text-xs text-slate-200 hover:text-gold hover:border-gold/60 transition-colors">
-                  ${esc(t('guide.watch'))}
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                </a>
-              </div>
-            </article>
-          </li>`;
-      }).join('') + `
-        <li class="relative pl-12 sm:pl-14 pt-1">
-          <span aria-hidden="true" class="absolute left-[13px] top-1 text-gold text-xs">◆</span>
-          <p class="text-xs text-muted">${esc(t('guide.end'))}</p>
-        </li>`;
-    }
-
-    function playGuide(id) {
-      const g = (typeof GUIDES !== 'undefined' ? GUIDES : []).find(x => x.id === id);
-      const box = document.getElementById('guide-player-' + id);
-      if (!g || !box) return;
-      box.innerHTML = `
-        <iframe class="absolute inset-0 w-full h-full border-0"
-          src="https://www.youtube-nocookie.com/embed/${esc(g.youtube_id)}?autoplay=1&rel=0"
-          title="${esc(g.title)}"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen></iframe>`;
-    }
-
-    function focusGuideStep(id) {
-      const el = document.getElementById('guide-' + id);
-      if (!el) return;
-      // 'start' + scroll-mt-56: l'intestazione sticky non copre la tappa aperta.
-      el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      el.classList.add('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas');
-      setTimeout(() => el.classList.remove('ring-2', 'ring-gold', 'ring-offset-2', 'ring-offset-canvas'), 2000);
     }
 
     function openImageLightbox(it, opts) {
@@ -3823,18 +3464,11 @@ document.addEventListener('keydown', ev => {
   }
 });
 
-// ---------- routing: wiki + viste legacy ----------
-function showLegacy() {
-  const app = document.getElementById('app'), foot = document.getElementById('wikiFooter'), leg = document.getElementById('legacy-main');
-  if (app) app.classList.add('hidden');
-  if (foot) foot.classList.add('hidden');
-  if (leg) leg.classList.remove('hidden');
-}
+// ---------- routing: wiki + overlay (#/art/, #/tag/, #/novita) ----------
 function showWiki() {
-  const app = document.getElementById('app'), foot = document.getElementById('wikiFooter'), leg = document.getElementById('legacy-main');
+  const app = document.getElementById('app'), foot = document.getElementById('wikiFooter');
   if (app) app.classList.remove('hidden');
   if (foot) foot.classList.remove('hidden');
-  if (leg) leg.classList.add('hidden');
   if (typeof closeTagDrawer === 'function') closeTagDrawer({ silent: true });
   if (typeof closeLightbox === 'function') closeLightbox({ silent: true });
   if (typeof closeWhatsNew === 'function') closeWhatsNew({ silent: true });
@@ -3852,9 +3486,19 @@ function legacyRedirect(h) {
   if (h === '#/lessico' || h.startsWith('#/lessico/')) return '#/portale/glossario';
   if (h.startsWith('#/multimedia')) return '#/portale/media';
   if (h === '#/sintesi' || h.startsWith('#/sintesi/')) return '#/portale/sintesi';
+  // Vecchie viste Timeline e CataZone: portano alle pagine wiki, con la voce giusta.
+  if (h === '#/timeline' || h === '#/timeline/') return '#/portale/dispacci';
+  if (h.startsWith('#/timeline/')) {
+    const slug = slugify(decodeURIComponent(h.slice('#/timeline/'.length).split(/[/?#]/)[0]));
+    return DATA.entries.find(x => x.type === 'dispaccio' && x.slug === slug) ? '#/voce/dispaccio/' + slug : '#/portale/dispacci';
+  }
+  if (h === '#/guida' || h === '#/guida/') return '#/portale/guide';
+  if (h.startsWith('#/guida/')) {
+    const slug = slugify(decodeURIComponent(h.slice('#/guida/'.length).split(/[/?#]/)[0]));
+    return DATA.entries.find(x => x.type === 'guida' && x.slug === slug) ? '#/voce/guida/' + slug : '#/portale/guide';
+  }
   return null;
 }
-const LEGACY_VIEWS = { '#/timeline': 'timeline', '#/guida': 'guide' };
 function syncLangButtons() {
   document.querySelectorAll('[data-w-lang]').forEach(b => {
     const on = b.getAttribute('data-w-lang') === L();
@@ -3889,28 +3533,15 @@ function route() {
   // overlay legacy (lightbox arte, tag, novita): restano sopra la vista corrente
   if (h.startsWith('#/art/') || h.startsWith('#/tag/') || h === '#/novita' || h.startsWith('#/novita/')) {
     const app = document.getElementById('app');
-    const leg = document.getElementById('legacy-main');
     const appReady = !!(app && app.children.length && !app.classList.contains('hidden'));
-    const legReady = !!(leg && !leg.classList.contains('hidden') && leg.querySelector('section:not(.hidden)'));
-    if (!appReady && !legReady) {
+    if (!appReady) {
       // Link diretto a un overlay (#/tag/..., #/novita, #/art/...): sotto si vede la home,
-      // non una pagina vuota; quando l'overlay arriva da una vista aperta, resta quella.
+      // non una pagina vuota; quando l'overlay arriva da una pagina aperta, resta quella.
       showWiki();
       searchBase = '#/';
       renderBaseRoute('#/');
     }
     legacyRoute();
-    return;
-  }
-  // viste legacy mantenute: Timeline, CataZone
-  const legView = Object.keys(LEGACY_VIEWS).find(k => h === k || h.startsWith(k + '/'));
-  if (legView) {
-    showLegacy();
-    legacyRoute();
-    window.scrollTo(0, 0);
-    animatePageIn(document.getElementById('legacy-main'));
-    finishNav(h);
-    syncTopbarSearch();
     return;
   }
   showWiki();
@@ -4047,7 +3678,7 @@ function preloadFromEvent(ev) {
 document.addEventListener('pointerover', ev => { if (ev.pointerType === 'mouse') preloadFromEvent(ev); }, { passive: true });
 document.addEventListener('focusin', preloadFromEvent, { passive: true });
 document.addEventListener('touchstart', preloadFromEvent, { passive: true });
-window.WikiRouter = { route, showLegacy, showWiki, rebuild() { DATA = buildData(); rebuildSearchIndex(); dataLang = L(); } };
+window.WikiRouter = { route, showWiki, rebuild() { DATA = buildData(); rebuildSearchIndex(); dataLang = L(); } };
 
 // lingua: il toggle legacy aggiorna anche i contenuti wiki
 const legacySetLanguage = window.setLanguage;
@@ -4056,7 +3687,7 @@ window.setLanguage = function (lang) {
   DATA = buildData(); rebuildSearchIndex();
   syncLangButtons();
   const h = location.hash || '#/';
-  if (LEGACY_VIEWS[h] || Object.keys(LEGACY_VIEWS).some(k => h.startsWith(k + '/')) || h.startsWith('#/art/') || h.startsWith('#/tag/') || h.startsWith('#/novita')) return;
+  if (h.startsWith('#/art/') || h.startsWith('#/tag/') || h.startsWith('#/novita')) return;
   route();
 };
 document.querySelectorAll('[data-w-lang]').forEach(b => b.addEventListener('click', () => window.setLanguage(b.getAttribute('data-w-lang'))));

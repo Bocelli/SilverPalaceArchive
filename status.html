@@ -143,6 +143,39 @@
       <ul id="guide-dead" class="hidden mt-3 space-y-1 text-xs text-rose-300"></ul>
     </section>
 
+    <section id="renames-box" class="hidden rounded-xl border border-sky-500/30 bg-surface p-4 sm:p-5">
+      <h2 class="font-serif text-base font-bold text-white">Cartelle rinominate nel vault</h2>
+      <p class="text-xs text-muted mt-0.5">Il vault ha cambiato nome a una cartella: il sync la legge in automatico e lo segnala qui.</p>
+      <ul id="renames-list" class="mt-3 space-y-1 text-xs text-slate-200"></ul>
+    </section>
+
+    <section id="empty-box" class="hidden rounded-xl border border-border bg-surface overflow-hidden">
+      <div class="p-4 sm:p-5 flex items-start justify-between gap-3 border-b border-border">
+        <div>
+          <h2 class="font-serif text-base font-bold text-white">Note vuote nel vault</h2>
+          <p class="text-xs text-muted mt-0.5">File presenti nel vault ma senza testo, immagini o tag: non sono errori di mappatura. Il sito li mostra appena il vault li riempie.</p>
+        </div>
+        <span id="empty-badge" class="shrink-0 px-2 py-0.5 rounded text-[10px] font-mono bg-surface-raised border border-border text-muted">—</span>
+      </div>
+      <ul id="empty-list" class="p-4 sm:p-5 grid sm:grid-cols-2 gap-x-4 gap-y-1 text-xs text-slate-300"></ul>
+    </section>
+
+    <section id="missing-box" class="hidden rounded-xl border border-border bg-surface overflow-hidden">
+      <div class="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-border">
+        <div class="min-w-0">
+          <div class="flex items-center gap-2 flex-wrap">
+            <h2 class="font-serif text-base font-bold text-white">Wikilink senza pagina</h2>
+            <span id="missing-badge" class="px-2 py-0.5 rounded text-[10px] font-mono bg-surface-raised border border-border text-muted">—</span>
+          </div>
+          <p class="text-xs text-muted mt-0.5">Link dei racconti a voci che il sito non ha: la nota manca nel vault o è vuota. Il link resta grigio finché la pagina non esiste.</p>
+        </div>
+        <button id="copy-missing-btn" onclick="copyMissingPrompt()" class="shrink-0 px-3.5 py-2 rounded-lg bg-surface-raised border border-border text-slate-200 font-semibold text-xs hover:border-gold/60 hover:text-gold transition-colors flex items-center justify-center gap-1.5">
+          <span id="copy-missing-text">Copia prompt</span>
+        </button>
+      </div>
+      <ul id="missing-list" class="p-4 sm:p-5 space-y-2 max-h-[60vh] overflow-y-auto"></ul>
+    </section>
+
     <section id="drift-box" class="rounded-xl border border-border bg-surface overflow-hidden">
       <div class="p-4 sm:p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-border">
         <div class="flex items-start gap-3 min-w-0">
@@ -258,7 +291,9 @@
     "preview": ""
   }
 ]/*DRIFT_END*/;
-    const SYNC_META = /*META_START*/{"version":"spvault_sync_886b4a6db0d8","generated_at":"2026-12-21T09:13:51.101Z","counts":{"cases":21,"npcs":20,"dispatches":30,"factions":12,"lexicon":45,"stories":5,"multimedia":403},"drift_count":11,"recent":[{"kind":"character","name":"Detective","date":"2026-12-21","hash":"#/personaggi/case_detective"},{"kind":"npc","name":"Emily","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Pixy","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Erwing","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Lead & Chief","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Silverfist","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Andersen","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Bryony","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Sorella o Fratello del Detective","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"The Rogue","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Queen Auguria","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Queen Feliana","date":"2026-12-21","hash":"#/personaggi/npc"}]}/*META_END*/;
+    window.EMPTY_NOTES = /*EMPTY_START*/[]/*EMPTY_END*/;
+    window.MISSING_LINKS = /*MISSING_START*/[]/*MISSING_END*/;
+    const SYNC_META = /*META_START*/{"version":"spvault_sync_886b4a6db0d8","generated_at":"2026-12-21T09:13:51.101Z","counts":{"cases":21,"npcs":20,"dispatches":30,"factions":12,"lexicon":45,"stories":5,"multimedia":403},"drift_count":0,"root_map":{},"root_renames":[],"recent":[{"kind":"character","name":"Detective","date":"2026-12-21","hash":"#/personaggi/case_detective"},{"kind":"npc","name":"Emily","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Pixy","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Erwing","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Lead & Chief","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Silverfist","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Andersen","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Bryony","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Sorella o Fratello del Detective","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"The Rogue","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Queen Auguria","date":"2026-12-21","hash":"#/personaggi/npc"},{"kind":"npc","name":"Queen Feliana","date":"2026-12-21","hash":"#/personaggi/npc"}]}/*META_END*/;
 
     const GUIDE_STATUS = /*GUIDE_STATUS_START*/{"count":18,"last_tappa":18,"last_title":"Silver Palace:  Quest di Cynthia Playthrough [Patch 1.0]","last_published_at":"2026-12-19","dead":[]}/*GUIDE_STATUS_END*/;
 
@@ -272,7 +307,8 @@
       'dato-mancante': 'Dato mancante',
       'fazione-da-classificare': 'Fazione da classificare',
       'categoria-post-nuova': 'Categoria post',
-      'frontmatter-ignorato': 'Frontmatter'
+      'frontmatter-ignorato': 'Frontmatter',
+      'nota-vuota': 'Nota senza contenuto'
     };
 
     const SEVERITY = {
@@ -516,12 +552,82 @@ Cosa serve: aggiungi la UI mancante (tab, campo o sezione) senza rompere il desi
       }
     }
 
+    function renderRenames() {
+      const box = document.getElementById('renames-box');
+      const list = document.getElementById('renames-list');
+      if (!box || !list) return;
+      const rows = (SYNC_META && Array.isArray(SYNC_META.root_renames)) ? SYNC_META.root_renames : [];
+      const map = (SYNC_META && SYNC_META.root_map && typeof SYNC_META.root_map === 'object') ? SYNC_META.root_map : {};
+      const items = rows.length ? rows : Object.keys(map).map(from => ({ from: from, to: map[from], items: null }));
+      if (!items.length) return;
+      list.innerHTML = items.map(r => '<li>«' + esc(r.from) + '» → «' + esc(r.to) + '» <span class="text-muted">(' + (r.items ? esc(r.items) + ' voci riconosciute, ' : '') + 'letta come «' + esc(r.from) + '»)</span></li>').join('');
+      box.classList.remove('hidden');
+    }
+
+    function renderEmptyNotes() {
+      const box = document.getElementById('empty-box');
+      const list = document.getElementById('empty-list');
+      const badge = document.getElementById('empty-badge');
+      if (!box || !list) return;
+      const rows = Array.isArray(window.EMPTY_NOTES) ? window.EMPTY_NOTES : [];
+      if (!rows.length) return;
+      if (badge) badge.textContent = rows.length;
+      list.innerHTML = rows.map(e => '<li class="min-w-0"><span class="text-slate-200">' + esc(e.title) + '</span> <span class="font-mono text-[10px] text-slate-500 break-all">' + esc(e.location || '') + '</span></li>').join('');
+      box.classList.remove('hidden');
+    }
+
+    function renderMissingLinks() {
+      const box = document.getElementById('missing-box');
+      const list = document.getElementById('missing-list');
+      const badge = document.getElementById('missing-badge');
+      if (!box || !list) return;
+      const rows = Array.isArray(window.MISSING_LINKS) ? window.MISSING_LINKS : [];
+      if (!rows.length) return;
+      if (badge) badge.textContent = rows.length + ' da creare';
+      list.innerHTML = rows.map(it => `
+        <article class="p-3.5 rounded-lg bg-canvas border border-border space-y-1">
+          <div class="flex items-start justify-between gap-3">
+            <h3 class="font-semibold text-sm text-white leading-snug">${esc(it.target)}</h3>
+            ${it.note ? '<span class="shrink-0 px-2 py-0.5 rounded border text-[10px] font-semibold bg-sky-500/10 border-sky-500/40 text-sky-300">nota vuota nel vault</span>' : '<span class="shrink-0 px-2 py-0.5 rounded border text-[10px] font-semibold bg-surface-raised border-border text-muted">nessuna nota</span>'}
+          </div>
+          <p class="text-xs text-slate-300">Citato in: ${esc((it.from || []).join(', '))}${(it.from && it.from.length >= 3) ? '…' : ''}</p>
+          ${it.note ? `<p class="text-[11px] font-mono text-slate-500 break-all">${esc(it.note)}</p>` : ''}
+        </article>`).join('');
+      box.classList.remove('hidden');
+    }
+
+    function buildMissingPrompt() {
+      const rows = Array.isArray(window.MISSING_LINKS) ? window.MISSING_LINKS : [];
+      const lines = rows.map(it => '- [wikilink senza pagina] ' + it.target
+        + (it.note ? ' | nota vuota nel vault: ' + it.note : ' | nessuna nota nel vault')
+        + '\n    citato in: ' + (it.from || []).join(', '));
+      return `Ciao, nel progetto Silverium Archive (C:\\Users\\Irvine\\.gemini\\antigravity\\scratch\\silveriumdb-archive) i racconti del vault hanno ${rows.length} wikilink che puntano a voci che il sito non ha (la nota nel vault manca o e' vuota).\n\nContesto: dati in data/archive.json, contratto in docs/DATA-CONTRACT.md, pipeline in sync_spvault.js.\n\nWikilink senza pagina:\n${lines.join('\n')}\n\nCosa serve: dimmi quali voci creare o completare nel vault (o quali cartelle mappare) per far comparire queste pagine nel sito e rendere cliccabili i link.`;
+    }
+
+    function copyMissingPrompt() {
+      const text = buildMissingPrompt();
+      const done = () => {
+        const el = document.getElementById('copy-missing-text');
+        const old = el.textContent;
+        el.textContent = 'Copiato ✓';
+        setTimeout(() => { el.textContent = old; }, 2500);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+
     function init() {
       renderSummary();
       renderLastRun();
       renderVaultBehind();
       renderRecent();
       renderGuideStatus();
+      renderRenames();
+      renderEmptyNotes();
+      renderMissingLinks();
       renderFilters();
       renderList();
       const list = items();

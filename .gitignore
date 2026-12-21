@@ -1,5 +1,6 @@
 .agents/
 sync.log
+.sync-error.json
 *.tmp
 .tmp-app.js
 sync-auto.log
