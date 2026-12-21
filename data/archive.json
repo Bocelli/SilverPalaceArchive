@@ -2,7 +2,9 @@
   "version": "spvault_sync_886b4a6db0d8",
   "vault_sha": "c74259643f19d1ce8b0d3fb967a2997118a0912f",
   "generated_at": "2026-12-21T09:13:51.101Z",
-  "drift_count": 11,
+  "drift_count": 0,
+  "root_map": {},
+  "root_renames": [],
   "counts": {
     "cases": 21,
     "npcs": 20,
