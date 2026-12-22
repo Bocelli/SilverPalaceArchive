@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (395 file in 41 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (470 file in 46 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -266,6 +266,19 @@ Raccolta organizzata dei file multimediali presenti nel database (395 file in 41
   </div>
 </details>
 <details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Concetti/Reactor</span><span class="sp-media-count">2 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/concetti/reactor/queen's-reactor-1797879500757.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/reactor/queen's-reactor-1797879500757.webp" alt="Queen&#x27;s Reactor-1797879500757.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen&#x27;s Reactor-1797879500757.webp">Queen&#x27;s Reactor-1797879500757.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/reactor/queen's-reactor-1797879500758.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/reactor/queen's-reactor-1797879500758.webp" alt="Queen&#x27;s Reactor-1797879500758.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Queen&#x27;s Reactor-1797879500758.webp">Queen&#x27;s Reactor-1797879500758.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
   <summary><span class="sp-media-folder-name">Concetti/Spinotrodes</span><span class="sp-media-count">6 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1797816827319.webp" class="sp-media-card" data-no-popover="true">
@@ -346,6 +359,27 @@ Raccolta organizzata dei file multimediali presenti nel database (395 file in 41
     <a href="/_multimedia/fazioni/loghi-fazioni/logo-stats.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/fazioni/loghi-fazioni/logo-stats.webp" alt="Logo STATS.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Logo STATS.webp">Logo STATS.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Fazioni/Purists</span><span class="sp-media-count">4 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/fazioni/purists/purists-1797849554121.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/purists/purists-1797849554121.webp" alt="Purists-1797849554121.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Purists-1797849554121.webp">Purists-1797849554121.webp</div>
+    </a>
+    <a href="/_multimedia/fazioni/purists/purists-1797849557575.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/purists/purists-1797849557575.webp" alt="Purists-1797849557575.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Purists-1797849557575.webp">Purists-1797849557575.webp</div>
+    </a>
+    <a href="/_multimedia/fazioni/purists/purists-1797849600340.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/purists/purists-1797849600340.webp" alt="Purists-1797849600340.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Purists-1797849600340.webp">Purists-1797849600340.webp</div>
+    </a>
+    <a href="/_multimedia/fazioni/purists/purists-1797849611083.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/purists/purists-1797849611083.webp" alt="Purists-1797849611083.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Purists-1797849611083.webp">Purists-1797849611083.webp</div>
     </a>
   </div>
 </details>
@@ -730,6 +764,48 @@ Raccolta organizzata dei file multimediali presenti nel database (395 file in 41
     <a href="/_multimedia/personaggi/hidden-pages/detective-hidden-pages.jpg" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/hidden-pages/detective-hidden-pages.jpg" alt="Detective Hidden Pages.jpg" loading="lazy" /></div>
       <div class="sp-media-name" title="Detective Hidden Pages.jpg">Detective Hidden Pages.jpg</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/In Game Screenshot/Alf Acquaintance</span><span class="sp-media-count">3 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/in-game-screenshot/alf-acquaintance/prima-parte-1797848930908.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/alf-acquaintance/prima-parte-1797848930908.webp" alt="Prima Parte-1797848930908.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Prima Parte-1797848930908.webp">Prima Parte-1797848930908.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/alf-acquaintance/prima-parte-1797848943705.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/alf-acquaintance/prima-parte-1797848943705.webp" alt="Prima Parte-1797848943705.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Prima Parte-1797848943705.webp">Prima Parte-1797848943705.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/alf-acquaintance/prima-parte-1797848990710.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/alf-acquaintance/prima-parte-1797848990710.webp" alt="Prima Parte-1797848990710.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Prima Parte-1797848990710.webp">Prima Parte-1797848990710.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/In Game Screenshot/Firtho ACquaintance</span><span class="sp-media-count">5 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849284206.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849284206.webp" alt="Incontri Normali - Cafè-1797849284206.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Incontri Normali - Cafè-1797849284206.webp">Incontri Normali - Cafè-1797849284206.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849284207.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849284207.webp" alt="Incontri Normali - Cafè-1797849284207.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Incontri Normali - Cafè-1797849284207.webp">Incontri Normali - Cafè-1797849284207.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849343303.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849343303.webp" alt="Incontri Normali - Cafè-1797849343303.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Incontri Normali - Cafè-1797849343303.webp">Incontri Normali - Cafè-1797849343303.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849401611.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849401611.webp" alt="Incontri Normali - Cafè-1797849401611.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Incontri Normali - Cafè-1797849401611.webp">Incontri Normali - Cafè-1797849401611.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849408225.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849408225.webp" alt="Incontri Normali - Cafè-1797849408225.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Incontri Normali - Cafè-1797849408225.webp">Incontri Normali - Cafè-1797849408225.webp</div>
     </a>
   </div>
 </details>
@@ -1527,6 +1603,255 @@ Raccolta organizzata dei file multimediali presenti nel database (395 file in 41
     <a href="/_multimedia/quest/gratia/bewildered-bunny-and-mr-horse-(quest)-1797648089554.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/quest/gratia/bewildered-bunny-and-mr-horse-(quest)-1797648089554.webp" alt="Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp">Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Quest/Main 1.0</span><span class="sp-media-count">61 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878544974.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878544974.webp" alt="01 - Detective Invitati al banchetto della regina-1797878544974.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="01 - Detective Invitati al banchetto della regina-1797878544974.webp">01 - Detective Invitati al banchetto della regina-1797878544974.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878609727.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878609727.webp" alt="01 - Detective Invitati al banchetto della regina-1797878609727.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="01 - Detective Invitati al banchetto della regina-1797878609727.webp">01 - Detective Invitati al banchetto della regina-1797878609727.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878648356.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878648356.webp" alt="01 - Detective Invitati al banchetto della regina-1797878648356.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="01 - Detective Invitati al banchetto della regina-1797878648356.webp">01 - Detective Invitati al banchetto della regina-1797878648356.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878659037.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878659037.webp" alt="01 - Detective Invitati al banchetto della regina-1797878659037.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="01 - Detective Invitati al banchetto della regina-1797878659037.webp">01 - Detective Invitati al banchetto della regina-1797878659037.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879642207.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879642207.webp" alt="02 - Assassinio della regina-1797879642207.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797879642207.webp">02 - Assassinio della regina-1797879642207.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879656717.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879656717.webp" alt="02 - Assassinio della regina-1797879656717.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797879656717.webp">02 - Assassinio della regina-1797879656717.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879814728.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879814728.webp" alt="02 - Assassinio della regina-1797879814728.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797879814728.webp">02 - Assassinio della regina-1797879814728.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879826059.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879826059.webp" alt="02 - Assassinio della regina-1797879826059.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797879826059.webp">02 - Assassinio della regina-1797879826059.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879893108.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879893108.webp" alt="02 - Assassinio della regina-1797879893108.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797879893108.webp">02 - Assassinio della regina-1797879893108.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879904414.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879904414.webp" alt="02 - Assassinio della regina-1797879904414.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797879904414.webp">02 - Assassinio della regina-1797879904414.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879912278.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879912278.webp" alt="02 - Assassinio della regina-1797879912278.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797879912278.webp">02 - Assassinio della regina-1797879912278.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879977916.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797879977916.webp" alt="02 - Assassinio della regina-1797879977916.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797879977916.webp">02 - Assassinio della regina-1797879977916.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880709445.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880709445.webp" alt="02 - Assassinio della regina-1797880709445.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797880709445.webp">02 - Assassinio della regina-1797880709445.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880725355.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880725355.webp" alt="02 - Assassinio della regina-1797880725355.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797880725355.webp">02 - Assassinio della regina-1797880725355.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880793546.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880793546.webp" alt="02 - Assassinio della regina-1797880793546.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797880793546.webp">02 - Assassinio della regina-1797880793546.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880801371.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880801371.webp" alt="02 - Assassinio della regina-1797880801371.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797880801371.webp">02 - Assassinio della regina-1797880801371.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880812721.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880812721.webp" alt="02 - Assassinio della regina-1797880812721.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797880812721.webp">02 - Assassinio della regina-1797880812721.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880956499.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880956499.webp" alt="02 - Assassinio della regina-1797880956499.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797880956499.webp">02 - Assassinio della regina-1797880956499.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880961705.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797880961705.webp" alt="02 - Assassinio della regina-1797880961705.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797880961705.webp">02 - Assassinio della regina-1797880961705.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881832887.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881832887.webp" alt="02 - Assassinio della regina-1797881832887.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797881832887.webp">02 - Assassinio della regina-1797881832887.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881841187.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881841187.webp" alt="02 - Assassinio della regina-1797881841187.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797881841187.webp">02 - Assassinio della regina-1797881841187.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881913229.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881913229.webp" alt="02 - Assassinio della regina-1797881913229.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797881913229.webp">02 - Assassinio della regina-1797881913229.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881977343.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881977343.webp" alt="02 - Assassinio della regina-1797881977343.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797881977343.webp">02 - Assassinio della regina-1797881977343.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881982420.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797881982420.webp" alt="02 - Assassinio della regina-1797881982420.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797881982420.webp">02 - Assassinio della regina-1797881982420.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797882000865.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797882000865.webp" alt="02 - Assassinio della regina-1797882000865.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797882000865.webp">02 - Assassinio della regina-1797882000865.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797882006596.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797882006596.webp" alt="02 - Assassinio della regina-1797882006596.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797882006596.webp">02 - Assassinio della regina-1797882006596.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797903826728.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797903826728.webp" alt="02 - Assassinio della regina-1797903826728.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797903826728.webp">02 - Assassinio della regina-1797903826728.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797903962751.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/02---assassinio-della-regina-1797903962751.webp" alt="02 - Assassinio della regina-1797903962751.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="02 - Assassinio della regina-1797903962751.webp">02 - Assassinio della regina-1797903962751.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904114925.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904114925.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp">03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904489805.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904489805.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp">03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904587929.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904587929.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp">03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904608380.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904608380.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp">03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904696952.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904696952.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp">03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904721838.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904721838.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp">03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904788269.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904788269.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp">03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904882923.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904882923.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp">03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904890196.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904890196.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp">03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904899048.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904899048.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp">03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904923841.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797904923841.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp">03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905003906.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905003906.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp">03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905017490.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905017490.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp">03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905068103.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905068103.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp">03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905081245.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905081245.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp">03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905086081.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905086081.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp">03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905095640.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905095640.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp">03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905098094.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905098094.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp">03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905180648.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905180648.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp">03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905209694.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905209694.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp">03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905267847.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905267847.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp">03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905326703.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905326703.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp">03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905348065.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905348065.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp">03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905395942.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905395942.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp">03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905415371.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905415371.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp">03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905422170.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905422170.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp">03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905433919.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905433919.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp">03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905452813.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905452813.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp">03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905749622.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905749622.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp">03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905760840.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905760840.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp">03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905800480.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905800480.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp">03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905811724.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905811724.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp">03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/house-flora-1797905537818.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/house-flora-1797905537818.webp" alt="House Flora-1797905537818.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="House Flora-1797905537818.webp">House Flora-1797905537818.webp</div>
     </a>
   </div>
 </details>
