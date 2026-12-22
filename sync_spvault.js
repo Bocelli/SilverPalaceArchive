@@ -342,6 +342,7 @@ const FACTION_TAGS = [
   ['stats', 'S.T.A.T.S.'],
   ['umi', 'UMI'],
   ['houseluna', 'House Luna'],
+  ['houseflora', 'House Flora'],
   ['queen', 'Casa Reale & Nobiltà'],
   ['royaltyandaristocracy', 'Casa Reale & Nobiltà'],
   ['cragedgers', 'Crag Edgers'],
@@ -439,7 +440,8 @@ const FOLDER_LABELS = {
   'MISS': ['Maid Institute Society and Services', 'Maid Institute Society and Services'],
   'UMI': ['United Mining Industry', 'United Mining Industry'],
   'STATS': ['Surveillance, Tracking and Troubleshooting Services', 'Surveillance, Tracking and Troubleshooting Services'],
-  'RIVER CONSTABULARY': ['Polizia Fluviale di Silvernia', 'River Constabulary']
+  'RIVER CONSTABULARY': ['Polizia Fluviale di Silvernia', 'River Constabulary'],
+  'FABLEBORNE': ['Popolo delle Favole', 'Popolo delle Favole']
 };
 
 // ---------------------------------------------------------------- run
@@ -825,54 +827,84 @@ const factionFolders = fs.existsSync(factionsBase)
   ? ls(factionsBase).filter(f => fs.statSync(path.join(factionsBase, f)).isDirectory())
   : [];
 const factions = [];
+// le cartelle senza contenuto hanno un index.md segnaposto: meglio vuoto che quella frase
+const FACTION_PLACEHOLDER = /nessuna nota presente in questa sezione|no notes? (?:present )?in this section/i;
+const factionProse = s => FACTION_PLACEHOLDER.test(s) ? '' : s;
+// file di servizio della fazione: non sono sotto-fazioni anche se hanno testo
+const AUX_FACTION_FILE = /^(?:ATOTS|Acronimo|Logo|Sede)\b/i;
+
+function addFaction(fName, dirPath, mainFile, allFiles, opts) {
+  const raw = fs.readFileSync(path.join(dirPath, mainFile), 'utf8');
+  const p = splitBilingual(raw);
+  // immagini da tutti i .md della cartella: il file principale (ATOTS) per primo,
+  // poi logo, sede e gli altri documenti della fazione
+  const images = [];
+  [mainFile, ...allFiles.filter(f => f !== mainFile)].forEach(f => {
+    noteImages(fs.readFileSync(path.join(dirPath, f), 'utf8')).forEach(img => {
+      if (!images.includes(img)) images.push(img);
+    });
+  });
+  // la cartella dell'art cambia nome nel vault ("Art Per Fazioni" -> "Fazioni")
+  const cleanFName = fName.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
+  const banner = images[0] || findAssetLike(cleanFName, /(^|\/)(Art Per Fazioni|Fazioni)\//);
+  // il vault nuovo nomina le cartelle in maiuscolo: qui si riportano ai nomi canonici dei tag
+  const cleanDir = fName.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const folderTag = FACTION_TAGS.find(([t]) => t === cleanDir || cleanDir.startsWith(t) || t.startsWith(cleanDir));
+  const display = folderTag ? folderTag[1] : fName;
+  // l'alias è solo il nome esteso della fazione: quello della cartella del vault,
+  // spesso TUTTO MAIUSCOLO, non aggiunge nulla e sporcava la card
+  const labels = FOLDER_LABELS[fName];
+  // le sotto-fazioni (sottocartella o nota figlia) tengono anche i propri tag,
+  // così i personaggi collegati (es. #redrose per House Flora) risultano affiliati
+  const tags = opts && opts.noteTags ? [...new Set([cleanDir, ...noteTags(raw)])] : [cleanDir];
+  factions.push({
+    name: display,
+    alias: labels ? labels[0] : '',
+    desc_it: factionProse(p.it),
+    desc_en: factionProse(p.en),
+    images,
+    banner,
+    thumb: banner ? thumbPath(banner) : '',
+    changed_at: changedAt(path.join(dirPath, mainFile)),
+    tags
+  });
+}
+
+// cartelle annidate sotto una fazione (es. Fazioni/PURISTS/FABLEBORNE): sono fazioni a sé
+function nestedFactionDirs(dir) {
+  const out = [];
+  ls(dir, { withFileTypes: true }).forEach(e => {
+    if (!e.isDirectory()) return;
+    const sub = path.join(dir, e.name);
+    if (ls(sub).some(f => f.endsWith('.md'))) out.push(sub);
+    nestedFactionDirs(sub).forEach(d => out.push(d));
+  });
+  return out;
+}
 
 factionFolders.forEach(fDirName => {
   const fPath = path.join(factionsBase, fDirName);
   const files = ls(fPath).filter(f => f.endsWith('.md'));
+  const nested = nestedFactionDirs(fPath);
   if (files.length === 0) {
-    drift('file-non-mappato', `Fazione vuota: ${fDirName}`, `content/Fazioni/${fDirName}`, 'Nessun .md nella cartella: la fazione non ha descrizione.', '');
-    return;
-  }
-  const mainFile = files.find(f => f.startsWith('ATOTS')) || files[0];
-  const raw = fs.readFileSync(path.join(fPath, mainFile), 'utf8');
-  const p = splitBilingual(raw);
-  const en = p.en;
-  const it = p.it;
-  // le cartelle senza contenuto hanno un index.md segnaposto: meglio vuoto che quella frase
-  const PLACEHOLDER = /nessuna nota presente in questa sezione|no notes? (?:present )?in this section/i;
-  const prose = s => PLACEHOLDER.test(s) ? '' : s;
-
-  // immagini da tutti i .md della cartella: il file principale (ATOTS) per primo,
-  // poi logo, sede e gli altri documenti della fazione
-  const images = [];
-  [mainFile, ...files.filter(f => f !== mainFile)].forEach(f => {
-    noteImages(fs.readFileSync(path.join(fPath, f), 'utf8')).forEach(img => {
-      if (!images.includes(img)) images.push(img);
+    if (!nested.length) drift('file-non-mappato', `Fazione vuota: ${fDirName}`, `content/Fazioni/${fDirName}`, 'Nessun .md nella cartella: la fazione non ha descrizione.', '');
+  } else {
+    const mainFile = files.find(f => f.startsWith('ATOTS')) || files[0];
+    addFaction(fDirName, fPath, mainFile, files);
+    // note figlie con prosa (es. ROYALTY AND ARISTOCRACY/House Flora.md): sono sotto-fazioni;
+    // i file di servizio (ATOTS, Acronimo, Logo, Sede) e le note senza prosa restano di supporto
+    files.filter(f => f !== mainFile && !AUX_FACTION_FILE.test(f) && path.basename(f, '.md').toLowerCase() !== fDirName.toLowerCase()).forEach(f => {
+      const raw = fs.readFileSync(path.join(fPath, f), 'utf8');
+      const p = splitBilingual(raw);
+      if (!(factionProse(p.it) || factionProse(p.en))) return;
+      addFaction(path.basename(f, '.md'), fPath, f, [f], { noteTags: true });
     });
-  });
-
-  // la cartella dell'art cambia nome nel vault ("Art Per Fazioni" -> "Fazioni")
-  const cleanFName = fDirName.replace(/[^a-zA-Z0-9]/g, '').toLowerCase();
-  const banner = images[0] || findAssetLike(cleanFName, /(^|\/)(Art Per Fazioni|Fazioni)\//);
-
-  // il vault nuovo nomina le cartelle in maiuscolo: qui si riportano ai nomi canonici dei tag
-  const cleanDir = fDirName.toLowerCase().replace(/[^a-z0-9]/g, '');
-  const folderTag = FACTION_TAGS.find(([t]) => t === cleanDir || cleanDir.startsWith(t) || t.startsWith(cleanDir));
-  const display = folderTag ? folderTag[1] : fDirName;
-  // l'alias è solo il nome esteso della fazione: quello della cartella del vault,
-  // spesso TUTTO MAIUSCOLO, non aggiunge nulla e sporcava la card
-  const labels = FOLDER_LABELS[fDirName];
-
-  factions.push({
-    name: display,
-    alias: labels ? labels[0] : '',
-    desc_it: prose(it),
-    desc_en: prose(en),
-    images,
-    banner,
-    thumb: banner ? thumbPath(banner) : '',
-    changed_at: changedAt(path.join(fPath, mainFile)),
-    tags: [fDirName.toLowerCase().replace(/[^a-z0-9]/g, '')]
+  }
+  nested.forEach(sub => {
+    const subFiles = ls(sub).filter(f => f.endsWith('.md'));
+    if (!subFiles.length) return;
+    const subMain = subFiles.find(f => f.startsWith('ATOTS')) || subFiles[0];
+    addFaction(path.basename(sub), sub, subMain, subFiles);
   });
 });
 

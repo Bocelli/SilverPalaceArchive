@@ -9,7 +9,7 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 |---|---|---|
 | `content/Personaggi/<Nome>/<Nome> Drip Marketing.md` | scheda pubblica | obbligatorio; contiene testo EN, `###### Traduzione` (IT), `###### Tags` |
 | `content/Personaggi/<Nome>/<Nome> Hidden Page.md` | lore segreta | opzionale |
-| `content/Fazioni/<NOME>/*.md` | fazione | prosa dal primo file o da quello che inizia con `ATOTS`; immagini da tutti i `.md` della cartella |
+| `content/Fazioni/<NOME>/*.md` | fazione | prosa dal primo file o da quello che inizia con `ATOTS`; immagini da tutti i `.md` della cartella. Una sottocartella con `.md` (es. `PURISTS/FABLEBORNE/Fableborne.md`) o una nota figlia con prosa diversa dai file di servizio (`ATOTS`, `Acronimo`, `Logo`, `Sede`), come `ROYALTY AND ARISTOCRACY/House Flora.md`, è una fazione a sé con la sua prosa, le sue immagini e i suoi tag; una cartella che contiene solo sottocartelle non è vuota |
 | `content/Dizionario/*.md` | termine | un termine per file, nome file = termine; embed `![[immagine]]` opzionali |
 | `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; file segnaposto vuoto (senza prosa, immagini o tag) → elenco **Note vuote nel vault** in `status.html`, non drift; embed `![[immagine]]` opzionali |
 | `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami; embed `![[immagine]]` opzionali; file segnaposto vuoto → **Note vuote nel vault** (non drift) |
@@ -160,9 +160,9 @@ voci di `images[]` nella galleria della voce.
 ## Derivazione fazione dai tag
 
 Ordine di priorità (primo match vince): `miss` → MISS, `riverconstabulary` → River Constabulary,
-`stats` → S.T.A.T.S., `umi` → UMI, `houseluna` → House Luna, `queen`/`royaltyandaristocracy` →
-Casa Reale & Nobiltà, `cragedgers`/`middensea` → Crag Edgers, `ozschoolofmetallurgy`,
-`fableborne`, `ivorytower`. Nessun match → `Indipendente`.
+`stats` → S.T.A.T.S., `umi` → UMI, `houseluna` → House Luna, `houseflora` → House Flora,
+`queen`/`royaltyandaristocracy` → Casa Reale & Nobiltà, `cragedgers`/`middensea` → Crag Edgers,
+`ozschoolofmetallurgy`, `fableborne`, `ivorytower`. Nessun match → `Indipendente`.
 
 Aggiungere una fazione = aggiungere una riga a `FACTION_TAGS` in `sync_spvault.js`
 (altrimenti il tag finisce in drift).
