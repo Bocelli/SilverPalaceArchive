@@ -117,6 +117,7 @@
 #wiki-shell .rail-block.is-collapsed .rail-link:nth-child(n+8){display:none}
 #wiki-shell .rail-toggle{display:inline-flex;align-items:center;min-height:32px;margin:2px 0 0;padding:0;border:0;background:none;color:var(--gold);font:inherit;font-size:12.5px;cursor:pointer}
 #wiki-shell .rail-toggle:hover{color:var(--gold-ink);text-decoration:underline;text-underline-offset:2px}
+#wiki-shell .gallery-grid.is-collapsed .gallery-item:nth-child(n+5){display:none}
 #wiki-shell footer a{color:var(--muted);transition:color .16s var(--ease)}
 #wiki-shell footer a:hover{color:var(--gold)}
 /* Drawer Novità e Tag: stesso linguaggio del wiki-shell */
@@ -273,9 +274,9 @@
 #tag-drawer .tag-row{border-radius:0}
 #tag-drawer .tag-chip,#whatsnew-drawer .wn-chip{border-radius:0}
 /* Portale Media progressivo: pulsante "Mostra altri" */
-#wiki-shell .media-more{grid-column:1/-1;justify-self:center;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;margin:8px 0 0;border:1px solid var(--line);border-radius:0;background:transparent;color:var(--gold);font:inherit;font-size:13px;font-weight:500;letter-spacing:.01em;cursor:pointer;transition:border-color .16s var(--ease),color .16s var(--ease),background-color .16s var(--ease)}
-#wiki-shell .media-more:hover{border-color:var(--gold-line);background:var(--gold-dim);color:var(--gold-ink)}
-#wiki-shell .media-more:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#wiki-shell .media-more,#wiki-shell .gallery-more{grid-column:1/-1;justify-self:center;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;margin:8px 0 0;border:1px solid var(--line);border-radius:0;background:transparent;color:var(--gold);font:inherit;font-size:13px;font-weight:500;letter-spacing:.01em;cursor:pointer;transition:border-color .16s var(--ease),color .16s var(--ease),background-color .16s var(--ease)}
+#wiki-shell .media-more:hover,#wiki-shell .gallery-more:hover{border-color:var(--gold-line);background:var(--gold-dim);color:var(--gold-ink)}
+#wiki-shell .media-more:focus-visible,#wiki-shell .gallery-more:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
 /* Lightbox: precedente/successiva, contatore, swipe */
 #wiki-shell .lightbox .lb-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:2;display:inline-flex;align-items:center;justify-content:center;width:46px;height:64px;border:1px solid var(--line);border-radius:0;background:rgba(9,11,16,.82);color:var(--text);font:inherit;cursor:pointer;transition:border-color .16s var(--ease),color .16s var(--ease)}
 #wiki-shell .lightbox .lb-prev{left:18px}
@@ -747,6 +748,8 @@
   "wiki.section.video": "Video",
   "wiki.section.citazione": "Citazione",
   "wiki.section.galleria": "Galleria",
+  "wiki.gallery.more": "Mostra tutte le {n} immagini",
+  "wiki.gallery.less": "Mostra meno",
   "wiki.section.note": "Note del creatore",
   "wiki.section.nascosta": "Pagina nascosta",
   "wiki.section.collegamenti": "Collegamenti",
@@ -941,6 +944,8 @@
   "wiki.section.video": "Video",
   "wiki.section.citazione": "Quote",
   "wiki.section.galleria": "Gallery",
+  "wiki.gallery.more": "Show all {n} images",
+  "wiki.gallery.less": "Show fewer",
   "wiki.section.note": "Creator's notes",
   "wiki.section.nascosta": "Hidden page",
   "wiki.section.collegamenti": "Links",
@@ -1791,6 +1796,7 @@ let dataLang = L();
 const IMG_BASE = '';
 const TYPES = ['all', 'personaggio', 'npc', 'fazione', 'racconto', 'termine', 'dispaccio', 'guida', 'media'].map(id => ({ id, labelKey: 'wiki.types.' + id }));
 const ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X'];
+const GALLERY_PREVIEW = 4; // immagini visibili prima di "Mostra tutte"
 
 
 const imgUrl = (p) => !p ? '' : (/^(https?:)?\/\//.test(p) ? p : IMG_BASE + String(p).split('/').map(encodeURIComponent).join('/'));
@@ -2717,7 +2723,8 @@ function renderEntry(type, slug) {
     }
     if (e.quote) addSec('citazione', t('wiki.section.citazione'), `<blockquote class="quote-box"><p>${esc(e.quote)}</p><div class="who">— ${esc(e.title)}</div></blockquote>`);
     if (e.type !== 'guida' && e.gallery && e.gallery.length && (e.gallery.length > 1 || e.type === 'dispaccio' || e.type === 'termine')) {
-      addSec('galleria', t('wiki.section.galleria'), `<div class="gallery-grid">${galleryHtml(e, false)}</div>`);
+      const foldGallery = e.gallery.length > GALLERY_PREVIEW;
+      addSec('galleria', t('wiki.section.galleria'), `<div class="gallery-grid${foldGallery ? ' is-collapsed' : ''}">${galleryHtml(e, false)}${foldGallery ? `<button type="button" class="gallery-more" data-gallery-toggle aria-expanded="false">${esc(tf('wiki.gallery.more', { n: e.gallery.length }))}</button>` : ''}</div>`);
     }
     if (e.extra && e.extra.notes) addSec('note', t('wiki.section.note'), `<p>${esc(e.extra.notes)}</p>`);
     if (e.extra && e.extra.hiddenStory) addSec('storia-nascosta', t('wiki.section.nascosta'), `<p>${esc(e.extra.hiddenStory)}</p>`);
@@ -2843,6 +2850,13 @@ function renderEntry(type, slug) {
     const collapsed = block.classList.toggle('is-collapsed');
     btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
     btn.textContent = collapsed ? tf('wiki.entry.railAll', { n: storyLinks.length }) : t('wiki.entry.railLess');
+  }));
+  document.querySelectorAll('[data-gallery-toggle]').forEach(btn => btn.addEventListener('click', () => {
+    const grid = btn.closest('.gallery-grid'); if (!grid) return;
+    const collapsed = grid.classList.toggle('is-collapsed');
+    btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+    btn.textContent = collapsed ? tf('wiki.gallery.more', { n: e.gallery.length }) : t('wiki.gallery.less');
+    if (collapsed) { const sec = btn.closest('section'); if (sec) sec.scrollIntoView({ block: 'start' }); }
   }));
   document.querySelectorAll('#app .sintesi-frame').forEach(initSintesiViewer);
   const tocLinks = [...document.querySelectorAll('[data-toc]')];
