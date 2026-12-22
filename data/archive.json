@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_f9f7727eb443",
+  "version": "spvault_sync_98c80bcb94de",
   "vault_sha": "ea3b1c4c588355544cccd9266c3230b226f7ec2b",
-  "generated_at": "2026-12-22T07:13:01.834Z",
+  "generated_at": "2026-12-22T07:25:58.734Z",
   "drift_count": 0,
   "root_map": {},
   "root_renames": [],
@@ -9,7 +9,7 @@
     "cases": 21,
     "npcs": 20,
     "dispatches": 30,
-    "factions": 12,
+    "factions": 13,
     "lexicon": 48,
     "stories": 6,
     "multimedia": 478,
@@ -2061,6 +2061,19 @@
       ]
     },
     {
+      "name": "Fableborne",
+      "alias": "Popolo delle Favole",
+      "desc_it": "",
+      "desc_en": "Umani che riescono ad usare il \"dono\" del Silverium prodotto degli esperimenti dei Purists.\n\nNon sono necessariamente gli Unici, visto che Paraffin può farlo, ma sono i protagonisti delle storie di Silver Palace.",
+      "images": [],
+      "banner": "",
+      "thumb": "",
+      "changed_at": "2026-12-22",
+      "tags": [
+        "fableborne"
+      ]
+    },
+    {
       "name": "River Constabulary",
       "alias": "Polizia Fluviale di Silvernia",
       "desc_it": "Un filo della storia | River Constabulary (Polizia Fluviale)\n\nUn corpo di pubblica sicurezza istituito dalla Marina, per volere della Corona e finanziato dall' United Mining Industry (UMI) I suoi agenti operano all'interno di un vecchio edificio — abbandonato dopo il trasferimento della Marina in sedi più moderne — e si impegnano a fondo per mantenere l'ordine a Silvernia. Nonostante i loro sforzi, sono privi di reale autorità e vengono costantemente ostacolati dagli interessi dei ricchi e dei potenti; ciò porta persino la gente comune a dubitare delle loro capacità. Il fascio di una torcia non illumina mai molto lontano: una verità che gli agenti di pattuglia notturna conoscono fin troppo bene.",
@@ -2089,6 +2102,22 @@
       "changed_at": "2026-12-18",
       "tags": [
         "royaltyandaristocracy"
+      ]
+    },
+    {
+      "name": "House Flora",
+      "alias": "",
+      "desc_it": "",
+      "desc_en": "Grimm Ha scritto articoli dove rivela che House Flora stia eliminando nobili",
+      "images": [
+        "_multimedia/Quest/Main 1.0/House Flora-1797905537818.webp"
+      ],
+      "banner": "_multimedia/Quest/Main 1.0/House Flora-1797905537818.webp",
+      "thumb": "_thumbs/Quest/Main 1.0/House Flora-1797905537818.jpg",
+      "changed_at": "2026-12-22",
+      "tags": [
+        "houseflora",
+        "redrose"
       ]
     },
     {
@@ -2130,19 +2159,6 @@
       "thumb": "",
       "tags": [
         "houseluna"
-      ],
-      "derived": true,
-      "changed_at": "2026-12-18"
-    },
-    {
-      "name": "Fableborne",
-      "alias": "Popolo delle Favole",
-      "desc_it": "Fazione citata negli atti dei personaggi Fableborne.",
-      "desc_en": "Faction referenced in Fableborne character records.",
-      "banner": "",
-      "thumb": "",
-      "tags": [
-        "fableborne"
       ],
       "derived": true,
       "changed_at": "2026-12-18"

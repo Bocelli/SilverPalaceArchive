@@ -1,259 +1,259 @@
 // Generato da sync_spvault.js e tools/sync_guides.js. Non modificare a mano.
 /*GUIDES_START*/
     const GUIDES = [
-  {
-    "id": "caratteristiche-personaggi",
-    "tappa": 1,
-    "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
-    "youtube_id": "khvqXj-OpKU",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-12",
-    "tags": [
-      "personaggi",
-      "guida"
-    ],
-    "summary_it": "Come leggere statistiche e caratteristiche di un personaggio prima di scegliere chi portare in squadra.",
-    "summary_en": "How to read a character’s stats and traits before choosing who joins the team."
-  },
-  {
-    "id": "struttura-dei-team",
-    "tappa": 2,
-    "title": "Guide a Silver Palace: Struttura dei Team",
-    "youtube_id": "Q7FWuDDGkEE",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-12",
-    "tags": [
-      "team",
-      "guida"
-    ],
-    "summary_it": "Ruoli, sinergie e ordine dei turni: come dare una struttura a una squadra che funziona.",
-    "summary_en": "Roles, synergies and turn order: how to give a team a structure that works."
-  },
-  {
-    "id": "guardiamo-i-nuovi-trailer-e-demo-di-cinderella-silver-palace",
-    "tappa": 3,
-    "title": "Guardiamo i nuovi Trailer e Demo di CINDERELLA - Silver Palace",
-    "youtube_id": "80Jd9Msf-Hk",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-12",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "Il canale guarda e commenta i nuovi trailer e la demo di Cinderella.",
-    "summary_en": "The channel watches and comments on the new Cinderella trailers and demo."
-  },
-  {
-    "id": "guide-a-silver-palace-5-stelle-standard-una-sintesi-di-cosa-",
-    "tappa": 4,
-    "title": "Guide a Silver Palace: 5 Stelle Standard - Una sintesi di cosa fanno",
-    "youtube_id": "M4N4kOFM4Fk",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-13",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "Cynthia, Gratia, Morgane, Rex e Tinsley: cosa fa ognuno dei cinque personaggi 5 stelle standard.",
-    "summary_en": "Cynthia, Gratia, Morgane, Rex and Tinsley: what each of the five standard 5-star characters does."
-  },
-  {
-    "id": "guide-a-silver-palace-danni-da-resonance-e-resonance-dps",
-    "tappa": 5,
-    "title": "Guide a Silver Palace: Danni da Resonance e Resonance DPS",
-    "youtube_id": "mC-KA8lYR5g",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-13",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "Come funzionano i danni da Resonance: condizioni, formula, statistiche e come aumentare l'applicazione.",
-    "summary_en": "How Resonance damage works: conditions, formula, stats and how to increase application."
-  },
-  {
-    "id": "silver-palace-beginner-banner-prime-pull-dell-account",
-    "tappa": 6,
-    "title": "Silver Palace: BEGINNER BANNER! Prime Pull dell'account!",
-    "youtube_id": "TVAUX6jQan0",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-14",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "Il canale apre il banner per i nuovi giocatori e fa le prime pull dell'account, commentando i risultati.",
-    "summary_en": "The channel opens the beginner banner and does the account's first pulls, commenting on the results."
-  },
-  {
-    "id": "guide-a-silver-palace-cinderella",
-    "tappa": 7,
-    "title": "Guide a Silver Palace: Cinderella",
-    "youtube_id": "nUeRG0hpSmU",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-14",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "Guida a Cinderella: come funziona il personaggio e come si usa in squadra.",
-    "summary_en": "A Cinderella guide: how the character works and how to use her in a team."
-  },
-  {
-    "id": "silver-palace-quante-gratia-endgame-sbloccato",
-    "tappa": 8,
-    "title": "Silver Palace: Quante Gratia? Endgame Sbloccato!",
-    "youtube_id": "QBTaVizbjhY",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-16",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-storia-playthrough-parte-1-patch-1-0",
-    "tappa": 9,
-    "title": "Silver Palace:  Storia Playthrough (Parte 1) [Patch 1.0]",
-    "youtube_id": "5uWLKR2_I0w",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-16",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-prima-volta-nell-hilbert-hotel",
-    "tappa": 10,
-    "title": "Silver Palace: Prima volta nell'Hilbert Hotel!",
-    "youtube_id": "eK4l-NWJNVQ",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-16",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-dubbi-sui-vari-shop-e-banner-quattro-chiaccher",
-    "tappa": 11,
-    "title": "Silver Palace: Dubbi sui vari Shop e Banner! Quattro chiacchere su cosa faccio",
-    "youtube_id": "KwVEPQI_NoA",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-16",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-storia-playthrough-parte-2-patch-1-0",
-    "tappa": 12,
-    "title": "Silver Palace:  Storia Playthrough (Parte 2) [Patch 1.0]",
-    "youtube_id": "gj_Wk07g6Os",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-17",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-quest-di-gratia-playthrough-patch-1-0",
-    "tappa": 13,
-    "title": "Silver Palace:  Quest di Gratia Playthrough [Patch 1.0]",
-    "youtube_id": "wSFsAXjI3qI",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-17",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-storia-playthrough-parte-3-finale-patch-1-0",
-    "tappa": 14,
-    "title": "Silver Palace:  Storia Playthrough (Parte 3 - Finale) [Patch 1.0]",
-    "youtube_id": "UbtfQ69lWtA",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-18",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-le-mie-pull-per-cinderella",
-    "tappa": 15,
-    "title": "Silver Palace: Le mie pull per Cinderella!",
-    "youtube_id": "oVzoyAw7-cc",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-18",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-cosa-prendo-dai-nuovi-selettori",
-    "tappa": 16,
-    "title": "Silver Palace: Cosa Prendo dai nuovi SELETTORI",
-    "youtube_id": "AuvE1GP_BnM",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-19",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-nuovi-aggiornamenti-fix-e-selettori-in-regalo",
-    "tappa": 17,
-    "title": "Silver Palace: Nuovi aggiornamenti/fix e Selettori in regalo!",
-    "youtube_id": "7cqWB5nViYY",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-19",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  },
-  {
-    "id": "silver-palace-quest-di-cynthia-playthrough-patch-1-0",
-    "tappa": 18,
-    "title": "Silver Palace:  Quest di Cynthia Playthrough [Patch 1.0]",
-    "youtube_id": "WqrHuaznZuo",
-    "author": "CatalystOnline",
-    "published_at": "2026-12-19",
-    "tags": [
-      "detectivewanted",
-      "spcreators"
-    ],
-    "summary_it": "",
-    "summary_en": ""
-  }
-];
+      {
+        "id": "caratteristiche-personaggi",
+        "tappa": 1,
+        "title": "Guide a Silver Palace: Caratteristiche dei Personaggi",
+        "youtube_id": "khvqXj-OpKU",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-12",
+        "tags": [
+          "personaggi",
+          "guida"
+        ],
+        "summary_it": "Come leggere statistiche e caratteristiche di un personaggio prima di scegliere chi portare in squadra.",
+        "summary_en": "How to read a character’s stats and traits before choosing who joins the team."
+      },
+      {
+        "id": "struttura-dei-team",
+        "tappa": 2,
+        "title": "Guide a Silver Palace: Struttura dei Team",
+        "youtube_id": "Q7FWuDDGkEE",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-12",
+        "tags": [
+          "team",
+          "guida"
+        ],
+        "summary_it": "Ruoli, sinergie e ordine dei turni: come dare una struttura a una squadra che funziona.",
+        "summary_en": "Roles, synergies and turn order: how to give a team a structure that works."
+      },
+      {
+        "id": "guardiamo-i-nuovi-trailer-e-demo-di-cinderella-silver-palace",
+        "tappa": 3,
+        "title": "Guardiamo i nuovi Trailer e Demo di CINDERELLA - Silver Palace",
+        "youtube_id": "80Jd9Msf-Hk",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-12",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "Il canale guarda e commenta i nuovi trailer e la demo di Cinderella.",
+        "summary_en": "The channel watches and comments on the new Cinderella trailers and demo."
+      },
+      {
+        "id": "guide-a-silver-palace-5-stelle-standard-una-sintesi-di-cosa-",
+        "tappa": 4,
+        "title": "Guide a Silver Palace: 5 Stelle Standard - Una sintesi di cosa fanno",
+        "youtube_id": "M4N4kOFM4Fk",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-13",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "Cynthia, Gratia, Morgane, Rex e Tinsley: cosa fa ognuno dei cinque personaggi 5 stelle standard.",
+        "summary_en": "Cynthia, Gratia, Morgane, Rex and Tinsley: what each of the five standard 5-star characters does."
+      },
+      {
+        "id": "guide-a-silver-palace-danni-da-resonance-e-resonance-dps",
+        "tappa": 5,
+        "title": "Guide a Silver Palace: Danni da Resonance e Resonance DPS",
+        "youtube_id": "mC-KA8lYR5g",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-13",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "Come funzionano i danni da Resonance: condizioni, formula, statistiche e come aumentare l'applicazione.",
+        "summary_en": "How Resonance damage works: conditions, formula, stats and how to increase application."
+      },
+      {
+        "id": "silver-palace-beginner-banner-prime-pull-dell-account",
+        "tappa": 6,
+        "title": "Silver Palace: BEGINNER BANNER! Prime Pull dell'account!",
+        "youtube_id": "TVAUX6jQan0",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-14",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "Il canale apre il banner per i nuovi giocatori e fa le prime pull dell'account, commentando i risultati.",
+        "summary_en": "The channel opens the beginner banner and does the account's first pulls, commenting on the results."
+      },
+      {
+        "id": "guide-a-silver-palace-cinderella",
+        "tappa": 7,
+        "title": "Guide a Silver Palace: Cinderella",
+        "youtube_id": "nUeRG0hpSmU",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-14",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "Guida a Cinderella: come funziona il personaggio e come si usa in squadra.",
+        "summary_en": "A Cinderella guide: how the character works and how to use her in a team."
+      },
+      {
+        "id": "silver-palace-quante-gratia-endgame-sbloccato",
+        "tappa": 8,
+        "title": "Silver Palace: Quante Gratia? Endgame Sbloccato!",
+        "youtube_id": "QBTaVizbjhY",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-16",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-storia-playthrough-parte-1-patch-1-0",
+        "tappa": 9,
+        "title": "Silver Palace:  Storia Playthrough (Parte 1) [Patch 1.0]",
+        "youtube_id": "5uWLKR2_I0w",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-16",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-prima-volta-nell-hilbert-hotel",
+        "tappa": 10,
+        "title": "Silver Palace: Prima volta nell'Hilbert Hotel!",
+        "youtube_id": "eK4l-NWJNVQ",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-16",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-dubbi-sui-vari-shop-e-banner-quattro-chiaccher",
+        "tappa": 11,
+        "title": "Silver Palace: Dubbi sui vari Shop e Banner! Quattro chiacchere su cosa faccio",
+        "youtube_id": "KwVEPQI_NoA",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-16",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-storia-playthrough-parte-2-patch-1-0",
+        "tappa": 12,
+        "title": "Silver Palace:  Storia Playthrough (Parte 2) [Patch 1.0]",
+        "youtube_id": "gj_Wk07g6Os",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-17",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-quest-di-gratia-playthrough-patch-1-0",
+        "tappa": 13,
+        "title": "Silver Palace:  Quest di Gratia Playthrough [Patch 1.0]",
+        "youtube_id": "wSFsAXjI3qI",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-17",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-storia-playthrough-parte-3-finale-patch-1-0",
+        "tappa": 14,
+        "title": "Silver Palace:  Storia Playthrough (Parte 3 - Finale) [Patch 1.0]",
+        "youtube_id": "UbtfQ69lWtA",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-18",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-le-mie-pull-per-cinderella",
+        "tappa": 15,
+        "title": "Silver Palace: Le mie pull per Cinderella!",
+        "youtube_id": "oVzoyAw7-cc",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-18",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-cosa-prendo-dai-nuovi-selettori",
+        "tappa": 16,
+        "title": "Silver Palace: Cosa Prendo dai nuovi SELETTORI",
+        "youtube_id": "AuvE1GP_BnM",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-19",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-nuovi-aggiornamenti-fix-e-selettori-in-regalo",
+        "tappa": 17,
+        "title": "Silver Palace: Nuovi aggiornamenti/fix e Selettori in regalo!",
+        "youtube_id": "7cqWB5nViYY",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-19",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      },
+      {
+        "id": "silver-palace-quest-di-cynthia-playthrough-patch-1-0",
+        "tappa": 18,
+        "title": "Silver Palace:  Quest di Cynthia Playthrough [Patch 1.0]",
+        "youtube_id": "WqrHuaznZuo",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-19",
+        "tags": [
+          "detectivewanted",
+          "spcreators"
+        ],
+        "summary_it": "",
+        "summary_en": ""
+      }
+    ];
     /*GUIDES_END*/
 
 const DEFAULT_CASES = [
@@ -1744,6 +1744,19 @@ const DEFAULT_FACTIONS = [
     ]
   },
   {
+    "name": "Fableborne",
+    "alias": "Popolo delle Favole",
+    "desc_it": "",
+    "desc_en": "Umani che riescono ad usare il \"dono\" del Silverium prodotto degli esperimenti dei Purists.\n\nNon sono necessariamente gli Unici, visto che Paraffin può farlo, ma sono i protagonisti delle storie di Silver Palace.",
+    "images": [],
+    "banner": "",
+    "thumb": "",
+    "changed_at": "2026-12-22",
+    "tags": [
+      "fableborne"
+    ]
+  },
+  {
     "name": "River Constabulary",
     "alias": "Polizia Fluviale di Silvernia",
     "desc_it": "Un filo della storia | River Constabulary (Polizia Fluviale)\n\nUn corpo di pubblica sicurezza istituito dalla Marina, per volere della Corona e finanziato dall' United Mining Industry (UMI) I suoi agenti operano all'interno di un vecchio edificio — abbandonato dopo il trasferimento della Marina in sedi più moderne — e si impegnano a fondo per mantenere l'ordine a Silvernia. Nonostante i loro sforzi, sono privi di reale autorità e vengono costantemente ostacolati dagli interessi dei ricchi e dei potenti; ciò porta persino la gente comune a dubitare delle loro capacità. Il fascio di una torcia non illumina mai molto lontano: una verità che gli agenti di pattuglia notturna conoscono fin troppo bene.",
@@ -1772,6 +1785,22 @@ const DEFAULT_FACTIONS = [
     "changed_at": "2026-12-18",
     "tags": [
       "royaltyandaristocracy"
+    ]
+  },
+  {
+    "name": "House Flora",
+    "alias": "",
+    "desc_it": "",
+    "desc_en": "Grimm Ha scritto articoli dove rivela che House Flora stia eliminando nobili",
+    "images": [
+      "_multimedia/Quest/Main 1.0/House Flora-1797905537818.webp"
+    ],
+    "banner": "_multimedia/Quest/Main 1.0/House Flora-1797905537818.webp",
+    "thumb": "_thumbs/Quest/Main 1.0/House Flora-1797905537818.jpg",
+    "changed_at": "2026-12-22",
+    "tags": [
+      "houseflora",
+      "redrose"
     ]
   },
   {
@@ -1813,19 +1842,6 @@ const DEFAULT_FACTIONS = [
     "thumb": "",
     "tags": [
       "houseluna"
-    ],
-    "derived": true,
-    "changed_at": "2026-12-18"
-  },
-  {
-    "name": "Fableborne",
-    "alias": "Popolo delle Favole",
-    "desc_it": "Fazione citata negli atti dei personaggi Fableborne.",
-    "desc_en": "Faction referenced in Fableborne character records.",
-    "banner": "",
-    "thumb": "",
-    "tags": [
-      "fableborne"
     ],
     "derived": true,
     "changed_at": "2026-12-18"
