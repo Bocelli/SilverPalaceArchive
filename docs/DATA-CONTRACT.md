@@ -23,6 +23,11 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 | `content/Post Ufficiali/**/*.md` | dispatch | la cartella padre determina il tipo |
 | `content/_Multimedia/**` | immagini | copiate in `_multimedia/`, indicizzate per cartella |
 
+Le categorie Multimedia vengono dal nome della cartella: `MM_FOLDERS` per il primo livello e
+`MM_CHARACTER_FOLDERS` per `Personaggi/<sottocartella>` (per esempio `_Multimedia/Personaggi/In Game Screenshot/**`
+diventa `personaggi_screenshot`, «Screenshot in Gioco» / «In-Game Screenshots», nel gruppo Personaggi).
+Una cartella con immagini non mappata finisce sotto `Altro` e produce il drift `categoria-asset-nuova`.
+
 ## Struttura di un file bilingue
 
 ```

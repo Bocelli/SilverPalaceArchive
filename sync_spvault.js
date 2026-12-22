@@ -1496,6 +1496,7 @@ const MM_CHARACTER_FOLDERS = {
   'acquaintance intel': ['personaggi_intel', 'Acquaintance Intel', 'Acquaintance Intel'],
   'concept design': ['personaggi_concept', 'Concept Design', 'Concept Design'],
   'outfit art': ['personaggi_outfit', 'Outfit Art', 'Outfit Art'],
+  'in game screenshot': ['personaggi_screenshot', 'Screenshot in Gioco', 'In-Game Screenshots'],
   'npc': ['personaggi_npc', 'Personaggi NPC', 'NPC Characters']
 };
 const mmNorm = s => String(s || '').toLowerCase()
@@ -1519,7 +1520,7 @@ function walkMedia(dir, relDir) {
     if (!cat && relDir && !mmUnknown.has(relDir)) {
       mmUnknown.add(relDir);
       drift('categoria-asset-nuova', `Nuova cartella di asset: ${relDir}`, `_multimedia/${relDir}`,
-        'Cartella non mappata in sync_spvault.js: gli asset finiscono sotto "Altro". Aggiungila a MM_FOLDERS per una categoria propria.', '');
+        'Cartella non mappata in sync_spvault.js: gli asset finiscono sotto "Altro". Aggiungila a MM_FOLDERS (o a MM_CHARACTER_FOLDERS se è sotto Personaggi/).', '');
     }
     const [category, labelIt, labelEn] = cat || MM_FOLDERS.altro;
     const ext = path.extname(f.name).toUpperCase().replace('.', '');
