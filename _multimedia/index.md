@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (553 file in 60 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (561 file in 67 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -878,6 +878,64 @@ Raccolta organizzata dei file multimediali presenti nel database (553 file in 60
   </div>
 </details>
 <details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Dayfair Way</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/high-peers/dayfair-way/dayfair-way-1798299212937.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/dayfair-way/dayfair-way-1798299212937.webp" alt="Dayfair Way-1798299212937.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Dayfair Way-1798299212937.webp">Dayfair Way-1798299212937.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Dayfair Way/Boutique</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/high-peers/dayfair-way/boutique/midsummer-night's-ballroom-1798300240519.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/dayfair-way/boutique/midsummer-night's-ballroom-1798300240519.webp" alt="Midsummer Night&#x27;s Ballroom-1798300240519.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Midsummer Night&#x27;s Ballroom-1798300240519.webp">Midsummer Night&#x27;s Ballroom-1798300240519.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Four Crowns Street</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/high-peers/four-crowns-street/four-crowns-street-1798299227611.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/four-crowns-street/four-crowns-street-1798299227611.webp" alt="Four Crowns Street-1798299227611.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Four Crowns Street-1798299227611.webp">Four Crowns Street-1798299227611.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Four Crowns Street/Central Toroid</span><span class="sp-media-count">2 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/high-peers/four-crowns-street/central-toroid/the-seance-circle-1798300582336.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/four-crowns-street/central-toroid/the-seance-circle-1798300582336.webp" alt="The Seance Circle-1798300582336.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Seance Circle-1798300582336.webp">The Seance Circle-1798300582336.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/four-crowns-street/central-toroid/the-seance-circle-1798300624174.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/four-crowns-street/central-toroid/the-seance-circle-1798300624174.webp" alt="The Seance Circle-1798300624174.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Seance Circle-1798300624174.webp">The Seance Circle-1798300624174.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Four Crowns Street/Finance Quarter</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/high-peers/four-crowns-street/finance-quarter/royal-bank-1798300399797.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/four-crowns-street/finance-quarter/royal-bank-1798300399797.webp" alt="Royal Bank-1798300399797.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Royal Bank-1798300399797.webp">Royal Bank-1798300399797.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Four Crowns Street/First Crown</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/high-peers/four-crowns-street/first-crown/quadric-emporium-1798300492639.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/four-crowns-street/first-crown/quadric-emporium-1798300492639.webp" alt="Quadric Emporium-1798300492639.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Quadric Emporium-1798300492639.webp">Quadric Emporium-1798300492639.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
   <summary><span class="sp-media-folder-name">Mappe/High Peers/Illuminum Cathedral</span><span class="sp-media-count">2 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/mappe/high-peers/illuminum-cathedral/illuminum-cathedral-1798292546486.webp" class="sp-media-card" data-no-popover="true">
@@ -887,6 +945,15 @@ Raccolta organizzata dei file multimediali presenti nel database (553 file in 60
     <a href="/_multimedia/mappe/high-peers/illuminum-cathedral/illuminum-cathedral-1798292605098.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/illuminum-cathedral/illuminum-cathedral-1798292605098.webp" alt="Illuminum Cathedral-1798292605098.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Illuminum Cathedral-1798292605098.webp">Illuminum Cathedral-1798292605098.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Morgue Street/Meadow</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/mappe/high-peers/morgue-street/meadow/skea-private-hospital-1798300063598.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/morgue-street/meadow/skea-private-hospital-1798300063598.webp" alt="Skea Private Hospital-1798300063598.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Skea Private Hospital-1798300063598.webp">Skea Private Hospital-1798300063598.webp</div>
     </a>
   </div>
 </details>

@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_ae6d3dc4c777",
-  "vault_sha": "54c019b56559da7fd19628f19c82c7f343dfb97a",
-  "generated_at": "2026-12-26T17:35:08.970Z",
+  "version": "spvault_sync_4b3938fe54ef",
+  "vault_sha": "bfe34892d9ef1fadea5063428d1a4cbce90fd202",
+  "generated_at": "2026-12-26T18:09:48.163Z",
   "drift_count": 0,
   "root_map": {},
   "root_renames": [],
@@ -10,9 +10,9 @@
     "npcs": 20,
     "dispatches": 31,
     "factions": 13,
-    "lexicon": 52,
+    "lexicon": 57,
     "stories": 9,
-    "multimedia": 561,
+    "multimedia": 569,
     "guides": 18
   },
   "cases": [
@@ -795,7 +795,7 @@
       "extra_videos": [],
       "x_url": "",
       "x_post_url": "",
-      "changed_at": "2026-12-18",
+      "changed_at": "2026-12-26",
       "tags": [
         "skink",
         "cragedgers",
@@ -925,7 +925,7 @@
       "images": [],
       "image": "",
       "thumb": "",
-      "changed_at": "2026-12-21",
+      "changed_at": "2026-12-26",
       "tags": [
         "silvernia",
         "grimm",
@@ -1045,12 +1045,12 @@
     {
       "id": "npc_bryony",
       "name": "Bryony",
-      "bio_it": "Fioraia dai capelli rosa della Greenhouse vicino all'ufficio del Detective. Sembra sempre molto assonnata ed è sonnambula: continua a lavorare perfino mentre dorme. Aveva dato al Detective dei fiori da regalare ad Ashley.",
+      "bio_it": "Fioraia dai capelli rosa della Hypnos Garden vicino all'ufficio del Detective. Sembra sempre molto assonnata ed è sonnambula: continua a lavorare perfino mentre dorme. Aveva dato al Detective dei fiori da regalare ad Ashley.",
       "bio_en": "",
       "images": [],
       "image": "",
       "thumb": "",
-      "changed_at": "2026-12-21",
+      "changed_at": "2026-12-26",
       "tags": [
         "detective",
         "sleepingbeauty",
@@ -1174,7 +1174,7 @@
       ],
       "image": "_multimedia/Concetti/Politica di Auguria/Queen Feliana-1797326271434.webp",
       "thumb": "_thumbs/Concetti/Politica di Auguria/Queen Feliana-1797326271434.jpg",
-      "changed_at": "2026-12-21",
+      "changed_at": "2026-12-26",
       "tags": [
         "silvernia",
         "queen",
@@ -1273,7 +1273,7 @@
     {
       "id": "npc_heart-longblade-specialist",
       "name": "Heart Longblade Specialist",
-      "bio_it": "Membro del MISS. Questa donna non sa fare altro che brandire una spada ed ha il coraggio di definirsi un esperta. è ora che impari il vero potere delle armi da fuoco.\nChiunque disposto ad accettare l'incarico è pregato di visitare la filiale in Botique dei Miss\n\nMaid Numero 8345 vista anche nella battaglia durante la storia principale ingaggiata da Daniel Boulden\n\nUna specialista di spade lunghe proveniente da una terra lontana.\nIl suo numero da maid a quattro cifre testimonia la sua abilità, mentre le sue tattiche insolite colgono di sorpresa gli avversari, non si può fare a meno di chiedersi, quanto costi ingaggiarla",
+      "bio_it": "Membro del MISS. Questa donna non sa fare altro che brandire una spada ed ha il coraggio di definirsi un esperta. è ora che impari il vero potere delle armi da fuoco.\nChiunque disposto ad accettare l'incarico è pregato di visitare la filiale in Boutique dei Miss\n\nMaid Numero 8345 vista anche nella battaglia durante la storia principale ingaggiata da Daniel Boulden\n\nUna specialista di spade lunghe proveniente da una terra lontana.\nIl suo numero da maid a quattro cifre testimonia la sua abilità, mentre le sue tattiche insolite colgono di sorpresa gli avversari, non si può fare a meno di chiedersi, quanto costi ingaggiarla",
       "bio_en": "",
       "images": [
         "_multimedia/Personaggi/NPC/Taglie/Heart Longblade Specialist-1797716485114.webp",
@@ -1281,7 +1281,7 @@
       ],
       "image": "_multimedia/Personaggi/NPC/Taglie/Heart Longblade Specialist-1797716485114.webp",
       "thumb": "_thumbs/Personaggi/NPC/Taglie/Heart Longblade Specialist-1797716485114.jpg",
-      "changed_at": "2026-12-20",
+      "changed_at": "2026-12-26",
       "tags": [
         "miss",
         "cinderellacase"
@@ -2103,7 +2103,7 @@
       ],
       "banner": "_multimedia/Fazioni/River Constabulary Art.jpg",
       "thumb": "_thumbs/Fazioni/River Constabulary Art.jpg",
-      "changed_at": "2026-12-18",
+      "changed_at": "2026-12-26",
       "tags": [
         "riverconstabulary"
       ]
@@ -2151,7 +2151,7 @@
       ],
       "banner": "_multimedia/Fazioni/Stats Faction Art.jpg",
       "thumb": "_thumbs/Fazioni/Stats Faction Art.jpg",
-      "changed_at": "2026-11-17",
+      "changed_at": "2026-12-26",
       "tags": [
         "stats"
       ]
@@ -2277,23 +2277,6 @@
       "source_file": "Fazioni/UMI/Marchio e Lavori.md"
     },
     {
-      "term": "North Church Quarter Corruption",
-      "category": "Distretti & Aree Notabili",
-      "def_it": "North Church Quarter Corruption\nA blasphemous pin has opened a rift between the mind and reality. Corrupt energy is building up. Clean it before it distorts reality itself.\n\nCorruzione nel quartiere North Church\nUno spillo blasfemo ha aperto una frattura tra la mente e la realtà. L'energia corrotta si sta accumulando. Purificatela prima che distorca la realtà stessa",
-      "def_en": "",
-      "tags": [
-        "religione",
-        "corruption"
-      ],
-      "images": [
-        "_multimedia/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.webp"
-      ],
-      "image": "_multimedia/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.webp",
-      "thumb": "_thumbs/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.jpg",
-      "changed_at": "2026-12-26",
-      "source_file": "Mappe/Descrizioni Zone/North Church Quarter Corruption.md"
-    },
-    {
       "term": "Shadow's End",
       "category": "Distretti & Aree Notabili",
       "def_it": "",
@@ -2330,20 +2313,19 @@
       "source_file": "Mappe/Non Definite/Hilbert's Hotel.md"
     },
     {
-      "term": "Bridgehead",
+      "term": "Pinchgate Cemetery",
       "category": "Distretti & Aree Notabili",
-      "def_it": "Area di Silvernia dove si trova il rifugio di Evan King e dove Ashley aveva eliminato qualcuno prima di incontrare Red Rose.",
+      "def_it": "",
       "def_en": "",
       "tags": [
-        "silvernia",
-        "redrose",
-        "ashley"
+        "pinchgatecemetery",
+        "morgane"
       ],
       "images": [],
       "image": "",
       "thumb": "",
-      "changed_at": "2026-12-20",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead.md"
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Non Definite/Pinchgate Cemetery.md"
     },
     {
       "term": "Crematorium",
@@ -2358,8 +2340,8 @@
       "images": [],
       "image": "",
       "thumb": "",
-      "changed_at": "2026-12-20",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Crematorium.md"
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/Gravelkin/Crematorium/Crematorium.md"
     },
     {
       "term": "The Incinerator's Abyss",
@@ -2376,8 +2358,8 @@
       ],
       "image": "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg",
       "thumb": "_thumbs/Mappe/Silvernia/Incinerator Abyss.jpg",
-      "changed_at": "2026-12-20",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Crematorium/Footnotes.md"
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/Gravelkin/Crematorium/Footnotes.md"
     },
     {
       "term": "Gravelkin",
@@ -2396,41 +2378,177 @@
       ],
       "image": "_multimedia/Mappe/Gravelkin/Gravelkin Live 1.webp",
       "thumb": "_thumbs/Mappe/Gravelkin/Gravelkin Live 1.jpg",
-      "changed_at": "2026-12-18",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Gravelkin/Gravelkin.md"
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/Gravelkin/Gravelkin.md"
     },
     {
-      "term": "Greenhouse",
+      "term": "Midsummer Night's Ballroom",
       "category": "Distretti & Aree Notabili",
-      "def_it": "Serra situata vicino all'ufficio del Detective, dove lavora Bryony e dove appare una versione adulta del protagonista. Il nome è Hypnos Garden",
+      "def_it": "Even Amidst the lively bustle of Boutique, the Midsummer Night's Ballroom remains the undisputed jewel of the district.\nCountless hopefuls crane their necks before its gilded gates, yearning for an invitation card perfumed with floral essence.\n\nPersino nel vivace fermento di Boutique, la Sala da Ballo della Notte di Mezza Estate rimane il gioiello indiscusso del quartiere.\nInnumerevoli aspiranti allungano il collo davanti ai suoi cancelli dorati, bramando un invito profumato di essenze floreali.",
       "def_en": "",
       "tags": [
-        "detective",
-        "sleepingbeauty",
-        "reactor",
-        "hypnosgarden"
+        "redrose"
+      ],
+      "images": [
+        "_multimedia/Mappe/High Peers/Dayfair Way/Boutique/Midsummer Night's Ballroom-1798300240519.webp"
+      ],
+      "image": "_multimedia/Mappe/High Peers/Dayfair Way/Boutique/Midsummer Night's Ballroom-1798300240519.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Dayfair Way/Boutique/Midsummer Night's Ballroom-1798300240519.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Dayfair Way/Boutique/Midsummer Night's Ballroom.md"
+    },
+    {
+      "term": "Dayfair Way",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "",
+      "def_en": "",
+      "tags": [],
+      "images": [
+        "_multimedia/Mappe/High Peers/Dayfair Way/Dayfair Way-1798299212937.webp"
+      ],
+      "image": "_multimedia/Mappe/High Peers/Dayfair Way/Dayfair Way-1798299212937.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Dayfair Way/Dayfair Way-1798299212937.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Dayfair Way/Dayfair Way.md"
+    },
+    {
+      "term": "Illuminum Cathedral",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Chapter I, Matthew Wintall: Urban Planning Reformer\n-Notable Works: Royal Bank, Sparrow Post\n-Design Philosophy: Buildings should not stand alone; they should be a framework that informs the order of the city and the movements of its populace.\n\nChapter II, Osborne Fields: Explorer of Innovation\n-Notable Works: Riverbank Park, Oz School of Metallurgy\n-Design Philosophy: Utilize new materials, allowing their potential to shine. With this, structure itself is a central part of a building's aesthetic.\n\nChapter III, Lucienne Walter: Craftsman of Light and Space\n-Notable Works: The Royal Fenice Opera House, Silver Oak Ballroom\n-Design Philosophy: Buildings are more than mere venues for human activity. They become an influence upon our emotions, and our memories.\n\nChapter Fourteen, Barnaby Aldwych: Practitioner of the Forbidden\n-Notable Works: Cathedral of Illumination, Various Abbeys (credit contested)\n-Design Philosophy: Unclear. Remaining writings note his attempts to use light, proportion, and space as a means of showing his faith.\n-Further Notes: Little is known of Aldwych's early life, and the majority of his work has been lost to history. What we do know is that Queen Rosemary found him guilty of violating a ban she had imposed, and today all that remains is this controversy and a handful of his scattered manuscripts.\n\nCapitolo I, Matthew Wintall: Riformatore della pianificazione urbana\n-Opere notevoli: Royal Bank, Sparrow Post\n-Filosofia progettuale: Gli edifici non dovrebbero essere isolati; dovrebbero essere una struttura che definisce l'ordine della città e i movimenti della sua popolazione.\n\nCapitolo II, Osborne Fields: Esploratore dell'innovazione\n-Opere notevoli: Riverbank Park, Oz School of Metallurgy\n-Filosofia progettuale: Utilizzare nuovi materiali, permettendo al loro potenziale di risplendere. In questo modo, la struttura stessa diventa parte integrante dell'estetica di un edificio.\n\nCapitolo III, Lucienne Walter: Artigiana della luce e dello spazio\n-Opere notevoli: Royal Fenice Opera House, Silver Oak Ballroom\n-Filosofia progettuale: Gli edifici sono più che semplici luoghi di attività umana. Influenzano le nostre emozioni e i nostri ricordi.\n\nCapitolo Quattordici, Barnaby Aldwych: Practitioner del proibito\n-Opere notevoli: Cathedral of Illumination, varie abbazie (attribuzione contestata)\n-Filosofia del design: Non chiara. Gli scritti rimanenti notano i suoi tentativi di usare luce, proporzione e spazio come mezzo per mostrare la sua fede.\n-Note aggiuntive: Si sa poco della giovinezza di Aldwych e la maggior parte delle sue opere è andata perduta. Sappiamo che la regina Rosemary lo dichiarò colpevole di aver violato un divieto da lei imposto, e oggi tutto ciò che rimane è questa controversia e una manciata dei suoi manoscritti sparsi\n\nIl Design della cattedrale è stato fatto da questo Barnaby, un architetto che voleva usare la Luce, Proporzione e Spazio per \"mostrare la sua fede\" attraverso il Design della capitale.\nSembra essere stato incolpato da Rosemary per aver violato un divieto, e di lui non sa più quasi nulla.\n\nChe il divieto fosse legato alla rappresentazione delle 7 Apostles?",
+      "def_en": "",
+      "tags": [],
+      "images": [
+        "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.webp",
+        "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292605098.webp"
+      ],
+      "image": "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Dayfair Way/North Church Quarter/Illuminum Cathedral.md"
+    },
+    {
+      "term": "North Church Quarter Corruption",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "North Church Quarter Corruption\nA blasphemous pin has opened a rift between the mind and reality. Corrupt energy is building up. Clean it before it distorts reality itself.\n\nCorruzione nel quartiere North Church\nUno spillo blasfemo ha aperto una frattura tra la mente e la realtà. L'energia corrotta si sta accumulando. Purificatela prima che distorca la realtà stessa",
+      "def_en": "",
+      "tags": [
+        "religione",
+        "corruption"
+      ],
+      "images": [
+        "_multimedia/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.webp"
+      ],
+      "image": "_multimedia/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.webp",
+      "thumb": "_thumbs/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Dayfair Way/North Church Quarter/North Church Quarter Corruption.md"
+    },
+    {
+      "term": "The Corner Clinic",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "",
+      "def_en": "",
+      "tags": [
+        "firtho",
+        "thecornerclinic"
       ],
       "images": [],
       "image": "",
       "thumb": "",
       "changed_at": "2026-12-26",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse.md"
+      "source_file": "Mappe/Silvernia/High Peers/Dayfair Way/South Church Quarter/The Corner Clinic.md"
     },
     {
-      "term": "Gourmet Market",
+      "term": "The Seance Circle",
       "category": "Distretti & Aree Notabili",
-      "def_it": "BENVENUTI AL GOURMET MARKET\n\nDalle sfrigolanti prelibatezze di strada alle più raffinate delizie culinarie, ogni visitatore può scoprire un sapore che vale la pena assaporare.",
-      "def_en": "WELCOME TO THE GOURMET MARKET\n\nFrom sizzling street-side treats to the finest culinary delights, every visitor can discover a flavour worth savouring.",
+      "def_it": "_JOIN US — Where Talent 'OPENS' DOORS_",
+      "def_en": "",
+      "tags": [],
+      "images": [
+        "_multimedia/Mappe/High Peers/Four Crowns Street/Central Toroid/The Seance Circle-1798300582336.webp",
+        "_multimedia/Mappe/High Peers/Four Crowns Street/Central Toroid/The Seance Circle-1798300624174.webp"
+      ],
+      "image": "_multimedia/Mappe/High Peers/Four Crowns Street/Central Toroid/The Seance Circle-1798300582336.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/Central Toroid/The Seance Circle-1798300582336.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Four Crowns Street/Central Toroid/The Seance Circle.md"
+    },
+    {
+      "term": "Toroid Spine Traid Fair",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "FIERA COMMERCIALE DEL TOROID SPINE\n\nCuriosi di scoprire le ultime novità nella tecnologia dei Reactor? Non perdetevi questa spettacolare vetrina dell'innovazione.",
+      "def_en": "TOROID SPINE TRADE FAIR\n\nCurious about the latest in Reactor technology? Don't miss this spectacular showcase of innovation.",
       "tags": [
-        "gourmetmarket"
+        "reactor",
+        "toroidspine"
       ],
       "images": [
-        "_multimedia/Mappe/Silvernia/Gourmet Market.webp"
+        "_multimedia/Mappe/Silvernia/Toroid Spine Traid Fair.webp"
       ],
-      "image": "_multimedia/Mappe/Silvernia/Gourmet Market.webp",
-      "thumb": "_thumbs/Mappe/Silvernia/Gourmet Market.jpg",
-      "changed_at": "2026-12-09",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Gourmet Market.md"
+      "image": "_multimedia/Mappe/Silvernia/Toroid Spine Traid Fair.webp",
+      "thumb": "_thumbs/Mappe/Silvernia/Toroid Spine Traid Fair.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Four Crowns Street/Central Toroid/Toroid Spine Traid Fair.md"
+    },
+    {
+      "term": "Royal Bank",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Banca di Silvernia legata agli intrighi e al contrabbando di Daniel Boulden.",
+      "def_en": "",
+      "tags": [
+        "silvernia",
+        "detective",
+        "umi"
+      ],
+      "images": [
+        "_multimedia/Mappe/High Peers/Four Crowns Street/Finance Quarter/Royal Bank-1798300399797.webp"
+      ],
+      "image": "_multimedia/Mappe/High Peers/Four Crowns Street/Finance Quarter/Royal Bank-1798300399797.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/Finance Quarter/Royal Bank-1798300399797.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Four Crowns Street/Finance Quarter/Royal Bank.md"
+    },
+    {
+      "term": "Quadric Emporium",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "",
+      "def_en": "",
+      "tags": [],
+      "images": [
+        "_multimedia/Mappe/High Peers/Four Crowns Street/First Crown/Quadric Emporium-1798300492639.webp"
+      ],
+      "image": "_multimedia/Mappe/High Peers/Four Crowns Street/First Crown/Quadric Emporium-1798300492639.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/First Crown/Quadric Emporium-1798300492639.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Four Crowns Street/First Crown/Quadric Emporium.md"
+    },
+    {
+      "term": "Four Crowns Street",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "",
+      "def_en": "",
+      "tags": [],
+      "images": [
+        "_multimedia/Mappe/High Peers/Four Crowns Street/Four Crowns Street-1798299227611.webp"
+      ],
+      "image": "_multimedia/Mappe/High Peers/Four Crowns Street/Four Crowns Street-1798299227611.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/Four Crowns Street-1798299227611.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Four Crowns Street/Four Crowns Street.md"
+    },
+    {
+      "term": "Sparrow Post",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "",
+      "def_en": "",
+      "tags": [
+        "susan"
+      ],
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Four Crowns Street/UMI Branch Quarter/Sparrow Post.md"
     },
     {
       "term": "High Peers & Spinotrode",
@@ -2455,22 +2573,56 @@
       "image": "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
       "thumb": "_thumbs/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
       "changed_at": "2026-12-26",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers.md"
+      "source_file": "Mappe/Silvernia/High Peers/High Peers.md"
     },
     {
-      "term": "Illuminum Cathedral",
+      "term": "Bridgehead",
       "category": "Distretti & Aree Notabili",
-      "def_it": "Chapter I, Matthew Wintall: Urban Planning Reformer\n-Notable Works: Royal Bank, Sparrow Post\n-Design Philosophy: Buildings should not stand alone; they should be a framework that informs the order of the city and the movements of its populace.\n\nChapter II, Osborne Fields: Explorer of Innovation\n-Notable Works: Riverbank Park, Oz School of Metallurgy\n-Design Philosophy: Utilize new materials, allowing their potential to shine. With this, structure itself is a central part of a building's aesthetic.\n\nChapter III, Lucienne Walter: Craftsman of Light and Space\n-Notable Works: The Royal Fenice Opera House, Silver Oak Ballroom\n-Design Philosophy: Buildings are more than mere venues for human activity. They become an influence upon our emotions, and our memories.\n\nChapter Fourteen, Barnaby Aldwych: Practitioner of the Forbidden\n-Notable Works: Cathedral of Illumination, Various Abbeys (credit contested)\n-Design Philosophy: Unclear. Remaining writings note his attempts to use light, proportion, and space as a means of showing his faith.\n-Further Notes: Little is known of Aldwych's early life, and the majority of his work has been lost to history. What we do know is that Queen Rosemary found him guilty of violating a ban she had imposed, and today all that remains is this controversy and a handful of his scattered manuscripts.\n\nCapitolo I, Matthew Wintall: Riformatore della pianificazione urbana\n-Opere notevoli: Royal Bank, Sparrow Post\n-Filosofia progettuale: Gli edifici non dovrebbero essere isolati; dovrebbero essere una struttura che definisce l'ordine della città e i movimenti della sua popolazione.\n\nCapitolo II, Osborne Fields: Esploratore dell'innovazione\n-Opere notevoli: Riverbank Park, Oz School of Metallurgy\n-Filosofia progettuale: Utilizzare nuovi materiali, permettendo al loro potenziale di risplendere. In questo modo, la struttura stessa diventa parte integrante dell'estetica di un edificio.\n\nCapitolo III, Lucienne Walter: Artigiana della luce e dello spazio\n-Opere notevoli: Royal Fenice Opera House, Silver Oak Ballroom\n-Filosofia progettuale: Gli edifici sono più che semplici luoghi di attività umana. Influenzano le nostre emozioni e i nostri ricordi.\n\nCapitolo Quattordici, Barnaby Aldwych: Practitioner del proibito\n-Opere notevoli: Cathedral of Illumination, varie abbazie (attribuzione contestata)\n-Filosofia del design: Non chiara. Gli scritti rimanenti notano i suoi tentativi di usare luce, proporzione e spazio come mezzo per mostrare la sua fede.\n-Note aggiuntive: Si sa poco della giovinezza di Aldwych e la maggior parte delle sue opere è andata perduta. Sappiamo che la regina Rosemary lo dichiarò colpevole di aver violato un divieto da lei imposto, e oggi tutto ciò che rimane è questa controversia e una manciata dei suoi manoscritti sparsi\n\nIl Design della cattedrale è stato fatto da questo Barnaby, un architetto che voleva usare la Luce, Proporzione e Spazio per \"mostrare la sua fede\" attraverso il Design della capitale.\nSembra essere stato incolpato da Rosemary per aver violato un divieto, e di lui non sa più quasi nulla.\n\nChe il divieto fosse legato alla rappresentazione delle 7 Apostles?",
+      "def_it": "Area di Silvernia dove si trova il rifugio di Evan King e dove Ashley aveva eliminato qualcuno prima di incontrare Red Rose.",
       "def_en": "",
-      "tags": [],
-      "images": [
-        "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.webp",
-        "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292605098.webp"
+      "tags": [
+        "silvernia",
+        "redrose",
+        "ashley"
       ],
-      "image": "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.webp",
-      "thumb": "_thumbs/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.jpg",
+      "images": [],
+      "image": "",
+      "thumb": "",
       "changed_at": "2026-12-26",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Illuminum Cathedral.md"
+      "source_file": "Mappe/Silvernia/High Peers/Morgue Street/Bridgehead/Bridgehead.md"
+    },
+    {
+      "term": "Gourmet Market",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "BENVENUTI AL GOURMET MARKET\n\nDalle sfrigolanti prelibatezze di strada alle più raffinate delizie culinarie, ogni visitatore può scoprire un sapore che vale la pena assaporare.",
+      "def_en": "WELCOME TO THE GOURMET MARKET\n\nFrom sizzling street-side treats to the finest culinary delights, every visitor can discover a flavour worth savouring.",
+      "tags": [
+        "gourmetmarket"
+      ],
+      "images": [
+        "_multimedia/Mappe/Silvernia/Gourmet Market.webp"
+      ],
+      "image": "_multimedia/Mappe/Silvernia/Gourmet Market.webp",
+      "thumb": "_thumbs/Mappe/Silvernia/Gourmet Market.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Morgue Street/Felix/Gourmet Market.md"
+    },
+    {
+      "term": "Hypnos Garden",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Serra situata vicino all'ufficio del Detective, dove lavora Bryony e dove appare una versione adulta del protagonista. Il nome è Hypnos Garden",
+      "def_en": "",
+      "tags": [
+        "detective",
+        "sleepingbeauty",
+        "reactor",
+        "hypnosgarden"
+      ],
+      "images": [],
+      "image": "",
+      "thumb": "",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Morgue Street/Felix/Hypnos Garden.md"
     },
     {
       "term": "Memoir Bar",
@@ -2483,22 +2635,22 @@
       "images": [],
       "image": "",
       "thumb": "",
-      "changed_at": "2026-12-09",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Memoir Bar.md"
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Morgue Street/Felix/Memoir Bar.md"
     },
     {
-      "term": "Midsummer Night's Ballroom",
+      "term": "Skea Private Hospital",
       "category": "Distretti & Aree Notabili",
-      "def_it": "",
+      "def_it": "A Private Hospital run by Skea Healthcare, providing care to the affluent middle-class.",
       "def_en": "",
-      "tags": [
-        "redrose"
+      "tags": [],
+      "images": [
+        "_multimedia/Mappe/High Peers/Morgue Street/Meadow/Skea Private Hospital-1798300063598.webp"
       ],
-      "images": [],
-      "image": "",
-      "thumb": "",
-      "changed_at": "2026-12-09",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Midsummer Night's Ballroom.md"
+      "image": "_multimedia/Mappe/High Peers/Morgue Street/Meadow/Skea Private Hospital-1798300063598.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Morgue Street/Meadow/Skea Private Hospital-1798300063598.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Morgue Street/Meadow/Skea Private Hospital.md"
     },
     {
       "term": "Morgue Street",
@@ -2515,23 +2667,8 @@
       ],
       "image": "_multimedia/Quest/Cynthia/Morgue Street-1797617605990.webp",
       "thumb": "_thumbs/Quest/Cynthia/Morgue Street-1797617605990.jpg",
-      "changed_at": "2026-12-18",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Morgue Street.md"
-    },
-    {
-      "term": "Pinchgate Cemetery",
-      "category": "Distretti & Aree Notabili",
-      "def_it": "",
-      "def_en": "",
-      "tags": [
-        "pinchgatecemetery",
-        "morgane"
-      ],
-      "images": [],
-      "image": "",
-      "thumb": "",
-      "changed_at": "2026-12-09",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Pinchgate Cemetery.md"
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Morgue Street/Morgue Street.md"
     },
     {
       "term": "Secret Underground Hideout",
@@ -2550,88 +2687,8 @@
       ],
       "image": "_multimedia/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817435746.webp",
       "thumb": "_thumbs/Mappe/High Peers/Underground Hideout/Secret Underground Hideout-1797817435746.jpg",
-      "changed_at": "2026-12-21",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Secret Underground Hideout.md"
-    },
-    {
-      "term": "Sparrow Post",
-      "category": "Distretti & Aree Notabili",
-      "def_it": "",
-      "def_en": "",
-      "tags": [
-        "susan"
-      ],
-      "images": [],
-      "image": "",
-      "thumb": "",
-      "changed_at": "2026-12-09",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Sparrow Post.md"
-    },
-    {
-      "term": "The Corner Clinic",
-      "category": "Distretti & Aree Notabili",
-      "def_it": "",
-      "def_en": "",
-      "tags": [
-        "firtho",
-        "thecornerclinic"
-      ],
-      "images": [],
-      "image": "",
-      "thumb": "",
-      "changed_at": "2026-12-09",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/The Corner Clinic.md"
-    },
-    {
-      "term": "Toroid Spine Traid Fair",
-      "category": "Distretti & Aree Notabili",
-      "def_it": "FIERA COMMERCIALE DEL TOROID SPINE\n\nCuriosi di scoprire le ultime novità nella tecnologia dei Reactor? Non perdetevi questa spettacolare vetrina dell'innovazione.",
-      "def_en": "TOROID SPINE TRADE FAIR\n\nCurious about the latest in Reactor technology? Don't miss this spectacular showcase of innovation.",
-      "tags": [
-        "reactor",
-        "toroidspine"
-      ],
-      "images": [
-        "_multimedia/Mappe/Silvernia/Toroid Spine Traid Fair.webp"
-      ],
-      "image": "_multimedia/Mappe/Silvernia/Toroid Spine Traid Fair.webp",
-      "thumb": "_thumbs/Mappe/Silvernia/Toroid Spine Traid Fair.jpg",
-      "changed_at": "2026-12-09",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Toroid Spine Traid Fair.md"
-    },
-    {
-      "term": "Royal Bank",
-      "category": "Distretti & Aree Notabili",
-      "def_it": "Banca di Silvernia legata agli intrighi e al contrabbando di Daniel Boulden.",
-      "def_en": "",
-      "tags": [
-        "silvernia",
-        "detective",
-        "umi"
-      ],
-      "images": [],
-      "image": "",
-      "thumb": "",
-      "changed_at": "2026-12-20",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Royal Bank.md"
-    },
-    {
-      "term": "Verdant Vale",
-      "category": "Distretti & Aree Notabili",
-      "def_it": "Situato a Nord di Gravelkin\nUna volta era un tranquillo lembo di campagna, oggi però è deserto",
-      "def_en": "",
-      "tags": [
-        "verdantvale",
-        "gravelkin"
-      ],
-      "images": [
-        "_multimedia/Mappe/Verdant Vale Live 2.webp",
-        "_multimedia/Mappe/Verdant Vale Live 1.webp"
-      ],
-      "image": "_multimedia/Mappe/Verdant Vale Live 2.webp",
-      "thumb": "_thumbs/Mappe/Verdant Vale Live 2.jpg",
-      "changed_at": "2026-12-18",
-      "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Verdant Vale/Verdant Vale.md"
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/High Peers/Sewers/Secret Underground Hideout.md"
     },
     {
       "term": "Silvernia",
@@ -2652,6 +2709,24 @@
       "thumb": "_thumbs/Mappe/Silvernia/Silvernia Map 1.jpg",
       "changed_at": "2026-12-21",
       "source_file": "Mappe/Silvernia/Silvernia.md"
+    },
+    {
+      "term": "Verdant Vale",
+      "category": "Distretti & Aree Notabili",
+      "def_it": "Situato a Nord di Gravelkin\nUna volta era un tranquillo lembo di campagna, oggi però è deserto",
+      "def_en": "",
+      "tags": [
+        "verdantvale",
+        "gravelkin"
+      ],
+      "images": [
+        "_multimedia/Mappe/Verdant Vale Live 2.webp",
+        "_multimedia/Mappe/Verdant Vale Live 1.webp"
+      ],
+      "image": "_multimedia/Mappe/Verdant Vale Live 2.webp",
+      "thumb": "_thumbs/Mappe/Verdant Vale Live 2.jpg",
+      "changed_at": "2026-12-26",
+      "source_file": "Mappe/Silvernia/Verdant Vale/Verdant Vale.md"
     },
     {
       "term": "Baron Barton",
@@ -3259,7 +3334,7 @@
       "category": "Eventi importanti",
       "folder": "Avvenimenti e Casi",
       "raw_en": "",
-      "raw_it": "![[Cathedral Ghosts and Bodies-1798289527741.webp|284]]![[Cathedral Ghosts and Bodies-1798289553612.webp|287]]\n\nSembra che all'interno della [[Illuminum Cathedral]] ci siano.. fantasmi?\n[[Remi]], il ragazzo che ne parla, non ricorda se fosse una ragazza/ragazzo, ma è svenuto.\n\n![[Cathedral Ghosts and Bodies-1798289584870.webp|285]]![[Cathedral Ghosts and Bodies-1798289598705.webp|287]]\n\nLa gente non gli crede, quindi ci lascia questa candela come prova che a mezzanotte ha effettivamente visto una \"ragazza fantasma\", che ha usato la candela per allontanarlo.\n\n![[Cathedral Ghosts and Bodies-1798289616012.webp]]\n\nSe andiamo di notte ad esplorare la cattedrale... Troviamo il corpo di un ragazzo\n\n![[Cathedral Ghosts and Bodies-1798290171703.webp|313]]![[Cathedral Ghosts and Bodies-1798290294565.webp|322]]\n\n![[Cathedral Ghosts and Bodies-1798290176590.webp]]\n\nCon questo documento:\n\nLa nostra missione: indagare sull'inspiegabile, ovunque si trovi. Rendere pubblico ciò che le masse hanno bisogno di sapere!\n\nRegistri delle indagini:\n1. La statua piangente\nVoci iniziali: inizialmente si affermò che fosse un segno di Dio.\nConclusione finale: l'assorbimento d'acqua e le fluttuazioni di temperatura hanno provocato perdite d'acqua, erroneamente identificate come lacrime.\n\n2. L'ombra del Leviatano nel lago\nVoci iniziali: affermazioni di una creatura non identificata in agguato nell'acqua.\nConclusione finale: illusione ottica causata dall'acqua e dalle caratteristiche geologiche sottostanti.\n\n3. Attività paranormale della Cattedrale dell'Illuminazione\nAttualmente sotto indagine.\nNon sono stati ancora identificati interventi umani, illusioni luminose/ottiche o mezzi meccanici per creare tali fenomeni\n\nIn pratica, era un gruppo di ragazzi che investigavano la presenza di fenomeni paranormali, ma sembra che durante l'investigazione, beh, sicuramente qualcosa è successo.\n\n![[Cathedral Ghosts and Bodies-1798290322502.webp|284]]![[Cathedral Ghosts and Bodies-1798290398820.webp|283]]\n![[Cathedral Ghosts and Bodies-1798290418258.webp|570]]\n\nLa cosa incredibile è che.. nel parco nelle vicinanze della cattedrale, ci sono un gruppo di ragazzini che appunto stanno aspettando Remi, che sembra essere andato a fare ricerche su questi fenomeni, se non fosse che, oltre ad aver trovato il suo corpo prima, c'è anche letteralmente dietro di loro.\n\n![[Cathedral Ghosts and Bodies-1798290498867.webp]]\n\nE tra il gruppo, una ragazza dice che c'erano 6 di loro, ma Remi se ne è andato, e sono ancora 6.",
+      "raw_it": "![[Cathedral Ghosts and Bodies-1798289527741.webp|284]]![[Cathedral Ghosts and Bodies-1798289553612.webp|287]]\n\nSembra che all'interno della [[Illuminum Cathedral]] ci siano.. fantasmi?\n[[Remi]], il ragazzo che ne parla, non ricorda se fosse una ragazza/ragazzo, ma è svenuto.\n\n![[Cathedral Ghosts and Bodies-1798289584870.webp|285]]![[Cathedral Ghosts and Bodies-1798289598705.webp|287]]\n\nLa gente non gli crede, quindi ci lascia questa candela come prova che a mezzanotte ha effettivamente visto una \"ragazza fantasma\", che ha usato la candela per allontanarlo.\n\n![[Cathedral Ghosts and Bodies-1798289616012.webp]]\n\nSe andiamo di notte ad esplorare la cattedrale... Troviamo il corpo di un ragazzo\n\n![[Cathedral Ghosts and Bodies-1798290171703.webp|313]]![[Cathedral Ghosts and Bodies-1798290294565.webp|322]]\n\n![[Cathedral Ghosts and Bodies-1798290176590.webp]]\n\nCon questo documento:\n\nLa nostra missione: indagare sull'inspiegabile, ovunque si trovi. Rendere pubblico ciò che le masse hanno bisogno di sapere!\n\nRegistri delle indagini:\n1. La statua piangente\nVoci iniziali: inizialmente si affermò che fosse un segno di Dio.\nConclusione finale: l'assorbimento d'acqua e le fluttuazioni di temperatura hanno provocato perdite d'acqua, erroneamente identificate come lacrime.\n\n2. L'ombra del Leviatano nel lago\nVoci iniziali: affermazioni di una creatura non identificata in agguato nell'acqua.\nConclusione finale: illusione ottica causata dall'acqua e dalle caratteristiche geologiche sottostanti.\n\n3. Attività paranormale della Cattedrale dell'Illuminazione\nAttualmente sotto indagine.\nNon sono stati ancora identificati interventi umani, illusioni luminose/ottiche o mezzi meccanici per creare tali fenomeni\n\nIn pratica, era un gruppo di ragazzi che investigavano la presenza di fenomeni paranormali, ma sembra che durante l'investigazione, beh, sicuramente qualcosa è successo.\n\n![[Cathedral Ghosts and Bodies-1798290322502.webp|284]]![[Cathedral Ghosts and Bodies-1798290398820.webp|283]]\n![[Cathedral Ghosts and Bodies-1798290418258.webp|570]]\n\nLa cosa incredibile è che.. nel [[Freemen Square|parco]] nelle vicinanze della cattedrale, ci sono un gruppo di ragazzini che appunto stanno aspettando Remi, che sembra essere andato a fare ricerche su questi fenomeni, se non fosse che, oltre ad aver trovato il suo corpo prima, c'è anche letteralmente dietro di loro.\n\n![[Cathedral Ghosts and Bodies-1798290498867.webp]]\n\nE tra il gruppo, una ragazza dice che c'erano 6 di loro, ma Remi se ne è andato, e sono ancora 6.",
       "tags": [
         "ghostlycandle",
         "ghosts",
@@ -3311,7 +3386,7 @@
       "category": "Storia",
       "folder": "Storia",
       "raw_en": "",
-      "raw_it": "Riassunto completo diviso per capitoli della trama della Versione 1.0.\n\n## 01 - Detective Invitati al banchetto della regina\nLa storia inizia con [[Andersen|qualcuno]]  che inizia a scrivere una favola su un libro, da li, scegliamo potenzialmente i nomi dei 2 protagonisti della favola: [[Detective|Hugin]] e [[Detective|Munin]]\n\n![[01 - Detective Invitati al banchetto della regina-1797878544974.webp]]\n\nIniziamo con i festeggiamenti per la collaborazione tra la famiglia reale e la [[UMI]] perché il [[Silverium]] diventa di dominio pubblico tramite i [[Reactor]], resi disponibili a tutti e non più solo ai nobili.\n\n![[01 - Detective Invitati al banchetto della regina-1797878609727.webp]]\n\nOltre che alla premiazione speciale per i nostri detective fatta dalla [[Queen Auguria]] in persona: Un [[Queen's Reactor|Reactor Unico]] nato proprio dalla collaborazione tra loro.\n\n![[01 - Detective Invitati al banchetto della regina-1797878648356.webp|355x149]]![[01 - Detective Invitati al banchetto della regina-1797878659037.webp|266]]\n\n## 02 - Assassinio della regina\nDurante i festeggiamenti, ci sono molti dialoghi tra nobili e membri dell'UMI che ci fanno capire la loro posizione:\n- I Nobili NON sono felici che la regina stia collaborando\n- Mentre per l'[[UMI]] è finalmente l'ora che la tecnologia dei Reactor ed il Silverium passi alle mani del popolo\n\n![[02 - Assassinio della regina-1797879642207.webp|279]]![[02 - Assassinio della regina-1797879656717.webp|285]]\n\nI cavalieri dell' [[Order of the Tide]] si accorgono subito che c'è qualcosa che non va:\nUna Bio Prodotto del SIlverium Sta scorrendo nella sistema di scarico dell'Evermore, il Dirigibile volante su cui ci troviamo, e sembra che la direzione sia il Reactor Core all'interno dell'atrio principale dove si trova la [[Queen Auguria|Regina Auguria]].\nè interessante che dei nobili sanno anche che i progetti dell'Evermore sono stati rubati in passato..\n\n![[02 - Assassinio della regina-1797879814728.webp|273]]![[02 - Assassinio della regina-1797879826059.webp|276]]\n\nOna volta entrati nella sala del banchetto, ci rendiamo conto che un reactor ed il lampadario erano stati manomessi, e la [[Sorella o Fratello del Detective]] procedono subito a sistemare la cosa prima che sia troppo tardi.\n\n![[02 - Assassinio della regina-1797879893108.webp]]![[02 - Assassinio della regina-1797879904414.webp|315]]![[02 - Assassinio della regina-1797879912278.webp|317]]\n\nil [[Silverium]] viene usato per manomettere l'[[Evermore]] (il dirigibile creato dall'[[UMI]] per la cerimonia).\n\nCi accorgiamo che l'unico modo di attaccare la regina è essergli vicino, quindi l'unico che potrebbe tentare qualcosa è proprio il nobile al suo fianco, che infatti, tenta l'assassinio durante la nostra premiazione, ma lo fermiamo\n\n![[02 - Assassinio della regina-1797879977916.webp]]\n\nIl nobile però, inizia a parlare di come.. solo i [[Purists|Puristi]] possano proteggere le [[Founts|Fonti]] ed inizia a fuoriuscire del Silverium dal suo volto. Questo Silverium sembra Manovrato, e va ad inserirsi proprio nel Reactor Core dell'[[Evermore]]\n\n![[02 - Assassinio della regina-1797880709445.webp]]\n![[02 - Assassinio della regina-1797880725355.webp]]\n\nDal Reactor Core escono due entità fatte di Silverium, boss che verranno poi chiamati [[Vita Et Mors]] che sembra stiano cercando di eliminarsi tra loro..?\n\n![[02 - Assassinio della regina-1797880801371.webp]]\n![[02 - Assassinio della regina-1797880812721.webp]]\n\nPrendono la regina ed iniziamo a combattere loro, e degli umani corrotti dal silverium.\n\n![[02 - Assassinio della regina-1797882000865.webp|284]]![[02 - Assassinio della regina-1797882006596.webp|284]]\n\nI nemici sono però praticamente immortali, e dopo aver trovato il punto debole dei boss ed aver recuperato il corpo della regina, decidiamo di scappare. Ma i nemici aumentano, finchè un'altra [[Paraffin|persona coperta completamente di Silverium]] non raccoglie la nostra pistola, carica un proiettile speciale [[Marchio]] e spara al nostro protagonista\n\n![[02 - Assassinio della regina-1797880956499.webp|307]]![[02 - Assassinio della regina-1797880961705.webp|292]]\n![[02 - Assassinio della regina-1797881832887.webp|303]]![[02 - Assassinio della regina-1797881841187.webp|294]]\n\n![[02 - Assassinio della regina-1797881913229.webp|596]]\n\n[[Sorella o Fratello del Detective]] CI protegge dal proiettile, e muore.\nMentre realizziamo cosa è appena successo, sempre la stessa persona fa esplodere il prodotto del silverium scoperto dalle guardie precedentemente e tutta la Evermore esplode\n\n![[02 - Assassinio della regina-1797881977343.webp|592]]![[02 - Assassinio della regina-1797881982420.webp|592]]\n![[02 - Assassinio della regina-1797903962751.webp|591]]\n\nNel processo, cadiamo raggiungendo il corpo dell'altro, e tutti i presenti sulla nave, inclusa la regina, muoiono.\n\n![[02 - Assassinio della regina-1797903826728.webp|591]]\n\nInizia Silver Palace.\n\n## 03 - 3 anni dopo torniamo a Silvernia\nIniziamo in quello che sembra un cimitero, davanti alla bara del nostro [[Sorella o Fratello del Detective]] \n\n![[03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp|252]]![[03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp|253]]\n\nIl Calendario segnato sulla bara è Auguria 13 - Auguria 31 indicando già come il [[Calendario di Silvernia]] viene stabilito, probabilmente in base alla nomina della Regina Attuale \n\n![[03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp|257]]![[03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp|251]]\n\nDa li decidiamo di tornare, ma prima lo scrittore continua a scrivere il nostro racconto a partire da una favola\n\nSul Treno per tornare a Silvernia leggiamo una lettera di Lorin, che ci chiede di tornare dopo 3 anni\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp|257]]![[03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp|252x136]]\n\nAppena arrivati sentiamo la gente discutere della nuova Regina, [[Queen Feliana]], che già da \"bambina\" deve governare per via degli avvenimenti successi 3 anni prima, inoltre viene sottolineato subito un aumento della presenza di [[Werewolf]] nella città, nonostante [[Queen Auguria]] creò il [[River Constabulary]] per aiutare i cavalieri a proteggere [[Silvernia]]\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp|250]]![[03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp|252x142]]![[03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp|249]]![[03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp|257]]![[03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp|506]]\n\nCi incontriamo con Lorin nel [[Memoir Bar]], dove lavora [[Argos]] un ex Membro dei [[MISS]].\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp|260]]![[03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp|259x146]]\n\n[[Lorin]] ci parla del [[Cinderella Case|caso Ashen]] (corpi carbonizzati), sui quali troviamo lo stesso [[Marchio]] del proiettile dell'assassinio. \n\nAppena ci da i file del Caso, entriamo nel [[Mind Palace]] ed analizziamo le informazioni.\nDopo un pò ci viene come un mal di testa, ed incontriamo la [[Sorella o Fratello del Detective]] che ci assicura che andrà tutto bene.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp|224]]![[03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp|232]]![[03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp|223]]![[03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp|233]]![[03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp|458]]\n![[03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp|460]]\n\nCi chiede di aiutarlo sul caso e ci propone di cercare un assistente.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp|280]]\n\nTorniamo nell'[[Ufficio del Detective]]\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp|284]]![[03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp|288]]![[03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp|571]]\n\nLa prima notte in cui collassiamo a letto entriamo in un incubo stranissimo, vediamo il [[Marchio]] ed incontriamo il fantasma della sorella/fratello che ci aiuta a sfuggire da lì. Ogni volta che avremo incubi o sogni da lì in poi incontreremo quel fantasma, sempre per aiutarci.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp|571]]\n\nAl risveglio, conosciamo [[Alf]] e [[Cinderella|Ashley]], mentre [[Red Rose]] si infiltra nel nostro ufficio mascherandosi da presunta assistente mandata da Lorin.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp|290]]![[03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp|292]]![[03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp|588]]\n\nAlf diventa la nostra Maid, mentre Ashley sembra super intelligente e decidiamo di fare un colloquio con lei successivamente.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp|586]]\n\nDurante il colloquio con Ashley, scopriamo informazioni su [[House Flora]], e su [[Silverium]]\nA quanto pare visti gli avvenimenti, sembra che la coniazione e le fonti/fontane di Silverium siano ancora nelle mani della [[Royalty and Aristocracy]] (Reali ed Aristocrazia)\nMa L'[[UMI]] avendo il diritto di lavorarlo sta producendo Reactor in massa per il popolo\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp|273]]![[03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp|273]]\n\nIntanto, [[Grimm]] fotografa il nostro colloquio, e ci avvisa che sta lavorando su un caso e che dovremmo scegliere lui come assistente.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp|306]]![[03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp|309]]\n\n## 04 - Il caso di Ashley e Grimm\nDopo esserci organizzati con [[Cinderella|Ashley]], il giorno dopo lei arriva in ritardo e ci presenta un caso irrisolto: a un nobile è stato rubato il contenuto di una cassaforte, ma la chiave l'aveva solo lui e il [[River Constabulary|Constabulary]] non ha trovato risposte.\n\nNel corso dell'analisi del caso ci viene comunicata la morte di [[Grimm]] in un vicolo, dove avrebbe preso fuoco. Troviamo un testimone che dice di averlo visto bruciare e raccogliamo diverse prove (tra cui un liquido ignifugo) e un corpo carbonizzato.\n\nInvestighiamo e grazie a [[Firtho]] scopriamo che il cadavere non può essere quello di Grimm, ma appartiene a un trentenne che aveva subito un'operazione al braccio sinistro; inoltre vengono trovati resti del liquido ignifugo sia sulla scarpa sia sul corpo. Questo ci porta a dedurre che sia stato tutto preparato per fargli fingere la propria morte. Aveva una complice, che nella fuga ha perso una scarpetta con i tacchi.\n\nGrimm fa sapere a [[Pixy]] (la ragazzina che salviamo appena torniamo a [[Silvernia]]) di aver nascosto le prove chiave del caso nel posto più sicuro di tutti: il nostro ufficio. Qui troviamo il suo diario degli appunti e scopriamo che stava lavorando al nostro stesso caso, ma chiamandolo con un nome diverso: [[Cinderella Case|Cinderella]].\n\nUn membro di una gang ci osserva; lo inseguiamo per interrogarlo e ci rivela che una donna nobile lo aveva picchiato, perdendo però una sua scarpetta con i tacchi. Nel frattempo arriva [[Rex]], che prende il corpo carbonizzato e le prove e li porta al Constabulary. Ci infiltriamo grazie a [[Lorin]] per riprenderci il materiale: Rex ci scopre, ma [[Red Rose]] libera dei [[Werewolf]] per distrarlo e permetterci di scappare.\n\n## 05 - Royal Bank\nIn una delle foto del diario di [[Grimm]] compariva un uomo nobile. [[Alf]] riconosce dove è stata scattata la foto (alla [[Royal Bank]]) e andiamo a investigare.\n\nSi scopre che si tratta di un banchiere, [[Daniel Boulden]], che sta approfittando dei nobili che hanno perso soldi negli investimenti per l'[[Evermore|dirigibile]] del banchetto della regina, promettendo ritorni assicurati su investimenti all'estero mentre fa contrabbando di [[Silverium]]. Sembra inoltre avere connessioni con la [[United Vermentum Works]] (fabbrica associata all'[[UMI]]), dato che lo vediamo stringere accordi con il loro capo, Mr. [[Vorsch]], prima di incontrarlo.\n\nIl banchiere aveva pianificato di inscenare un furto ai propri danni sfruttando il nome di un famoso ladro (*[[The Rogue]]*) e la forza militare delle maid a 3 cifre del [[MISS]] (qui scopriamo l'esistenza di una maid a 4 cifre e che le cifre indicano il numero di recensioni/lavori svolti dalle maid, tutte armate di [[Reactor]]).\n\nLo fermiamo e lo facciamo arrestare da [[Rex]]: avendo rifiutato il tentativo di corruzione del banchiere, entriamo nelle grazie di Rex.\n\n## 06 - Post Royal Bank\nIntanto [[Lorin]] era incaricato di indagare sulla scarpetta trovata dopo lo scontro con il nobile e anche su un altro uomo presente tra le foto di [[Grimm]], che si scopre essere un [[Detective]] di nome [[Evan King]], diventato famoso nei 3 anni in cui eravamo spariti e poi scomparso a sua volta (il suo nome compariva nella lista delle persone scomparse al [[River Constabulary|Constabulary]]). Lorin riesce però a risalire al negozio che ha realizzato quelle scarpe coi tacchi su misura.\n\nNel frattempo portiamo [[Cinderella|Ashley]] a comprarsi un abito nuovo (dato che durante l'episodio della banca aveva ricevuto rifiuti per la sua povertà e la provenienza da [[Gravelkin]]) e le facciamo passare una serata tranquilla, anche in vista dell'evento straordinario in cui il [[Silverium]] si raccoglie una volta all'anno.\n\nDurante quell'evento il Detective collassa e sogna l'incubo di una persona trascinata via con la forza; ci risvegliamo poi nella clinica di [[Firtho]], dove ci ha portati Ashley.\n\n## 07 - La Ricerca di Firtho\nA [[Firtho]] avevamo chiesto di indagare sulla terza persona delle foto e ci rivela che si tratta del [[Dr Romme|dottor Romme]], un medico che fa visite soprattutto alla gente dei quartieri poveri ed era scomparso da un po'.\n\nPrima di andarcene, Firtho ci fa capire due cose: che avremmo dovuto scegliere lei come assistente e che non si fida di [[Cinderella|Ashley]], poiché quest'ultima non vuole farle vedere le sue cicatrici e non si sa nulla del suo passato.\n\nAndiamo a trovare il dottore al suo ospedale, ma appena vede Ashley scappa immediatamente dicendo che è lei la donna coi tacchi che sta per eliminarli tutti. Lo inseguiamo e, proprio mentre scopriamo che anche lui ha legami con la [[United Vermentum Works]], Ashley ci raggiunge; Romme va nel panico, degli assassini lo fanno fuori e noi scappiamo. Chiediamo ad Ashley di chiamare il [[River Constabulary|Constabulary]], ma al loro posto arriva [[Red Rose]], che ci salva e ci invita a fare coppia con lei d'ora in avanti.\n\n## 08 - Ashley è SUS\nDalle indagini sui negozi di scarpe, [[Lorin]] scopre che ad acquistare quelle scarpe era stata una persona dai capelli blu e nota tantissimi elementi che rendono [[Cinderella|Ashley]] estremamente sospetta: la sua paura per gli ospedali, il ritardo al momento della finta morte di [[Grimm]], il contatto con [[Red Rose]] e il negozio di scarpe stesso. Lorin minaccia quindi di arrestarla.\n\nDecidiamo allora di farle provare la scarpetta trovata, per capire se sia davvero lei la complice di Grimm e la probabile assassina del corpo carbonizzato usato da Grimm come sostituto. La scarpa però non le entra; ciò nonostante Ashley sembra perdere fiducia in noi per aver dubitato di lei e ci lascia come assistente, confermandoci però che sta custodendo molti segreti che non può rivelarci per il nostro bene.\n\n## 09 - Red Rose\nAccettiamo l'invito di [[Red Rose]] e andiamo alla [[Midsummer Night's Ballroom]]. Dopo un ballo insieme ci rivela la verità: incontrò [[Cinderella|Ashley]] subito dopo che questa aveva eliminato qualcuno a [[Bridgehead]] ed era sporca di sangue e ridotta male.\n\nLì Red Rose la salvò da alcuni gangster e avrebbe voluto farla entrare in [[House Flora]], che tra le famiglie nobili è famosa per avere nobili assassine. Ashley però le chiese invece di eliminare qualcuno per conto suo e Red Rose accettò solo dietro pagamento.\n\nNon avendo abbastanza soldi per pagare l'omicidio di un pezzo grosso dell'[[UMI]] (presumibilmente [[Vorsch]]), Ashley paga di tanto in tanto Red Rose per salvare il [[Detective]]: ogni volta che Red Rose è intervenuta, lo ha fatto perché pagata da Ashley per aiutarci.\n\nRicordiamo comunque che a Bridgehead si trova anche il rifugio di cui parlava il [[Dr Romme]] e andiamo lì a indagare su cosa stia succedendo.\n\n## 10 - Evan King\nTroviamo il rifugio di [[Evan King]] a [[Bridgehead]], dove notiamo macchie di sangue e una lavagna per la raccolta delle prove investigative. Scopriamo che stava facendo sparire le prove relative ad alcune operaie fuggite da una fabbrica: 7 risultano morte e 1 si crede sia carbonizzata. Troviamo inoltre un assegno emesso dalla [[Royal Bank]] da parte di [[Vorsch]].\n\nDopo aver dedotto che Evan King è stato ucciso (in modo non premeditato) durante la visita di qualcuno usando il suo stesso coltello, arriva proprio Vorsch al rifugio con due guardie della sua fabbrica. Vorsch ci mente praticamente su tutto, così lo convinciamo a farci visitare lo stabilimento per chiarire e smentire le voci negative sul suo conto.\n\nAlla fabbrica iniziano subito i controlli di sicurezza, che non lasciano passare oggetti in [[Silverium]]. Sentiamo voci secondo cui del Silverium sarebbe stato rubato dallo stabilimento, ma loro negano viste le misure di sicurezza. Lì incontriamo [[Bentham]], mandato dall'[[UMI]] proprio per indagare sulla vicenda.\n\nUna volta entrati troviamo una sola operaia rimasta, che lavorava lì da almeno 6 mesi, ferita a un braccio e spaventata anche solo a parlare; sul polso aveva il [[Marchio]] del proiettile, ma coperto. Da lì è chiaro che Vorsch stia nascondendo qualcosa, e ci manda via.\n\n## 11 - La Fabbrica di Vorsch (United Vermentum Works)\nDecidiamo di intrufolarci nella fabbrica di [[Vorsch]] ([[United Vermentum Works]]) attraverso il nastro trasportatore della merce, usando un [[Reactor]] *Glacies* costruito da noi.\n\nAll'interno scopriamo:\n- Che producono [[Silverium]] raffinato fino al 91%, materiale che dovrebbe essere militare e illegale.\n- Turni notturni non autorizzati che non dovrebbero esistere.\n- L'ufficio di Vorsch, dove troviamo una lettera in cui capiamo che sospetta dei nostri dubbi su di lui e chiede a *\"Sua Eccellenza\"* aiuto per eliminarci.\n- Riferimenti a trasporti via acqua dal porto tramite la società di [[Daniel Boulden|Boulden]].\n\nMentre siamo lì sentiamo due guardie che portano l'operaia vista prima ([[Emily]]) in infermeria perché si sente male; secondo una delle guardie *\"ora servirà ad almeno una cosa\"*. Avanzando verso l'infermeria troviamo condizioni di lavoro terribili, con gas di scarico tossici nell'aria mentre le operaie continuano a lavorare.\n\nPrima di arrivare all'infermeria veniamo fermati da dei robot di Silverium ([[Lead & Chief]]), ma riusciamo ad abbatterli. Ne arriva un terzo, ma è controllato a distanza da [[Bentham]] che ci lascia passare.\n\nIn infermeria scopriamo che iniettano il Silverium nei corpi delle operaie morenti per poi rivenderlo illegalmente, trasportando direttamente i corpi sulle navi. Tramite un altro incubo vediamo questa stessa scena accadere ad [[Cinderella|Ashley]] e capiamo come stanno le cose. Salviamo Emily e la portiamo da [[Firtho]]. A quanto pare, riusciamo a vedere il passato degli altri tramite gli incubi.\n\n## 12 - Il Treno\nDecidiamo di andare al porto per investigare sulle casse e sulla merce trasportata dall'azienda di [[Vorsch]] durante i viaggi extra non registrati. Lì troviamo [[Cinderella|Ashley]], che ci inietta un sedativo per non farci rischiare la vita e se ne va. Prima di collassare riusciamo però a chiuderci dentro una cassa e a farci caricare sul treno.\n\nMentre siamo svenuti rivediamo [[Sorella o Fratello del Detective|nostro fratello/sorella]] in sogno, che ci aiuta a svegliarci. Ci riprendiamo durante il viaggio e incontriamo finalmente [[Grimm]]: stava seguendo le stesse tracce ma senza rendersi conto della gravità della situazione; comunque è vivo e si stava solo nascondendo.\n\nSul treno scopriamo che nelle casse stanno trasportando i corpi delle operaie pieni di [[Silverium]], oltre a grandi quantità di armamenti in Silverium. In qualche modo riusciamo a collegarci al [[Mind Palace]] di Ashley, dove risolviamo finalmente lo *[[The Stolen Silver Mystery|Stolen Silver Mystery]]*: l'enigma è praticamente una metafora della vita di Ashley e delle sue amiche:\n- Le monete d'argento (*Silver Coin*) rubate al ricco sono il Silverium.\n- Il ricco è Vorsch.\n- Le formiche che entrano nelle fessure della cassaforte, sciolgono le monete e le portano fuori divora­ndole sono le operaie con il Silverium ad alta purezza dentro i loro corpi. Vengono sfruttate per il furto e poi mandate a bruciare, perché dopo la combustione resta solo il Silverium puro al loro interno, resistente alle fiamme.\n\nLa destinazione del treno è quindi un [[Crematorium|crematorio]]. Decidiamo di fermarlo, eliminiamo gran parte del personale di Vorsch fino a raggiungerlo e gli spariamo a una gamba. Lui ci implora di proteggerlo da Ashley, che è lì per vendicarsi, promettendoci in cambio informazioni sull'assassinio della [[Queen Auguria|regina]] e di nostra sorella. Accettiamo e cerchiamo di fermare Ashley sparandole con un proiettile indebolito e sfiorandola.\n\n## 13 - Cinderella\n[[Cinderella|Ashley]] vive il nostro intervento per fermarla come un tradimento e manipola il [[Silverium]] per trasformarsi in colei che chiamiamo Cinderella. Nel processo fa esplodere il treno sopra il [[Crematorium|crematorio]] ed entriamo nel suo [[Mind Palace]], dove vediamo tutto il suo passato:\n- La morte della madre la costrinse a lavorare fin da giovane proprio nelle fabbriche di [[Vorsch]].\n- Lei e le sue colleghe operaie venivano abusate e costrette ai lavori forzati nell'ambiente tossico creato dall'esposizione al Silverium.\n- Vedendole indebolite, Vorsch creò un'infermeria con il dottor [[Dr Romme|Romme]], non per curarle ma per iniettare loro il Silverium.\n- Le operaie capirono che le stavano uccidendo e provarono a denunciare, senza essere ascoltate da nessuno.\n- Consegnarono tutte le prove a un detective privato, [[Evan King]], che però era stato comprato da Vorsch e le vendette.\n\n*(Da qui nasce la serie di tradimenti subiti da Cinderella, motivo per cui non si fida di nessuno e mente continuamente anche a noi.)*\n\n- Dopo la vendita delle informazioni da parte di Evan King, scapparono in un'altra fabbrica dove, ormai quasi morenti, tutte le sue amiche decisero di darsi fuoco così che i corpi carbonizzati non permettessero di riconoscerne i volti, salvando solo Ashley. Lei però rifiutò di restare sola e si gettò tra le fiamme: invece di morire carbonizzata, il Silverium dentro di lei le assorbì e sostituì parti del suo corpo, permettendole ora di controllarlo.\n\nScopriamo così anche perché la scarpetta non le entrava: l'[[Infezione da Silverium|infezione da metalli]] le fa gonfiare gli arti. Quando la scarpa non le andava era disperata perché pensava le restasse poco da vivere a causa dell'infezione, e decise di andarsene per compiere la sua vendetta il prima possibile. Quelle scarpe, inoltre, erano frutto del sacrificio delle sue colleghe: l'unico modo per distrarsi era fingere di prepararsi al ballo di un principe che le avrebbe portate via da quell'inferno, confezionando abiti e scarpe appositamente per quello.\n\n## 14 - I Puristi\n[[Cinderella|Ashley]], ancora furiosa per il tradimento, ci attacca, ma alla fine la abbracciamo e crolla dalla stanchezza.\n\nArriva allora l'assassino di nostra sorella e della regina: [[Paraffin]], uno dei capi dei [[Purists|Puristi]], mascherato da [[Vorsch]]. Ce ne accorgiamo subito perché il falso Vorsch non ha la ferita alla gamba che gli avevamo inflitto.\n\nScopriamo che i Puristi sono un gruppo immortale che trasforma gli umani tramite il [[Silverium]] e lo venera: solo chi ritengono meritevole riceve il dono di controllarlo. Tutti gli esperimenti e i marchi sulle operaie erano opera loro: le operaie erano cavie, e Ashley è l'unico esperimento riuscito.\n\nCombattiamo Paraffin e all'improvviso arriva [[Sorella o Fratello del Detective|nostra sorella/fratello]] a salvarci: è ancora viva, o quasi. Scopriremo poi che, su richiesta del protagonista, [[Firtho]] aveva eseguito un esperimento proibito per condividere parte della vita del protagonista con lei, tagliando molti anni di vita pur di farla tornare: ora sono come luce e ombra, due corpi e una sola mente, ma al protagonista restano solo circa 2 anni di vita (5 iniziali meno i 3 dell'assenza).\n\nRiusciamo a indebolire Paraffin e facciamo esplodere il [[Crematorium|crematorio]]. Sia Paraffin sia Cinderella risultano apparentemente immortali: secondo Firtho, Ashley non è più considerabile umana per la quantità interna di Silverium, che le garantisce un'altissima autoguarigione (ed è anche per questo — oltre al trauma con i medici e all'infezione — che rifiutava di farsi visitare negli ospedali).\n\nTerminato lo scontro ci risvegliamo da Firtho:\n- [[Grimm]] ha pubblicato un articolo sulla vicenda.\n- La [[UMI]], dato che l'azienda di Vorsch era una sua affiliata indipendente, perde reputazione e i coinvolti temono che Vorsch parli dopo l'arresto, spingendo per fargli ottenere la libertà vigilata.\n- [[Rex]] vuole arrestare Ashley per il presunto omicidio di Evan King, ma [[Lorin]] lo frena per darci tempo.\n\nAshley scopre che Vorsch è ancora vivo e che stanno per scagionarlo addossando tutta la colpa al dottore; va quindi in prigione e gli dà fuoco per vendicarsi. Dopo l'accaduto la portiamo via, ma ora è ricercata sia dai Puristi sia dal [[River Constabulary|Constabulary]] e decide di partire fuori da [[Silvernia]] per proseguire la sua crociata contro i Puristi in nome delle *\"formiche\"*. Al [[Detective]] dispiace moltissimo sapendo quanto abbia sofferto e prova a trattenerla, ma lei promette che tornerà, ci bacia e se ne va.\n\n## 15 - La Bella Addormentata\n[[Sorella o Fratello del Detective|Nostra sorella/fratello]] ci saluta e continua a operare nell'ombra come negli ultimi anni, aiutandoci attraverso il [[Mind Palace]] che ci collega. Sembra possedere un [[Reactor]] speciale rosso ricevuto da una fonte anonima che la aiuta a combattere, ma nessuno può sapere che è ancora viva perché l'esperimento di [[Firtho]] è proibito.\n\nCi ritroviamo davanti alla bara di nostra sorella/fratello e scopriamo di essere nel Mind Palace di [[Morgane]], la quale ci spiega che:\n- Ogni persona ha un proprio Mind Palace.\n- Il [[Detective]] ha il potere di connettersi al Mind Palace degli altri: quelli che vede non sono incubi, ma il vero passato delle persone con cui entra in contatto, anche se non riesce ancora a controllarlo.\n- Le bare nel Mind Palace di Morgane sono per i morti, ma il Detective le aveva già fatto preparare quella di loro due perché è ciò che gli dà la forza di andare avanti: quella morte è stata insieme una fine e un nuovo inizio, che lo ha spinto a indagare sui [[Purists|Puristi]] per scoprire la verità.\n\nNel Mind Palace di Morgane vediamo anche altre bare i cui nomi sono stati cancellati dal tempo, perché il tempo scorre anche lì dentro. È stata Morgane a insegnarci come funziona il Mind Palace e continua a guidarci. Prima di salutarci ci consiglia di visitare la [[Greenhouse]] (Serra) vicino al nostro ufficio, dove ha percepito qualcosa.\n\nArrivati alla Greenhouse incontriamo una versione adulta di noi stessi, a cui cade il libro in cui scrive le sue favole — lo stesso dell'inizio della storia. Ha sia gli occhi rossi sia il Reactor: potrebbe essere la persona che lo ha regalato a nostra sorella/fratello, oppure un indizio legato al fatto che sia morto anche lui (dato che anche i suoi occhi sono rossi), leggiamo il nome [[Andersen]].\n\nSubito dopo parte il titolo **[[The Sleeping Beauty Mystery|Sleeping Beauty]]**, annunciando la conclusione del caso [[Cinderella Case|Cinderella]] e anticipando che la prossima indagine riguarderà la Bella Addormentata. Alla Greenhouse incontriamo anche [[Bryony]], la fioraia dai capelli rosa che ci aveva dato dei fiori da regalare ad [[Cinderella|Ashley]] durante la storia: sembra sempre molto assonnata, e tornando lì di notte scopriamo che è sonnambula e continua a lavorare perfino mentre dorme.\n\n## Appunti 1.0\nSchema visivo originale creato con Excalidraw per la trama della Versione 1.0.\n\n![[Appunti 1.0.png]]",
+      "raw_it": "Riassunto completo diviso per capitoli della trama della Versione 1.0.\n\n## 01 - Detective Invitati al banchetto della regina\nLa storia inizia con [[Andersen|qualcuno]]  che inizia a scrivere una favola su un libro, da li, scegliamo potenzialmente i nomi dei 2 protagonisti della favola: [[Detective|Hugin]] e [[Detective|Munin]]\n\n![[01 - Detective Invitati al banchetto della regina-1797878544974.webp]]\n\nIniziamo con i festeggiamenti per la collaborazione tra la famiglia reale e la [[UMI]] perché il [[Silverium]] diventa di dominio pubblico tramite i [[Reactor]], resi disponibili a tutti e non più solo ai nobili.\n\n![[01 - Detective Invitati al banchetto della regina-1797878609727.webp]]\n\nOltre che alla premiazione speciale per i nostri detective fatta dalla [[Queen Auguria]] in persona: Un [[Queen's Reactor|Reactor Unico]] nato proprio dalla collaborazione tra loro.\n\n![[01 - Detective Invitati al banchetto della regina-1797878648356.webp|355x149]]![[01 - Detective Invitati al banchetto della regina-1797878659037.webp|266]]\n\n## 02 - Assassinio della regina\nDurante i festeggiamenti, ci sono molti dialoghi tra nobili e membri dell'UMI che ci fanno capire la loro posizione:\n- I Nobili NON sono felici che la regina stia collaborando\n- Mentre per l'[[UMI]] è finalmente l'ora che la tecnologia dei Reactor ed il Silverium passi alle mani del popolo\n\n![[02 - Assassinio della regina-1797879642207.webp|279]]![[02 - Assassinio della regina-1797879656717.webp|285]]\n\nI cavalieri dell' [[Order of the Tide]] si accorgono subito che c'è qualcosa che non va:\nUna Bio Prodotto del SIlverium Sta scorrendo nella sistema di scarico dell'Evermore, il Dirigibile volante su cui ci troviamo, e sembra che la direzione sia il Reactor Core all'interno dell'atrio principale dove si trova la [[Queen Auguria|Regina Auguria]].\nè interessante che dei nobili sanno anche che i progetti dell'Evermore sono stati rubati in passato..\n\n![[02 - Assassinio della regina-1797879814728.webp|273]]![[02 - Assassinio della regina-1797879826059.webp|276]]\n\nOna volta entrati nella sala del banchetto, ci rendiamo conto che un reactor ed il lampadario erano stati manomessi, e la [[Sorella o Fratello del Detective]] procedono subito a sistemare la cosa prima che sia troppo tardi.\n\n![[02 - Assassinio della regina-1797879893108.webp]]![[02 - Assassinio della regina-1797879904414.webp|315]]![[02 - Assassinio della regina-1797879912278.webp|317]]\n\nil [[Silverium]] viene usato per manomettere l'[[Evermore]] (il dirigibile creato dall'[[UMI]] per la cerimonia).\n\nCi accorgiamo che l'unico modo di attaccare la regina è essergli vicino, quindi l'unico che potrebbe tentare qualcosa è proprio il nobile al suo fianco, che infatti, tenta l'assassinio durante la nostra premiazione, ma lo fermiamo\n\n![[02 - Assassinio della regina-1797879977916.webp]]\n\nIl nobile però, inizia a parlare di come.. solo i [[Purists|Puristi]] possano proteggere le [[Founts|Fonti]] ed inizia a fuoriuscire del Silverium dal suo volto. Questo Silverium sembra Manovrato, e va ad inserirsi proprio nel Reactor Core dell'[[Evermore]]\n\n![[02 - Assassinio della regina-1797880709445.webp]]\n![[02 - Assassinio della regina-1797880725355.webp]]\n\nDal Reactor Core escono due entità fatte di Silverium, boss che verranno poi chiamati [[Vita Et Mors]] che sembra stiano cercando di eliminarsi tra loro..?\n\n![[02 - Assassinio della regina-1797880801371.webp]]\n![[02 - Assassinio della regina-1797880812721.webp]]\n\nPrendono la regina ed iniziamo a combattere loro, e degli umani corrotti dal silverium.\n\n![[02 - Assassinio della regina-1797882000865.webp|284]]![[02 - Assassinio della regina-1797882006596.webp|284]]\n\nI nemici sono però praticamente immortali, e dopo aver trovato il punto debole dei boss ed aver recuperato il corpo della regina, decidiamo di scappare. Ma i nemici aumentano, finchè un'altra [[Paraffin|persona coperta completamente di Silverium]] non raccoglie la nostra pistola, carica un proiettile speciale [[Marchio]] e spara al nostro protagonista\n\n![[02 - Assassinio della regina-1797880956499.webp|307]]![[02 - Assassinio della regina-1797880961705.webp|292]]\n![[02 - Assassinio della regina-1797881832887.webp|303]]![[02 - Assassinio della regina-1797881841187.webp|294]]\n\n![[02 - Assassinio della regina-1797881913229.webp|596]]\n\n[[Sorella o Fratello del Detective]] CI protegge dal proiettile, e muore.\nMentre realizziamo cosa è appena successo, sempre la stessa persona fa esplodere il prodotto del silverium scoperto dalle guardie precedentemente e tutta la Evermore esplode\n\n![[02 - Assassinio della regina-1797881977343.webp|592]]![[02 - Assassinio della regina-1797881982420.webp|592]]\n![[02 - Assassinio della regina-1797903962751.webp|591]]\n\nNel processo, cadiamo raggiungendo il corpo dell'altro, e tutti i presenti sulla nave, inclusa la regina, muoiono.\n\n![[02 - Assassinio della regina-1797903826728.webp|591]]\n\nInizia Silver Palace.\n\n## 03 - 3 anni dopo torniamo a Silvernia\nIniziamo in quello che sembra un cimitero, davanti alla bara del nostro [[Sorella o Fratello del Detective]] \n\n![[03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp|252]]![[03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp|253]]\n\nIl Calendario segnato sulla bara è Auguria 13 - Auguria 31 indicando già come il [[Calendario di Silvernia]] viene stabilito, probabilmente in base alla nomina della Regina Attuale \n\n![[03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp|257]]![[03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp|251]]\n\nDa li decidiamo di tornare, ma prima lo scrittore continua a scrivere il nostro racconto a partire da una favola\n\nSul Treno per tornare a Silvernia leggiamo una lettera di Lorin, che ci chiede di tornare dopo 3 anni\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp|257]]![[03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp|252x136]]\n\nAppena arrivati sentiamo la gente discutere della nuova Regina, [[Queen Feliana]], che già da \"bambina\" deve governare per via degli avvenimenti successi 3 anni prima, inoltre viene sottolineato subito un aumento della presenza di [[Werewolf]] nella città, nonostante [[Queen Auguria]] creò il [[River Constabulary]] per aiutare i cavalieri a proteggere [[Silvernia]]\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp|250]]![[03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp|252x142]]![[03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp|249]]![[03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp|257]]![[03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp|506]]\n\nCi incontriamo con Lorin nel [[Memoir Bar]], dove lavora [[Argos]] un ex Membro dei [[MISS]].\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp|260]]![[03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp|259x146]]\n\n[[Lorin]] ci parla del [[Cinderella Case|caso Ashen]] (corpi carbonizzati), sui quali troviamo lo stesso [[Marchio]] del proiettile dell'assassinio. \n\nAppena ci da i file del Caso, entriamo nel [[Mind Palace]] ed analizziamo le informazioni.\nDopo un pò ci viene come un mal di testa, ed incontriamo la [[Sorella o Fratello del Detective]] che ci assicura che andrà tutto bene.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp|224]]![[03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp|232]]![[03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp|223]]![[03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp|233]]![[03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp|458]]\n![[03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp|460]]\n\nCi chiede di aiutarlo sul caso e ci propone di cercare un assistente.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp|280]]\n\nTorniamo nell'[[Ufficio del Detective]]\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp|284]]![[03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp|288]]![[03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp|571]]\n\nLa prima notte in cui collassiamo a letto entriamo in un incubo stranissimo, vediamo il [[Marchio]] ed incontriamo il fantasma della sorella/fratello che ci aiuta a sfuggire da lì. Ogni volta che avremo incubi o sogni da lì in poi incontreremo quel fantasma, sempre per aiutarci.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp|571]]\n\nAl risveglio, conosciamo [[Alf]] e [[Cinderella|Ashley]], mentre [[Red Rose]] si infiltra nel nostro ufficio mascherandosi da presunta assistente mandata da Lorin.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp|290]]![[03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp|292]]![[03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp|588]]\n\nAlf diventa la nostra Maid, mentre Ashley sembra super intelligente e decidiamo di fare un colloquio con lei successivamente.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp|586]]\n\nDurante il colloquio con Ashley, scopriamo informazioni su [[House Flora]], e su [[Silverium]]\nA quanto pare visti gli avvenimenti, sembra che la coniazione e le fonti/fontane di Silverium siano ancora nelle mani della [[Royalty and Aristocracy]] (Reali ed Aristocrazia)\nMa L'[[UMI]] avendo il diritto di lavorarlo sta producendo Reactor in massa per il popolo\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp|273]]![[03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp|273]]\n\nIntanto, [[Grimm]] fotografa il nostro colloquio, e ci avvisa che sta lavorando su un caso e che dovremmo scegliere lui come assistente.\n\n![[03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp|306]]![[03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp|309]]\n\n## 04 - Il caso di Ashley e Grimm\nDopo esserci organizzati con [[Cinderella|Ashley]], il giorno dopo lei arriva in ritardo e ci presenta un caso irrisolto: a un nobile è stato rubato il contenuto di una cassaforte, ma la chiave l'aveva solo lui e il [[River Constabulary|Constabulary]] non ha trovato risposte.\n\nNel corso dell'analisi del caso ci viene comunicata la morte di [[Grimm]] in un vicolo, dove avrebbe preso fuoco. Troviamo un testimone che dice di averlo visto bruciare e raccogliamo diverse prove (tra cui un liquido ignifugo) e un corpo carbonizzato.\n\nInvestighiamo e grazie a [[Firtho]] scopriamo che il cadavere non può essere quello di Grimm, ma appartiene a un trentenne che aveva subito un'operazione al braccio sinistro; inoltre vengono trovati resti del liquido ignifugo sia sulla scarpa sia sul corpo. Questo ci porta a dedurre che sia stato tutto preparato per fargli fingere la propria morte. Aveva una complice, che nella fuga ha perso una scarpetta con i tacchi.\n\nGrimm fa sapere a [[Pixy]] (la ragazzina che salviamo appena torniamo a [[Silvernia]]) di aver nascosto le prove chiave del caso nel posto più sicuro di tutti: il [[Ufficio del Detective|nostro ufficio]]. Qui troviamo il suo diario degli appunti e scopriamo che stava lavorando al nostro stesso caso, ma chiamandolo con un nome diverso: [[Cinderella Case|Cinderella]].\n\nUn membro di una gang ci osserva; lo inseguiamo per interrogarlo e ci rivela che una donna nobile lo aveva picchiato, perdendo però una sua scarpetta con i tacchi. Nel frattempo arriva [[Rex]], che prende il corpo carbonizzato e le prove e li porta al Constabulary. Ci infiltriamo grazie a [[Lorin]] per riprenderci il materiale: Rex ci scopre, ma [[Red Rose]] libera dei [[Werewolf]] per distrarlo e permetterci di scappare.\n\n## 05 - Royal Bank\nIn una delle foto del diario di [[Grimm]] compariva un uomo nobile. [[Alf]] riconosce dove è stata scattata la foto (alla [[Royal Bank]]) e andiamo a investigare.\n\nSi scopre che si tratta di un banchiere, [[Daniel Boulden]], che sta approfittando dei nobili che hanno perso soldi negli investimenti per l'[[Evermore|dirigibile]] del banchetto della regina, promettendo ritorni assicurati su investimenti all'estero mentre fa contrabbando di [[Silverium]]. Sembra inoltre avere connessioni con la [[United Vermentum Works]] (fabbrica associata all'[[UMI]]), dato che lo vediamo stringere accordi con il loro capo, Mr. [[Vorsch]], prima di incontrarlo.\n\nIl banchiere aveva pianificato di inscenare un furto ai propri danni sfruttando il nome di un famoso ladro (*[[The Rogue]]*) e la forza militare delle maid a 3 cifre del [[MISS]] (qui scopriamo l'esistenza di una maid a 4 cifre e che le cifre indicano il numero di recensioni/lavori svolti dalle maid, tutte armate di [[Reactor]]).\n\nLo fermiamo e lo facciamo arrestare da [[Rex]]: avendo rifiutato il tentativo di corruzione del banchiere, entriamo nelle grazie di Rex.\n\n## 06 - Post Royal Bank\nIntanto [[Lorin]] era incaricato di indagare sulla scarpetta trovata dopo lo scontro con il nobile e anche su un altro uomo presente tra le foto di [[Grimm]], che si scopre essere un [[Detective]] di nome [[Evan King]], diventato famoso nei 3 anni in cui eravamo spariti e poi scomparso a sua volta (il suo nome compariva nella lista delle persone scomparse al [[River Constabulary|Constabulary]]). Lorin riesce però a risalire al negozio che ha realizzato quelle scarpe coi tacchi su misura.\n\nNel frattempo portiamo [[Cinderella|Ashley]] a comprarsi un abito nuovo (dato che durante l'episodio della [[Royal Bank|banca]] aveva ricevuto rifiuti per la sua povertà e la provenienza da [[Gravelkin]]) e le facciamo passare una serata tranquilla, anche in vista dell'evento straordinario in cui il [[Silverium]] si raccoglie una volta all'anno.\n\nDurante quell'evento il Detective collassa e sogna l'incubo di una persona trascinata via con la forza; ci risvegliamo poi nella [[The Corner Clinic|clinica]] di [[Firtho]], dove ci ha portati Ashley.\n\n## 07 - La Ricerca di Firtho\nA [[Firtho]] avevamo chiesto di indagare sulla terza persona delle foto e ci rivela che si tratta del [[Dr Romme|dottor Romme]], un medico che fa visite soprattutto alla gente dei quartieri poveri ed era scomparso da un po'.\n\nPrima di andarcene, Firtho ci fa capire due cose: che avremmo dovuto scegliere lei come assistente e che non si fida di [[Cinderella|Ashley]], poiché quest'ultima non vuole farle vedere le sue cicatrici e non si sa nulla del suo passato.\n\nAndiamo a trovare il dottore al suo [[Skea Private Hospital|ospedale]], ma appena vede Ashley scappa immediatamente dicendo che è lei la donna coi tacchi che sta per eliminarli tutti. Lo inseguiamo e, proprio mentre scopriamo che anche lui ha legami con la [[United Vermentum Works]], Ashley ci raggiunge; Romme va nel panico, degli assassini lo fanno fuori e noi scappiamo. Chiediamo ad Ashley di chiamare il [[River Constabulary|Constabulary]], ma al loro posto arriva [[Red Rose]], che ci salva e ci invita a fare coppia con lei d'ora in avanti.\n\n## 08 - Ashley è SUS\nDalle indagini sui negozi di scarpe, [[Lorin]] scopre che ad acquistare quelle scarpe era stata una persona dai capelli blu e nota tantissimi elementi che rendono [[Cinderella|Ashley]] estremamente sospetta: la sua paura per gli ospedali, il ritardo al momento della finta morte di [[Grimm]], il contatto con [[Red Rose]] e il negozio di scarpe stesso. Lorin minaccia quindi di arrestarla.\n\nDecidiamo allora di farle provare la scarpetta trovata, per capire se sia davvero lei la complice di Grimm e la probabile assassina del corpo carbonizzato usato da Grimm come sostituto. La scarpa però non le entra; ciò nonostante Ashley sembra perdere fiducia in noi per aver dubitato di lei e ci lascia come assistente, confermandoci però che sta custodendo molti segreti che non può rivelarci per il nostro bene.\n\n## 09 - Red Rose\nAccettiamo l'invito di [[Red Rose]] e andiamo alla [[Midsummer Night's Ballroom]]. Dopo un ballo insieme ci rivela la verità: incontrò [[Cinderella|Ashley]] subito dopo che questa aveva eliminato qualcuno a [[Bridgehead]] ed era sporca di sangue e ridotta male.\n\nLì Red Rose la salvò da alcuni gangster e avrebbe voluto farla entrare in [[House Flora]], che tra le famiglie nobili è famosa per avere nobili assassine. Ashley però le chiese invece di eliminare qualcuno per conto suo e Red Rose accettò solo dietro pagamento.\n\nNon avendo abbastanza soldi per pagare l'omicidio di un pezzo grosso dell'[[UMI]] (presumibilmente [[Vorsch]]), Ashley paga di tanto in tanto Red Rose per salvare il [[Detective]]: ogni volta che Red Rose è intervenuta, lo ha fatto perché pagata da Ashley per aiutarci.\n\nRicordiamo comunque che a Bridgehead si trova anche il rifugio di cui parlava il [[Dr Romme]] e andiamo lì a indagare su cosa stia succedendo.\n\n## 10 - Evan King\nTroviamo il rifugio di [[Evan King]] a [[Bridgehead]], dove notiamo macchie di sangue e una lavagna per la raccolta delle prove investigative. Scopriamo che stava facendo sparire le prove relative ad alcune operaie fuggite da una fabbrica: 7 risultano morte e 1 si crede sia carbonizzata. Troviamo inoltre un assegno emesso dalla [[Royal Bank]] da parte di [[Vorsch]].\n\nDopo aver dedotto che Evan King è stato ucciso (in modo non premeditato) durante la visita di qualcuno usando il suo stesso coltello, arriva proprio Vorsch al rifugio con due guardie della sua fabbrica. Vorsch ci mente praticamente su tutto, così lo convinciamo a farci visitare lo stabilimento per chiarire e smentire le voci negative sul suo conto.\n\nAlla fabbrica iniziano subito i controlli di sicurezza, che non lasciano passare oggetti in [[Silverium]]. Sentiamo voci secondo cui del Silverium sarebbe stato rubato dallo stabilimento, ma loro negano viste le misure di sicurezza. Lì incontriamo [[Bentham]], mandato dall'[[UMI]] proprio per indagare sulla vicenda.\n\nUna volta entrati troviamo una sola operaia rimasta, che lavorava lì da almeno 6 mesi, ferita a un braccio e spaventata anche solo a parlare; sul polso aveva il [[Marchio]] del proiettile, ma coperto. Da lì è chiaro che Vorsch stia nascondendo qualcosa, e ci manda via.\n\n## 11 - La Fabbrica di Vorsch (United Vermentum Works)\nDecidiamo di intrufolarci nella fabbrica di [[Vorsch]] ([[United Vermentum Works]]) attraverso il nastro trasportatore della merce, usando un [[Reactor]] *Glacies* costruito da noi.\n\nAll'interno scopriamo:\n- Che producono [[Silverium]] raffinato fino al 91%, materiale che dovrebbe essere militare e illegale.\n- Turni notturni non autorizzati che non dovrebbero esistere.\n- L'ufficio di Vorsch, dove troviamo una lettera in cui capiamo che sospetta dei nostri dubbi su di lui e chiede a *\"Sua Eccellenza\"* aiuto per eliminarci.\n- Riferimenti a trasporti via acqua dal porto tramite la società di [[Daniel Boulden|Boulden]].\n\nMentre siamo lì sentiamo due guardie che portano l'operaia vista prima ([[Emily]]) in infermeria perché si sente male; secondo una delle guardie *\"ora servirà ad almeno una cosa\"*. Avanzando verso l'infermeria troviamo condizioni di lavoro terribili, con gas di scarico tossici nell'aria mentre le operaie continuano a lavorare.\n\nPrima di arrivare all'infermeria veniamo fermati da dei robot di Silverium ([[Lead & Chief]]), ma riusciamo ad abbatterli. Ne arriva un terzo, ma è controllato a distanza da [[Bentham]] che ci lascia passare.\n\nIn infermeria scopriamo che iniettano il Silverium nei corpi delle operaie morenti per poi rivenderlo illegalmente, trasportando direttamente i corpi sulle navi. Tramite un altro incubo vediamo questa stessa scena accadere ad [[Cinderella|Ashley]] e capiamo come stanno le cose. Salviamo Emily e la portiamo da [[Firtho]]. A quanto pare, riusciamo a vedere il passato degli altri tramite gli incubi.\n\n## 12 - Il Treno\nDecidiamo di andare al porto per investigare sulle casse e sulla merce trasportata dall'azienda di [[Vorsch]] durante i viaggi extra non registrati. Lì troviamo [[Cinderella|Ashley]], che ci inietta un sedativo per non farci rischiare la vita e se ne va. Prima di collassare riusciamo però a chiuderci dentro una cassa e a farci caricare sul treno.\n\nMentre siamo svenuti rivediamo [[Sorella o Fratello del Detective|nostro fratello/sorella]] in sogno, che ci aiuta a svegliarci. Ci riprendiamo durante il viaggio e incontriamo finalmente [[Grimm]]: stava seguendo le stesse tracce ma senza rendersi conto della gravità della situazione; comunque è vivo e si stava solo nascondendo.\n\nSul treno scopriamo che nelle casse stanno trasportando i corpi delle operaie pieni di [[Silverium]], oltre a grandi quantità di armamenti in Silverium. In qualche modo riusciamo a collegarci al [[Mind Palace]] di Ashley, dove risolviamo finalmente lo *[[The Stolen Silver Mystery|Stolen Silver Mystery]]*: l'enigma è praticamente una metafora della vita di Ashley e delle sue amiche:\n- Le monete d'argento (*Silver Coin*) rubate al ricco sono il Silverium.\n- Il ricco è Vorsch.\n- Le formiche che entrano nelle fessure della cassaforte, sciolgono le monete e le portano fuori divora­ndole sono le operaie con il Silverium ad alta purezza dentro i loro corpi. Vengono sfruttate per il furto e poi mandate a bruciare, perché dopo la combustione resta solo il Silverium puro al loro interno, resistente alle fiamme.\n\nLa destinazione del treno è quindi un [[Crematorium|crematorio]]. Decidiamo di fermarlo, eliminiamo gran parte del personale di Vorsch fino a raggiungerlo e gli spariamo a una gamba. Lui ci implora di proteggerlo da Ashley, che è lì per vendicarsi, promettendoci in cambio informazioni sull'assassinio della [[Queen Auguria|regina]] e di nostra sorella. Accettiamo e cerchiamo di fermare Ashley sparandole con un proiettile indebolito e sfiorandola.\n\n## 13 - Cinderella\n[[Cinderella|Ashley]] vive il nostro intervento per fermarla come un tradimento e manipola il [[Silverium]] per trasformarsi in colei che chiamiamo Cinderella. Nel processo fa esplodere il treno sopra il [[Crematorium|crematorio]] ed entriamo nel suo [[Mind Palace]], dove vediamo tutto il suo passato:\n- La morte della madre la costrinse a lavorare fin da giovane proprio nelle fabbriche di [[Vorsch]].\n- Lei e le sue colleghe operaie venivano abusate e costrette ai lavori forzati nell'ambiente tossico creato dall'esposizione al Silverium.\n- Vedendole indebolite, Vorsch creò un'infermeria con il dottor [[Dr Romme|Romme]], non per curarle ma per iniettare loro il Silverium.\n- Le operaie capirono che le stavano uccidendo e provarono a denunciare, senza essere ascoltate da nessuno.\n- Consegnarono tutte le prove a un detective privato, [[Evan King]], che però era stato comprato da Vorsch e le vendette.\n\n*(Da qui nasce la serie di tradimenti subiti da Cinderella, motivo per cui non si fida di nessuno e mente continuamente anche a noi.)*\n\n- Dopo la vendita delle informazioni da parte di Evan King, scapparono in un'altra fabbrica dove, ormai quasi morenti, tutte le sue amiche decisero di darsi fuoco così che i corpi carbonizzati non permettessero di riconoscerne i volti, salvando solo Ashley. Lei però rifiutò di restare sola e si gettò tra le fiamme: invece di morire carbonizzata, il Silverium dentro di lei le assorbì e sostituì parti del suo corpo, permettendole ora di controllarlo.\n\nScopriamo così anche perché la scarpetta non le entrava: l'[[Infezione da Silverium|infezione da metalli]] le fa gonfiare gli arti. Quando la scarpa non le andava era disperata perché pensava le restasse poco da vivere a causa dell'infezione, e decise di andarsene per compiere la sua vendetta il prima possibile. Quelle scarpe, inoltre, erano frutto del sacrificio delle sue colleghe: l'unico modo per distrarsi era fingere di prepararsi al ballo di un principe che le avrebbe portate via da quell'inferno, confezionando abiti e scarpe appositamente per quello.\n\n## 14 - I Puristi\n[[Cinderella|Ashley]], ancora furiosa per il tradimento, ci attacca, ma alla fine la abbracciamo e crolla dalla stanchezza.\n\nArriva allora l'assassino di nostra sorella e della regina: [[Paraffin]], uno dei capi dei [[Purists|Puristi]], mascherato da [[Vorsch]]. Ce ne accorgiamo subito perché il falso Vorsch non ha la ferita alla gamba che gli avevamo inflitto.\n\nScopriamo che i Puristi sono un gruppo immortale che trasforma gli umani tramite il [[Silverium]] e lo venera: solo chi ritengono meritevole riceve il dono di controllarlo. Tutti gli esperimenti e i marchi sulle operaie erano opera loro: le operaie erano cavie, e Ashley è l'unico esperimento riuscito.\n\nCombattiamo Paraffin e all'improvviso arriva [[Sorella o Fratello del Detective|nostra sorella/fratello]] a salvarci: è ancora viva, o quasi. Scopriremo poi che, su richiesta del protagonista, [[Firtho]] aveva eseguito un esperimento proibito per condividere parte della vita del protagonista con lei, tagliando molti anni di vita pur di farla tornare: ora sono come luce e ombra, due corpi e una sola mente, ma al protagonista restano solo circa 2 anni di vita (5 iniziali meno i 3 dell'assenza).\n\nRiusciamo a indebolire Paraffin e facciamo esplodere il [[Crematorium|crematorio]]. Sia Paraffin sia Cinderella risultano apparentemente immortali: secondo Firtho, Ashley non è più considerabile umana per la quantità interna di Silverium, che le garantisce un'altissima autoguarigione (ed è anche per questo — oltre al trauma con i medici e all'infezione — che rifiutava di farsi visitare negli ospedali).\n\nTerminato lo scontro ci risvegliamo da Firtho:\n- [[Grimm]] ha pubblicato un articolo sulla vicenda.\n- La [[UMI]], dato che l'azienda di Vorsch era una sua affiliata indipendente, perde reputazione e i coinvolti temono che Vorsch parli dopo l'arresto, spingendo per fargli ottenere la libertà vigilata.\n- [[Rex]] vuole arrestare Ashley per il presunto omicidio di Evan King, ma [[Lorin]] lo frena per darci tempo.\n\nAshley scopre che Vorsch è ancora vivo e che stanno per scagionarlo addossando tutta la colpa al dottore; va quindi in prigione e gli dà fuoco per vendicarsi. Dopo l'accaduto la portiamo via, ma ora è ricercata sia dai Puristi sia dal [[River Constabulary|Constabulary]] e decide di partire fuori da [[Silvernia]] per proseguire la sua crociata contro i Puristi in nome delle *\"formiche\"*. Al [[Detective]] dispiace moltissimo sapendo quanto abbia sofferto e prova a trattenerla, ma lei promette che tornerà, ci bacia e se ne va.\n\n## 15 - La Bella Addormentata\n[[Sorella o Fratello del Detective|Nostra sorella/fratello]] ci saluta e continua a operare nell'ombra come negli ultimi anni, aiutandoci attraverso il [[Mind Palace]] che ci collega. Sembra possedere un [[Reactor]] speciale rosso ricevuto da una fonte anonima che la aiuta a combattere, ma nessuno può sapere che è ancora viva perché l'esperimento di [[Firtho]] è proibito.\n\nCi ritroviamo davanti alla bara di nostra sorella/fratello e scopriamo di essere nel Mind Palace di [[Morgane]], la quale ci spiega che:\n- Ogni persona ha un proprio Mind Palace.\n- Il [[Detective]] ha il potere di connettersi al Mind Palace degli altri: quelli che vede non sono incubi, ma il vero passato delle persone con cui entra in contatto, anche se non riesce ancora a controllarlo.\n- Le bare nel Mind Palace di Morgane sono per i morti, ma il Detective le aveva già fatto preparare quella di loro due perché è ciò che gli dà la forza di andare avanti: quella morte è stata insieme una fine e un nuovo inizio, che lo ha spinto a indagare sui [[Purists|Puristi]] per scoprire la verità.\n\nNel Mind Palace di Morgane vediamo anche altre bare i cui nomi sono stati cancellati dal tempo, perché il tempo scorre anche lì dentro. È stata Morgane a insegnarci come funziona il Mind Palace e continua a guidarci. Prima di salutarci ci consiglia di visitare la [[Hypnos Garden]] (Serra) vicino al [[Ufficio del Detective|nostro ufficio]], dove ha percepito qualcosa.\n\nArrivati alla Greenhouse incontriamo una versione adulta di noi stessi, a cui cade il libro in cui scrive le sue favole — lo stesso dell'inizio della storia. Ha sia gli occhi rossi sia il Reactor: potrebbe essere la persona che lo ha regalato a nostra sorella/fratello, oppure un indizio legato al fatto che sia morto anche lui (dato che anche i suoi occhi sono rossi), leggiamo il nome [[Andersen]].\n\nSubito dopo parte il titolo **[[The Sleeping Beauty Mystery|Sleeping Beauty]]**, annunciando la conclusione del caso [[Cinderella Case|Cinderella]] e anticipando che la prossima indagine riguarderà la Bella Addormentata. Alla Greenhouse incontriamo anche [[Bryony]], la fioraia dai capelli rosa che ci aveva dato dei fiori da regalare ad [[Cinderella|Ashley]] durante la storia: sembra sempre molto assonnata, e tornando lì di notte scopriamo che è sonnambula e continua a lavorare perfino mentre dorme.\n\n## Appunti 1.0\nSchema visivo originale creato con Excalidraw per la trama della Versione 1.0.\n\n![[Appunti 1.0.png]]",
       "tags": [
         "umi",
         "silverium",
@@ -3346,8 +3421,8 @@
         "sleepingbeauty"
       ],
       "links": [],
-      "date": "2026-12-22",
-      "changed_at": "2026-12-22",
+      "date": "2026-12-26",
+      "changed_at": "2026-12-26",
       "source_file": "Storia/Patch 1.0"
     },
     {
@@ -6454,6 +6529,136 @@
     },
     {
       "id": "mm_170",
+      "title": "Midsummer Night's Ballroom-1798300240519",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Mappe/High Peers/Dayfair Way/Boutique/Midsummer Night's Ballroom-1798300240519.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Dayfair Way/Boutique/Midsummer Night's Ballroom-1798300240519.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "midsummer",
+        "night's",
+        "ballroom",
+        "1798300240519"
+      ],
+      "changed_at": "2026-12-26"
+    },
+    {
+      "id": "mm_171",
+      "title": "Dayfair Way-1798299212937",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Mappe/High Peers/Dayfair Way/Dayfair Way-1798299212937.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Dayfair Way/Dayfair Way-1798299212937.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "dayfair",
+        "way",
+        "1798299212937"
+      ],
+      "changed_at": "2026-12-26"
+    },
+    {
+      "id": "mm_172",
+      "title": "The Seance Circle-1798300582336",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Mappe/High Peers/Four Crowns Street/Central Toroid/The Seance Circle-1798300582336.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/Central Toroid/The Seance Circle-1798300582336.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "the",
+        "seance",
+        "circle",
+        "1798300582336"
+      ],
+      "changed_at": "2026-12-26"
+    },
+    {
+      "id": "mm_173",
+      "title": "The Seance Circle-1798300624174",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Mappe/High Peers/Four Crowns Street/Central Toroid/The Seance Circle-1798300624174.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/Central Toroid/The Seance Circle-1798300624174.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "the",
+        "seance",
+        "circle",
+        "1798300624174"
+      ],
+      "changed_at": "2026-12-26"
+    },
+    {
+      "id": "mm_174",
+      "title": "Royal Bank-1798300399797",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Mappe/High Peers/Four Crowns Street/Finance Quarter/Royal Bank-1798300399797.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/Finance Quarter/Royal Bank-1798300399797.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "royal",
+        "bank",
+        "1798300399797"
+      ],
+      "changed_at": "2026-12-26"
+    },
+    {
+      "id": "mm_175",
+      "title": "Quadric Emporium-1798300492639",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Mappe/High Peers/Four Crowns Street/First Crown/Quadric Emporium-1798300492639.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/First Crown/Quadric Emporium-1798300492639.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "quadric",
+        "emporium",
+        "1798300492639"
+      ],
+      "changed_at": "2026-12-26"
+    },
+    {
+      "id": "mm_176",
+      "title": "Four Crowns Street-1798299227611",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Mappe/High Peers/Four Crowns Street/Four Crowns Street-1798299227611.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Four Crowns Street/Four Crowns Street-1798299227611.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "four",
+        "crowns",
+        "street",
+        "1798299227611"
+      ],
+      "changed_at": "2026-12-26"
+    },
+    {
+      "id": "mm_177",
       "title": "High Peers Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6471,7 +6676,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_171",
+      "id": "mm_178",
       "title": "High Peers Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6489,7 +6694,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_172",
+      "id": "mm_179",
       "title": "High Peers Live 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6507,7 +6712,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_173",
+      "id": "mm_180",
       "title": "High Peers Live 5",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6525,7 +6730,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_174",
+      "id": "mm_181",
       "title": "High Peers live 7",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6543,7 +6748,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_175",
+      "id": "mm_182",
       "title": "High Peers live 8",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6561,7 +6766,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_176",
+      "id": "mm_183",
       "title": "High Peers live 9",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6579,7 +6784,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_177",
+      "id": "mm_184",
       "title": "Illuminum Cathedral-1798292546486",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6597,7 +6802,7 @@
       "changed_at": "2026-12-26"
     },
     {
-      "id": "mm_178",
+      "id": "mm_185",
       "title": "Illuminum Cathedral-1798292605098",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6615,7 +6820,26 @@
       "changed_at": "2026-12-26"
     },
     {
-      "id": "mm_179",
+      "id": "mm_186",
+      "title": "Skea Private Hospital-1798300063598",
+      "category": "fazioni_mappe",
+      "category_label_it": "Fazioni & Mappe",
+      "category_label_en": "Factions & Maps",
+      "type": "image",
+      "src": "_multimedia/Mappe/High Peers/Morgue Street/Meadow/Skea Private Hospital-1798300063598.webp",
+      "thumb": "_thumbs/Mappe/High Peers/Morgue Street/Meadow/Skea Private Hospital-1798300063598.jpg",
+      "format": "WEBP",
+      "tags": [
+        "fazioni_mappe",
+        "skea",
+        "private",
+        "hospital",
+        "1798300063598"
+      ],
+      "changed_at": "2026-12-26"
+    },
+    {
+      "id": "mm_187",
       "title": "Secret Underground Hideout-1797817435746",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6634,7 +6858,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_180",
+      "id": "mm_188",
       "title": "Secret Underground Hideout-1797817439457",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6653,7 +6877,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_181",
+      "id": "mm_189",
       "title": "Secret Underground Hideout-1797817517775",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6672,7 +6896,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_182",
+      "id": "mm_190",
       "title": "Secret Underground Hideout-1797817521469",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6691,7 +6915,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_183",
+      "id": "mm_191",
       "title": "Secret Underground Hideout-1797817662248",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6710,7 +6934,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_184",
+      "id": "mm_192",
       "title": "Secret Underground Hideout-1797817670513",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6729,7 +6953,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_185",
+      "id": "mm_193",
       "title": "Secret Underground Hideout-1797817682169",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6748,7 +6972,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_186",
+      "id": "mm_194",
       "title": "Hilbert's Hotel-1797816453332",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6766,7 +6990,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_187",
+      "id": "mm_195",
       "title": "Hilbert's Hotel-1797816466404",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6784,7 +7008,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_188",
+      "id": "mm_196",
       "title": "Hilbert's Hotel-1797816518905",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6802,7 +7026,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_189",
+      "id": "mm_197",
       "title": "Hilbert's Hotel-1797816566443",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6820,7 +7044,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_190",
+      "id": "mm_198",
       "title": "Hilbert's Hotel-1797816617762",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6838,7 +7062,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_191",
+      "id": "mm_199",
       "title": "Gourmet Market",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6855,7 +7079,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_192",
+      "id": "mm_200",
       "title": "High Peers e Spinotrodes",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6873,7 +7097,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_193",
+      "id": "mm_201",
       "title": "Incinerator Abyss",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6890,7 +7114,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_194",
+      "id": "mm_202",
       "title": "Ispirazione Silvernia",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6907,7 +7131,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_195",
+      "id": "mm_203",
       "title": "Silvernia Map 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6924,7 +7148,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_196",
+      "id": "mm_204",
       "title": "Silvernia Map 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6941,7 +7165,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_197",
+      "id": "mm_205",
       "title": "Silvernia Map 3",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6958,7 +7182,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_198",
+      "id": "mm_206",
       "title": "Silvernia Map 4",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6975,7 +7199,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_199",
+      "id": "mm_207",
       "title": "Toroid Spine Traid Fair",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -6994,7 +7218,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_200",
+      "id": "mm_208",
       "title": "Verdant Vale Live 1",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -7012,7 +7236,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_201",
+      "id": "mm_209",
       "title": "Verdant Vale Live 2",
       "category": "fazioni_mappe",
       "category_label_it": "Fazioni & Mappe",
@@ -7030,7 +7254,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_202",
+      "id": "mm_210",
       "title": "Bunsen Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7048,7 +7272,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_203",
+      "id": "mm_211",
       "title": "Cinderella Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7066,7 +7290,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_204",
+      "id": "mm_212",
       "title": "Cordelia Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7084,7 +7308,7 @@
       "changed_at": "2026-11-23"
     },
     {
-      "id": "mm_205",
+      "id": "mm_213",
       "title": "Feys Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7102,7 +7326,7 @@
       "changed_at": "2026-11-24"
     },
     {
-      "id": "mm_206",
+      "id": "mm_214",
       "title": "Morgane Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7120,7 +7344,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_207",
+      "id": "mm_215",
       "title": "Red Rose Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7139,7 +7363,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_208",
+      "id": "mm_216",
       "title": "Skink Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7157,7 +7381,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_209",
+      "id": "mm_217",
       "title": "Susan Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7175,7 +7399,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_210",
+      "id": "mm_218",
       "title": "Tinsley Acquaintance Intel",
       "category": "personaggi_intel",
       "category_label_it": "Acquaintance Intel",
@@ -7193,7 +7417,7 @@
       "changed_at": "2026-12-01"
     },
     {
-      "id": "mm_211",
+      "id": "mm_219",
       "title": "Detective Concept Design 1",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -7211,7 +7435,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_212",
+      "id": "mm_220",
       "title": "Detective Concept Design 2",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -7229,7 +7453,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_213",
+      "id": "mm_221",
       "title": "Detective Concept Design 3",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -7247,7 +7471,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_214",
+      "id": "mm_222",
       "title": "Detective Concept Design",
       "category": "personaggi_concept",
       "category_label_it": "Concept Design",
@@ -7265,7 +7489,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_215",
+      "id": "mm_223",
       "title": "Alf Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7283,7 +7507,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_216",
+      "id": "mm_224",
       "title": "Argos Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7301,7 +7525,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_217",
+      "id": "mm_225",
       "title": "Bentham Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7319,7 +7543,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_218",
+      "id": "mm_226",
       "title": "Bunsen Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7337,7 +7561,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_219",
+      "id": "mm_227",
       "title": "Captain Kaboom Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7356,7 +7580,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_220",
+      "id": "mm_228",
       "title": "Cinderella Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7374,7 +7598,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_221",
+      "id": "mm_229",
       "title": "Cordelia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7392,7 +7616,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_222",
+      "id": "mm_230",
       "title": "Cynthia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7410,7 +7634,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_223",
+      "id": "mm_231",
       "title": "Detective F Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7428,7 +7652,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_224",
+      "id": "mm_232",
       "title": "Detective M Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7446,7 +7670,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_225",
+      "id": "mm_233",
       "title": "Detective Primo Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7465,7 +7689,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_226",
+      "id": "mm_234",
       "title": "Feys Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7483,7 +7707,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_227",
+      "id": "mm_235",
       "title": "Firtho Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7501,7 +7725,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_228",
+      "id": "mm_236",
       "title": "Gratia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7519,7 +7743,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_229",
+      "id": "mm_237",
       "title": "Grimm Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7537,7 +7761,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_230",
+      "id": "mm_238",
       "title": "Gucia Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7555,7 +7779,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_231",
+      "id": "mm_239",
       "title": "Lorin Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7573,7 +7797,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_232",
+      "id": "mm_240",
       "title": "Morgane Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7591,7 +7815,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_233",
+      "id": "mm_241",
       "title": "Red Rose Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7610,7 +7834,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_234",
+      "id": "mm_242",
       "title": "Rex Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7628,7 +7852,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_235",
+      "id": "mm_243",
       "title": "Sking Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7646,7 +7870,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_236",
+      "id": "mm_244",
       "title": "Susan Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7664,7 +7888,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_237",
+      "id": "mm_245",
       "title": "Tinsley Drip Marketing",
       "category": "personaggi_drip",
       "category_label_it": "Drip Marketing",
@@ -7682,7 +7906,7 @@
       "changed_at": "2026-11-18"
     },
     {
-      "id": "mm_238",
+      "id": "mm_246",
       "title": "Alf Hidden pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -7700,7 +7924,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_239",
+      "id": "mm_247",
       "title": "Cynthia Hidden Pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -7718,7 +7942,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_240",
+      "id": "mm_248",
       "title": "Detective Hidden Pages",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -7736,7 +7960,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_241",
+      "id": "mm_249",
       "title": "Detective Hidden page 2",
       "category": "personaggi_hidden",
       "category_label_it": "Pagine Segrete",
@@ -7754,7 +7978,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_242",
+      "id": "mm_250",
       "title": "Prima Parte-1797848930908",
       "category": "personaggi_screenshot",
       "category_label_it": "Screenshot in Gioco",
@@ -7772,7 +7996,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_243",
+      "id": "mm_251",
       "title": "Prima Parte-1797848943705",
       "category": "personaggi_screenshot",
       "category_label_it": "Screenshot in Gioco",
@@ -7790,7 +8014,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_244",
+      "id": "mm_252",
       "title": "Prima Parte-1797848990710",
       "category": "personaggi_screenshot",
       "category_label_it": "Screenshot in Gioco",
@@ -7808,7 +8032,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_245",
+      "id": "mm_253",
       "title": "Incontri Normali - Cafè-1797849284206",
       "category": "personaggi_screenshot",
       "category_label_it": "Screenshot in Gioco",
@@ -7827,7 +8051,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_246",
+      "id": "mm_254",
       "title": "Incontri Normali - Cafè-1797849284207",
       "category": "personaggi_screenshot",
       "category_label_it": "Screenshot in Gioco",
@@ -7846,7 +8070,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_247",
+      "id": "mm_255",
       "title": "Incontri Normali - Cafè-1797849343303",
       "category": "personaggi_screenshot",
       "category_label_it": "Screenshot in Gioco",
@@ -7865,7 +8089,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_248",
+      "id": "mm_256",
       "title": "Incontri Normali - Cafè-1797849401611",
       "category": "personaggi_screenshot",
       "category_label_it": "Screenshot in Gioco",
@@ -7884,7 +8108,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_249",
+      "id": "mm_257",
       "title": "Incontri Normali - Cafè-1797849408225",
       "category": "personaggi_screenshot",
       "category_label_it": "Screenshot in Gioco",
@@ -7903,7 +8127,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_250",
+      "id": "mm_258",
       "title": "Andersen-1797819045045",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -7920,7 +8144,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_251",
+      "id": "mm_259",
       "title": "Andersen-1797819059885",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -7937,7 +8161,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_252",
+      "id": "mm_260",
       "title": "Andersen-1797819190287",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -7954,7 +8178,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_253",
+      "id": "mm_261",
       "title": "Queen's Herald-1797648501094",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -7972,7 +8196,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_254",
+      "id": "mm_262",
       "title": "Queen's Herald-1797648506501",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -7990,7 +8214,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_255",
+      "id": "mm_263",
       "title": "Queen's Herald-1797648526639",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8008,7 +8232,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_256",
+      "id": "mm_264",
       "title": "Queen's Herald-1797648533044",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8026,7 +8250,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_257",
+      "id": "mm_265",
       "title": "Silverfist-1797817065434",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8043,7 +8267,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_258",
+      "id": "mm_266",
       "title": "Silverfist-1797817404331",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8060,7 +8284,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_259",
+      "id": "mm_267",
       "title": "Silverfist-1797817776451",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8077,7 +8301,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_260",
+      "id": "mm_268",
       "title": "Extorter Bluffer-1797714932721",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8095,7 +8319,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_261",
+      "id": "mm_269",
       "title": "Harmant the Lender-1797713739591",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8114,7 +8338,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_262",
+      "id": "mm_270",
       "title": "Harmant the Lender-1797713820534",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8133,7 +8357,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_263",
+      "id": "mm_271",
       "title": "Heart Longblade Specialist-1797716485114",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8152,7 +8376,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_264",
+      "id": "mm_272",
       "title": "Heart Longblade Specialist-1797716793201",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8171,7 +8395,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_265",
+      "id": "mm_273",
       "title": "Knocker Debt Collector-1797714897047",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8190,7 +8414,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_266",
+      "id": "mm_274",
       "title": "Reliving The Past-1797805352763",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8209,7 +8433,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_267",
+      "id": "mm_275",
       "title": "Reliving The Past-1797805361480",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8228,7 +8452,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_268",
+      "id": "mm_276",
       "title": "Reliving The Past-1797805420605",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8247,7 +8471,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_269",
+      "id": "mm_277",
       "title": "Reliving The Past-1797805462119",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8266,7 +8490,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_270",
+      "id": "mm_278",
       "title": "Revolver Rose-1797713612459",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8284,7 +8508,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_271",
+      "id": "mm_279",
       "title": "Security Captain Sigma-1797714589979",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8303,7 +8527,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_272",
+      "id": "mm_280",
       "title": "Security Captain Sigma-1797714600782",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8322,7 +8546,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_273",
+      "id": "mm_281",
       "title": "Security Captain Sigma-1797714619048",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8341,7 +8565,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_274",
+      "id": "mm_282",
       "title": "Spider Eye-1797714027722",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8359,7 +8583,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_275",
+      "id": "mm_283",
       "title": "Spider Eye-1797714039754",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8377,7 +8601,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_276",
+      "id": "mm_284",
       "title": "The Devourer Glutton-1797716071411",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8396,7 +8620,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_277",
+      "id": "mm_285",
       "title": "The Devourer Glutton-1797716309621",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8415,7 +8639,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_278",
+      "id": "mm_286",
       "title": "The Eradicator-1797714277410",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8433,7 +8657,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_279",
+      "id": "mm_287",
       "title": "The Eradicator-1797714283464",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8451,7 +8675,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_280",
+      "id": "mm_288",
       "title": "The Eradicator-1797714412150",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8469,7 +8693,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_281",
+      "id": "mm_289",
       "title": "The Kingping Silverblade-1797712997542",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8488,7 +8712,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_282",
+      "id": "mm_290",
       "title": "The Kingping Silverblade-1797713197734",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8507,7 +8731,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_283",
+      "id": "mm_291",
       "title": "The Kingping Silverblade-1797713210404",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8526,7 +8750,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_284",
+      "id": "mm_292",
       "title": "The Kingping Silverblade-1797713262603",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8545,7 +8769,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_285",
+      "id": "mm_293",
       "title": "The Vanquisher-1797712817907",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8563,7 +8787,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_286",
+      "id": "mm_294",
       "title": "The Vanquisher-1797712941238",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8581,7 +8805,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_287",
+      "id": "mm_295",
       "title": "UMI Branch Manager Mark-1797715299312",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8601,7 +8825,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_288",
+      "id": "mm_296",
       "title": "UMI Branch Manager Mark-1797715479621",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8621,7 +8845,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_289",
+      "id": "mm_297",
       "title": "UMI Branch Manager Mark-1797715486009",
       "category": "personaggi_npc",
       "category_label_it": "Personaggi NPC",
@@ -8641,7 +8865,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_290",
+      "id": "mm_298",
       "title": "Ashley Launch Celebration",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -8659,7 +8883,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_291",
+      "id": "mm_299",
       "title": "Cynthia Sky Art",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -8677,7 +8901,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_292",
+      "id": "mm_300",
       "title": "Detective Field Manual 2",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -8695,7 +8919,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_293",
+      "id": "mm_301",
       "title": "Detective Field Manual",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -8713,7 +8937,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_294",
+      "id": "mm_302",
       "title": "Gratia Launch Celeb",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -8731,7 +8955,7 @@
       "changed_at": "2026-12-16"
     },
     {
-      "id": "mm_295",
+      "id": "mm_303",
       "title": "Gratia Moonlight Post",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -8749,7 +8973,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_296",
+      "id": "mm_304",
       "title": "Rex Launch Celebration",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -8767,7 +8991,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_297",
+      "id": "mm_305",
       "title": "Tinsley Launch Celebration",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -8785,7 +9009,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_298",
+      "id": "mm_306",
       "title": "Ashley Night of Enchantment",
       "category": "personaggi_outfit",
       "category_label_it": "Outfit Art",
@@ -8803,7 +9027,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_299",
+      "id": "mm_307",
       "title": "Alf Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8821,7 +9045,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_300",
+      "id": "mm_308",
       "title": "Argos Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8839,7 +9063,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_301",
+      "id": "mm_309",
       "title": "Bentham Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8857,7 +9081,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_302",
+      "id": "mm_310",
       "title": "Bunsen Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8875,7 +9099,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_303",
+      "id": "mm_311",
       "title": "Captain Kaboom Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8894,7 +9118,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_304",
+      "id": "mm_312",
       "title": "Cinderella Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8912,7 +9136,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_305",
+      "id": "mm_313",
       "title": "Cordelia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8930,7 +9154,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_306",
+      "id": "mm_314",
       "title": "Cynthia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8948,7 +9172,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_307",
+      "id": "mm_315",
       "title": "Detective F Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8966,7 +9190,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_308",
+      "id": "mm_316",
       "title": "Detective M Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -8984,7 +9208,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_309",
+      "id": "mm_317",
       "title": "Feys Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9002,7 +9226,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_310",
+      "id": "mm_318",
       "title": "Firtho Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9020,7 +9244,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_311",
+      "id": "mm_319",
       "title": "Gratia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9038,7 +9262,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_312",
+      "id": "mm_320",
       "title": "Grimm Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9056,7 +9280,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_313",
+      "id": "mm_321",
       "title": "Gucia Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9074,7 +9298,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_314",
+      "id": "mm_322",
       "title": "Lorin Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9092,7 +9316,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_315",
+      "id": "mm_323",
       "title": "Morgane Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9110,7 +9334,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_316",
+      "id": "mm_324",
       "title": "Red Rose Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9129,7 +9353,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_317",
+      "id": "mm_325",
       "title": "Rex Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9147,7 +9371,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_318",
+      "id": "mm_326",
       "title": "Skink Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9165,7 +9389,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_319",
+      "id": "mm_327",
       "title": "Susan Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9183,7 +9407,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_320",
+      "id": "mm_328",
       "title": "Tinsley Profile Art",
       "category": "personaggi_profile",
       "category_label_it": "Profile Art (Tarocchi)",
@@ -9201,7 +9425,7 @@
       "changed_at": "2026-11-18"
     },
     {
-      "id": "mm_321",
+      "id": "mm_329",
       "title": "Alf",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9217,7 +9441,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_322",
+      "id": "mm_330",
       "title": "Argos",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9233,7 +9457,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_323",
+      "id": "mm_331",
       "title": "Bentham",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9249,7 +9473,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_324",
+      "id": "mm_332",
       "title": "Captain Kaboom",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9266,7 +9490,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_325",
+      "id": "mm_333",
       "title": "Cinderella",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9282,7 +9506,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_326",
+      "id": "mm_334",
       "title": "Cinthia II",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9298,7 +9522,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_327",
+      "id": "mm_335",
       "title": "Cordelia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9314,7 +9538,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_328",
+      "id": "mm_336",
       "title": "Detective F",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9330,7 +9554,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_329",
+      "id": "mm_337",
       "title": "Detective M",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9346,7 +9570,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_330",
+      "id": "mm_338",
       "title": "Feys",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9362,7 +9586,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_331",
+      "id": "mm_339",
       "title": "Firtho",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9378,7 +9602,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_332",
+      "id": "mm_340",
       "title": "Gratia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9394,7 +9618,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_333",
+      "id": "mm_341",
       "title": "Grimm",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9410,7 +9634,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_334",
+      "id": "mm_342",
       "title": "Gucia",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9426,7 +9650,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_335",
+      "id": "mm_343",
       "title": "Lorin",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9442,7 +9666,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_336",
+      "id": "mm_344",
       "title": "Morgane",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9458,7 +9682,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_337",
+      "id": "mm_345",
       "title": "Red Rose",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9475,7 +9699,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_338",
+      "id": "mm_346",
       "title": "Rex",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9491,7 +9715,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_339",
+      "id": "mm_347",
       "title": "Skink",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9507,7 +9731,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_340",
+      "id": "mm_348",
       "title": "Susan",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9523,7 +9747,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_341",
+      "id": "mm_349",
       "title": "Tinsley",
       "category": "personaggi_official",
       "category_label_it": "Official Art Personaggi",
@@ -9539,7 +9763,7 @@
       "changed_at": "2026-11-21"
     },
     {
-      "id": "mm_342",
+      "id": "mm_350",
       "title": "20 Milioni Pre REG",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9557,7 +9781,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_343",
+      "id": "mm_351",
       "title": "4 Milioni PRE REG",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9575,7 +9799,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_344",
+      "id": "mm_352",
       "title": "Anime EXPO 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9593,7 +9817,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_345",
+      "id": "mm_353",
       "title": "Beta Test Artwork Clean",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9612,7 +9836,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_346",
+      "id": "mm_354",
       "title": "Beta Test Artwork",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9630,7 +9854,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_347",
+      "id": "mm_355",
       "title": "Beta Test End",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9648,7 +9872,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_348",
+      "id": "mm_356",
       "title": "Gamescom 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9665,7 +9889,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_349",
+      "id": "mm_357",
       "title": "Global Pre Reg Art",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9684,7 +9908,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_350",
+      "id": "mm_358",
       "title": "Japan EXPO 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9702,7 +9926,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_351",
+      "id": "mm_359",
       "title": "Official Launch Special Preview",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9721,7 +9945,7 @@
       "changed_at": "2026-11-29"
     },
     {
-      "id": "mm_352",
+      "id": "mm_360",
       "title": "Pre Download",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9738,7 +9962,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_353",
+      "id": "mm_361",
       "title": "10 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9754,7 +9978,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_354",
+      "id": "mm_362",
       "title": "3 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9770,7 +9994,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_355",
+      "id": "mm_363",
       "title": "5 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9786,7 +10010,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_356",
+      "id": "mm_364",
       "title": "7 Days",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9802,7 +10026,7 @@
       "changed_at": "2026-12-15"
     },
     {
-      "id": "mm_357",
+      "id": "mm_365",
       "title": "Annuncio Live 1.0",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9820,7 +10044,7 @@
       "changed_at": "2026-12-09"
     },
     {
-      "id": "mm_358",
+      "id": "mm_366",
       "title": "Thailand Gameshow 2026",
       "category": "eventi",
       "category_label_it": "Art Eventi",
@@ -9838,7 +10062,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_359",
+      "id": "mm_367",
       "title": "April Fool Alf",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -9856,7 +10080,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_360",
+      "id": "mm_368",
       "title": "Christmas 2026-1798187284335",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -9874,7 +10098,7 @@
       "changed_at": "2026-12-26"
     },
     {
-      "id": "mm_361",
+      "id": "mm_369",
       "title": "Halloween 2026",
       "category": "festivita",
       "category_label_it": "Festività",
@@ -9891,7 +10115,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_362",
+      "id": "mm_370",
       "title": "Morgue Street-1797617605990",
       "category": "quest",
       "category_label_it": "Quest",
@@ -9909,7 +10133,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_363",
+      "id": "mm_371",
       "title": "The New Moon's Secret Friends (Quest)-1797613008358",
       "category": "quest",
       "category_label_it": "Quest",
@@ -9931,7 +10155,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_364",
+      "id": "mm_372",
       "title": "The New Moon's Secret Friends (Quest)-1797613008360",
       "category": "quest",
       "category_label_it": "Quest",
@@ -9953,7 +10177,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_365",
+      "id": "mm_373",
       "title": "The New Moon's Secret Friends (Quest)-1797613139036",
       "category": "quest",
       "category_label_it": "Quest",
@@ -9975,7 +10199,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_366",
+      "id": "mm_374",
       "title": "The New Moon's Secret Friends (Quest)-1797613172798",
       "category": "quest",
       "category_label_it": "Quest",
@@ -9997,7 +10221,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_367",
+      "id": "mm_375",
       "title": "The New Moon's Secret Friends (Quest)-1797613268822",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10019,7 +10243,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_368",
+      "id": "mm_376",
       "title": "The New Moon's Secret Friends (Quest)-1797613753046",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10041,7 +10265,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_369",
+      "id": "mm_377",
       "title": "The New Moon's Secret Friends (Quest)-1797614503447",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10063,7 +10287,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_370",
+      "id": "mm_378",
       "title": "The New Moon's Secret Friends (Quest)-1797614525935",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10085,7 +10309,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_371",
+      "id": "mm_379",
       "title": "The New Moon's Secret Friends (Quest)-1797614715693",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10107,7 +10331,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_372",
+      "id": "mm_380",
       "title": "The New Moon's Secret Friends (Quest)-1797614724302",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10129,7 +10353,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_373",
+      "id": "mm_381",
       "title": "The New Moon's Secret Friends (Quest)-1797614821427",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10151,7 +10375,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_374",
+      "id": "mm_382",
       "title": "The New Moon's Secret Friends (Quest)-1797614845696",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10173,7 +10397,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_375",
+      "id": "mm_383",
       "title": "The New Moon's Secret Friends (Quest)-1797614990902",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10195,7 +10419,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_376",
+      "id": "mm_384",
       "title": "The New Moon's Secret Friends (Quest)-1797615318386",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10217,7 +10441,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_377",
+      "id": "mm_385",
       "title": "The New Moon's Secret Friends (Quest)-1797615569603",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10239,7 +10463,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_378",
+      "id": "mm_386",
       "title": "The New Moon's Secret Friends (Quest)-1797615580430",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10261,7 +10485,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_379",
+      "id": "mm_387",
       "title": "The New Moon's Secret Friends (Quest)-1797615778105",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10283,7 +10507,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_380",
+      "id": "mm_388",
       "title": "The New Moon's Secret Friends (Quest)-1797615785172",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10305,7 +10529,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_381",
+      "id": "mm_389",
       "title": "The New Moon's Secret Friends (Quest)-1797616084327",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10327,7 +10551,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_382",
+      "id": "mm_390",
       "title": "The New Moon's Secret Friends (Quest)-1797616095188",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10349,7 +10573,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_383",
+      "id": "mm_391",
       "title": "The New Moon's Secret Friends (Quest)-1797616128047",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10371,7 +10595,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_384",
+      "id": "mm_392",
       "title": "The New Moon's Secret Friends (Quest)-1797616173086",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10393,7 +10617,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_385",
+      "id": "mm_393",
       "title": "The New Moon's Secret Friends (Quest)-1797616338349",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10415,7 +10639,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_386",
+      "id": "mm_394",
       "title": "The New Moon's Secret Friends (Quest)-1797616346305",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10437,7 +10661,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_387",
+      "id": "mm_395",
       "title": "The New Moon's Secret Friends (Quest)-1797616517567",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10459,7 +10683,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_388",
+      "id": "mm_396",
       "title": "The New Moon's Secret Friends (Quest)-1797616517568",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10481,7 +10705,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_389",
+      "id": "mm_397",
       "title": "The New Moon's Secret Friends (Quest)-1797617137644",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10503,7 +10727,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_390",
+      "id": "mm_398",
       "title": "The New Moon's Secret Friends (Quest)-1797617147105",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10525,7 +10749,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_391",
+      "id": "mm_399",
       "title": "The New Moon's Secret Friends (Quest)-1797617160069",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10547,7 +10771,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_392",
+      "id": "mm_400",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645405188",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10568,7 +10792,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_393",
+      "id": "mm_401",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645416329",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10589,7 +10813,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_394",
+      "id": "mm_402",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645426075",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10610,7 +10834,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_395",
+      "id": "mm_403",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645434287",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10631,7 +10855,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_396",
+      "id": "mm_404",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645641478",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10652,7 +10876,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_397",
+      "id": "mm_405",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645648138",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10673,7 +10897,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_398",
+      "id": "mm_406",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645661140",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10694,7 +10918,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_399",
+      "id": "mm_407",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797645671586",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10715,7 +10939,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_400",
+      "id": "mm_408",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646352473",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10736,7 +10960,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_401",
+      "id": "mm_409",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646371803",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10757,7 +10981,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_402",
+      "id": "mm_410",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646391383",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10778,7 +11002,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_403",
+      "id": "mm_411",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646406904",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10799,7 +11023,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_404",
+      "id": "mm_412",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646503920",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10820,7 +11044,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_405",
+      "id": "mm_413",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646520121",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10841,7 +11065,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_406",
+      "id": "mm_414",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646528385",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10862,7 +11086,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_407",
+      "id": "mm_415",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646543941",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10883,7 +11107,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_408",
+      "id": "mm_416",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646639026",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10904,7 +11128,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_409",
+      "id": "mm_417",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646650376",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10925,7 +11149,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_410",
+      "id": "mm_418",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646664995",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10946,7 +11170,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_411",
+      "id": "mm_419",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646680820",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10967,7 +11191,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_412",
+      "id": "mm_420",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646934502",
       "category": "quest",
       "category_label_it": "Quest",
@@ -10988,7 +11212,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_413",
+      "id": "mm_421",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646943088",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11009,7 +11233,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_414",
+      "id": "mm_422",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646951335",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11030,7 +11254,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_415",
+      "id": "mm_423",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797646963123",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11051,7 +11275,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_416",
+      "id": "mm_424",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647111752",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11072,7 +11296,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_417",
+      "id": "mm_425",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647132986",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11093,7 +11317,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_418",
+      "id": "mm_426",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647141268",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11114,7 +11338,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_419",
+      "id": "mm_427",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647149407",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11135,7 +11359,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_420",
+      "id": "mm_428",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647363815",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11156,7 +11380,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_421",
+      "id": "mm_429",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647371523",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11177,7 +11401,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_422",
+      "id": "mm_430",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647379020",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11198,7 +11422,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_423",
+      "id": "mm_431",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647386967",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11219,7 +11443,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_424",
+      "id": "mm_432",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647402162",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11240,7 +11464,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_425",
+      "id": "mm_433",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647410156",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11261,7 +11485,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_426",
+      "id": "mm_434",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647564442",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11282,7 +11506,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_427",
+      "id": "mm_435",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647573431",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11303,7 +11527,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_428",
+      "id": "mm_436",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647577870",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11324,7 +11548,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_429",
+      "id": "mm_437",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797647582259",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11345,7 +11569,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_430",
+      "id": "mm_438",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797648022133",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11366,7 +11590,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_431",
+      "id": "mm_439",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797648071682",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11387,7 +11611,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_432",
+      "id": "mm_440",
       "title": "Bewildered Bunny and Mr Horse (Quest)-1797648089554",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11408,7 +11632,7 @@
       "changed_at": "2026-12-19"
     },
     {
-      "id": "mm_433",
+      "id": "mm_441",
       "title": "01 - Detective Invitati al banchetto della regina-1797878544974",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11429,7 +11653,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_434",
+      "id": "mm_442",
       "title": "01 - Detective Invitati al banchetto della regina-1797878609727",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11450,7 +11674,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_435",
+      "id": "mm_443",
       "title": "01 - Detective Invitati al banchetto della regina-1797878648356",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11471,7 +11695,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_436",
+      "id": "mm_444",
       "title": "01 - Detective Invitati al banchetto della regina-1797878659037",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11492,7 +11716,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_437",
+      "id": "mm_445",
       "title": "02 - Assassinio della regina-1797879642207",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11511,7 +11735,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_438",
+      "id": "mm_446",
       "title": "02 - Assassinio della regina-1797879656717",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11530,7 +11754,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_439",
+      "id": "mm_447",
       "title": "02 - Assassinio della regina-1797879814728",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11549,7 +11773,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_440",
+      "id": "mm_448",
       "title": "02 - Assassinio della regina-1797879826059",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11568,7 +11792,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_441",
+      "id": "mm_449",
       "title": "02 - Assassinio della regina-1797879893108",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11587,7 +11811,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_442",
+      "id": "mm_450",
       "title": "02 - Assassinio della regina-1797879904414",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11606,7 +11830,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_443",
+      "id": "mm_451",
       "title": "02 - Assassinio della regina-1797879912278",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11625,7 +11849,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_444",
+      "id": "mm_452",
       "title": "02 - Assassinio della regina-1797879977916",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11644,7 +11868,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_445",
+      "id": "mm_453",
       "title": "02 - Assassinio della regina-1797880709445",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11663,7 +11887,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_446",
+      "id": "mm_454",
       "title": "02 - Assassinio della regina-1797880725355",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11682,7 +11906,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_447",
+      "id": "mm_455",
       "title": "02 - Assassinio della regina-1797880793546",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11701,7 +11925,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_448",
+      "id": "mm_456",
       "title": "02 - Assassinio della regina-1797880801371",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11720,7 +11944,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_449",
+      "id": "mm_457",
       "title": "02 - Assassinio della regina-1797880812721",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11739,7 +11963,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_450",
+      "id": "mm_458",
       "title": "02 - Assassinio della regina-1797880956499",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11758,7 +11982,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_451",
+      "id": "mm_459",
       "title": "02 - Assassinio della regina-1797880961705",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11777,7 +12001,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_452",
+      "id": "mm_460",
       "title": "02 - Assassinio della regina-1797881832887",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11796,7 +12020,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_453",
+      "id": "mm_461",
       "title": "02 - Assassinio della regina-1797881841187",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11815,7 +12039,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_454",
+      "id": "mm_462",
       "title": "02 - Assassinio della regina-1797881913229",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11834,7 +12058,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_455",
+      "id": "mm_463",
       "title": "02 - Assassinio della regina-1797881977343",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11853,7 +12077,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_456",
+      "id": "mm_464",
       "title": "02 - Assassinio della regina-1797881982420",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11872,7 +12096,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_457",
+      "id": "mm_465",
       "title": "02 - Assassinio della regina-1797882000865",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11891,7 +12115,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_458",
+      "id": "mm_466",
       "title": "02 - Assassinio della regina-1797882006596",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11910,7 +12134,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_459",
+      "id": "mm_467",
       "title": "02 - Assassinio della regina-1797903826728",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11929,7 +12153,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_460",
+      "id": "mm_468",
       "title": "02 - Assassinio della regina-1797903962751",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11948,7 +12172,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_461",
+      "id": "mm_469",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904114925",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11968,7 +12192,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_462",
+      "id": "mm_470",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904489805",
       "category": "quest",
       "category_label_it": "Quest",
@@ -11988,7 +12212,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_463",
+      "id": "mm_471",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904587929",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12008,7 +12232,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_464",
+      "id": "mm_472",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904608380",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12028,7 +12252,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_465",
+      "id": "mm_473",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904696952",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12048,7 +12272,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_466",
+      "id": "mm_474",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904721838",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12068,7 +12292,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_467",
+      "id": "mm_475",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904788269",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12088,7 +12312,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_468",
+      "id": "mm_476",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904882923",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12108,7 +12332,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_469",
+      "id": "mm_477",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904890196",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12128,7 +12352,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_470",
+      "id": "mm_478",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904899048",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12148,7 +12372,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_471",
+      "id": "mm_479",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797904923841",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12168,7 +12392,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_472",
+      "id": "mm_480",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905003906",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12188,7 +12412,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_473",
+      "id": "mm_481",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905017490",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12208,7 +12432,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_474",
+      "id": "mm_482",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905068103",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12228,7 +12452,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_475",
+      "id": "mm_483",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905081245",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12248,7 +12472,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_476",
+      "id": "mm_484",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905086081",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12268,7 +12492,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_477",
+      "id": "mm_485",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905095640",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12288,7 +12512,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_478",
+      "id": "mm_486",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905098094",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12308,7 +12532,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_479",
+      "id": "mm_487",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905180648",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12328,7 +12552,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_480",
+      "id": "mm_488",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905209694",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12348,7 +12572,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_481",
+      "id": "mm_489",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905267847",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12368,7 +12592,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_482",
+      "id": "mm_490",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905326703",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12388,7 +12612,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_483",
+      "id": "mm_491",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905348065",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12408,7 +12632,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_484",
+      "id": "mm_492",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905395942",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12428,7 +12652,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_485",
+      "id": "mm_493",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905415371",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12448,7 +12672,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_486",
+      "id": "mm_494",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905422170",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12468,7 +12692,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_487",
+      "id": "mm_495",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905433919",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12488,7 +12712,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_488",
+      "id": "mm_496",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905452813",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12508,7 +12732,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_489",
+      "id": "mm_497",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905749622",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12528,7 +12752,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_490",
+      "id": "mm_498",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905760840",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12548,7 +12772,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_491",
+      "id": "mm_499",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905800480",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12568,7 +12792,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_492",
+      "id": "mm_500",
       "title": "03 - 3 anni dopo torniamo a Silvernia-1797905811724",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12588,7 +12812,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_493",
+      "id": "mm_501",
       "title": "House Flora-1797905537818",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12606,7 +12830,7 @@
       "changed_at": "2026-12-22"
     },
     {
-      "id": "mm_494",
+      "id": "mm_502",
       "title": "Queen Rosemary-1797711025739",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12624,7 +12848,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_495",
+      "id": "mm_503",
       "title": "Queen Rosemary-1797711182627",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12642,7 +12866,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_496",
+      "id": "mm_504",
       "title": "Queen Rosemary-1797711257691",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12660,7 +12884,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_497",
+      "id": "mm_505",
       "title": "Queen Rosemary-1797711324004",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12678,7 +12902,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_498",
+      "id": "mm_506",
       "title": "Queen Rosemary-1797711389621",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12696,7 +12920,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_499",
+      "id": "mm_507",
       "title": "Queen Rosemary-1797711475038",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12714,7 +12938,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_500",
+      "id": "mm_508",
       "title": "Queen Rosemary-1797711505195",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12732,7 +12956,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_501",
+      "id": "mm_509",
       "title": "Queen Rosemary-1797711535841",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12750,7 +12974,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_502",
+      "id": "mm_510",
       "title": "Queen Rosemary-1797711650846",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12768,7 +12992,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_503",
+      "id": "mm_511",
       "title": "Queen Rosemary-1797711662390",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12786,7 +13010,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_504",
+      "id": "mm_512",
       "title": "Queen Rosemary-1797712171001",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12804,7 +13028,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_505",
+      "id": "mm_513",
       "title": "Queen Rosemary-1797712176589",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12822,7 +13046,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_506",
+      "id": "mm_514",
       "title": "Un messaggio ai visitatori-1797711823115",
       "category": "quest",
       "category_label_it": "Quest",
@@ -12840,7 +13064,7 @@
       "changed_at": "2026-12-20"
     },
     {
-      "id": "mm_507",
+      "id": "mm_515",
       "title": "Sintesi 1.0 Parte 1",
       "category": "eventi",
       "category_label_it": "Sintesi Patch",
@@ -12858,7 +13082,7 @@
       "changed_at": "2026-12-26"
     },
     {
-      "id": "mm_508",
+      "id": "mm_516",
       "title": "Appunti 1.0",
       "category": "eventi",
       "category_label_it": "Storia",
@@ -12875,7 +13099,7 @@
       "changed_at": "2026-12-26"
     },
     {
-      "id": "mm_509",
+      "id": "mm_517",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087263283",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -12897,7 +13121,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_510",
+      "id": "mm_518",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087267692",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -12919,7 +13143,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_511",
+      "id": "mm_519",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087271267",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -12941,7 +13165,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_512",
+      "id": "mm_520",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087274574",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -12963,7 +13187,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_513",
+      "id": "mm_521",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087278060",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -12985,7 +13209,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_514",
+      "id": "mm_522",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087280227",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13007,7 +13231,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_515",
+      "id": "mm_523",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087282649",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13029,7 +13253,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_516",
+      "id": "mm_524",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087284766",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13051,7 +13275,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_517",
+      "id": "mm_525",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087288245",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13073,7 +13297,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_518",
+      "id": "mm_526",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087292281",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13095,7 +13319,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_519",
+      "id": "mm_527",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087295708",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13117,7 +13341,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_520",
+      "id": "mm_528",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087298276",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13139,7 +13363,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_521",
+      "id": "mm_529",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087301993",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13161,7 +13385,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_522",
+      "id": "mm_530",
       "title": "A Fairy Tale Buried Beneath the Ashes-1797087304718",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13183,7 +13407,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_523",
+      "id": "mm_531",
       "title": "Cinderella DEMO-1797087825008",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13201,7 +13425,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_524",
+      "id": "mm_532",
       "title": "Cinderella DEMO-1797087829962",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13219,7 +13443,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_525",
+      "id": "mm_533",
       "title": "Cinderella DEMO-1797087829963",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13237,7 +13461,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_526",
+      "id": "mm_534",
       "title": "Cinderella DEMO-1797087840584",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13255,7 +13479,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_527",
+      "id": "mm_535",
       "title": "Cinderella DEMO-1797087846149",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13273,7 +13497,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_528",
+      "id": "mm_536",
       "title": "Cinderella DEMO-1797087846150",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13291,7 +13515,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_529",
+      "id": "mm_537",
       "title": "Cinderella DEMO-1797087851786",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13309,7 +13533,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_530",
+      "id": "mm_538",
       "title": "Cinderella DEMO-1797087859765",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13327,7 +13551,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_531",
+      "id": "mm_539",
       "title": "Cinderella DEMO-1797087859766",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13345,7 +13569,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_532",
+      "id": "mm_540",
       "title": "Cinderella DEMO-1797087877827",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13363,7 +13587,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_533",
+      "id": "mm_541",
       "title": "Cinderella DEMO-1797087891505",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13381,7 +13605,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_534",
+      "id": "mm_542",
       "title": "Cinderella DEMO-1797087893564",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13399,7 +13623,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_535",
+      "id": "mm_543",
       "title": "Cinderella DEMO-1797087895684",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13417,7 +13641,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_536",
+      "id": "mm_544",
       "title": "Cinderella DEMO-1797087899694",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13435,7 +13659,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_537",
+      "id": "mm_545",
       "title": "Cinderella DEMO-1797087903222",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13453,7 +13677,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_538",
+      "id": "mm_546",
       "title": "Cinderella DEMO-1797087905750",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13471,7 +13695,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_539",
+      "id": "mm_547",
       "title": "Cinderella DEMO-1797087908501",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13489,7 +13713,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_540",
+      "id": "mm_548",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089989197",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13513,7 +13737,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_541",
+      "id": "mm_549",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089991626",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13537,7 +13761,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_542",
+      "id": "mm_550",
       "title": "Cinderella Trailer A Fairy Tale Buried Beneath the Ashes-1797089993807",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13561,7 +13785,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_543",
+      "id": "mm_551",
       "title": "Secret Trailer-1",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13578,7 +13802,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_544",
+      "id": "mm_552",
       "title": "Secret Trailer-2",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13595,7 +13819,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_545",
+      "id": "mm_553",
       "title": "Secret Trailer-3",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13612,7 +13836,7 @@
       "changed_at": "2026-12-21"
     },
     {
-      "id": "mm_546",
+      "id": "mm_554",
       "title": "Secret Trailer-4",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13629,7 +13853,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_547",
+      "id": "mm_555",
       "title": "Secret Trailer-5",
       "category": "trailers",
       "category_label_it": "Trailer",
@@ -13646,7 +13870,7 @@
       "changed_at": "2026-12-12"
     },
     {
-      "id": "mm_548",
+      "id": "mm_556",
       "title": "benthamcard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -13662,7 +13886,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_549",
+      "id": "mm_557",
       "title": "cinderellacard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -13678,7 +13902,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_550",
+      "id": "mm_558",
       "title": "firthocard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -13694,7 +13918,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_551",
+      "id": "mm_559",
       "title": "gratiacard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -13710,7 +13934,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_552",
+      "id": "mm_560",
       "title": "lorincard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -13726,7 +13950,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_553",
+      "id": "mm_561",
       "title": "redcard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -13742,7 +13966,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_554",
+      "id": "mm_562",
       "title": "redrosecard",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -13758,7 +13982,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_555",
+      "id": "mm_563",
       "title": "webeventbackground",
       "category": "webevent",
       "category_label_it": "Web Event",
@@ -13774,7 +13998,7 @@
       "changed_at": "2026-11-17"
     },
     {
-      "id": "mm_556",
+      "id": "mm_564",
       "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -13793,7 +14017,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_557",
+      "id": "mm_565",
       "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -13812,7 +14036,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_558",
+      "id": "mm_566",
       "title": "Monotype Beta Test Trailer",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -13831,7 +14055,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_559",
+      "id": "mm_567",
       "title": "TGA 2026 Special Trailer - Through the Flames",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -13850,7 +14074,7 @@
       "changed_at": "2026-12-11"
     },
     {
-      "id": "mm_560",
+      "id": "mm_568",
       "title": "The Golden Age of Detectives",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
@@ -13869,7 +14093,7 @@
       "changed_at": "2026-12-18"
     },
     {
-      "id": "mm_561",
+      "id": "mm_569",
       "title": "gamescom 2026 Special Trailer - The Price of Truth",
       "category": "trailers",
       "category_label_it": "Trailer & Video",
