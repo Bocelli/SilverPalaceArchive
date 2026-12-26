@@ -1127,7 +1127,23 @@ const DEFAULT_CASES = [
 
 const DEFAULT_DISPATCHES = [
   {
-    "id": "disp_20",
+    "id": "disp_17",
+    "title": "Christmas 2026",
+    "type": "Evento Festività",
+    "date": "2026-12-26",
+    "desc_en": "A Guide to the Perfect Crime Scene \"The most dangerous place is the safest place! I'll use a shiny golden star... to catch everyone's eye!\" Figures melt into the pine, shadows vanish among the lights. The Reactor crystallises a delicate dusting of snow, sweeping away every fingerprint... and every tiny paw print. What a wonderfully flawless little \"crime scene\"! \"Oh no! The cat's crawled into the box! Now all the presents are in a jumble...\" \"Perhaps the finishing touch to a perfect little 'crime'... would be to have myself wrapped up as a present, hmm?\"",
+    "desc_it": "",
+    "changed_at": "2026-12-26",
+    "images": [
+      "_multimedia/Post Ufficiali Festività/Christmas 2026-1798187284335.webp"
+    ],
+    "cover_img": "_multimedia/Post Ufficiali Festività/Christmas 2026-1798187284335.webp",
+    "thumb": "_thumbs/Post Ufficiali Festività/Christmas 2026-1798187284335.jpg",
+    "link": "",
+    "tags": []
+  },
+  {
+    "id": "disp_21",
     "title": "Secret Trailer",
     "type": "Lore Trailer",
     "date": "2026-12-21",
@@ -1190,7 +1206,7 @@ const DEFAULT_DISPATCHES = [
     "tags": []
   },
   {
-    "id": "disp_21",
+    "id": "disp_22",
     "title": "The Opening of a Fairy Tale Lore Trailer",
     "type": "Lore Trailer",
     "date": "2026-12-18",
@@ -1217,7 +1233,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_27",
+    "id": "disp_28",
     "title": "The Golden Age of Detectives",
     "type": "Trailer Ufficiale",
     "date": "2026-12-18",
@@ -1255,7 +1271,7 @@ const DEFAULT_DISPATCHES = [
     "tags": []
   },
   {
-    "id": "disp_18",
+    "id": "disp_19",
     "title": "Detective Field Manual 2",
     "type": "Game Guide",
     "date": "2026-12-12",
@@ -1273,7 +1289,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_19",
+    "id": "disp_20",
     "title": "Detective Field Manual",
     "type": "Game Guide",
     "date": "2026-12-12",
@@ -1307,7 +1323,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_22",
+    "id": "disp_23",
     "title": "Version 1.0 Trailer - Burned to Cinders",
     "type": "Trailer Ufficiale",
     "date": "2026-12-11",
@@ -1325,7 +1341,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_23",
+    "id": "disp_24",
     "title": "Dichotomy Beta Test Gameplay Showcase - The Raven and the Rose",
     "type": "Trailer Ufficiale",
     "date": "2026-12-11",
@@ -1344,7 +1360,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_24",
+    "id": "disp_25",
     "title": "Dichotomy Beta Test Trailer - Black Knights' Tango",
     "type": "Trailer Ufficiale",
     "date": "2026-12-11",
@@ -1366,7 +1382,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_25",
+    "id": "disp_26",
     "title": "Monotype Beta Test Trailer",
     "type": "Trailer Ufficiale",
     "date": "2026-12-11",
@@ -1382,7 +1398,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_26",
+    "id": "disp_27",
     "title": "TGA 2026 Special Trailer - Through the Flames",
     "type": "Trailer Ufficiale",
     "date": "2026-12-11",
@@ -1398,7 +1414,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_28",
+    "id": "disp_29",
     "title": "gamescom 2026 Special Trailer - The Price of Truth",
     "type": "Trailer Ufficiale",
     "date": "2026-12-11",
@@ -1414,7 +1430,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_29",
+    "id": "disp_30",
     "title": "Cynthia Trailer Link",
     "type": "Character Trailer",
     "date": "2026-12-11",
@@ -1431,7 +1447,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_30",
+    "id": "disp_31",
     "title": "Gratia Trailer Descrizione e Link",
     "type": "Character Trailer",
     "date": "2026-12-11",
@@ -1548,7 +1564,7 @@ const DEFAULT_DISPATCHES = [
     ]
   },
   {
-    "id": "disp_17",
+    "id": "disp_18",
     "title": "Halloween 2026",
     "type": "Evento Festività",
     "date": "2026-11-17",
@@ -1701,11 +1717,11 @@ const DEFAULT_FACTIONS = [
     "name": "MISS",
     "alias": "Maid Institute Society and Services",
     "desc_it": "",
-    "desc_en": "Maid Institute Society and Services",
+    "desc_en": "",
     "images": [],
     "banner": "",
     "thumb": "",
-    "changed_at": "2026-11-21",
+    "changed_at": "2026-12-18",
     "tags": [
       "miss"
     ]
@@ -1729,16 +1745,19 @@ const DEFAULT_FACTIONS = [
     "name": "PURISTS",
     "alias": "",
     "desc_it": "",
-    "desc_en": "Culto che ha l'obiettivo di rendere immortali gli umani attraverso il Silverium\n\nTroviamo dei templi dedicati a loro in vicinanza delle varie chiese e statue dell' The Order's Light\n\nOgni volta sono anche presenti dei manifesti, con l'occhio come simbolo, lo stesso occhio del Marchio che conosciamo dalla storia principale e dai Collective Nightmares",
+    "desc_en": "Culto che ha l'obiettivo di rendere immortali gli umani attraverso il Silverium\n\nTroviamo dei templi dedicati a loro in vicinanza delle varie chiese e statue dell' Order of Saints\n\nOgni volta sono anche presenti dei manifesti, con l'occhio come simbolo, lo stesso occhio del Marchio che conosciamo dalla storia principale e dai Collective Nightmares",
     "images": [
       "_multimedia/Fazioni/Purists/Purists-1797849554121.webp",
       "_multimedia/Fazioni/Purists/Purists-1797849557575.webp",
       "_multimedia/Fazioni/Purists/Purists-1797849611083.webp",
-      "_multimedia/Fazioni/Purists/Purists-1797849600340.webp"
+      "_multimedia/Fazioni/Purists/Purists-1797849600340.webp",
+      "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
+      "_multimedia/Concetti/Marchio/marchio-1797328835583.webp",
+      "_multimedia/Concetti/Marchio/marchio-1797328849673.webp"
     ],
     "banner": "_multimedia/Fazioni/Purists/Purists-1797849554121.webp",
     "thumb": "_thumbs/Fazioni/Purists/Purists-1797849554121.jpg",
-    "changed_at": "2026-12-22",
+    "changed_at": "2026-12-26",
     "tags": [
       "purists"
     ]
@@ -1825,9 +1844,21 @@ const DEFAULT_FACTIONS = [
     "alias": "United Mining Industry",
     "desc_it": "",
     "desc_en": "United Mining Industry",
-    "images": [],
-    "banner": "",
-    "thumb": "",
+    "images": [
+      "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797326954328.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797326958864.webp",
+      "_multimedia/Avvenimenti/Assassinio di Auguria/Evermore-1797328483554.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327165630.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327185250.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327095392.webp",
+      "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288162043.webp",
+      "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288170410.webp",
+      "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288175225.webp",
+      "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288735081.webp"
+    ],
+    "banner": "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
+    "thumb": "_thumbs/Mappe/Evermore/Evermore-1797326935575.jpg",
     "changed_at": "2026-12-18",
     "tags": [
       "umi"
@@ -1863,6 +1894,86 @@ const DEFAULT_FACTIONS = [
 
 const DEFAULT_LEXICON = [
   {
+    "term": "Marchio",
+    "category": "Concetti Chiave",
+    "def_it": "La Prova essenziale dell'omicidio del Detective\nCoinvolto anche nell' Cinderella Case, stampato sui corpi delle vittime\ne presente sul proiettile sparato per assassinare il detective",
+    "def_en": "",
+    "tags": [
+      "marchio",
+      "detective"
+    ],
+    "images": [
+      "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
+      "_multimedia/Concetti/Marchio/marchio-1797328835583.webp",
+      "_multimedia/Concetti/Marchio/marchio-1797328849673.webp"
+    ],
+    "image": "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
+    "thumb": "_thumbs/Concetti/Marchio/marchio-1797328736773.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Fazioni/PURISTS/Marchio.md"
+  },
+  {
+    "term": "Evermore",
+    "category": "Concetti Chiave",
+    "def_it": "Dirigibile costruito dall'UMI per celebrare eventi importanti.\n\nIn Questo evento viene consegnato un nuovo modello di Reactor fatto da UMI e Royalty and Aristocracy al detective per premiarli delle loro imprese\n\nIl reactor della Evermore viene corrotto da un entità fatta di Silverium, evento che porta all'Assassinio di Auguria e la morte del fratello sorella del Detective",
+    "def_en": "",
+    "tags": [
+      "evermore",
+      "queenassassination",
+      "queenauguria",
+      "detective",
+      "reactor",
+      "umi",
+      "royaltyandaristocracy"
+    ],
+    "images": [
+      "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797326954328.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797326958864.webp",
+      "_multimedia/Avvenimenti/Assassinio di Auguria/Evermore-1797328483554.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327165630.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327185250.webp",
+      "_multimedia/Mappe/Evermore/Evermore-1797327095392.webp"
+    ],
+    "image": "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
+    "thumb": "_thumbs/Mappe/Evermore/Evermore-1797326935575.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Fazioni/UMI/Evermore.md"
+  },
+  {
+    "term": "Marchio e Lavori",
+    "category": "Concetti Chiave",
+    "def_it": "Questo logo si trova letteralmente ovunque, ma non sono sicuro sia della UMI",
+    "def_en": "",
+    "tags": [],
+    "images": [
+      "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288162043.webp",
+      "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288170410.webp",
+      "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288175225.webp",
+      "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288735081.webp"
+    ],
+    "image": "_multimedia/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288162043.webp",
+    "thumb": "_thumbs/Fazioni/UMI/Marchio e Lavori/Marchio e Lavori-1798288162043.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Fazioni/UMI/Marchio e Lavori.md"
+  },
+  {
+    "term": "North Church Quarter Corruption",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "North Church Quarter Corruption\nA blasphemous pin has opened a rift between the mind and reality. Corrupt energy is building up. Clean it before it distorts reality itself.\n\nCorruzione nel quartiere North Church\nUno spillo blasfemo ha aperto una frattura tra la mente e la realtà. L'energia corrotta si sta accumulando. Purificatela prima che distorca la realtà stessa",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.webp"
+    ],
+    "image": "_multimedia/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.webp",
+    "thumb": "_thumbs/Mappe/Descrizioni Zone/North Church Quarter Corruption-1798288832754.jpg",
+    "changed_at": "2026-12-26",
+    "source_file": "Mappe/Descrizioni Zone/North Church Quarter Corruption.md"
+  },
+  {
     "term": "Middensea",
     "category": "Distretti & Aree Notabili",
     "def_it": "Distretto censito negli atti ufficiali del database.",
@@ -1883,6 +1994,17 @@ const DEFAULT_LEXICON = [
     "thumb": "",
     "changed_at": "2026-12-09",
     "source_file": "Mappe/Middensea/Shadow's End.md"
+  },
+  {
+    "term": "Aurea Regio",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Distretto censito negli atti ufficiali del database.",
+    "def_en": "District registered in official database records.",
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "changed_at": "2026-12-26",
+    "source_file": "Mappe/Non Definite/Aurea Regio.md"
   },
   {
     "term": "Hilbert's Hotel",
@@ -1913,25 +2035,6 @@ const DEFAULT_LEXICON = [
     "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Bridgehead.md"
   },
   {
-    "term": "Evermore",
-    "category": "Distretti & Aree Notabili",
-    "def_it": "Dirigibile costruito dall'UMI per celebrare eventi importanti.\n\nIn Questo evento viene consegnato un nuovo modello di Reactor fatto da UMI e Royalty and Aristocracy al detective per premiarli delle loro imprese\n\nIl reactor della Evermore viene corrotto da un entità fatta di Silverium, evento che porta all'Assassinio di Auguria e la morte del fratello sorella del Detective",
-    "def_en": "District registered in official database records.",
-    "images": [
-      "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
-      "_multimedia/Mappe/Evermore/Evermore-1797326954328.webp",
-      "_multimedia/Mappe/Evermore/Evermore-1797326958864.webp",
-      "_multimedia/Avvenimenti/Assassinio di Auguria/Evermore-1797328483554.webp",
-      "_multimedia/Mappe/Evermore/Evermore-1797327165630.webp",
-      "_multimedia/Mappe/Evermore/Evermore-1797327185250.webp",
-      "_multimedia/Mappe/Evermore/Evermore-1797327095392.webp"
-    ],
-    "image": "_multimedia/Mappe/Evermore/Evermore-1797326935575.webp",
-    "thumb": "_thumbs/Mappe/Evermore/Evermore-1797326935575.jpg",
-    "changed_at": "2026-12-18",
-    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Evermore.md"
-  },
-  {
     "term": "Crematorium",
     "category": "Distretti & Aree Notabili",
     "def_it": "Area industriale nella periferia di Gravelkin (nota anche come The Incinerator's Abyss), destinazione del treno carico dei corpi delle operaie della United Vermentum Works e luogo centrale del Cinderella Case.",
@@ -1946,7 +2049,7 @@ const DEFAULT_LEXICON = [
     "term": "The Incinerator's Abyss",
     "category": "Mappe & Ambientazione",
     "def_it": "L'abisso dell'inceneritore\nLe strutture sotterranee dell'inceneritore, situato in periferia, sono collegate alla rete fognaria dell'impianto di fusione. Anni di abbandono hanno ridotto ogni cosa sull'orlo del crollo. Fanghi metallici scorrono in cicli infiniti di raffreddamento e riaccensione. Da qualche parte, lontano da sguardi indiscreti, un fiume silenzioso erompe con furia bruciante, rispecchiando la verità che viene a galla. \"Questa è la notte... in cui tutto finisce.\"",
-    "def_en": "Footnotes // The Incinerator's Abyss\n\nThe underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
+    "def_en": "The underground structures of the suburban Incinerator are connected to the sewage network of the smelting works. Years of neglect have left everything on the verge of collapse. Metal sludge flows in endless cycles of cooling and reigniting. Somewhere unseen, the silent river erupts with scalding fury, mirroring the unfolding truth. \"This is the night... where everything ends.\"",
     "images": [
       "_multimedia/Mappe/Silvernia/Incinerator Abyss.jpg"
     ],
@@ -1974,12 +2077,12 @@ const DEFAULT_LEXICON = [
   {
     "term": "Greenhouse",
     "category": "Distretti & Aree Notabili",
-    "def_it": "Serra situata vicino all'ufficio del Detective, dove lavora Bryony e dove appare una versione adulta del protagonista.",
+    "def_it": "Serra situata vicino all'ufficio del Detective, dove lavora Bryony e dove appare una versione adulta del protagonista. Il nome è Hypnos Garden",
     "def_en": "District registered in official database records.",
     "images": [],
     "image": "",
     "thumb": "",
-    "changed_at": "2026-12-20",
+    "changed_at": "2026-12-26",
     "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/Greenhouse.md"
   },
   {
@@ -1992,19 +2095,6 @@ const DEFAULT_LEXICON = [
     "thumb": "",
     "changed_at": "2026-12-20",
     "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Botique.md"
-  },
-  {
-    "term": "High Peers & Spinotrode",
-    "category": "Mappe & Ambientazione",
-    "def_it": "High Peers. Il gioiello più prezioso di Silvernia: un luogo splendente, tranquillo e prospero. A dominare il distretto si ergono le Spinotrode — particolari reattori dalla sommità conica che trasformano il Silverium in energia elettrica. Esse costituiscono la spina dorsale dell'infrastruttura elettrica della città e sono le artefici delle sue meraviglie moderne. È qui che gli abitanti si dedicano a festeggiamenti e piaceri lussuosi, chiudendo deliberatamente un occhio sulla presenza di non umani che si celano tra loro. High Peers non è priva di ombre, ma il giorno in cui le sue torri dorate crolleranno non è ancora giunto... per ora.",
-    "def_en": "Footnotes // High Peers & Spinotrode\n\nHigh Peers. The gleaming, tranquil, and prosperous crowning jewel of Silvernia. Dominating the district stand the Spinotrodes—a type of cone-tipped reactor that convert Silverium into electricity. They are the spinal column of the city's electrical infrastructure and the architects of its modern marvels. This is the place where residents host celebrations and indulge in luxuries while turning a blind eye to the non-humans disguised among them. High Peers is not without its shadows, but the day when the gilded towers fall hasn't arrived... yet.",
-    "images": [
-      "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg"
-    ],
-    "image": "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
-    "thumb": "_thumbs/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
-    "changed_at": "2026-12-09",
-    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Footnotes.md"
   },
   {
     "term": "Gourmet Market",
@@ -2020,11 +2110,12 @@ const DEFAULT_LEXICON = [
     "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Gourmet Market.md"
   },
   {
-    "term": "High Peers",
-    "category": "Distretti & Aree Notabili",
-    "def_it": "Distretto dell'arte e della Nobiltà di Silvernia\nè la facciata della prosperità di Silvernia, con condizioni di vita sicure e positive.\nI residenti sono appassionati di arte e tendono ad essere educati, si vestono in modo adeguato e vivono nel comfort.",
-    "def_en": "District registered in official database records.",
+    "term": "High Peers & Spinotrode",
+    "category": "Mappe & Ambientazione",
+    "def_it": "High Peers. Il gioiello più prezioso di Silvernia: un luogo splendente, tranquillo e prospero. A dominare il distretto si ergono le Spinotrode — particolari reattori dalla sommità conica che trasformano il Silverium in energia elettrica. Esse costituiscono la spina dorsale dell'infrastruttura elettrica della città e sono le artefici delle sue meraviglie moderne. È qui che gli abitanti si dedicano a festeggiamenti e piaceri lussuosi, chiudendo deliberatamente un occhio sulla presenza di non umani che si celano tra loro. High Peers non è priva di ombre, ma il giorno in cui le sue torri dorate crolleranno non è ancora giunto... per ora.",
+    "def_en": "High Peers. The gleaming, tranquil, and prosperous crowning jewel of Silvernia. Dominating the district stand the Spinotrodes—a type of cone-tipped reactor that convert Silverium into electricity. They are the spinal column of the city's electrical infrastructure and the architects of its modern marvels. This is the place where residents host celebrations and indulge in luxuries while turning a blind eye to the non-humans disguised among them. High Peers is not without its shadows, but the day when the gilded towers fall hasn't arrived... yet.",
     "images": [
+      "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
       "_multimedia/Mappe/High Peers/High Peers Live 2.webp",
       "_multimedia/Mappe/High Peers/High Peers Live 1.webp",
       "_multimedia/Mappe/High Peers/High Peers Live 3.webp",
@@ -2033,10 +2124,24 @@ const DEFAULT_LEXICON = [
       "_multimedia/Mappe/High Peers/High Peers live 9.webp",
       "_multimedia/Mappe/High Peers/High Peers live 7.webp"
     ],
-    "image": "_multimedia/Mappe/High Peers/High Peers Live 2.webp",
-    "thumb": "_thumbs/Mappe/High Peers/High Peers Live 2.jpg",
-    "changed_at": "2026-12-18",
+    "image": "_multimedia/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
+    "thumb": "_thumbs/Mappe/Silvernia/High Peers e Spinotrodes.jpg",
+    "changed_at": "2026-12-26",
     "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/High Peers.md"
+  },
+  {
+    "term": "Illuminum Cathedral",
+    "category": "Distretti & Aree Notabili",
+    "def_it": "Chapter I, Matthew Wintall: Urban Planning Reformer\n-Notable Works: Royal Bank, Sparrow Post\n-Design Philosophy: Buildings should not stand alone; they should be a framework that informs the order of the city and the movements of its populace.\n\nChapter II, Osborne Fields: Explorer of Innovation\n-Notable Works: Riverbank Park, Oz School of Metallurgy\n-Design Philosophy: Utilize new materials, allowing their potential to shine. With this, structure itself is a central part of a building's aesthetic.\n\nChapter III, Lucienne Walter: Craftsman of Light and Space\n-Notable Works: The Royal Fenice Opera House, Silver Oak Ballroom\n-Design Philosophy: Buildings are more than mere venues for human activity. They become an influence upon our emotions, and our memories.\n\nChapter Fourteen, Barnaby Aldwych: Practitioner of the Forbidden\n-Notable Works: Cathedral of Illumination, Various Abbeys (credit contested)\n-Design Philosophy: Unclear. Remaining writings note his attempts to use light, proportion, and space as a means of showing his faith.\n-Further Notes: Little is known of Aldwych's early life, and the majority of his work has been lost to history. What we do know is that Queen Rosemary found him guilty of violating a ban she had imposed, and today all that remains is this controversy and a handful of his scattered manuscripts.\n\nCapitolo I, Matthew Wintall: Riformatore della pianificazione urbana\n-Opere notevoli: Royal Bank, Sparrow Post\n-Filosofia progettuale: Gli edifici non dovrebbero essere isolati; dovrebbero essere una struttura che definisce l'ordine della città e i movimenti della sua popolazione.\n\nCapitolo II, Osborne Fields: Esploratore dell'innovazione\n-Opere notevoli: Riverbank Park, Oz School of Metallurgy\n-Filosofia progettuale: Utilizzare nuovi materiali, permettendo al loro potenziale di risplendere. In questo modo, la struttura stessa diventa parte integrante dell'estetica di un edificio.\n\nCapitolo III, Lucienne Walter: Artigiana della luce e dello spazio\n-Opere notevoli: Royal Fenice Opera House, Silver Oak Ballroom\n-Filosofia progettuale: Gli edifici sono più che semplici luoghi di attività umana. Influenzano le nostre emozioni e i nostri ricordi.\n\nCapitolo Quattordici, Barnaby Aldwych: Practitioner del proibito\n-Opere notevoli: Cathedral of Illumination, varie abbazie (attribuzione contestata)\n-Filosofia del design: Non chiara. Gli scritti rimanenti notano i suoi tentativi di usare luce, proporzione e spazio come mezzo per mostrare la sua fede.\n-Note aggiuntive: Si sa poco della giovinezza di Aldwych e la maggior parte delle sue opere è andata perduta. Sappiamo che la regina Rosemary lo dichiarò colpevole di aver violato un divieto da lei imposto, e oggi tutto ciò che rimane è questa controversia e una manciata dei suoi manoscritti sparsi\n\nIl Design della cattedrale è stato fatto da questo Barnaby, un architetto che voleva usare la Luce, Proporzione e Spazio per \"mostrare la sua fede\" attraverso il Design della capitale.\nSembra essere stato incolpato da Rosemary per aver violato un divieto, e di lui non sa più quasi nulla.\n\nChe il divieto fosse legato alla rappresentazione delle 7 Apostles?",
+    "def_en": "District registered in official database records.",
+    "images": [
+      "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.webp",
+      "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292605098.webp"
+    ],
+    "image": "_multimedia/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.webp",
+    "thumb": "_thumbs/Mappe/High Peers/Illuminum Cathedral/Illuminum Cathedral-1798292546486.jpg",
+    "changed_at": "2026-12-26",
+    "source_file": "Mappe/Silvernia/Distretti ed Aree Menzionate/High Peers/Illuminum Cathedral.md"
   },
   {
     "term": "Memoir Bar",
@@ -2315,22 +2420,6 @@ const DEFAULT_LEXICON = [
     "source_file": "NPC & Menzionati/Taglie/UMI Branch Manager Mark.md"
   },
   {
-    "term": "Cognito Sea",
-    "category": "Concetti Chiave",
-    "def_it": "",
-    "def_en": "",
-    "tags": [
-      "morgane",
-      "detective"
-    ],
-    "images": [],
-    "image": "",
-    "thumb": "",
-    "date": "2026-12-09",
-    "changed_at": "2026-12-09",
-    "source_file": "Concetti Chiave/Cognito Sea.md"
-  },
-  {
     "term": "Collective Nightmares",
     "category": "Concetti Chiave",
     "def_it": "Incubi collettivi si celano negli angoli bui della città, contaminati dai Puristi. Si tratta di strane lacerazioni nel tessuto della realtà, che deformano strade ed edifici familiari trasformandoli in qualcosa di insolito e pericoloso.\n\n---\n\nTutorial: I Collective Nightmares sono dei Mind Palace corrotti dai Purists, lo capiamo dal loro Marchio che viene mostrato all'ingresso di questi.\n\nPuoi entrarci solamente dopo che lo hai rivelato completamente",
@@ -2356,7 +2445,7 @@ const DEFAULT_LEXICON = [
   {
     "term": "Reliving The Past",
     "category": "Concetti Chiave",
-    "def_it": "All'ingresso vediamo delle specie di \"fantasmi\" probabilmente immagini residue del passato. Una di queste è un Sacerdote dei Purists\n\nL'interno è pieno di simboli e monumenti religiosi, e documenti che ne fanno riferimento\n\nAnonymous Handwritten Poem\n\nA bloodline flows from her, not like a river, not by chance,\nbut a crimson covenant. A mark bestowed by the stars above.\nCrowned with mercy and bearing a staff of justice,\nthe queen's rule descends from divinity, a dazzling and benevolent light.\nThough constellations drift, streams meander, and clouds scatter,\nher purity and leadership shall forever be sung in praise.\nAnd so, a mother's love shall be rekindled anew beneath the fullness of the moon.\n\nPoema Anonimo scritto a mano\nDa lei scorre una stirpe, non come un fiume, non per caso, ma un Patto Cremisi.\nUn  segno donato dalle stelle.\nIncoronata di misericordia e con in mano uno scettro di giustizia, il regno della regina discende dalla divinità, una luce abbagliante e benevola.\nSebbene le costellazioni si spostino, i ruscelli serpeggiano e le nuvole si disperdano, la sua purezza e la sua leadership saranno per sempre cantate in lode.\nE cosi, l'amore di una madre si riaccenderà sotto la pienezza della luna.\n\n\"The Order's Light\" - The Ones Radiant Golden Light has now began to setting\n\nLa Luce dell'Ordine: La Luce dorata, un tempo radiosa, ha iniziato a tramontare\n\nTroviamo una vecchia residenza probabilmente dei puristi visto il manifesto con l'occhio come simbolo. Oltre a questo, poster e quadri relativi a medicina e studio del corpo.\nTra uno dei messaggi appesi compare:\n\nRegister of the Ancient\nPoison. Assassination. Exile. Sacrifice.\nEvery name upon the list was erased from history before.\n\nRegistro dell'antico ordine\nVeleno. Assassinio. Esilio. Sacrificio.\nOgni nome sulla lista è stato cancellato dalla storia prima del tramonto\n\nTroviamo un'altra statua vicina ad una scrivania con Studi Medici ed un poema appeso alla statua:\n\nPoems of Yore: Fragment 3\nYou awaken they who gaze upon you.\nYou give growth to those withing the soil.\nAll life rejoices in your embrace.\nYou teach us wisdom:\nThat life need not remain Stooped low forever.\nThat Darkness Reign is never eternal.\nGates open wide.\nWhen you arise,\nFor with your blinding authority\nYou reach down to mark the dawn of each day.\n\nPoemi d'altri tempi: Frammento 3\nTu risvegli coloro che ti contemplano.\nTu dai crescita a coloro che sono nel suolo.\nTutta la vita gioisce nel tuo abbraccio.\nTu ci insegni la saggezza:\nChe la vita non deve rimanere ad un livello cosi basso (abbassarsi) per sempre.\nChe il regno delle tenebre non è mai eterno.\nI cancelli si spalancano quando ti alzi,\nperchè con la tua autorità accecante,\nti chini per segnare l'alba di ogni giorno.\n\nContinuando troviamo un'altra scrivania con un libro sospeso in aria ed una nota\n\nFinal Note: Author Unknown\n\nThis is where our struggle ends.\nRapid flows of silver have driven us to where we now stand, yet still we hold to our vows: to never let that source of dark evil corrupt our spirits.\nNow, we shall fall with the setting sun. We shall leap into oblivion...\nMay we entrust our hope to the future, to the day when the sun rises once more!\n\nNota finale: Autore Sconosciuto\nè qui che finisce la nostra lotta.\nRapide correnti d'argento Silverium ci hanno condotto dove ora ci troviamo,\neppure manteniamo i nostri giuramenti: non permettere mai che quella fonte di male oscuro corrompa i nostri spiriti.\nOra, cadremo con il sole che tramonta, ci tufferemo nell'oblio...\nPossiamo affidare la nostra speranza al futuro, al giorno in cui il sole sorgerà ancora una volta!\n\nIl riferimento a Flows of Silver mi ricorda questa scena del Monotype Beta Test Trailer\n\nDove silvernia sta letteralmente sprofondando\n\nRaggiungendo la conclusione / il fulcro del Collective Nightmare troviamo una specie di rituale per le offerte pieno di ossa di diverso tipo\n\nEliminando il Marchio dei puristi, lo sostituiamo con il nostro, il simbolo dello STATS e dei due corvi Hugin e Munin",
+    "def_it": "All'ingresso vediamo delle specie di \"fantasmi\" probabilmente immagini residue del passato. Una di queste è un Sacerdote dei Purists\n\nL'interno è pieno di simboli e monumenti religiosi, e documenti che ne fanno riferimento\n\nAnonymous Handwritten Poem\n\nA bloodline flows from her, not like a river, not by chance,\nbut a crimson covenant. A mark bestowed by the stars above.\nCrowned with mercy and bearing a staff of justice,\nthe queen's rule descends from divinity, a dazzling and benevolent light.\nThough constellations drift, streams meander, and clouds scatter,\nher purity and leadership shall forever be sung in praise.\nAnd so, a mother's love shall be rekindled anew beneath the fullness of the moon.\n\nPoema Anonimo scritto a mano\nDa lei scorre una stirpe, non come un fiume, non per caso, ma un Patto Cremisi.\nUn  segno donato dalle stelle.\nIncoronata di misericordia e con in mano uno scettro di giustizia, il regno della regina discende dalla divinità, una luce abbagliante e benevola.\nSebbene le costellazioni si spostino, i ruscelli serpeggiano e le nuvole si disperdano, la sua purezza e la sua leadership saranno per sempre cantate in lode.\nE cosi, l'amore di una madre si riaccenderà sotto la pienezza della luna.\n\n\"Order of Saints\" - The Ones Radiant Golden Light has now began to setting\n\nLa Luce dell'Ordine: La Luce dorata, un tempo radiosa, ha iniziato a tramontare\n\nQua parla della Luce dell'Ordine, probabilmente fa riferimento all'Order of Saints\n\nTroviamo una vecchia residenza probabilmente dei puristi visto il manifesto con l'occhio come simbolo. Oltre a questo, poster e quadri relativi a medicina e studio del corpo.\nTra uno dei messaggi appesi compare:\n\nRegister of the Ancient\nPoison. Assassination. Exile. Sacrifice.\nEvery name upon the list was erased from history before.\n\nRegistro dell'antico ordine\nVeleno. Assassinio. Esilio. Sacrificio.\nOgni nome sulla lista è stato cancellato dalla storia prima del tramonto\n\nTroviamo un'altra statua vicina ad una scrivania con Studi Medici ed un poema appeso alla statua:\n\nPoems of Yore: Fragment 3\nYou awaken they who gaze upon you.\nYou give growth to those withing the soil.\nAll life rejoices in your embrace.\nYou teach us wisdom:\nThat life need not remain Stooped low forever.\nThat Darkness Reign is never eternal.\nGates open wide.\nWhen you arise,\nFor with your blinding authority\nYou reach down to mark the dawn of each day.\n\nPoemi d'altri tempi: Frammento 3\nTu risvegli coloro che ti contemplano.\nTu dai crescita a coloro che sono nel suolo.\nTutta la vita gioisce nel tuo abbraccio.\nTu ci insegni la saggezza:\nChe la vita non deve rimanere ad un livello cosi basso (abbassarsi) per sempre.\nChe il regno delle tenebre non è mai eterno.\nI cancelli si spalancano quando ti alzi,\nperchè con la tua autorità accecante,\nti chini per segnare l'alba di ogni giorno.\n\nContinuando troviamo un'altra scrivania con un libro sospeso in aria ed una nota\n\nFinal Note: Author Unknown\n\nThis is where our struggle ends.\nRapid flows of silver have driven us to where we now stand, yet still we hold to our vows: to never let that source of dark evil corrupt our spirits.\nNow, we shall fall with the setting sun. We shall leap into oblivion...\nMay we entrust our hope to the future, to the day when the sun rises once more!\n\nNota finale: Autore Sconosciuto\nè qui che finisce la nostra lotta.\nRapide correnti d'argento Silverium ci hanno condotto dove ora ci troviamo,\neppure manteniamo i nostri giuramenti: non permettere mai che quella fonte di male oscuro corrompa i nostri spiriti.\nOra, cadremo con il sole che tramonta, ci tufferemo nell'oblio...\nPossiamo affidare la nostra speranza al futuro, al giorno in cui il sole sorgerà ancora una volta!\n\nIl riferimento a Flows of Silver mi ricorda questa scena del Monotype Beta Test Trailer\n\nDove silvernia sta letteralmente sprofondando\n\nRaggiungendo la conclusione / il fulcro del Collective Nightmare troviamo una specie di rituale per le offerte pieno di ossa di diverso tipo\n\nEliminando il Marchio dei puristi, lo sostituiamo con il nostro, il simbolo dello STATS e dei due corvi Hugin e Munin",
     "def_en": "",
     "tags": [
       "queen",
@@ -2371,7 +2460,8 @@ const DEFAULT_LEXICON = [
       "silvernia",
       "silverium",
       "oblivion",
-      "sun"
+      "sun",
+      "orderofsaints"
     ],
     "images": [
       "_multimedia/Personaggi/NPC/Taglie/Reliving The Past-1797805352763.webp",
@@ -2398,29 +2488,40 @@ const DEFAULT_LEXICON = [
     ],
     "image": "_multimedia/Personaggi/NPC/Taglie/Reliving The Past-1797805352763.webp",
     "thumb": "_thumbs/Personaggi/NPC/Taglie/Reliving The Past-1797805352763.jpg",
-    "date": "2026-12-21",
-    "changed_at": "2026-12-21",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
     "source_file": "Concetti Chiave/Collective Nightmares/Reliving The Past.md"
   },
   {
-    "term": "Marchio",
+    "term": "Logo Pianta Carnivora",
     "category": "Concetti Chiave",
-    "def_it": "La Prova essenziale dell'omicidio del Detective\nCoinvolto anche nell' Cinderella Case, stampato sui corpi delle vittime\ne presente sul proiettile sparato per assassinare il detective",
+    "def_it": "",
+    "def_en": "",
+    "tags": [],
+    "images": [
+      "_multimedia/Concetti/Logo Pianta Carnivora/Logo Pianta Carnivora-1798294105224.webp"
+    ],
+    "image": "_multimedia/Concetti/Logo Pianta Carnivora/Logo Pianta Carnivora-1798294105224.webp",
+    "thumb": "_thumbs/Concetti/Logo Pianta Carnivora/Logo Pianta Carnivora-1798294105224.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Logo Pianta Carnivora.md"
+  },
+  {
+    "term": "Cognito Sea",
+    "category": "Concetti Chiave",
+    "def_it": "",
     "def_en": "",
     "tags": [
-      "marchio",
+      "morgane",
       "detective"
     ],
-    "images": [
-      "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
-      "_multimedia/Concetti/Marchio/marchio-1797328835583.webp",
-      "_multimedia/Concetti/Marchio/marchio-1797328849673.webp"
-    ],
-    "image": "_multimedia/Concetti/Marchio/marchio-1797328736773.webp",
-    "thumb": "_thumbs/Concetti/Marchio/marchio-1797328736773.jpg",
-    "date": "2026-12-18",
-    "changed_at": "2026-12-18",
-    "source_file": "Concetti Chiave/Marchio.md"
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Mind Palace/Cognito Sea.md"
   },
   {
     "term": "Mind Palace",
@@ -2444,42 +2545,137 @@ const DEFAULT_LEXICON = [
     "source_file": "Concetti Chiave/Mind Palace/Mind Palace.md"
   },
   {
-    "term": "Queen's Reactor",
+    "term": "7 Apostles",
     "category": "Concetti Chiave",
-    "def_it": "Il Reactor Consegnato dalla regina all'inizio della trama, frutto della collaborazione tra Royalty and Aristocracy e UMI",
+    "def_it": "Vengono anche chiamate Holy Sisters (Sorelle Sante) dai fedeli, e la gente approfitta dei loro fedeli per truffe ed altri crimini\n\nSembra che ad Aurea Regio anche ci fosse una monarchia con un RE\n\nTra le 7 Sante, quella dell'umiltà sembra più rara? qua fa riferimento alle Figures ma potrebbe essere un indizio per la trama.\n\nNon solo.. sembra ci sia un'ottava Secret Saint",
     "def_en": "",
     "tags": [
-      "queenauguria",
-      "detective",
-      "reactor"
+      "saintsociety",
+      "orderofsaints",
+      "holysisters",
+      "theorderslight",
+      "king",
+      "secretsaint"
     ],
     "images": [
-      "_multimedia/Concetti/Reactor/Queen's Reactor-1797879500758.webp",
-      "_multimedia/Concetti/Reactor/Queen's Reactor-1797879500757.webp"
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289015999.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289018982.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289021558.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289024100.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289029288.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289049293.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289053670.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798291717634.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798292326031.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798292369862.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798292411574.webp",
+      "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798292462413.webp"
     ],
-    "image": "_multimedia/Concetti/Reactor/Queen's Reactor-1797879500758.webp",
-    "thumb": "_thumbs/Concetti/Reactor/Queen's Reactor-1797879500758.jpg",
-    "date": "2026-12-22",
-    "changed_at": "2026-12-22",
-    "source_file": "Concetti Chiave/Queen's Reactor.md"
+    "image": "_multimedia/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289015999.webp",
+    "thumb": "_thumbs/Concetti/Order of Saints/7 Apostles/7 Apostles-1798289015999.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Order of Saints/7 Apostles.md"
   },
   {
-    "term": "Reactor",
+    "term": "Handwritten Book",
     "category": "Concetti Chiave",
-    "def_it": "Dispositivo alimentato a Silverium alla base dell'equipaggiamento in Silvernia, reso pubblico grazie alla collaborazione tra famiglia reale e UMI.",
+    "def_it": "Da questo dialogo capiamo che Order of Saints probabilmente ha più di 500 anni, e sembra che girano ancora Manoscritti di quei tempi.\n\nUno studioso anziano si riferisce a loro come Saint Society",
     "def_en": "",
     "tags": [
-      "reactor",
-      "silverium",
-      "umi",
-      "royaltyandaristocracy"
+      "saintsociety"
     ],
-    "images": [],
-    "image": "",
-    "thumb": "",
-    "date": "2026-12-20",
-    "changed_at": "2026-12-20",
-    "source_file": "Concetti Chiave/Reactor.md"
+    "images": [
+      "_multimedia/Concetti/Order of Saints/Handwritten Book/Handwritten Book-1798286553284.webp",
+      "_multimedia/Concetti/Order of Saints/Handwritten Book/Handwritten Book-1798286556383.webp",
+      "_multimedia/Concetti/Order of Saints/Handwritten Book/Handwritten Book-1798286561483.webp",
+      "_multimedia/Concetti/Order of Saints/Handwritten Book/Handwritten Book-1798286570931.webp"
+    ],
+    "image": "_multimedia/Concetti/Order of Saints/Handwritten Book/Handwritten Book-1798286553284.webp",
+    "thumb": "_thumbs/Concetti/Order of Saints/Handwritten Book/Handwritten Book-1798286553284.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Order of Saints/Handwritten Book.md"
+  },
+  {
+    "term": "Important Statue",
+    "category": "Concetti Chiave",
+    "def_it": "Fino a 40 anni fa le persone venivano a pregare a questa statua...\n\nChe sembra rappresentare una figura religiosa, forse un vescovo, o forse qualcosa di simile ad un crociato..? che tiene in mano un uovo circondato da serpenti, mentre ha appena sconfitto quello che potrebbe essere un diavolo. La troviamo in diversi posti legati alla chiesa in Silvernia\n\nMembri della Saint Society vengono ancora a pregarlo\n\n\"The hope of new life lies swaddled in your arms. The dark worldly shroud is parted by your blade. The lushness of spring and its sweet breeze. May the sun's gift know your heart's desire\"\n\nLa speranza di una nuova vita giace avvolta tra le tue braccia. La tua lama squarcia l'oscuro velo del mondo. La rigogliosità della primavera e la sua dolce brezza. Possa il dono del sole riconoscere il desiderio del tuo cuore.\n\nAlla fine riporta sempre tutto ad una preghiera che sembra rivolta verso il sole, e si parla del dono del sole..?\nUova e Serpenti dovrebbero rappresentare la \"speranza di una nuova vita\"",
+    "def_en": "",
+    "tags": [
+      "devil",
+      "snakes",
+      "religione",
+      "sun",
+      "theorderslight"
+    ],
+    "images": [
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798286993190.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287003509.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287007616.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287034012.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287054125.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287066215.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287148821.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287182854.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287187588.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287192786.webp",
+      "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798287201599.webp"
+    ],
+    "image": "_multimedia/Concetti/Order of Saints/Important Statue/Important Statue-1798286993190.webp",
+    "thumb": "_thumbs/Concetti/Order of Saints/Important Statue/Important Statue-1798286993190.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Order of Saints/Important Statue.md"
+  },
+  {
+    "term": "Order Hymns",
+    "category": "Concetti Chiave",
+    "def_it": "Sembra che gli Inni dell'Order of Saints si stiano tramandando tutt'oggi,\nè interessante come parlino del sole, è che, anche se messo in modo scherzoso, le orecchie di chi la sta sentendo brucino..",
+    "def_en": "",
+    "tags": [
+      "sun",
+      "orderofsaints"
+    ],
+    "images": [
+      "_multimedia/Concetti/Order of Saints/Order Hymns/Order Hymns-1798286729606.webp",
+      "_multimedia/Concetti/Order of Saints/Order Hymns/Order Hymns-1798286733020.webp",
+      "_multimedia/Concetti/Order of Saints/Order Hymns/Order Hymns-1798286742379.webp",
+      "_multimedia/Concetti/Order of Saints/Order Hymns/Order Hymns-1798286747128.webp"
+    ],
+    "image": "_multimedia/Concetti/Order of Saints/Order Hymns/Order Hymns-1798286729606.webp",
+    "thumb": "_thumbs/Concetti/Order of Saints/Order Hymns/Order Hymns-1798286729606.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Order of Saints/Order Hymns.md"
+  },
+  {
+    "term": "Order of Saints",
+    "category": "Concetti Chiave",
+    "def_it": "Sembra che molti venerino questo ordine del passato, dove la/le regine vengono paragonate al sole, troviamo anche diversi quadri/vetrate in Silvernia.\n\nChe sia la religione di Silvernia? ma sembra che ci siano diverse fazioni che la venerano in modo diverso Reliving The Past\n\nVengono fatte vedere anche nel Secret Trailer sembrano essere 7 in totale\nTra i simboli compare sempre la testa di un toro ed un sole\n\nLe scritture parlano di 7 apostoli che partirono da Aurea Regio ... E così l'Ordine dei Santi si radicò a Silvernia e crebbe fino a diventare la religione predominante della città.\nMa sembra che nessuno creda più a quella storia.\n\nAnche le icone dei due volti che associavamo ai Detective guardano rivolti al loro simbolo\n\nIl simbolo del sole è stato messo anche tra 2 Silvernia simmetriche nel trailer",
+    "def_en": "",
+    "tags": [
+      "theorderslight",
+      "ancientorder",
+      "sunset",
+      "sun",
+      "religione"
+    ],
+    "images": [
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818013867.webp",
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818214111.webp",
+      "_multimedia/Concetti/Order of Saints/Order of Saints-1798286183379.webp",
+      "_multimedia/Concetti/Order of Saints/Order of Saints-1798286188419.webp",
+      "_multimedia/Concetti/Order of Saints/Order of Saints-1798286458947.webp",
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818403596.webp",
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818594521.webp",
+      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818603712.webp"
+    ],
+    "image": "_multimedia/Concetti/The Orders Light/The Order's Light-1797818013867.webp",
+    "thumb": "_thumbs/Concetti/The Orders Light/The Order's Light-1797818013867.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Order of Saints/Order of Saints.md"
   },
   {
     "term": "Art Nouveau",
@@ -2526,6 +2722,44 @@ const DEFAULT_LEXICON = [
     "source_file": "Concetti Chiave/Silverium/Infezione da Silverium.md"
   },
   {
+    "term": "Queen's Reactor",
+    "category": "Concetti Chiave",
+    "def_it": "Il Reactor Consegnato dalla regina all'inizio della trama, frutto della collaborazione tra Royalty and Aristocracy e UMI",
+    "def_en": "",
+    "tags": [
+      "queenauguria",
+      "detective",
+      "reactor"
+    ],
+    "images": [
+      "_multimedia/Concetti/Reactor/Queen's Reactor-1797879500758.webp",
+      "_multimedia/Concetti/Reactor/Queen's Reactor-1797879500757.webp"
+    ],
+    "image": "_multimedia/Concetti/Reactor/Queen's Reactor-1797879500758.webp",
+    "thumb": "_thumbs/Concetti/Reactor/Queen's Reactor-1797879500758.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Silverium/Queen's Reactor.md"
+  },
+  {
+    "term": "Reactor",
+    "category": "Concetti Chiave",
+    "def_it": "Dispositivo alimentato a Silverium alla base dell'equipaggiamento in Silvernia, reso pubblico grazie alla collaborazione tra famiglia reale e UMI.",
+    "def_en": "",
+    "tags": [
+      "reactor",
+      "silverium",
+      "umi",
+      "royaltyandaristocracy"
+    ],
+    "images": [],
+    "image": "",
+    "thumb": "",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Silverium/Reactor.md"
+  },
+  {
     "term": "Silverium Steed",
     "category": "Concetti Chiave",
     "def_it": "",
@@ -2560,7 +2794,7 @@ const DEFAULT_LEXICON = [
   {
     "term": "Spinotrodes",
     "category": "Concetti Chiave",
-    "def_it": "Gli Spinotrodes costeggiano le nostre strade. Trasportano Voltacell e sono collegati a vari cavi per supportare l'intera rete elettrica della città.\n\nE quando sono attivi, i Voltoroid su di essi rifrangono la luce in un caleidoscopio di colori brillanti...\n\nGli Spinotrodes sono il fiore all'occhiello della tecnologia industriale di Silvernia! L'apice della tecnologia umana.\n\nSono un enorme complesso di reattori interconnessi costruito dall'UMI.\nÈ pieno di innumerevoli Voltacell, che sono Silverillia simili a meduse...\n\nQueste celle sono impilate una sull'altra a formare una torre di spinotrodes... e innumerevoli spinotrodes costituiscono la rete, l'indispensabile infrastruttura elettrica che mantiene in funzione la città.",
+    "def_it": "Gli Spinotrodes costeggiano le nostre strade. Trasportano Voltacell e sono collegati a vari cavi per supportare l'intera rete elettrica della città.\n\nE quando sono attivi, i Voltoroid su di essi rifrangono la luce in un caleidoscopio di colori brillanti...\n\nGli Spinotrodes sono il fiore all'occhiello della tecnologia industriale di Silvernia! L'apice della tecnologia umana.\n\nSono un enorme complesso di reattori interconnessi costruito dall'UMI.\nÈ pieno di innumerevoli Voltacell, che sono Silverillia simili a meduse...\n\nQueste celle sono impilate una sull'altra a formare una torre di spinotrodes... e innumerevoli spinotrodes costituiscono la rete, l'indispensabile infrastruttura elettrica che mantiene in funzione la città.\n\nUn NPC ci dice che gli spinotrodes partono da cavi ed arrivano all'Argent Strand\nMa si chiede da dove arrivino i cavi...",
     "def_en": "",
     "tags": [
       "spinotrodes",
@@ -2575,37 +2809,30 @@ const DEFAULT_LEXICON = [
       "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797816892806.webp",
       "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797816940513.webp",
       "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797817158141.webp",
-      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797817273824.webp"
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797817273824.webp",
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1798291444995.webp",
+      "_multimedia/Concetti/Spinotrodes/Spinotrodes-1798291448715.webp"
     ],
     "image": "_multimedia/Concetti/Spinotrodes/Spinotrodes-1797816990606.webp",
     "thumb": "_thumbs/Concetti/Spinotrodes/Spinotrodes-1797816990606.jpg",
-    "date": "2026-12-21",
-    "changed_at": "2026-12-21",
-    "source_file": "Concetti Chiave/Spinotrodes.md"
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Concetti Chiave/Spinotrodes/Spinotrodes.md"
   },
   {
-    "term": "The Order's Light",
-    "category": "Concetti Chiave",
-    "def_it": "Sembra che molti venerino questo ordine del passato, dove la/le regine vengono paragonate al sole, troviamo anche diversi quadri/vetrate in Silvernia.\n\nChe sia la religione di Silvernia? ma sembra che ci siano diverse fazioni che la venerano in modo diverso Reliving The Past\n\nVengono fatte vedere anche nel Secret Trailer sembrano essere 7 in totale\nTra i simboli compare sempre la testa di un toro ed un sole\n\nAnche le icone dei due volti che associavamo ai Detective guardano rivolti al loro simbolo\n\nIl simbolo del sole è stato messo anche tra 2 Silvernia simmetriche nel trailer",
+    "term": "Alfabeto di Silvernia",
+    "category": "Oggetti e Documenti",
+    "def_it": "",
     "def_en": "",
-    "tags": [
-      "theorderslight",
-      "ancientorder",
-      "sunset",
-      "sun"
-    ],
+    "tags": [],
     "images": [
-      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818013867.webp",
-      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818214111.webp",
-      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818403596.webp",
-      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818594521.webp",
-      "_multimedia/Concetti/The Orders Light/The Order's Light-1797818603712.webp"
+      "_multimedia/Documenti/Alfabeto di Silvernia-1798075989870.webp"
     ],
-    "image": "_multimedia/Concetti/The Orders Light/The Order's Light-1797818013867.webp",
-    "thumb": "_thumbs/Concetti/The Orders Light/The Order's Light-1797818013867.jpg",
-    "date": "2026-12-21",
-    "changed_at": "2026-12-21",
-    "source_file": "Concetti Chiave/The Order's Light.md"
+    "image": "_multimedia/Documenti/Alfabeto di Silvernia-1798075989870.webp",
+    "thumb": "_thumbs/Documenti/Alfabeto di Silvernia-1798075989870.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Oggetti e Documenti/Alfabeto di Silvernia.md"
   },
   {
     "term": "Un messaggio ai visitatori",
@@ -2625,6 +2852,28 @@ const DEFAULT_LEXICON = [
     "date": "2026-12-20",
     "changed_at": "2026-12-20",
     "source_file": "Oggetti e Documenti/Manifesti/Un messaggio ai visitatori.md"
+  },
+  {
+    "term": "Millennium Crown",
+    "category": "Oggetti e Documenti",
+    "def_it": "Sembra che una certa Millennium Crown, sia qualcosa di tecnologicamente TROPPO avanzato per essere una tecnologia della Marian Era.\n\nReactor Simulatore e Compressione di Particelle, come se questa tecnologia venisse dal futuro",
+    "def_en": "",
+    "tags": [
+      "queenrosemary",
+      "reactor",
+      "technology"
+    ],
+    "images": [
+      "_multimedia/Documenti/Millennium Crown/Millennium Crown-1798290590304.webp",
+      "_multimedia/Documenti/Millennium Crown/Millennium Crown-1798290594130.webp",
+      "_multimedia/Documenti/Millennium Crown/Millennium Crown-1798290599224.webp",
+      "_multimedia/Documenti/Millennium Crown/Millennium Crown-1798290601859.webp"
+    ],
+    "image": "_multimedia/Documenti/Millennium Crown/Millennium Crown-1798290590304.webp",
+    "thumb": "_thumbs/Documenti/Millennium Crown/Millennium Crown-1798290590304.jpg",
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Oggetti e Documenti/Millennium Crown.md"
   }
 ];
 
@@ -3191,7 +3440,7 @@ const DEFAULT_NPCS = [
 
 const DEFAULT_MULTIMEDIA = [];
 
-const MEDIA_META = {"count":478,"samples":["Assassinio di Auguria-1797327462389","Assassinio di Auguria-1797328056938","Assassinio di Auguria-1797328056939"],"base":{"Assassinio di Auguria-1797327462389.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.webp","Assassinio di Auguria-1797328056938.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056938.webp","Assassinio di Auguria-1797328056939.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056939.webp","Assassinio di Auguria-1797328122997.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328122997.webp","Assassinio di Auguria-1797328155010.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155010.webp","Assassinio di Auguria-1797328155011.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155011.webp","Assassinio di Auguria-1797328232880.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232880.webp","Assassinio di Auguria-1797328232881.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232881.webp","Assassinio di Auguria-1797328242749.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328242749.webp","Assassinio di Auguria-1797328255365.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328255365.webp","Assassinio di Auguria-1797328622826.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328622826.webp","Assassinio di Auguria-1797328626023.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328626023.webp","Assassinio di Auguria-1797328639222.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328639222.webp","Incontri Normali - Cafè-1797849284206.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849284206.webp","Incontri Normali - Cafè-1797849284207.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849284207.webp","Incontri Normali - Cafè-1797849343303.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849343303.webp","Incontri Normali - Cafè-1797849401611.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849401611.webp","Incontri Normali - Cafè-1797849408225.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849408225.webp","The New Moon's Secret Friends (Quest)-1797613008358.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008358.webp","The New Moon's Secret Friends (Quest)-1797613008360.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008360.webp","The New Moon's Secret Friends (Quest)-1797613139036.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613139036.webp","The New Moon's Secret Friends (Quest)-1797613172798.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613172798.webp","The New Moon's Secret Friends (Quest)-1797613268822.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613268822.webp","The New Moon's Secret Friends (Quest)-1797613753046.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613753046.webp","The New Moon's Secret Friends (Quest)-1797614503447.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp","The New Moon's Secret Friends (Quest)-1797614525935.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614525935.webp","The New Moon's Secret Friends (Quest)-1797614715693.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614715693.webp","The New Moon's Secret Friends (Quest)-1797614724302.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614724302.webp","The New Moon's Secret Friends (Quest)-1797614821427.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614821427.webp","The New Moon's Secret Friends (Quest)-1797614845696.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614845696.webp","The New Moon's Secret Friends (Quest)-1797614990902.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614990902.webp","The New Moon's Secret Friends (Quest)-1797615318386.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615318386.webp","The New Moon's Secret Friends (Quest)-1797615569603.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615569603.webp","The New Moon's Secret Friends (Quest)-1797615580430.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615580430.webp","The New Moon's Secret Friends (Quest)-1797615778105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615778105.webp","The New Moon's Secret Friends (Quest)-1797615785172.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp","The New Moon's Secret Friends (Quest)-1797616084327.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616084327.webp","The New Moon's Secret Friends (Quest)-1797616095188.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616095188.webp","The New Moon's Secret Friends (Quest)-1797616128047.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616128047.webp","The New Moon's Secret Friends (Quest)-1797616173086.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616173086.webp","The New Moon's Secret Friends (Quest)-1797616338349.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616338349.webp","The New Moon's Secret Friends (Quest)-1797616346305.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616346305.webp","The New Moon's Secret Friends (Quest)-1797616517567.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517567.webp","The New Moon's Secret Friends (Quest)-1797616517568.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517568.webp","The New Moon's Secret Friends (Quest)-1797617137644.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617137644.webp","The New Moon's Secret Friends (Quest)-1797617147105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617147105.webp","The New Moon's Secret Friends (Quest)-1797617160069.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617160069.webp","Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp","Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp","Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp","Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp","Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp","Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp","Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp","Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp","Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp","Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp","Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp","Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp","Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp","Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp","Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp","Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp","Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp","Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp","Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp","Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp","Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp","Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp","Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp","Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp","Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp","Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp","Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp","Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp","Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp","Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp","Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp","Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp","Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp","Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp","Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp","Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp","Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp","Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp","Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp","Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp","Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp","01 - Detective Invitati al banchetto della regina-1797878544974.webp":"_multimedia/Quest/Main 1.0/01 - Detective Invitati al banchetto della regina-1797878544974.webp","01 - Detective Invitati al banchetto della regina-1797878609727.webp":"_multimedia/Quest/Main 1.0/01 - Detective Invitati al banchetto della regina-1797878609727.webp","01 - Detective Invitati al banchetto della regina-1797878648356.webp":"_multimedia/Quest/Main 1.0/01 - Detective Invitati al banchetto della regina-1797878648356.webp","01 - Detective Invitati al banchetto della regina-1797878659037.webp":"_multimedia/Quest/Main 1.0/01 - Detective Invitati al banchetto della regina-1797878659037.webp","02 - Assassinio della regina-1797879642207.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879642207.webp","02 - Assassinio della regina-1797879656717.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879656717.webp","02 - Assassinio della regina-1797879814728.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879814728.webp","02 - Assassinio della regina-1797879826059.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879826059.webp","02 - Assassinio della regina-1797879893108.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879893108.webp","02 - Assassinio della regina-1797879904414.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879904414.webp","02 - Assassinio della regina-1797879912278.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879912278.webp","02 - Assassinio della regina-1797879977916.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879977916.webp","02 - Assassinio della regina-1797880709445.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880709445.webp","02 - Assassinio della regina-1797880725355.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880725355.webp","02 - Assassinio della regina-1797880801371.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880801371.webp","02 - Assassinio della regina-1797880812721.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880812721.webp","02 - Assassinio della regina-1797880956499.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880956499.webp","02 - Assassinio della regina-1797880961705.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880961705.webp","02 - Assassinio della regina-1797881832887.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881832887.webp","02 - Assassinio della regina-1797881841187.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881841187.webp","02 - Assassinio della regina-1797881913229.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881913229.webp","02 - Assassinio della regina-1797881977343.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881977343.webp","02 - Assassinio della regina-1797881982420.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881982420.webp","02 - Assassinio della regina-1797882000865.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797882000865.webp","02 - Assassinio della regina-1797882006596.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797882006596.webp","02 - Assassinio della regina-1797903826728.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797903826728.webp","02 - Assassinio della regina-1797903962751.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797903962751.webp","03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp","03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp","03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp","03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp","03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp","03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp","03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp","03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp","03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp","03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp","03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp","03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp","03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp","03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp","03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp","03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp","03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp","03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp","03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp","03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp","03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp","03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp","03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp","03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp","03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp","03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp","03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp","03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp","03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp","03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp","03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp","03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp","Appunti 1.0.png":"_multimedia/Storia/Patch 1.0/Appunti 1.0.png"},"dims":{"Assassinio di Auguria-1797327462389.webp":[1920,1080],"Assassinio di Auguria-1797328056938.webp":[1920,1080],"Assassinio di Auguria-1797328056939.webp":[1920,1080],"Assassinio di Auguria-1797328122997.webp":[1920,1080],"Assassinio di Auguria-1797328155010.webp":[1920,1080],"Assassinio di Auguria-1797328155011.webp":[1920,1080],"Assassinio di Auguria-1797328232880.webp":[1920,1080],"Assassinio di Auguria-1797328232881.webp":[1920,1080],"Assassinio di Auguria-1797328242749.webp":[1920,1080],"Assassinio di Auguria-1797328255365.webp":[1920,1080],"Assassinio di Auguria-1797328622826.webp":[1920,1080],"Assassinio di Auguria-1797328626023.webp":[1920,1080],"Assassinio di Auguria-1797328639222.webp":[1920,1080],"Incontri Normali - Cafè-1797849284206.webp":[1920,1080],"Incontri Normali - Cafè-1797849284207.webp":[1920,1080],"Incontri Normali - Cafè-1797849343303.webp":[1920,1080],"Incontri Normali - Cafè-1797849401611.webp":[1920,1080],"Incontri Normali - Cafè-1797849408225.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008358.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008360.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613139036.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613172798.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613268822.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613753046.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614503447.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614525935.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614715693.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614724302.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614821427.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614845696.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614990902.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615318386.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615569603.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615580430.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615778105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615785172.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616084327.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616095188.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616128047.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616173086.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616338349.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616346305.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517567.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517568.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617137644.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617147105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617160069.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":[1920,1080],"01 - Detective Invitati al banchetto della regina-1797878544974.webp":[1920,1080],"01 - Detective Invitati al banchetto della regina-1797878609727.webp":[3439,1439],"01 - Detective Invitati al banchetto della regina-1797878648356.webp":[3439,1439],"01 - Detective Invitati al banchetto della regina-1797878659037.webp":[1920,1080],"02 - Assassinio della regina-1797879642207.webp":[1920,1080],"02 - Assassinio della regina-1797879656717.webp":[1920,1080],"02 - Assassinio della regina-1797879814728.webp":[1920,1080],"02 - Assassinio della regina-1797879826059.webp":[1920,1080],"02 - Assassinio della regina-1797879893108.webp":[1920,1080],"02 - Assassinio della regina-1797879904414.webp":[1920,1080],"02 - Assassinio della regina-1797879912278.webp":[1920,1080],"02 - Assassinio della regina-1797879977916.webp":[3437,1356],"02 - Assassinio della regina-1797880709445.webp":[3430,1354],"02 - Assassinio della regina-1797880725355.webp":[3439,1345],"02 - Assassinio della regina-1797880801371.webp":[3439,1349],"02 - Assassinio della regina-1797880812721.webp":[3439,1349],"02 - Assassinio della regina-1797880956499.webp":[3439,1338],"02 - Assassinio della regina-1797880961705.webp":[3439,1355],"02 - Assassinio della regina-1797881832887.webp":[3439,1342],"02 - Assassinio della regina-1797881841187.webp":[1920,1080],"02 - Assassinio della regina-1797881913229.webp":[3439,1341],"02 - Assassinio della regina-1797881977343.webp":[3439,1344],"02 - Assassinio della regina-1797881982420.webp":[3439,1348],"02 - Assassinio della regina-1797882000865.webp":[1920,1080],"02 - Assassinio della regina-1797882006596.webp":[1920,1080],"02 - Assassinio della regina-1797903826728.webp":[2693,1088],"02 - Assassinio della regina-1797903962751.webp":[2697,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp":[2025,1100],"03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp":[2561,1387],"03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp":[2562,1384],"03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp":[2562,1387],"03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp":[1920,1080],"Appunti 1.0.png":[3960,19396]}};
+const MEDIA_META = {"count":561,"samples":["Assassinio di Auguria-1797327462389","Assassinio di Auguria-1797328056938","Assassinio di Auguria-1797328056939"],"base":{"Assassinio di Auguria-1797327462389.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797327462389.webp","Assassinio di Auguria-1797328056938.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056938.webp","Assassinio di Auguria-1797328056939.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328056939.webp","Assassinio di Auguria-1797328122997.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328122997.webp","Assassinio di Auguria-1797328155010.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155010.webp","Assassinio di Auguria-1797328155011.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328155011.webp","Assassinio di Auguria-1797328232880.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232880.webp","Assassinio di Auguria-1797328232881.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328232881.webp","Assassinio di Auguria-1797328242749.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328242749.webp","Assassinio di Auguria-1797328255365.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328255365.webp","Assassinio di Auguria-1797328622826.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328622826.webp","Assassinio di Auguria-1797328626023.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328626023.webp","Assassinio di Auguria-1797328639222.webp":"_multimedia/Avvenimenti/Assassinio di Auguria/Assassinio di Auguria-1797328639222.webp","Bambini Scomparsi-1798293852347.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798293852347.webp","Bambini Scomparsi-1798293903800.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798293903800.webp","Bambini Scomparsi-1798293919790.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798293919790.webp","Bambini Scomparsi-1798293970800.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798293970800.webp","Bambini Scomparsi-1798293973860.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798293973860.webp","Bambini Scomparsi-1798293977061.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798293977061.webp","Bambini Scomparsi-1798293992115.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798293992115.webp","Bambini Scomparsi-1798294021613.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294021613.webp","Bambini Scomparsi-1798294117842.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294117842.webp","Bambini Scomparsi-1798294153707.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294153707.webp","Bambini Scomparsi-1798294200498.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294200498.webp","Bambini Scomparsi-1798294206672.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294206672.webp","Bambini Scomparsi-1798294271280.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294271280.webp","Bambini Scomparsi-1798294388119.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294388119.webp","Bambini Scomparsi-1798294423076.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294423076.webp","Bambini Scomparsi-1798294461256.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294461256.webp","Bambini Scomparsi-1798294603547.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294603547.webp","Bambini Scomparsi-1798294621724.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294621724.webp","Bambini Scomparsi-1798294627884.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294627884.webp","Bambini Scomparsi-1798294633617.webp":"_multimedia/Avvenimenti/Casi/Bambini Scomparsi/Bambini Scomparsi-1798294633617.webp","Cathedral Ghosts and Bodies-1798289527741.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798289527741.webp","Cathedral Ghosts and Bodies-1798289553612.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798289553612.webp","Cathedral Ghosts and Bodies-1798289584870.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798289584870.webp","Cathedral Ghosts and Bodies-1798289598705.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798289598705.webp","Cathedral Ghosts and Bodies-1798289616012.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798289616012.webp","Cathedral Ghosts and Bodies-1798290171703.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798290171703.webp","Cathedral Ghosts and Bodies-1798290176590.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798290176590.webp","Cathedral Ghosts and Bodies-1798290294565.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798290294565.webp","Cathedral Ghosts and Bodies-1798290322502.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798290322502.webp","Cathedral Ghosts and Bodies-1798290398820.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798290398820.webp","Cathedral Ghosts and Bodies-1798290418258.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798290418258.webp","Cathedral Ghosts and Bodies-1798290498867.webp":"_multimedia/Avvenimenti/Casi/Cathedral Ghosts and Bodies/Cathedral Ghosts and Bodies-1798290498867.webp","Ghosts and Nightmares-1798285574807.webp":"_multimedia/Avvenimenti/Casi/Ghosts and Nightmares/Ghosts and Nightmares-1798285574807.webp","Ghosts and Nightmares-1798285581749.webp":"_multimedia/Avvenimenti/Casi/Ghosts and Nightmares/Ghosts and Nightmares-1798285581749.webp","Incontri Normali - Cafè-1797849284206.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849284206.webp","Incontri Normali - Cafè-1797849284207.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849284207.webp","Incontri Normali - Cafè-1797849343303.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849343303.webp","Incontri Normali - Cafè-1797849401611.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849401611.webp","Incontri Normali - Cafè-1797849408225.webp":"_multimedia/Personaggi/In Game Screenshot/Firtho ACquaintance/Incontri Normali - Cafè-1797849408225.webp","The New Moon's Secret Friends (Quest)-1797613008358.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008358.webp","The New Moon's Secret Friends (Quest)-1797613008360.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613008360.webp","The New Moon's Secret Friends (Quest)-1797613139036.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613139036.webp","The New Moon's Secret Friends (Quest)-1797613172798.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613172798.webp","The New Moon's Secret Friends (Quest)-1797613268822.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613268822.webp","The New Moon's Secret Friends (Quest)-1797613753046.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797613753046.webp","The New Moon's Secret Friends (Quest)-1797614503447.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614503447.webp","The New Moon's Secret Friends (Quest)-1797614525935.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614525935.webp","The New Moon's Secret Friends (Quest)-1797614715693.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614715693.webp","The New Moon's Secret Friends (Quest)-1797614724302.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614724302.webp","The New Moon's Secret Friends (Quest)-1797614821427.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614821427.webp","The New Moon's Secret Friends (Quest)-1797614845696.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614845696.webp","The New Moon's Secret Friends (Quest)-1797614990902.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797614990902.webp","The New Moon's Secret Friends (Quest)-1797615318386.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615318386.webp","The New Moon's Secret Friends (Quest)-1797615569603.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615569603.webp","The New Moon's Secret Friends (Quest)-1797615580430.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615580430.webp","The New Moon's Secret Friends (Quest)-1797615778105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615778105.webp","The New Moon's Secret Friends (Quest)-1797615785172.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797615785172.webp","The New Moon's Secret Friends (Quest)-1797616084327.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616084327.webp","The New Moon's Secret Friends (Quest)-1797616095188.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616095188.webp","The New Moon's Secret Friends (Quest)-1797616128047.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616128047.webp","The New Moon's Secret Friends (Quest)-1797616173086.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616173086.webp","The New Moon's Secret Friends (Quest)-1797616338349.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616338349.webp","The New Moon's Secret Friends (Quest)-1797616346305.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616346305.webp","The New Moon's Secret Friends (Quest)-1797616517567.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517567.webp","The New Moon's Secret Friends (Quest)-1797616517568.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797616517568.webp","The New Moon's Secret Friends (Quest)-1797617137644.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617137644.webp","The New Moon's Secret Friends (Quest)-1797617147105.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617147105.webp","The New Moon's Secret Friends (Quest)-1797617160069.webp":"_multimedia/Quest/Cynthia/The New Moon's Secret Friends (Quest)-1797617160069.webp","Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp","Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp","Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp","Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp","Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp","Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp","Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp","Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp","Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp","Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp","Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp","Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp","Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp","Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp","Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp","Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp","Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp","Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp","Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp","Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp","Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp","Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp","Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp","Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp","Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp","Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp","Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp","Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp","Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp","Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp","Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp","Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp","Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp","Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp","Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp","Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp","Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp","Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp","Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp","Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp","Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":"_multimedia/Quest/Gratia/Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp","01 - Detective Invitati al banchetto della regina-1797878544974.webp":"_multimedia/Quest/Main 1.0/01 - Detective Invitati al banchetto della regina-1797878544974.webp","01 - Detective Invitati al banchetto della regina-1797878609727.webp":"_multimedia/Quest/Main 1.0/01 - Detective Invitati al banchetto della regina-1797878609727.webp","01 - Detective Invitati al banchetto della regina-1797878648356.webp":"_multimedia/Quest/Main 1.0/01 - Detective Invitati al banchetto della regina-1797878648356.webp","01 - Detective Invitati al banchetto della regina-1797878659037.webp":"_multimedia/Quest/Main 1.0/01 - Detective Invitati al banchetto della regina-1797878659037.webp","02 - Assassinio della regina-1797879642207.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879642207.webp","02 - Assassinio della regina-1797879656717.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879656717.webp","02 - Assassinio della regina-1797879814728.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879814728.webp","02 - Assassinio della regina-1797879826059.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879826059.webp","02 - Assassinio della regina-1797879893108.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879893108.webp","02 - Assassinio della regina-1797879904414.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879904414.webp","02 - Assassinio della regina-1797879912278.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879912278.webp","02 - Assassinio della regina-1797879977916.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797879977916.webp","02 - Assassinio della regina-1797880709445.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880709445.webp","02 - Assassinio della regina-1797880725355.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880725355.webp","02 - Assassinio della regina-1797880801371.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880801371.webp","02 - Assassinio della regina-1797880812721.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880812721.webp","02 - Assassinio della regina-1797880956499.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880956499.webp","02 - Assassinio della regina-1797880961705.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797880961705.webp","02 - Assassinio della regina-1797881832887.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881832887.webp","02 - Assassinio della regina-1797881841187.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881841187.webp","02 - Assassinio della regina-1797881913229.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881913229.webp","02 - Assassinio della regina-1797881977343.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881977343.webp","02 - Assassinio della regina-1797881982420.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797881982420.webp","02 - Assassinio della regina-1797882000865.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797882000865.webp","02 - Assassinio della regina-1797882006596.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797882006596.webp","02 - Assassinio della regina-1797903826728.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797903826728.webp","02 - Assassinio della regina-1797903962751.webp":"_multimedia/Quest/Main 1.0/02 - Assassinio della regina-1797903962751.webp","03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp","03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp","03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp","03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp","03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp","03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp","03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp","03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp","03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp","03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp","03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp","03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp","03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp","03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp","03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp","03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp","03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp","03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp","03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp","03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp","03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp","03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp","03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp","03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp","03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp","03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp","03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp","03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp","03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp","03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp","03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp","03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp":"_multimedia/Quest/Main 1.0/03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp","Appunti 1.0.png":"_multimedia/Storia/Patch 1.0/Appunti 1.0.png"},"dims":{"Assassinio di Auguria-1797327462389.webp":[1920,1080],"Assassinio di Auguria-1797328056938.webp":[1920,1080],"Assassinio di Auguria-1797328056939.webp":[1920,1080],"Assassinio di Auguria-1797328122997.webp":[1920,1080],"Assassinio di Auguria-1797328155010.webp":[1920,1080],"Assassinio di Auguria-1797328155011.webp":[1920,1080],"Assassinio di Auguria-1797328232880.webp":[1920,1080],"Assassinio di Auguria-1797328232881.webp":[1920,1080],"Assassinio di Auguria-1797328242749.webp":[1920,1080],"Assassinio di Auguria-1797328255365.webp":[1920,1080],"Assassinio di Auguria-1797328622826.webp":[1920,1080],"Assassinio di Auguria-1797328626023.webp":[1920,1080],"Assassinio di Auguria-1797328639222.webp":[1920,1080],"Bambini Scomparsi-1798293852347.webp":[1216,482],"Bambini Scomparsi-1798293903800.webp":[1920,1080],"Bambini Scomparsi-1798293919790.webp":[1920,1080],"Bambini Scomparsi-1798293970800.webp":[1920,1080],"Bambini Scomparsi-1798293973860.webp":[1920,1080],"Bambini Scomparsi-1798293977061.webp":[1920,1080],"Bambini Scomparsi-1798293992115.webp":[1920,1080],"Bambini Scomparsi-1798294021613.webp":[1920,1080],"Bambini Scomparsi-1798294117842.webp":[1920,1080],"Bambini Scomparsi-1798294153707.webp":[1920,1080],"Bambini Scomparsi-1798294200498.webp":[1920,1080],"Bambini Scomparsi-1798294206672.webp":[1920,1080],"Bambini Scomparsi-1798294271280.webp":[1920,1080],"Bambini Scomparsi-1798294388119.webp":[1920,1080],"Bambini Scomparsi-1798294423076.webp":[709,368],"Bambini Scomparsi-1798294461256.webp":[1920,1080],"Bambini Scomparsi-1798294603547.webp":[1920,1080],"Bambini Scomparsi-1798294621724.webp":[1920,1080],"Bambini Scomparsi-1798294627884.webp":[1920,1080],"Bambini Scomparsi-1798294633617.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798289527741.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798289553612.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798289584870.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798289598705.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798289616012.webp":[434,397],"Cathedral Ghosts and Bodies-1798290171703.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798290176590.webp":[1224,665],"Cathedral Ghosts and Bodies-1798290294565.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798290322502.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798290398820.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798290418258.webp":[1920,1080],"Cathedral Ghosts and Bodies-1798290498867.webp":[1920,1080],"Ghosts and Nightmares-1798285574807.webp":[1920,1080],"Ghosts and Nightmares-1798285581749.webp":[1920,1080],"Incontri Normali - Cafè-1797849284206.webp":[1920,1080],"Incontri Normali - Cafè-1797849284207.webp":[1920,1080],"Incontri Normali - Cafè-1797849343303.webp":[1920,1080],"Incontri Normali - Cafè-1797849401611.webp":[1920,1080],"Incontri Normali - Cafè-1797849408225.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008358.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613008360.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613139036.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613172798.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613268822.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797613753046.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614503447.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614525935.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614715693.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614724302.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614821427.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614845696.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797614990902.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615318386.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615569603.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615580430.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615778105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797615785172.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616084327.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616095188.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616128047.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616173086.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616338349.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616346305.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517567.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797616517568.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617137644.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617147105.webp":[1920,1080],"The New Moon's Secret Friends (Quest)-1797617160069.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645405188.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645416329.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645426075.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645434287.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645641478.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645648138.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645661140.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797645671586.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646352473.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646371803.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646391383.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646406904.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646503920.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646520121.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646528385.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646543941.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646639026.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646650376.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646664995.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646680820.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646934502.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646943088.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646951335.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797646963123.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647111752.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647132986.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647141268.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647149407.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647363815.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647371523.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647379020.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647386967.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647402162.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647410156.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647564442.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647573431.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647577870.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797647582259.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648022133.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648071682.webp":[1920,1080],"Bewildered Bunny and Mr Horse (Quest)-1797648089554.webp":[1920,1080],"01 - Detective Invitati al banchetto della regina-1797878544974.webp":[1920,1080],"01 - Detective Invitati al banchetto della regina-1797878609727.webp":[3439,1439],"01 - Detective Invitati al banchetto della regina-1797878648356.webp":[3439,1439],"01 - Detective Invitati al banchetto della regina-1797878659037.webp":[1920,1080],"02 - Assassinio della regina-1797879642207.webp":[1920,1080],"02 - Assassinio della regina-1797879656717.webp":[1920,1080],"02 - Assassinio della regina-1797879814728.webp":[1920,1080],"02 - Assassinio della regina-1797879826059.webp":[1920,1080],"02 - Assassinio della regina-1797879893108.webp":[1920,1080],"02 - Assassinio della regina-1797879904414.webp":[1920,1080],"02 - Assassinio della regina-1797879912278.webp":[1920,1080],"02 - Assassinio della regina-1797879977916.webp":[3437,1356],"02 - Assassinio della regina-1797880709445.webp":[3430,1354],"02 - Assassinio della regina-1797880725355.webp":[3439,1345],"02 - Assassinio della regina-1797880801371.webp":[3439,1349],"02 - Assassinio della regina-1797880812721.webp":[3439,1349],"02 - Assassinio della regina-1797880956499.webp":[3439,1338],"02 - Assassinio della regina-1797880961705.webp":[3439,1355],"02 - Assassinio della regina-1797881832887.webp":[3439,1342],"02 - Assassinio della regina-1797881841187.webp":[1920,1080],"02 - Assassinio della regina-1797881913229.webp":[3439,1341],"02 - Assassinio della regina-1797881977343.webp":[3439,1344],"02 - Assassinio della regina-1797881982420.webp":[3439,1348],"02 - Assassinio della regina-1797882000865.webp":[1920,1080],"02 - Assassinio della regina-1797882006596.webp":[1920,1080],"02 - Assassinio della regina-1797903826728.webp":[2693,1088],"02 - Assassinio della regina-1797903962751.webp":[2697,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904114925.webp":[2025,1100],"03 - 3 anni dopo torniamo a Silvernia-1797904489805.webp":[2561,1387],"03 - 3 anni dopo torniamo a Silvernia-1797904587929.webp":[2562,1384],"03 - 3 anni dopo torniamo a Silvernia-1797904608380.webp":[2562,1387],"03 - 3 anni dopo torniamo a Silvernia-1797904696952.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904721838.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904788269.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904882923.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904890196.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904899048.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797904923841.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905003906.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905017490.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905068103.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905081245.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905086081.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905095640.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905098094.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905180648.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905209694.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905267847.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905326703.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905348065.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905395942.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905415371.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905422170.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905433919.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905452813.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905749622.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905760840.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905800480.webp":[1920,1080],"03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp":[1920,1080],"Appunti 1.0.png":[3960,19396]}};
 
 const DEFAULT_STORIES = [
   {
@@ -3214,6 +3463,44 @@ const DEFAULT_STORIES = [
     "source_file": "Avvenimenti e Casi/Assassinio di Auguria.md"
   },
   {
+    "id": "racconto-bambini-scomparsi",
+    "title": "Bambini Scomparsi",
+    "category": "Eventi importanti",
+    "folder": "Avvenimenti e Casi",
+    "raw_en": "",
+    "raw_it": "Nella Rete fognaria di [[Silvernia]] ci sono sempre molti riferimenti ai [[Purists]], persone che collaborano con loro, ed altri fedeli del [[Silverium]] che venerano le [[Founts]] esattamente come il Nobile ad inizio storia e [[Paraffin]].\n\nDi recente però, sono iniziate strane voci e richieste di aiuto.\n\n![[Bambini Scomparsi-1798293852347.webp]]\n\n**A chiunque trovi questa lettera:**\nCielo, qualcuno ci aiuti!\nMio figlio è scomparso da giorni. Ho trovato brandelli dei suoi vestiti nelle fogne, è qui sotto, ne sono sicuro!\nSempre un ragazzo così gentile e obbediente; non si sarebbe mai avventurato laggiù di sua spontanea volontà. Qualcuno deve averlo rapito!\nNon ho tempo di tornare indietro; devo addentrarmi ulteriormente nei tunnel.\nAnima gentile, se trovi questa lettera, chiama i poliziotti o chiedi aiuto ai cavalieri, te ne prego!\n\nUna volta che mio figlio sarà al sicuro, riceverai ogni oncia a mio nome come ricompensa!\n\nSembra che dei bambini stiano scomparendo, ed i loro vestiti trovati nelle fogne.\n\n![[Bambini Scomparsi-1798293903800.webp|306]]![[Bambini Scomparsi-1798293919790.webp|307]]\n\nLa gente parla sempre di più casi di bambini scomparsi, genitori che li cercano, e urla provenire da qui\n\n![[Bambini Scomparsi-1798293970800.webp|272]]![[Bambini Scomparsi-1798293973860.webp|270]]![[Bambini Scomparsi-1798293977061.webp|274]]![[Bambini Scomparsi-1798293992115.webp|273]]\n\n![[Bambini Scomparsi-1798294021613.webp|550]]\n\nCompare per la prima volta il [[Logo Pianta Carnivora]] durante la nostra esplorazione nella rete fognaria.\n\n![[Bambini Scomparsi-1798294117842.webp]]\n\nE troviamo celle vuote con Scarpe di pelle per bambini\nLe macchie di sangue si sono asciugate da tempo, suggerendo che la vita qui è finita prematuramente. \n\n![[Bambini Scomparsi-1798294153707.webp]]\n\nOvviamente non mancano membri di Gang e [[Werewolf]]  \nma la cosa più interessante è un culto che afferma di poter esaudire desideri\n\n![[Bambini Scomparsi-1798294200498.webp|316]]![[Bambini Scomparsi-1798294206672.webp|315]]![[Bambini Scomparsi-1798294461256.webp]]\n\nFacendosi chiamare [[Emissaries of the Great One]] e parlano di Miracoli\n\n![[Bambini Scomparsi-1798294271280.webp]]\n\nCi sono veramente tante persone nelle fognature che pregano a quello che penso sia il sistema che fa passare l'energia ricavata dal [[Silverium]] per l'alimentazione di [[Silvernia]] (che poi arriva agli [[Spinotrodes]]), ma di questo non ne sono sicuro, però mi sa molto di legato alle [[Founts]], visto che questi fedeli in realtà sono tutti umani su cui vengono fatti esperimenti col Silverium e guidati dai [[Purists]] \n\n![[Bambini Scomparsi-1798294388119.webp|260x146]]![[Bambini Scomparsi-1798294603547.webp|261x147]]\n\nTroviamo anche messaggi che confermano la situazione di questi fedeli..\n\n![[Bambini Scomparsi-1798294423076.webp]]\n\nSiamo stati ingannati. Non ci sono miracoli. Solo maledette bugie.\nMi hanno rinchiuso qui. Mi hanno fatto prendere tutte queste medicine.\nHo visto il volto che desideravo vedere, quindi all'inizio ci ho creduto.\nVisioni, tutto quanto. Trucchi e bugie.\nPiù ne prendo, più i miei occhi si oscurano.\nNon riesco a parlare. La testa mi batte forte.\nNon cascateci.\nCorri. Presto\n\nA quanto pare sono convinti a prendere medicinali, forse sfruttano le debolezze delle persone nel voler rivedere qualcuno di importante nella loro vita, facendogliele vedere tramite \"Illusioni\"?\n\n![[Bambini Scomparsi-1798294621724.webp|313]]![[Bambini Scomparsi-1798294627884.webp|315]]![[Bambini Scomparsi-1798294633617.webp|626]]\n\nI \"fedeli\" trasformati dal Silverium vengono probabilmente chiamati [[Soulless]] e sono proprio i soggetti degli esperimenti di prima. Sembra stiano provando a controllarli, ma dai risultati questo sembra dipendere dalla costituzione dei soggetti",
+    "tags": [
+      "bambiniscomparsi",
+      "thegreatone",
+      "purists",
+      "miracles",
+      "silverium",
+      "illusioni",
+      "soulless"
+    ],
+    "links": [],
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Avvenimenti e Casi/Casi/Bambini Scomparsi.md"
+  },
+  {
+    "id": "racconto-cathedral-ghosts-and-bodies",
+    "title": "Cathedral Ghosts and Bodies",
+    "category": "Eventi importanti",
+    "folder": "Avvenimenti e Casi",
+    "raw_en": "",
+    "raw_it": "![[Cathedral Ghosts and Bodies-1798289527741.webp|284]]![[Cathedral Ghosts and Bodies-1798289553612.webp|287]]\n\nSembra che all'interno della [[Illuminum Cathedral]] ci siano.. fantasmi?\n[[Remi]], il ragazzo che ne parla, non ricorda se fosse una ragazza/ragazzo, ma è svenuto.\n\n![[Cathedral Ghosts and Bodies-1798289584870.webp|285]]![[Cathedral Ghosts and Bodies-1798289598705.webp|287]]\n\nLa gente non gli crede, quindi ci lascia questa candela come prova che a mezzanotte ha effettivamente visto una \"ragazza fantasma\", che ha usato la candela per allontanarlo.\n\n![[Cathedral Ghosts and Bodies-1798289616012.webp]]\n\nSe andiamo di notte ad esplorare la cattedrale... Troviamo il corpo di un ragazzo\n\n![[Cathedral Ghosts and Bodies-1798290171703.webp|313]]![[Cathedral Ghosts and Bodies-1798290294565.webp|322]]\n\n![[Cathedral Ghosts and Bodies-1798290176590.webp]]\n\nCon questo documento:\n\nLa nostra missione: indagare sull'inspiegabile, ovunque si trovi. Rendere pubblico ciò che le masse hanno bisogno di sapere!\n\nRegistri delle indagini:\n1. La statua piangente\nVoci iniziali: inizialmente si affermò che fosse un segno di Dio.\nConclusione finale: l'assorbimento d'acqua e le fluttuazioni di temperatura hanno provocato perdite d'acqua, erroneamente identificate come lacrime.\n\n2. L'ombra del Leviatano nel lago\nVoci iniziali: affermazioni di una creatura non identificata in agguato nell'acqua.\nConclusione finale: illusione ottica causata dall'acqua e dalle caratteristiche geologiche sottostanti.\n\n3. Attività paranormale della Cattedrale dell'Illuminazione\nAttualmente sotto indagine.\nNon sono stati ancora identificati interventi umani, illusioni luminose/ottiche o mezzi meccanici per creare tali fenomeni\n\nIn pratica, era un gruppo di ragazzi che investigavano la presenza di fenomeni paranormali, ma sembra che durante l'investigazione, beh, sicuramente qualcosa è successo.\n\n![[Cathedral Ghosts and Bodies-1798290322502.webp|284]]![[Cathedral Ghosts and Bodies-1798290398820.webp|283]]\n![[Cathedral Ghosts and Bodies-1798290418258.webp|570]]\n\nLa cosa incredibile è che.. nel parco nelle vicinanze della cattedrale, ci sono un gruppo di ragazzini che appunto stanno aspettando Remi, che sembra essere andato a fare ricerche su questi fenomeni, se non fosse che, oltre ad aver trovato il suo corpo prima, c'è anche letteralmente dietro di loro.\n\n![[Cathedral Ghosts and Bodies-1798290498867.webp]]\n\nE tra il gruppo, una ragazza dice che c'erano 6 di loro, ma Remi se ne è andato, e sono ancora 6.",
+    "tags": [
+      "ghostlycandle",
+      "ghosts",
+      "illuminumcathedral"
+    ],
+    "links": [],
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Avvenimenti e Casi/Casi/Cathedral Ghosts and Bodies.md"
+  },
+  {
     "id": "racconto-cinderella-case",
     "title": "Cinderella Case",
     "category": "Eventi importanti",
@@ -3231,6 +3518,22 @@ const DEFAULT_STORIES = [
     "date": "2026-12-21",
     "changed_at": "2026-12-21",
     "source_file": "Avvenimenti e Casi/Casi/Cinderella Case.md"
+  },
+  {
+    "id": "racconto-ghosts-and-nightmares",
+    "title": "Ghosts and Nightmares",
+    "category": "Eventi importanti",
+    "folder": "Avvenimenti e Casi",
+    "raw_en": "",
+    "raw_it": "![[Ghosts and Nightmares-1798285574807.webp]]![[Ghosts and Nightmares-1798285581749.webp]]\n\n\"A lot of people have been having nightmares at night and then walking around in a daze during the day. I heard it's something unclean making trouble.\nDeadly... I haven't been able to sleep for days. There's too many ghosts around this place.\"\n\n\u003e[!quote]- Traduzione \n\u003eMolte persone hanno avuto incubi di notte e poi vagano intontite durante il giorno. Ho sentito dire che è qualcosa di impuro che crea problemi. Mortale... Non riesco a dormire da giorni. Ci sono troppi fantasmi in giro.",
+    "tags": [
+      "ghosts",
+      "nightmares"
+    ],
+    "links": [],
+    "date": "2026-12-26",
+    "changed_at": "2026-12-26",
+    "source_file": "Avvenimenti e Casi/Casi/Ghosts and Nightmares.md"
   },
   {
     "id": "racconto-patch-1-0",
