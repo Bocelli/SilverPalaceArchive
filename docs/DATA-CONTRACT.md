@@ -18,7 +18,7 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 | `content/Storia/<Patch>/*.md` | racconto a capitoli | ogni cartella sotto `Storia/` è un racconto (titolo = nome cartella, categoria `Storia`): `index.md` è l'introduzione e gli altri `.md` diventano capitoli in ordine naturale; i tag si uniscono nel racconto; le immagini accanto ai capitoli sono copiate in `_multimedia/Storia/` |
 | `content/Oggetti e Documenti/**/*.md` | termine (Glossario) | una voce per nota, categoria `Oggetti e Documenti`; anche con la sola immagine; embed `![[immagine]]` opzionali; una nota segnaposto (`*Nessuna nota presente in questa sezione.*`) resta fuori senza drift |
 | Altra nota con prosa + strisce di immagini | racconto automatico | se contiene almeno 2 righe con 2+ embed `![[...]]`, 4+ immagini e 300+ caratteri di prosa, va nei Racconti (es. le note `(Quest)` in `Personaggi/<Nome>/`); restano esclusi i file Drip Marketing, Acquaintance Intel, Hidden, Concept Design, Profile Art e le raccolte già mappate |
-| `content/Mappe/**/*.md` | distretto o luogo | qualunque nota sotto `Mappe/`, anche annidata. Se una riga è `Footnotes // <Titolo>` (es. `Footnotes.md`, `High Peers/High Peers.md`) il termine è quel titolo, la riga non entra nella prosa e la categoria è `Mappe & Ambientazione`; altrimenti termine = nome file (o nome cartella per `index.md`), categoria `Distretti & Aree Notabili`; embed `![[immagine]]` opzionali |
+| `content/Mappe/**/*.md` | distretto o luogo | nota del Glossario, anche annidata. Se una riga è `Footnotes // <Titolo>` (es. `Footnotes.md`, `High Peers/High Peers.md`) il termine è quel titolo, la riga non entra nella prosa e la categoria è `Mappe & Ambientazione`; altrimenti termine = nome file (o nome cartella per `index.md`), categoria `Distretti & Aree Notabili`. Senza prosa la card mostra i soli tag o la sola immagine; file segnaposto vuoto (senza prosa, immagini o tag) → elenco **Note vuote nel vault** in `status.html`, non drift; nota senza prosa, immagini o tag ma non segnaposto → `drift` `nota-vuota`; embed `![[immagine]]` opzionali |
 | `content/Post Ufficiali/**/*.md` | dispatch | la cartella padre determina il tipo |
 | `content/_Multimedia/**` | immagini | copiate in `_multimedia/`, indicizzate per cartella |
 
@@ -77,7 +77,7 @@ e `root_renames` (rinomini riconosciuti nell'ultimo run, `{from, to, items}`).
 `status.html` riceve anche, iniettati dal sync:
 
 - `SYNC_META` (`recent`, `root_map`, `root_renames`) per le ultime aggiunte e il riquadro delle cartelle rinominate;
-- `EMPTY_NOTES` = `[{ title, location }]`: file segnaposto vuoti del vault (NPC e Concetti Chiave senza prosa, immagini o tag); non sono drift;
+- `EMPTY_NOTES` = `[{ title, location }]`: file segnaposto vuoti del vault (NPC, Concetti Chiave e Mappe/Distretti senza prosa, immagini o tag); non sono drift;
 - `MISSING_LINKS` = `[{ target, from, note }]`: wikilink dei racconti che non corrispondono a nessuna voce del sito; `from` elenca fino a 3 racconti che li citano, `note` è il percorso della nota vuota nel vault se esiste (altrimenti stringa vuota).
 
 Se il sync si ferma, scrive `.sync-error.json` (`{ at, message }`, ignorato da git): `tools/notify_telegram.js` lo legge per il messaggio di errore.
@@ -147,7 +147,7 @@ Un tag non censito resta in `tags[]` ma non diventa un legame. Nota senza prosa 
 | `thumb` | path | no | miniatura in `_thumbs/` della copertina; vuoto se assente |
 | `date`, `source_file` | string | no | |
 
-Una nota di `Concetti Chiave` o `Oggetti e Documenti` senza prosa ma con tag o immagine produce comunque la card (solo tag o sola immagine).
+Una nota di `Concetti Chiave`, `Oggetti e Documenti` o `Mappe`/`Distretti` senza prosa ma con tag o immagine produce comunque la card (solo tag o sola immagine), con `def_it`/`def_en` vuote: niente testo segnaposto.
 Per tutte le voci del Glossario (Dizionario, Mappe/Distretti, Concetti Chiave, NPC senza prosa, Sintesi Patch, Oggetti e Documenti)
 ogni embed `![[file.ext]]` con estensione immagine viene risolto in `_multimedia/` e salvato in `images[]`;
 `image` e `thumb` sono la copertina e la sua miniatura. Il sito mostra `image` nell'infobox e tutte le

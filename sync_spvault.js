@@ -1061,25 +1061,34 @@ if (fs.existsSync(mapsRoot)) {
     }
     const it = p.it || p.en;
     const en = p.it ? p.en : '';
-    if (/^footnotes$/i.test(base) || fnTitle) {
-      lexicon.push({
-        term: fnTitle || folder,
-        category: 'Mappe & Ambientazione',
-        def_it: it,
-        def_en: en,
-        images: images,
-        image: image,
-        thumb: image ? thumbPath(image) : '',
-        changed_at: changedAt(full),
-        source_file: rootName('Mappe') + '/' + path.relative(mapsRoot, full).replace(/\\/g, '/')
+    const tags = noteTags(raw);
+    // alcune note di Mappe hanno i tag da soli in cima, senza intestazione "Tags"
+    if (tags.length === 0) {
+      raw.split(/\r?\n/).forEach(line => {
+        const s = line.trim();
+        if (!/^(?:#[A-Za-z0-9_-]+\s*)+$/.test(s)) return;
+        (s.match(/#[A-Za-z0-9_-]+/g) || []).forEach(x => {
+          const v = x.slice(1).toLowerCase();
+          if (!tags.includes(v)) tags.push(v);
+        });
       });
+    }
+    const isFootnotes = /^footnotes$/i.test(base) || !!fnTitle;
+    const term = isFootnotes ? (fnTitle || folder) : (/^index$/i.test(base) ? folder : base);
+    // Una nota senza prosa, immagini o tag non diventa una card segnaposto:
+    // il file vuoto va in Note vuote nel vault (non drift), il resto e' drift.
+    if (!it && images.length === 0 && tags.length === 0) {
+      if (isEmptyNote(raw)) { EMPTY_NOTES.push({ title: term, location: rel(full) }); return; }
+      drift('nota-vuota', `${term}: nota senza prosa`, rel(full),
+        'La nota non contiene prosa, immagini o tag: niente da mostrare.', '');
       return;
     }
     lexicon.push({
-      term: /^index$/i.test(base) ? folder : base,
-      category: 'Distretti & Aree Notabili',
-      def_it: it || 'Distretto censito negli atti ufficiali del database.',
-      def_en: en || 'District registered in official database records.',
+      term: term,
+      category: isFootnotes ? 'Mappe & Ambientazione' : 'Distretti & Aree Notabili',
+      def_it: it || '',
+      def_en: en || '',
+      tags: tags,
       images: images,
       image: image,
       thumb: image ? thumbPath(image) : '',
@@ -1795,6 +1804,8 @@ if (prevArchive) {
       vaultFiles.add(e.name);
     });
   })(repoContent);
+  // Una nota svuotata nel vault (ora in Note vuote) non e' una voce persa.
+  const emptyNoteFiles = new Set(EMPTY_NOTES.map(e => path.basename(String(e.location || ''))));
   const vaultRemoved = [];
   for (const k of Object.keys(PREV_KEY)) {
     if (!Array.isArray(prevArchive[k])) continue;
@@ -1818,6 +1829,7 @@ if (prevArchive) {
       if (k !== 'lexicon') return true;
       const base = path.basename(String(r.source_file || ''));
       if (!base) return true;
+      if (emptyNoteFiles.has(base)) return false;
       return vaultFiles.has(base) && !nowLexSources.has(base);
     };
     const gone = [];
