@@ -827,6 +827,8 @@ const factionFolders = fs.existsSync(factionsBase)
   ? ls(factionsBase).filter(f => fs.statSync(path.join(factionsBase, f)).isDirectory())
   : [];
 const factions = [];
+// note di lore dentro le cartelle delle fazioni (es. Evermore in UMI/): card del Glossario
+const factionNotes = [];
 // le cartelle senza contenuto hanno un index.md segnaposto: meglio vuoto che quella frase
 const FACTION_PLACEHOLDER = /nessuna nota presente in questa sezione|no notes? (?:present )?in this section/i;
 const factionProse = s => FACTION_PLACEHOLDER.test(s) ? '' : s;
@@ -889,15 +891,42 @@ factionFolders.forEach(fDirName => {
   if (files.length === 0) {
     if (!nested.length) drift('file-non-mappato', `Fazione vuota: ${fDirName}`, `content/Fazioni/${fDirName}`, 'Nessun .md nella cartella: la fazione non ha descrizione.', '');
   } else {
-    const mainFile = files.find(f => f.startsWith('ATOTS')) || files[0];
+    // il file principale e' quello col nome della cartella (UMI.md in UMI/, Purists.md in
+    // PURISTS/) o quello ATOTS: con altre note in cartella il primo in ordine alfabetico
+    // non va bene (Evermore.md non e' la prosa di UMI).
+    const normName = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+    const mainFile = files.find(f => /^ATOTS/i.test(f))
+      || files.find(f => normName(path.basename(f, '.md')) === normName(fDirName))
+      || files[0];
     addFaction(fDirName, fPath, mainFile, files);
-    // note figlie con prosa (es. ROYALTY AND ARISTOCRACY/House Flora.md): sono sotto-fazioni;
+    // note figlie con prosa: sono sotto-fazioni solo quelle censite in FACTION_TAGS
+    // (es. House Flora); le altre (Evermore, Marchio) sono card del Glossario;
     // i file di servizio (ATOTS, Acronimo, Logo, Sede) e le note senza prosa restano di supporto
-    files.filter(f => f !== mainFile && !AUX_FACTION_FILE.test(f) && path.basename(f, '.md').toLowerCase() !== fDirName.toLowerCase()).forEach(f => {
-      const raw = fs.readFileSync(path.join(fPath, f), 'utf8');
+    files.filter(f => f !== mainFile && !AUX_FACTION_FILE.test(f) && normName(path.basename(f, '.md')) !== normName(fDirName)).forEach(f => {
+      const full = path.join(fPath, f);
+      const raw = fs.readFileSync(full, 'utf8');
       const p = splitBilingual(raw);
       if (!(factionProse(p.it) || factionProse(p.en))) return;
-      addFaction(path.basename(f, '.md'), fPath, f, [f], { noteTags: true });
+      const base = path.basename(f, '.md');
+      if (FACTION_TAGS.some(([, name]) => normName(name) === normName(base))) {
+        addFaction(base, fPath, f, [f], { noteTags: true });
+        return;
+      }
+      const images = noteImages(raw);
+      const image = images[0] || '';
+      factionNotes.push({
+        term: base,
+        category: 'Concetti Chiave',
+        def_it: factionProse(p.it || p.en),
+        def_en: p.it ? factionProse(p.en || '') : '',
+        tags: noteTags(raw),
+        images: images,
+        image: image,
+        thumb: image ? thumbPath(image) : '',
+        date: gitIsoDate(full),
+        changed_at: changedAt(full),
+        source_file: rootName('Fazioni') + '/' + path.relative(factionsBase, full).replace(/\\/g, '/')
+      });
     });
   }
   nested.forEach(sub => {
@@ -954,6 +983,7 @@ Object.entries(tagUsage).forEach(([tag, count]) => {
 
 // 4. lessico
 const lexicon = [];
+factionNotes.forEach(n => lexicon.push(n));
 // Le sezioni "una nota per voce" possono annidare (Concetti Chiave/Collective
 // Nightmares/index.md): si cammina la cartella e per index.md vale il nome della
 // cartella. L'index.md della cartella principale e' un indice, non una voce.
@@ -1016,7 +1046,12 @@ if (fs.existsSync(mapsRoot)) {
     const folder = path.basename(path.dirname(full));
     // nota di design sulla citta', non una voce del lessico
     if (/^ispirazione$/i.test(base)) return;
-    const raw = fs.readFileSync(full, 'utf8');
+    let raw = fs.readFileSync(full, 'utf8');
+    // "Footnotes // High Peers & Spinotrode": la prima riga e' il nome della voce.
+    // Il vault ha rinominato Footnotes.md in High Peers.md: vale per qualsiasi nota.
+    const fnMatch = raw.match(/^[ \t]*Footnotes[ \t]*\/\/[ \t]*(.+)$/mi);
+    const fnTitle = fnMatch ? fnMatch[1].trim() : '';
+    if (fnMatch) raw = raw.replace(fnMatch[0], '');
     const p = splitBilingual(raw);
     const images = noteImages(raw);
     const image = images[0] || '';
@@ -1026,11 +1061,9 @@ if (fs.existsSync(mapsRoot)) {
     }
     const it = p.it || p.en;
     const en = p.it ? p.en : '';
-    if (/^footnotes$/i.test(base)) {
-      // "Footnotes // High Peers & Spinotrode": la prima riga e' il nome della voce
-      const titleLine = (raw.match(/^\s*Footnotes\s*\/\/\s*(.+)$/mi) || [])[1];
+    if (/^footnotes$/i.test(base) || fnTitle) {
       lexicon.push({
-        term: (titleLine || folder).trim(),
+        term: fnTitle || folder,
         category: 'Mappe & Ambientazione',
         def_it: it,
         def_en: en,
@@ -1126,13 +1159,14 @@ if (fs.existsSync(concettiDir)) {
     const p = splitBilingual(raw);
     const it = p.it || p.en;
     const tags = noteTags(raw);
-    if (!it && tags.length === 0) {
+    const images = noteImages(raw);
+    // come per gli NPC: una nota con la sola immagine resta una card (es. Logo Pianta Carnivora)
+    if (!it && tags.length === 0 && images.length === 0) {
       if (isEmptyNote(raw)) { EMPTY_NOTES.push({ title: term, location: rel(full) }); return; }
       drift('nota-vuota', `${term}: nota senza prosa`, rel(full),
         'La nota non ha né prosa né tag: niente da mostrare.', '');
       return;
     }
-    const images = noteImages(raw);
     const image = images[0] || '';
     lexicon.push({
       term: term,
@@ -1344,12 +1378,12 @@ if (fs.existsSync(oggettiDir)) {
     const p = splitBilingual(raw);
     const it = p.it || p.en;
     const tags = noteTags(raw);
-    if (!it && tags.length === 0) {
+    const images = noteImages(raw);
+    if (!it && tags.length === 0 && images.length === 0) {
       drift('nota-vuota', `${term}: nota senza prosa`, rel(full),
         'La nota non ha ne prosa ne tag: niente da mostrare.', '');
       return;
     }
-    const images = noteImages(raw);
     const image = images[0] || '';
     lexicon.push({
       term: term,
@@ -1514,6 +1548,7 @@ const MM_FOLDERS = {
   'mappe': ['fazioni_mappe', 'Fazioni & Mappe', 'Factions & Maps'],
   'battlepass': ['battlepass', 'Battlepass', 'Battle Pass'],
   'concetti': ['concetti', 'Concetti', 'Concepts'],
+  'documenti': ['concetti', 'Documenti', 'Documents'],
   'trailers': ['trailers', 'Trailer', 'Trailers'],
   'web event': ['webevent', 'Web Event', 'Web Event'],
   'quest': ['quest', 'Quest', 'Quest'],
@@ -1748,6 +1783,19 @@ try {
 }
 if (prevArchive) {
   const lost = [];
+  // Un file che il vault non ha piu' (rinominato o tolto a monte) non e' una perdita
+  // del sync: il nome del file vecchio non sta piu' in content/. Se invece il file
+  // esiste ancora ma la voce manca, il sync non lo legge piu': errore vero.
+  const vaultFiles = new Set();
+  (function walkVault(dir) {
+    if (!fs.existsSync(dir)) return;
+    ls(dir, { withFileTypes: true }).forEach(e => {
+      const full = path.join(dir, e.name);
+      if (e.isDirectory()) return walkVault(full);
+      vaultFiles.add(e.name);
+    });
+  })(repoContent);
+  const vaultRemoved = [];
   for (const k of Object.keys(PREV_KEY)) {
     if (!Array.isArray(prevArchive[k])) continue;
     const now = new Set((archive[k] || []).map(r => prevKeyOf(k, r)));
@@ -1762,9 +1810,26 @@ if (prevArchive) {
       || (r.category === 'NPC & Menzionati' && npcNames.has(r.term))
     );
     const dropOldMotive = (r) => k === 'stories' && (r.category === 'Misteri' || r.folder === 'Motives');
-    const gone = prevArchive[k].filter(r => !moved(r) && !dropOldMotive(r)).map(r => prevKeyOf(k, r)).filter(x => x && !now.has(x));
+    // una nota il cui file ora produce un'altra voce (es. High Peers + Footnotes fusi in
+    // "High Peers & Spinotrode") non e' persa: il file c'e' e il lessico lo legge gia'.
+    const nowLexSources = new Set((archive.lexicon || []).map(r => path.basename(String(r.source_file || ''))));
+    const stillInVault = (r) => {
+      if (k === 'multimedia') return vaultFiles.has(String(r.src || '').split('/').pop());
+      if (k !== 'lexicon') return true;
+      const base = path.basename(String(r.source_file || ''));
+      if (!base) return true;
+      return vaultFiles.has(base) && !nowLexSources.has(base);
+    };
+    const gone = [];
+    prevArchive[k].filter(r => !moved(r) && !dropOldMotive(r)).forEach(r => {
+      const key = prevKeyOf(k, r);
+      if (!key || now.has(key)) return;
+      if (!stillInVault(r)) { vaultRemoved.push(key); return; }
+      gone.push(key);
+    });
     if (gone.length) lost.push(k + ': -' + gone.length + ' (' + gone.slice(0, 6).join(', ') + (gone.length > 6 ? ', ...' : '') + ')');
   }
+  if (vaultRemoved.length) log(`Tolti o cambiati nel vault (non sono perdite): ${vaultRemoved.join(', ')}`);
   if (lost.length) {
     const msg = "il sync perde voci che c'erano nell'ultima pubblicazione:\n  " + lost.join('\n  ');
     if (ALLOW_DROP) log('ATTENZIONE: ' + msg + '\n  --allow-drop attivo: continuo.');

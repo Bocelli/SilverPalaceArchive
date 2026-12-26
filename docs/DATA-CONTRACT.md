@@ -9,23 +9,22 @@ finisce in `data/drift.json` e viene mostrato in `status.html`.
 |---|---|---|
 | `content/Personaggi/<Nome>/<Nome> Drip Marketing.md` | scheda pubblica | obbligatorio; contiene testo EN, `###### Traduzione` (IT), `###### Tags` |
 | `content/Personaggi/<Nome>/<Nome> Hidden Page.md` | lore segreta | opzionale |
-| `content/Fazioni/<NOME>/*.md` | fazione | prosa dal primo file o da quello che inizia con `ATOTS`; immagini da tutti i `.md` della cartella. Una sottocartella con `.md` (es. `PURISTS/FABLEBORNE/Fableborne.md`) o una nota figlia con prosa diversa dai file di servizio (`ATOTS`, `Acronimo`, `Logo`, `Sede`), come `ROYALTY AND ARISTOCRACY/House Flora.md`, è una fazione a sé con la sua prosa, le sue immagini e i suoi tag; una cartella che contiene solo sottocartelle non è vuota |
+| `content/Fazioni/<NOME>/*.md` | fazione | prosa dal file col nome della cartella (`UMI.md` in `UMI/`, `Purists.md` in `PURISTS/`) o da quello che inizia con `ATOTS`; immagini da tutti i `.md` della cartella. Una sottocartella con `.md` (es. `PURISTS/FABLEBORNE/Fableborne.md`) o una nota figlia con prosa censita in `FACTION_TAGS` (es. `ROYALTY AND ARISTOCRACY/House Flora.md`) è una fazione a sé con la sua prosa, le sue immagini e i suoi tag; le altre note con prosa nella cartella (es. `UMI/Evermore.md`, `PURISTS/Marchio.md`) sono card del Glossario in `Concetti Chiave`; i file di servizio (`ATOTS`, `Acronimo`, `Logo`, `Sede`) e le note senza prosa restano di supporto; una cartella che contiene solo sottocartelle non è vuota |
 | `content/Dizionario/*.md` | termine | un termine per file, nome file = termine; embed `![[immagine]]` opzionali |
-| `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag; file segnaposto vuoto (senza prosa, immagini o tag) → elenco **Note vuote nel vault** in `status.html`, non drift; embed `![[immagine]]` opzionali |
+| `content/Concetti Chiave/*.md` | concetto chiave | card del Glossario; senza prosa la card mostra i soli tag o la sola immagine; file segnaposto vuoto (senza prosa, immagini o tag) → elenco **Note vuote nel vault** in `status.html`, non drift; embed `![[immagine]]` opzionali |
 | `content/NPC & Menzionati/*.md` | NPC | nota breve: bio + `###### Tags`; i tag diventano legami; embed `![[immagine]]` opzionali; file segnaposto vuoto → **Note vuote nel vault** (non drift) |
 | `content/Avvenimenti e Casi/**/*.md` (ex `Eventi Importanti`) | racconto | sempre nei Racconti, anche senza immagini; file segnaposto vuoto ignorato; nota senza prosa né tag = `drift` `nota-vuota` |
 | `content/Motives/**/*.md` | escluso | non entra nei Racconti: i Racconti contengono solo Eventi Importanti |
 | `content/Storia/<Patch>/*.md` | racconto a capitoli | ogni cartella sotto `Storia/` è un racconto (titolo = nome cartella, categoria `Storia`): `index.md` è l'introduzione e gli altri `.md` diventano capitoli in ordine naturale; i tag si uniscono nel racconto; le immagini accanto ai capitoli sono copiate in `_multimedia/Storia/` |
-| `content/Oggetti e Documenti/**/*.md` | termine (Glossario) | una voce per nota, categoria `Oggetti e Documenti`; embed `![[immagine]]` opzionali; una nota segnaposto (`*Nessuna nota presente in questa sezione.*`) resta fuori senza drift |
+| `content/Oggetti e Documenti/**/*.md` | termine (Glossario) | una voce per nota, categoria `Oggetti e Documenti`; anche con la sola immagine; embed `![[immagine]]` opzionali; una nota segnaposto (`*Nessuna nota presente in questa sezione.*`) resta fuori senza drift |
 | Altra nota con prosa + strisce di immagini | racconto automatico | se contiene almeno 2 righe con 2+ embed `![[...]]`, 4+ immagini e 300+ caratteri di prosa, va nei Racconti (es. le note `(Quest)` in `Personaggi/<Nome>/`); restano esclusi i file Drip Marketing, Acquaintance Intel, Hidden, Concept Design, Profile Art e le raccolte già mappate |
-| `content/Mappe/Footnotes/*.md` | luogo | embed `![[immagine]]` per la mappa |
-| `content/Mappe/Distretti ed Aree Menzionate/*.md` | distretto | testo semplice; embed `![[immagine]]` opzionali |
+| `content/Mappe/**/*.md` | distretto o luogo | qualunque nota sotto `Mappe/`, anche annidata. Se una riga è `Footnotes // <Titolo>` (es. `Footnotes.md`, `High Peers/High Peers.md`) il termine è quel titolo, la riga non entra nella prosa e la categoria è `Mappe & Ambientazione`; altrimenti termine = nome file (o nome cartella per `index.md`), categoria `Distretti & Aree Notabili`; embed `![[immagine]]` opzionali |
 | `content/Post Ufficiali/**/*.md` | dispatch | la cartella padre determina il tipo |
 | `content/_Multimedia/**` | immagini | copiate in `_multimedia/`, indicizzate per cartella |
 
 Le categorie Multimedia vengono dal nome della cartella: `MM_FOLDERS` per il primo livello e
 `MM_CHARACTER_FOLDERS` per `Personaggi/<sottocartella>` (per esempio `_Multimedia/Personaggi/In Game Screenshot/**`
-diventa `personaggi_screenshot`, «Screenshot in Gioco» / «In-Game Screenshots», nel gruppo Personaggi).
+diventa `personaggi_screenshot`, «Screenshot in Gioco» / «In-Game Screenshots», nel gruppo Personaggi). `_Multimedia/Documenti/**` va sotto `concetti` (gruppo Concetti) con etichette «Documenti» / «Documents».
 Una cartella con immagini non mappata finisce sotto `Altro` e produce il drift `categoria-asset-nuova`.
 
 ## Struttura di un file bilingue
@@ -148,7 +147,7 @@ Un tag non censito resta in `tags[]` ma non diventa un legame. Nota senza prosa 
 | `thumb` | path | no | miniatura in `_thumbs/` della copertina; vuoto se assente |
 | `date`, `source_file` | string | no | |
 
-Una nota di `Concetti Chiave` senza prosa ma con tag produce comunque la card (solo tag).
+Una nota di `Concetti Chiave` o `Oggetti e Documenti` senza prosa ma con tag o immagine produce comunque la card (solo tag o sola immagine).
 Per tutte le voci del Glossario (Dizionario, Mappe/Distretti, Concetti Chiave, NPC senza prosa, Sintesi Patch, Oggetti e Documenti)
 ogni embed `![[file.ext]]` con estensione immagine viene risolto in `_multimedia/` e salvato in `images[]`;
 `image` e `thumb` sono la copertina e la sua miniatura. Il sito mostra `image` nell'infobox e tutte le
