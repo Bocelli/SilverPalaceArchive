@@ -13,7 +13,7 @@
     "lexicon": 54,
     "stories": 12,
     "multimedia": 641,
-    "guides": 19
+    "guides": 20
   },
   "cases": [
     {
@@ -15699,6 +15699,13 @@
       "tappa": 19,
       "published_at": "2026-12-26",
       "youtube_id": "j18aJourh7U"
+    },
+    {
+      "id": "silver-palace-hilbert-quest-di-lorin-e-kaboom-oggi-patch-1-0",
+      "title": "Silver Palace: Hilbert/Quest di Lorin e Kaboom oggi [Patch 1.0]",
+      "tappa": 20,
+      "published_at": "2026-12-27",
+      "youtube_id": "vR3907fJDtY"
     }
   ]
 }
