@@ -227,7 +227,7 @@ function imageSize(file) {
 
 // ---------------------------------------------------------------- markdown
 
-const TRAILING_SECTION = /(?:^|\n)(?:#{1,6}\s*)?(?:Post|Video|Immagin[ie].*|Media.*|Font[ie].*|Tag[s]?.*|Link[s]?.*|\*?Data di creazione:?.*)\s*(?:\n|$)/i;
+const TRAILING_SECTION = /(?:^|\n)(?:#{1,6}[ \t]*)?(?:\*?Data di creazione:?\*?|Post|Video|Immagin[ie](?:\s+e\s+Link)?|Media|Fonti(?:\s+e\s+Crediti)?|Tags?|Links?)[ \t]*(?:\n|$)/i;
 // Il confine fra la parte inglese e quella italiana del vault: definito una volta sola,
 // lo usano sia la prosa (splitBilingual) sia l'estrazione delle note.
 const TRADUZIONE_SPLIT = /(?:^|\n)(?:#{1,6}\s*)?Traduzion[ie](?:\s+Italian[ae])?\s*(?:\n|$)/i;
