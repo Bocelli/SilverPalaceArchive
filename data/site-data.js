@@ -2472,60 +2472,6 @@ const DEFAULT_LEXICON = [
     "source_file": "NPC & Menzionati/Royals/Queen's Herald.md"
   },
   {
-    "term": "Security Captain Sigma",
-    "category": "NPC & Menzionati",
-    "def_it": "",
-    "def_en": "",
-    "tags": [
-      "securitybreach"
-    ],
-    "images": [
-      "_multimedia/Personaggi/NPC/Taglie/Security Captain Sigma-1797714589979.webp",
-      "_multimedia/Personaggi/NPC/Taglie/Security Captain Sigma-1797714600782.webp",
-      "_multimedia/Personaggi/NPC/Taglie/Security Captain Sigma-1797714619048.webp"
-    ],
-    "image": "_multimedia/Personaggi/NPC/Taglie/Security Captain Sigma-1797714589979.webp",
-    "thumb": "_thumbs/Personaggi/NPC/Taglie/Security Captain Sigma-1797714589979.jpg",
-    "date": "2026-12-20",
-    "changed_at": "2026-12-20",
-    "source_file": "NPC & Menzionati/Taglie/Security Captain Sigma.md"
-  },
-  {
-    "term": "The Eradicator",
-    "category": "NPC & Menzionati",
-    "def_it": "",
-    "def_en": "",
-    "tags": [],
-    "images": [
-      "_multimedia/Personaggi/NPC/Taglie/The Eradicator-1797714283464.webp",
-      "_multimedia/Personaggi/NPC/Taglie/The Eradicator-1797714412150.webp"
-    ],
-    "image": "_multimedia/Personaggi/NPC/Taglie/The Eradicator-1797714283464.webp",
-    "thumb": "_thumbs/Personaggi/NPC/Taglie/The Eradicator-1797714283464.jpg",
-    "date": "2026-12-20",
-    "changed_at": "2026-12-20",
-    "source_file": "NPC & Menzionati/Taglie/The Eradicator.md"
-  },
-  {
-    "term": "UMI Branch Manager Mark",
-    "category": "NPC & Menzionati",
-    "def_it": "",
-    "def_en": "",
-    "tags": [
-      "umi"
-    ],
-    "images": [
-      "_multimedia/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715299312.webp",
-      "_multimedia/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715479621.webp",
-      "_multimedia/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715486009.webp"
-    ],
-    "image": "_multimedia/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715299312.webp",
-    "thumb": "_thumbs/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715299312.jpg",
-    "date": "2026-12-20",
-    "changed_at": "2026-12-20",
-    "source_file": "NPC & Menzionati/Taglie/UMI Branch Manager Mark.md"
-  },
-  {
     "term": "Collective Nightmares",
     "category": "Concetti Chiave",
     "def_it": "Incubi collettivi si celano negli angoli bui della città, contaminati dai Puristi. Si tratta di strane lacerazioni nel tessuto della realtà, che deformano strade ed edifici familiari trasformandoli in qualcosa di insolito e pericoloso.\n\n---\n\nTutorial: I Collective Nightmares sono dei Mind Palace corrotti dai Purists, lo capiamo dal loro Marchio che viene mostrato all'ingresso di questi.\n\nPuoi entrarci solamente dopo che lo hai rivelato completamente",
@@ -3424,6 +3370,25 @@ const DEFAULT_NPCS = [
     "source_file": "NPC & Menzionati/Taglie/Revolver Rose.md"
   },
   {
+    "id": "npc_security-captain-sigma",
+    "name": "Security Captain Sigma",
+    "bio_it": "Taglia: Chiunque potrebbe indossare una maschera di ferro a suo piacimento quando vuole? no.\nMa non voglio che la usi quell'uomo, pago per fargli strappare quella maschera a lui e i suoi scagnozzi\n\nSecurity Personnel \"Stunner Josh\": Un addetto alla sicurezza con una maschera di metallo la cui arma preferita non è una pistola ma un manganello elettrico.\nè il braccio destro del capitano della sicurezza e sa che è più saggio servire il capitano piuttosto che la UMI. Fu proprio il capitano a salvarlo quando venne incolpato in una violazione della sicurezza precedente\n\nSecurity Cpatain Sigma: Capitano della squadra di sicurezza. è più bravo a parlare che a combattere, ma non significa che gli manchino abilità in combattimento.\nè stato incolpato in una precedente violazione della sicurezza. Si dice che sacrificando la sua vita amorosa sia stato ricompensato con una promozione.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Personaggi/NPC/Taglie/Security Captain Sigma-1797714589979.webp",
+      "_multimedia/Personaggi/NPC/Taglie/Security Captain Sigma-1797714600782.webp",
+      "_multimedia/Personaggi/NPC/Taglie/Security Captain Sigma-1797714619048.webp"
+    ],
+    "image": "_multimedia/Personaggi/NPC/Taglie/Security Captain Sigma-1797714589979.webp",
+    "thumb": "_thumbs/Personaggi/NPC/Taglie/Security Captain Sigma-1797714589979.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "securitybreach"
+    ],
+    "links": [],
+    "source_file": "NPC & Menzionati/Taglie/Security Captain Sigma.md"
+  },
+  {
     "id": "npc_spider-eye",
     "name": "Spider Eye",
     "bio_it": "Una soffiata da una fonte anonima ha rivelato la presenza di qualcuno che osserva e riferisce dalle ombre: qualcuno mutato dal Silverium, che si integra nella popolazione, e potrebbe essere ovunque in qualsiasi momento.\n\nLo Spider Eye è un automa con occhi simili a quelli di un ragno sviluppato dall' UMI come dispositivo di monitoraggio. Molti informatori lo considerano un superiore cattivo, a cui fare rapporto. Se il suo bersaglio le rileva la presenza, non perde tempo ed entra in modalità di combattimento",
@@ -3478,6 +3443,22 @@ const DEFAULT_NPCS = [
       }
     ],
     "source_file": "NPC & Menzionati/Taglie/The Devourer Glutton.md"
+  },
+  {
+    "id": "npc_the-eradicator",
+    "name": "The Eradicator",
+    "bio_it": "Taglia: Qualcuno ci aiuti, abbiamo provato a parlarle ma quella donna vede tutto ciò che la circonda come spazzatura.\n\nSiamo grati alle domestiche arrivate per aiutare agli abbellimenti di High Peers ma le cose stanno precipitando.\n\nVecchi divani, vestiti disordinati e cuccioli randagi che vivono nel quartiere vengono trattati come spazzatura, se continua cosi presto saremmo considerati tali anche noi.\n\nLe domestiche sono diventate instabili nel loro cercare di pulire la zona.\n\nSanitation Expert \"The Eradicator\" (Esperta di igiene)\n\nEsperta di pulizie dei MISS, insuperabile nelle operazioni di pulizia dei rifiuti.\nAccalamata come Eradicator per le sue capacità soffre di un disturbo ossessivo compulsivo il che significa che odia alcuni aspetti del suo lavoro ma ha soddisfazione una volta completato.\n\nSostiene che ridurre gli sprechi sia la chaive per l'ordine e la pulizia.",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Personaggi/NPC/Taglie/The Eradicator-1797714283464.webp",
+      "_multimedia/Personaggi/NPC/Taglie/The Eradicator-1797714412150.webp"
+    ],
+    "image": "_multimedia/Personaggi/NPC/Taglie/The Eradicator-1797714283464.webp",
+    "thumb": "_thumbs/Personaggi/NPC/Taglie/The Eradicator-1797714283464.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [],
+    "links": [],
+    "source_file": "NPC & Menzionati/Taglie/The Eradicator.md"
   },
   {
     "id": "npc_the-kingping-silverblade",
@@ -3541,6 +3522,33 @@ const DEFAULT_NPCS = [
       }
     ],
     "source_file": "NPC & Menzionati/Taglie/The Vanquisher.md"
+  },
+  {
+    "id": "npc_umi-branch-manager-mark",
+    "name": "UMI Branch Manager Mark",
+    "bio_it": "Taglia: questa è una denuncia ufficiale contro Mark, direttore di filiale della UMI per i suoi metodi illegali e la violazione dei diritti dei cittadini.\nCi rifiutiamo di vendere le nostre proprietà alla UMI, come da nostro diritto, e lui installa un macchinario pericoloso nel nostro quartiere, sostenendo che si tratti di un macchinario topografico ma è chiaramente un dispositivo offensivo, è una minaccia palese.\n\nNon chiuderemo un occhio sul comportamento vergognoso della UMi, ma siamo solo semplici residenti senza un Reactor, chiediamo giustizia, sperando che qualcuno ci aiuti e Mark ci deve delle spiegazioni.\n\nAutononmous Safety Protocol: (protocollo di sicurezza autonomo) Automa che il direttore Mark ha installato nel quartiere senza aver ottenuto il permesso.\nConosciuto come Security Hatch (botola di sicurezza).\nSpara a chiunque si avvicini troppo.\n\nMark: Sembra che questo Mark, nonostante finga di essere un civile comune ed innocuo non lo sia.\nAvendo saputo che è stata emessa una richiesta (taglia) per lui, è fuggito con uno Spider Eye",
+    "bio_en": "",
+    "images": [
+      "_multimedia/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715299312.webp",
+      "_multimedia/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715479621.webp",
+      "_multimedia/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715486009.webp"
+    ],
+    "image": "_multimedia/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715299312.webp",
+    "thumb": "_thumbs/Personaggi/NPC/Taglie/UMI Branch Manager Mark-1797715299312.jpg",
+    "changed_at": "2026-12-20",
+    "tags": [
+      "umi"
+    ],
+    "links": [
+      {
+        "kind": "faction",
+        "label": "UMI",
+        "tags": [
+          "umi"
+        ]
+      }
+    ],
+    "source_file": "NPC & Menzionati/Taglie/UMI Branch Manager Mark.md"
   }
 ];
 
