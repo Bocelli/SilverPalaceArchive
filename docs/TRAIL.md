@@ -84,8 +84,10 @@ node tools/notify_telegram.js --status success --dry-run  # messaggio Telegram s
 
 ## 7. Registro
 
+
 | Data | Commit | Punti toccati | Perché |
 |---|---|---|---|
+| 2026-12-27 | `c5576ff` | `tools/sync_guides.js` (`isSilverPalace`) | Il sync delle guide ignorava i video senza `#silverpalace`, anche quando il titolo indicava chiaramente Silver Palace. Ora importa anche i titoli Silver Palace senza hashtag, ma lascia fuori i riepiloghi multi-gioco con WUWA o HSR e continua a filtrare le dirette. **Prova**: `node --check tools/sync_guides.js`; `node tools/sync_guides.js --dry-run`: rilevata nuova tappa 19 «Silver Palace: Curiosità, Misteri ed Esplorazione (1/X)», diretta «Silver Palace: Livello 40 oggi!» ancora esclusa, nessuna scrittura.
 | 2026-11-26 | `d01e22b` | sync 2–9 | ordine di lettura stabile, niente gitlink del vault |
 | 2026-11-27 | `78232b5` | sync 2/4b/4c/7/9, `index.html` (roster, sommario tag, router, drawer), `status.html`, docs | tab NPC, tag e legami cliccabili, storico proprio |
 | 2026-11-27 | locale | `index.html` `renderRosterTabs`, listener `Escape`, `consumeHistoryEntry` | `aria-label` coerente con la tab; Esc un livello per volta; i link incollati non portano fuori dal sito |
