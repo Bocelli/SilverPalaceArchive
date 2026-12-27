@@ -139,11 +139,11 @@ function parseFeed(xml) {
   return out;
 }
 
-// Il titolo non basta: Catalyst mette il tag del gioco nella descrizione.
-// Il titolo da solo prende anche i recap multi-gioco ("Silver Palace / WUWA / HSR"),
-// che non hanno #silverpalace: restano fuori.
+// Il tag nella descrizione è il segnale più preciso, ma alcuni video citano il gioco solo nel titolo.
+// I riepiloghi multi-gioco (es. "Silver Palace / WUWA / HSR") restano esclusi.
 function isSilverPalace(v) {
-  return /#silver\s*palace\b/i.test(v.desc);
+  return /#silver\s*palace\b/i.test(v.desc) ||
+    (/\bsilver\s*palace\b/i.test(v.title) && !/\b(?:wuwa|hsr)\b/i.test(v.title));
 }
 
 function tagsFrom(desc) {
