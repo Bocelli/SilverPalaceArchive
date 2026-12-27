@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (561 file in 67 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (633 file in 70 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -148,6 +148,87 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
     <a href="/_multimedia/avvenimenti/casi/bambini-scomparsi/bambini-scomparsi-1798294633617.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/bambini-scomparsi/bambini-scomparsi-1798294633617.webp" alt="Bambini Scomparsi-1798294633617.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Bambini Scomparsi-1798294633617.webp">Bambini Scomparsi-1798294633617.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Avvenimenti/Casi/Caso di Grimm</span><span class="sp-media-count">19 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372653723.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372653723.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798372653723.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798372653723.webp">Caso di Grimm - The Journalist&#x27;s Death-1798372653723.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372699974.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372699974.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798372699974.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798372699974.webp">Caso di Grimm - The Journalist&#x27;s Death-1798372699974.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372751833.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372751833.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798372751833.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798372751833.webp">Caso di Grimm - The Journalist&#x27;s Death-1798372751833.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372774562.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372774562.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798372774562.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798372774562.webp">Caso di Grimm - The Journalist&#x27;s Death-1798372774562.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372788362.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372788362.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798372788362.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798372788362.webp">Caso di Grimm - The Journalist&#x27;s Death-1798372788362.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372800107.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372800107.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798372800107.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798372800107.webp">Caso di Grimm - The Journalist&#x27;s Death-1798372800107.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372810035.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372810035.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798372810035.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798372810035.webp">Caso di Grimm - The Journalist&#x27;s Death-1798372810035.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372820445.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798372820445.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798372820445.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798372820445.webp">Caso di Grimm - The Journalist&#x27;s Death-1798372820445.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373041322.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373041322.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798373041322.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798373041322.webp">Caso di Grimm - The Journalist&#x27;s Death-1798373041322.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373080773.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373080773.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798373080773.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798373080773.webp">Caso di Grimm - The Journalist&#x27;s Death-1798373080773.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373087631.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373087631.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798373087631.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798373087631.webp">Caso di Grimm - The Journalist&#x27;s Death-1798373087631.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373094807.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373094807.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798373094807.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798373094807.webp">Caso di Grimm - The Journalist&#x27;s Death-1798373094807.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373102034.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373102034.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798373102034.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798373102034.webp">Caso di Grimm - The Journalist&#x27;s Death-1798373102034.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373227894.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798373227894.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798373227894.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798373227894.webp">Caso di Grimm - The Journalist&#x27;s Death-1798373227894.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798374820819.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798374820819.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798374820819.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798374820819.webp">Caso di Grimm - The Journalist&#x27;s Death-1798374820819.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798374872407.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798374872407.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798374872407.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798374872407.webp">Caso di Grimm - The Journalist&#x27;s Death-1798374872407.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798374879107.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798374879107.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798374879107.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798374879107.webp">Caso di Grimm - The Journalist&#x27;s Death-1798374879107.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798374886541.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm---the-journalist's-death-1798374886541.webp" alt="Caso di Grimm - The Journalist&#x27;s Death-1798374886541.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm - The Journalist&#x27;s Death-1798374886541.webp">Caso di Grimm - The Journalist&#x27;s Death-1798374886541.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm-1798372015640.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/caso-di-grimm/caso-di-grimm-1798372015640.webp" alt="Caso di Grimm-1798372015640.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Caso di Grimm-1798372015640.webp">Caso di Grimm-1798372015640.webp</div>
     </a>
   </div>
 </details>
@@ -600,7 +681,7 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Concetti/Spinotrodes</span><span class="sp-media-count">8 file</span></summary>
+  <summary><span class="sp-media-folder-name">Concetti/Spinotrodes</span><span class="sp-media-count">9 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1797816827319.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1797816827319.webp" alt="Spinotrodes-1797816827319.webp" loading="lazy" /></div>
@@ -633,6 +714,10 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
     <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1798291448715.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1798291448715.webp" alt="Spinotrodes-1798291448715.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Spinotrodes-1798291448715.webp">Spinotrodes-1798291448715.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/spinotrodes/spinotrodes-1798350972235.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/spinotrodes/spinotrodes-1798350972235.webp" alt="Spinotrodes-1798350972235.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Spinotrodes-1798350972235.webp">Spinotrodes-1798350972235.webp</div>
     </a>
   </div>
 </details>
@@ -743,8 +828,16 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Fazioni/Sedi e Location</span><span class="sp-media-count">1 file</span></summary>
+  <summary><span class="sp-media-folder-name">Fazioni/Sedi e Location</span><span class="sp-media-count">3 file</span></summary>
   <div class="sp-media-grid">
+    <a href="/_multimedia/fazioni/sedi-e-location/river-constabulary-1798348812130.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/sedi-e-location/river-constabulary-1798348812130.webp" alt="River Constabulary-1798348812130.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="River Constabulary-1798348812130.webp">River Constabulary-1798348812130.webp</div>
+    </a>
+    <a href="/_multimedia/fazioni/sedi-e-location/river-constabulary-1798348919899.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/sedi-e-location/river-constabulary-1798348919899.webp" alt="River Constabulary-1798348919899.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="River Constabulary-1798348919899.webp">River Constabulary-1798348919899.webp</div>
+    </a>
     <a href="/_multimedia/fazioni/sedi-e-location/sede-stats.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/fazioni/sedi-e-location/sede-stats.webp" alt="Sede STATS.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Sede STATS.webp">Sede STATS.webp</div>
@@ -878,11 +971,19 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Mappe/High Peers/Dayfair Way</span><span class="sp-media-count">1 file</span></summary>
+  <summary><span class="sp-media-folder-name">Mappe/High Peers/Dayfair Way</span><span class="sp-media-count">3 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/mappe/high-peers/dayfair-way/dayfair-way-1798299212937.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/dayfair-way/dayfair-way-1798299212937.webp" alt="Dayfair Way-1798299212937.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Dayfair Way-1798299212937.webp">Dayfair Way-1798299212937.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/dayfair-way/the-corner-clinic-1798349513113.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/dayfair-way/the-corner-clinic-1798349513113.webp" alt="The Corner Clinic-1798349513113.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Corner Clinic-1798349513113.webp">The Corner Clinic-1798349513113.webp</div>
+    </a>
+    <a href="/_multimedia/mappe/high-peers/dayfair-way/the-corner-clinic-1798349517649.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/mappe/high-peers/dayfair-way/the-corner-clinic-1798349517649.webp" alt="The Corner Clinic-1798349517649.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Corner Clinic-1798349517649.webp">The Corner Clinic-1798349517649.webp</div>
     </a>
   </div>
 </details>
@@ -1254,6 +1355,39 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
   </div>
 </details>
 <details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/In Game Screenshot/Firtho</span><span class="sp-media-count">7 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349469396.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349469396.webp" alt="Firtho-1798349469396.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Firtho-1798349469396.webp">Firtho-1798349469396.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349530019.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349530019.webp" alt="Firtho-1798349530019.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Firtho-1798349530019.webp">Firtho-1798349530019.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349538900.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349538900.webp" alt="Firtho-1798349538900.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Firtho-1798349538900.webp">Firtho-1798349538900.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349637661.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349637661.webp" alt="Firtho-1798349637661.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Firtho-1798349637661.webp">Firtho-1798349637661.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349641113.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349641113.webp" alt="Firtho-1798349641113.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Firtho-1798349641113.webp">Firtho-1798349641113.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349644817.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349644817.webp" alt="Firtho-1798349644817.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Firtho-1798349644817.webp">Firtho-1798349644817.webp</div>
+    </a>
+    <a href="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349652515.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho/firtho-1798349652515.webp" alt="Firtho-1798349652515.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Firtho-1798349652515.webp">Firtho-1798349652515.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
   <summary><span class="sp-media-folder-name">Personaggi/In Game Screenshot/Firtho ACquaintance</span><span class="sp-media-count">5 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849284206.webp" class="sp-media-card" data-no-popover="true">
@@ -1275,6 +1409,15 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
     <a href="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849408225.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/personaggi/in-game-screenshot/firtho-acquaintance/incontri-normali---cafè-1797849408225.webp" alt="Incontri Normali - Cafè-1797849408225.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Incontri Normali - Cafè-1797849408225.webp">Incontri Normali - Cafè-1797849408225.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Personaggi/NPC</span><span class="sp-media-count">1 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/personaggi/npc/pixy-1798350310872.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/personaggi/npc/pixy-1798350310872.webp" alt="Pixy-1798350310872.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Pixy-1798350310872.webp">Pixy-1798350310872.webp</div>
     </a>
   </div>
 </details>
@@ -2076,7 +2219,7 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Quest/Main 1.0</span><span class="sp-media-count">61 file</span></summary>
+  <summary><span class="sp-media-folder-name">Quest/Main 1.0</span><span class="sp-media-count">101 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878544974.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/01---detective-invitati-al-banchetto-della-regina-1797878544974.webp" alt="01 - Detective Invitati al banchetto della regina-1797878544974.webp" loading="lazy" /></div>
@@ -2317,6 +2460,166 @@ Raccolta organizzata dei file multimediali presenti nel database (561 file in 67
     <a href="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905811724.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/03---3-anni-dopo-torniamo-a-silvernia-1797905811724.webp" alt="03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp">03 - 3 anni dopo torniamo a Silvernia-1797905811724.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346212482.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346212482.webp" alt="04 - Il caso di Ashley e Grimm-1798346212482.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798346212482.webp">04 - Il caso di Ashley e Grimm-1798346212482.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346221355.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346221355.webp" alt="04 - Il caso di Ashley e Grimm-1798346221355.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798346221355.webp">04 - Il caso di Ashley e Grimm-1798346221355.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346231009.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346231009.webp" alt="04 - Il caso di Ashley e Grimm-1798346231009.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798346231009.webp">04 - Il caso di Ashley e Grimm-1798346231009.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346244895.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346244895.webp" alt="04 - Il caso di Ashley e Grimm-1798346244895.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798346244895.webp">04 - Il caso di Ashley e Grimm-1798346244895.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346254536.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346254536.webp" alt="04 - Il caso di Ashley e Grimm-1798346254536.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798346254536.webp">04 - Il caso di Ashley e Grimm-1798346254536.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346836978.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346836978.webp" alt="04 - Il caso di Ashley e Grimm-1798346836978.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798346836978.webp">04 - Il caso di Ashley e Grimm-1798346836978.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346885671.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798346885671.webp" alt="04 - Il caso di Ashley e Grimm-1798346885671.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798346885671.webp">04 - Il caso di Ashley e Grimm-1798346885671.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348739457.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348739457.webp" alt="04 - Il caso di Ashley e Grimm-1798348739457.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798348739457.webp">04 - Il caso di Ashley e Grimm-1798348739457.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348749722.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348749722.webp" alt="04 - Il caso di Ashley e Grimm-1798348749722.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798348749722.webp">04 - Il caso di Ashley e Grimm-1798348749722.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348776556.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348776556.webp" alt="04 - Il caso di Ashley e Grimm-1798348776556.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798348776556.webp">04 - Il caso di Ashley e Grimm-1798348776556.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348782385.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348782385.webp" alt="04 - Il caso di Ashley e Grimm-1798348782385.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798348782385.webp">04 - Il caso di Ashley e Grimm-1798348782385.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348968266.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348968266.webp" alt="04 - Il caso di Ashley e Grimm-1798348968266.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798348968266.webp">04 - Il caso di Ashley e Grimm-1798348968266.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348980667.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798348980667.webp" alt="04 - Il caso di Ashley e Grimm-1798348980667.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798348980667.webp">04 - Il caso di Ashley e Grimm-1798348980667.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349002928.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349002928.webp" alt="04 - Il caso di Ashley e Grimm-1798349002928.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349002928.webp">04 - Il caso di Ashley e Grimm-1798349002928.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349009020.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349009020.webp" alt="04 - Il caso di Ashley e Grimm-1798349009020.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349009020.webp">04 - Il caso di Ashley e Grimm-1798349009020.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349146179.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349146179.webp" alt="04 - Il caso di Ashley e Grimm-1798349146179.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349146179.webp">04 - Il caso di Ashley e Grimm-1798349146179.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349246757.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349246757.webp" alt="04 - Il caso di Ashley e Grimm-1798349246757.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349246757.webp">04 - Il caso di Ashley e Grimm-1798349246757.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349258509.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349258509.webp" alt="04 - Il caso di Ashley e Grimm-1798349258509.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349258509.webp">04 - Il caso di Ashley e Grimm-1798349258509.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349312443.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349312443.webp" alt="04 - Il caso di Ashley e Grimm-1798349312443.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349312443.webp">04 - Il caso di Ashley e Grimm-1798349312443.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349330564.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349330564.webp" alt="04 - Il caso di Ashley e Grimm-1798349330564.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349330564.webp">04 - Il caso di Ashley e Grimm-1798349330564.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349748322.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349748322.webp" alt="04 - Il caso di Ashley e Grimm-1798349748322.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349748322.webp">04 - Il caso di Ashley e Grimm-1798349748322.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349754217.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349754217.webp" alt="04 - Il caso di Ashley e Grimm-1798349754217.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349754217.webp">04 - Il caso di Ashley e Grimm-1798349754217.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349837274.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349837274.webp" alt="04 - Il caso di Ashley e Grimm-1798349837274.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349837274.webp">04 - Il caso di Ashley e Grimm-1798349837274.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349842296.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349842296.webp" alt="04 - Il caso di Ashley e Grimm-1798349842296.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349842296.webp">04 - Il caso di Ashley e Grimm-1798349842296.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349869659.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349869659.webp" alt="04 - Il caso di Ashley e Grimm-1798349869659.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349869659.webp">04 - Il caso di Ashley e Grimm-1798349869659.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349896040.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349896040.webp" alt="04 - Il caso di Ashley e Grimm-1798349896040.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349896040.webp">04 - Il caso di Ashley e Grimm-1798349896040.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349899358.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798349899358.webp" alt="04 - Il caso di Ashley e Grimm-1798349899358.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798349899358.webp">04 - Il caso di Ashley e Grimm-1798349899358.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350016437.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350016437.webp" alt="04 - Il caso di Ashley e Grimm-1798350016437.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350016437.webp">04 - Il caso di Ashley e Grimm-1798350016437.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350019925.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350019925.webp" alt="04 - Il caso di Ashley e Grimm-1798350019925.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350019925.webp">04 - Il caso di Ashley e Grimm-1798350019925.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350024124.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350024124.webp" alt="04 - Il caso di Ashley e Grimm-1798350024124.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350024124.webp">04 - Il caso di Ashley e Grimm-1798350024124.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350086404.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350086404.webp" alt="04 - Il caso di Ashley e Grimm-1798350086404.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350086404.webp">04 - Il caso di Ashley e Grimm-1798350086404.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350243420.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350243420.webp" alt="04 - Il caso di Ashley e Grimm-1798350243420.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350243420.webp">04 - Il caso di Ashley e Grimm-1798350243420.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350245985.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350245985.webp" alt="04 - Il caso di Ashley e Grimm-1798350245985.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350245985.webp">04 - Il caso di Ashley e Grimm-1798350245985.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350250038.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350250038.webp" alt="04 - Il caso di Ashley e Grimm-1798350250038.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350250038.webp">04 - Il caso di Ashley e Grimm-1798350250038.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350254540.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350254540.webp" alt="04 - Il caso di Ashley e Grimm-1798350254540.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350254540.webp">04 - Il caso di Ashley e Grimm-1798350254540.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350296607.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350296607.webp" alt="04 - Il caso di Ashley e Grimm-1798350296607.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350296607.webp">04 - Il caso di Ashley e Grimm-1798350296607.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350321339.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350321339.webp" alt="04 - Il caso di Ashley e Grimm-1798350321339.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350321339.webp">04 - Il caso di Ashley e Grimm-1798350321339.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350382958.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350382958.webp" alt="04 - Il caso di Ashley e Grimm-1798350382958.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350382958.webp">04 - Il caso di Ashley e Grimm-1798350382958.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350541710.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350541710.webp" alt="04 - Il caso di Ashley e Grimm-1798350541710.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350541710.webp">04 - Il caso di Ashley e Grimm-1798350541710.webp</div>
+    </a>
+    <a href="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350552428.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/04---il-caso-di-ashley-e-grimm-1798350552428.webp" alt="04 - Il caso di Ashley e Grimm-1798350552428.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="04 - Il caso di Ashley e Grimm-1798350552428.webp">04 - Il caso di Ashley e Grimm-1798350552428.webp</div>
     </a>
     <a href="/_multimedia/quest/main-1.0/house-flora-1797905537818.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/quest/main-1.0/house-flora-1797905537818.webp" alt="House Flora-1797905537818.webp" loading="lazy" /></div>
