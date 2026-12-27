@@ -252,6 +252,17 @@
         ],
         "summary_it": "",
         "summary_en": ""
+      },
+      {
+        "id": "silver-palace-curiosita-misteri-ed-esplorazione-1-x",
+        "tappa": 19,
+        "title": "Silver Palace: Curiosità, Misteri ed Esplorazione (1/X)",
+        "youtube_id": "j18aJourh7U",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-26",
+        "tags": [],
+        "summary_it": "",
+        "summary_en": ""
       }
     ];
     /*GUIDES_END*/

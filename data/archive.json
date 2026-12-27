@@ -13,7 +13,7 @@
     "lexicon": 57,
     "stories": 9,
     "multimedia": 569,
-    "guides": 18
+    "guides": 19
   },
   "cases": [
     {
@@ -14238,6 +14238,13 @@
       "tappa": 18,
       "published_at": "2026-12-19",
       "youtube_id": "WqrHuaznZuo"
+    },
+    {
+      "id": "silver-palace-curiosita-misteri-ed-esplorazione-1-x",
+      "title": "Silver Palace: Curiosità, Misteri ed Esplorazione (1/X)",
+      "tappa": 19,
+      "published_at": "2026-12-26",
+      "youtube_id": "j18aJourh7U"
     }
   ]
 }
