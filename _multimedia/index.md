@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (754 file in 75 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (832 file in 78 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -364,6 +364,303 @@ Raccolta organizzata dei file multimediali presenti nel database (754 file in 75
     <a href="/_multimedia/avvenimenti/casi/lorin's-trouble-case/lorin's-trouble-case-1798421982843.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/lorin's-trouble-case/lorin's-trouble-case-1798421982843.webp" alt="Lorin&#x27;s Trouble Case-1798421982843.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Lorin&#x27;s Trouble Case-1798421982843.webp">Lorin&#x27;s Trouble Case-1798421982843.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Avvenimenti/Casi/The Resurrection Mystery</span><span class="sp-media-count">73 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-01-sp10695.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-01-sp10695.webp" alt="The Resurrection Mystery-01-SP10695.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-01-SP10695.webp">The Resurrection Mystery-01-SP10695.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-02-sp8921.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-02-sp8921.webp" alt="The Resurrection Mystery-02-SP8921.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-02-SP8921.webp">The Resurrection Mystery-02-SP8921.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-03-sp8936.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-03-sp8936.webp" alt="The Resurrection Mystery-03-SP8936.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-03-SP8936.webp">The Resurrection Mystery-03-SP8936.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-04-sp8966.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-04-sp8966.webp" alt="The Resurrection Mystery-04-SP8966.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-04-SP8966.webp">The Resurrection Mystery-04-SP8966.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-05-sp8991.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-05-sp8991.webp" alt="The Resurrection Mystery-05-SP8991.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-05-SP8991.webp">The Resurrection Mystery-05-SP8991.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-06-sp9013.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-06-sp9013.webp" alt="The Resurrection Mystery-06-SP9013.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-06-SP9013.webp">The Resurrection Mystery-06-SP9013.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-07-sp9045.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-07-sp9045.webp" alt="The Resurrection Mystery-07-SP9045.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-07-SP9045.webp">The Resurrection Mystery-07-SP9045.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-08-sp9077.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-08-sp9077.webp" alt="The Resurrection Mystery-08-SP9077.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-08-SP9077.webp">The Resurrection Mystery-08-SP9077.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-09-sp9079.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-09-sp9079.webp" alt="The Resurrection Mystery-09-SP9079.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-09-SP9079.webp">The Resurrection Mystery-09-SP9079.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-10-sp9137.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-10-sp9137.webp" alt="The Resurrection Mystery-10-SP9137.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-10-SP9137.webp">The Resurrection Mystery-10-SP9137.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-11-sp9165.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-11-sp9165.webp" alt="The Resurrection Mystery-11-SP9165.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-11-SP9165.webp">The Resurrection Mystery-11-SP9165.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-12-sp9215.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-12-sp9215.webp" alt="The Resurrection Mystery-12-SP9215.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-12-SP9215.webp">The Resurrection Mystery-12-SP9215.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-13-sp9223.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-13-sp9223.webp" alt="The Resurrection Mystery-13-SP9223.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-13-SP9223.webp">The Resurrection Mystery-13-SP9223.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-14-sp9251.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-14-sp9251.webp" alt="The Resurrection Mystery-14-SP9251.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-14-SP9251.webp">The Resurrection Mystery-14-SP9251.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-15-sp9260.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-15-sp9260.webp" alt="The Resurrection Mystery-15-SP9260.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-15-SP9260.webp">The Resurrection Mystery-15-SP9260.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-16-sp9261.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-16-sp9261.webp" alt="The Resurrection Mystery-16-SP9261.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-16-SP9261.webp">The Resurrection Mystery-16-SP9261.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-17-sp9262.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-17-sp9262.webp" alt="The Resurrection Mystery-17-SP9262.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-17-SP9262.webp">The Resurrection Mystery-17-SP9262.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-18-sp9366.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-18-sp9366.webp" alt="The Resurrection Mystery-18-SP9366.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-18-SP9366.webp">The Resurrection Mystery-18-SP9366.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-19-sp9290.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-19-sp9290.webp" alt="The Resurrection Mystery-19-SP9290.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-19-SP9290.webp">The Resurrection Mystery-19-SP9290.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-20-sp9396.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-20-sp9396.webp" alt="The Resurrection Mystery-20-SP9396.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-20-SP9396.webp">The Resurrection Mystery-20-SP9396.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-21-sp9500.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-21-sp9500.webp" alt="The Resurrection Mystery-21-SP9500.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-21-SP9500.webp">The Resurrection Mystery-21-SP9500.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-22-sp9565.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-22-sp9565.webp" alt="The Resurrection Mystery-22-SP9565.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-22-SP9565.webp">The Resurrection Mystery-22-SP9565.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-23-sp9569.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-23-sp9569.webp" alt="The Resurrection Mystery-23-SP9569.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-23-SP9569.webp">The Resurrection Mystery-23-SP9569.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-24-sp9585.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-24-sp9585.webp" alt="The Resurrection Mystery-24-SP9585.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-24-SP9585.webp">The Resurrection Mystery-24-SP9585.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-25-sp9588.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-25-sp9588.webp" alt="The Resurrection Mystery-25-SP9588.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-25-SP9588.webp">The Resurrection Mystery-25-SP9588.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-26-sp9714.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-26-sp9714.webp" alt="The Resurrection Mystery-26-SP9714.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-26-SP9714.webp">The Resurrection Mystery-26-SP9714.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-27-sp9726.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-27-sp9726.webp" alt="The Resurrection Mystery-27-SP9726.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-27-SP9726.webp">The Resurrection Mystery-27-SP9726.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-28-sp9734.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-28-sp9734.webp" alt="The Resurrection Mystery-28-SP9734.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-28-SP9734.webp">The Resurrection Mystery-28-SP9734.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-29-sp9608.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-29-sp9608.webp" alt="The Resurrection Mystery-29-SP9608.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-29-SP9608.webp">The Resurrection Mystery-29-SP9608.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-30-sp9615.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-30-sp9615.webp" alt="The Resurrection Mystery-30-SP9615.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-30-SP9615.webp">The Resurrection Mystery-30-SP9615.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-31-sp9637.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-31-sp9637.webp" alt="The Resurrection Mystery-31-SP9637.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-31-SP9637.webp">The Resurrection Mystery-31-SP9637.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-32-sp9893.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-32-sp9893.webp" alt="The Resurrection Mystery-32-SP9893.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-32-SP9893.webp">The Resurrection Mystery-32-SP9893.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-33-sp9985.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-33-sp9985.webp" alt="The Resurrection Mystery-33-SP9985.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-33-SP9985.webp">The Resurrection Mystery-33-SP9985.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-34-sp10015.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-34-sp10015.webp" alt="The Resurrection Mystery-34-SP10015.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-34-SP10015.webp">The Resurrection Mystery-34-SP10015.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-35-sp10033.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-35-sp10033.webp" alt="The Resurrection Mystery-35-SP10033.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-35-SP10033.webp">The Resurrection Mystery-35-SP10033.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-36-sp10025.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-36-sp10025.webp" alt="The Resurrection Mystery-36-SP10025.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-36-SP10025.webp">The Resurrection Mystery-36-SP10025.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-37-sp10055.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-37-sp10055.webp" alt="The Resurrection Mystery-37-SP10055.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-37-SP10055.webp">The Resurrection Mystery-37-SP10055.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-38-sp10097.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-38-sp10097.webp" alt="The Resurrection Mystery-38-SP10097.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-38-SP10097.webp">The Resurrection Mystery-38-SP10097.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-39-sp10104.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-39-sp10104.webp" alt="The Resurrection Mystery-39-SP10104.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-39-SP10104.webp">The Resurrection Mystery-39-SP10104.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-40-sp10118.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-40-sp10118.webp" alt="The Resurrection Mystery-40-SP10118.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-40-SP10118.webp">The Resurrection Mystery-40-SP10118.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-41-sp10214.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-41-sp10214.webp" alt="The Resurrection Mystery-41-SP10214.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-41-SP10214.webp">The Resurrection Mystery-41-SP10214.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-42-sp10269.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-42-sp10269.webp" alt="The Resurrection Mystery-42-SP10269.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-42-SP10269.webp">The Resurrection Mystery-42-SP10269.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-43-sp10279.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-43-sp10279.webp" alt="The Resurrection Mystery-43-SP10279.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-43-SP10279.webp">The Resurrection Mystery-43-SP10279.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-44-sp10301.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-44-sp10301.webp" alt="The Resurrection Mystery-44-SP10301.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-44-SP10301.webp">The Resurrection Mystery-44-SP10301.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-45-sp10313.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-45-sp10313.webp" alt="The Resurrection Mystery-45-SP10313.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-45-SP10313.webp">The Resurrection Mystery-45-SP10313.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-46-sp10367.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-46-sp10367.webp" alt="The Resurrection Mystery-46-SP10367.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-46-SP10367.webp">The Resurrection Mystery-46-SP10367.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-47-sp10405.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-47-sp10405.webp" alt="The Resurrection Mystery-47-SP10405.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-47-SP10405.webp">The Resurrection Mystery-47-SP10405.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-48-sp10444.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-48-sp10444.webp" alt="The Resurrection Mystery-48-SP10444.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-48-SP10444.webp">The Resurrection Mystery-48-SP10444.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-49-sp10482.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-49-sp10482.webp" alt="The Resurrection Mystery-49-SP10482.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-49-SP10482.webp">The Resurrection Mystery-49-SP10482.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-50-sp10508.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-50-sp10508.webp" alt="The Resurrection Mystery-50-SP10508.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-50-SP10508.webp">The Resurrection Mystery-50-SP10508.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-51-sp10534.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-51-sp10534.webp" alt="The Resurrection Mystery-51-SP10534.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-51-SP10534.webp">The Resurrection Mystery-51-SP10534.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-52-sp10565.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-52-sp10565.webp" alt="The Resurrection Mystery-52-SP10565.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-52-SP10565.webp">The Resurrection Mystery-52-SP10565.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-53-sp10609.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-53-sp10609.webp" alt="The Resurrection Mystery-53-SP10609.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-53-SP10609.webp">The Resurrection Mystery-53-SP10609.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-54-sp10619.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-54-sp10619.webp" alt="The Resurrection Mystery-54-SP10619.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-54-SP10619.webp">The Resurrection Mystery-54-SP10619.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-55-sp10657.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-55-sp10657.webp" alt="The Resurrection Mystery-55-SP10657.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-55-SP10657.webp">The Resurrection Mystery-55-SP10657.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-56-sp10663.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-56-sp10663.webp" alt="The Resurrection Mystery-56-SP10663.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-56-SP10663.webp">The Resurrection Mystery-56-SP10663.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-57-sp10669.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-57-sp10669.webp" alt="The Resurrection Mystery-57-SP10669.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-57-SP10669.webp">The Resurrection Mystery-57-SP10669.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-58-sp10697.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-58-sp10697.webp" alt="The Resurrection Mystery-58-SP10697.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-58-SP10697.webp">The Resurrection Mystery-58-SP10697.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-59-sp10687.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-59-sp10687.webp" alt="The Resurrection Mystery-59-SP10687.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-59-SP10687.webp">The Resurrection Mystery-59-SP10687.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-60-sp10705.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-60-sp10705.webp" alt="The Resurrection Mystery-60-SP10705.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-60-SP10705.webp">The Resurrection Mystery-60-SP10705.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-61-sp10727.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-61-sp10727.webp" alt="The Resurrection Mystery-61-SP10727.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-61-SP10727.webp">The Resurrection Mystery-61-SP10727.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-62-sp10743.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-62-sp10743.webp" alt="The Resurrection Mystery-62-SP10743.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-62-SP10743.webp">The Resurrection Mystery-62-SP10743.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-63-sp10747.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-63-sp10747.webp" alt="The Resurrection Mystery-63-SP10747.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-63-SP10747.webp">The Resurrection Mystery-63-SP10747.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-64-sp10755.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-64-sp10755.webp" alt="The Resurrection Mystery-64-SP10755.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-64-SP10755.webp">The Resurrection Mystery-64-SP10755.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-65-sp10771.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-65-sp10771.webp" alt="The Resurrection Mystery-65-SP10771.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-65-SP10771.webp">The Resurrection Mystery-65-SP10771.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-66-sp10773.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-66-sp10773.webp" alt="The Resurrection Mystery-66-SP10773.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-66-SP10773.webp">The Resurrection Mystery-66-SP10773.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-67-sp10835.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-67-sp10835.webp" alt="The Resurrection Mystery-67-SP10835.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-67-SP10835.webp">The Resurrection Mystery-67-SP10835.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-68-sp10839.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-68-sp10839.webp" alt="The Resurrection Mystery-68-SP10839.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-68-SP10839.webp">The Resurrection Mystery-68-SP10839.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-69-sp10875.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-69-sp10875.webp" alt="The Resurrection Mystery-69-SP10875.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-69-SP10875.webp">The Resurrection Mystery-69-SP10875.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-70-sp11021.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-70-sp11021.webp" alt="The Resurrection Mystery-70-SP11021.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-70-SP11021.webp">The Resurrection Mystery-70-SP11021.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-71-sp11035.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-71-sp11035.webp" alt="The Resurrection Mystery-71-SP11035.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-71-SP11035.webp">The Resurrection Mystery-71-SP11035.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-72-vampiremask.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-72-vampiremask.webp" alt="The Resurrection Mystery-72-VampireMask.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-72-VampireMask.webp">The Resurrection Mystery-72-VampireMask.webp</div>
+    </a>
+    <a href="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-73-rainsremnant.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/avvenimenti/casi/the-resurrection-mystery/the-resurrection-mystery-73-rainsremnant.webp" alt="The Resurrection Mystery-73-RainsRemnant.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="The Resurrection Mystery-73-RainsRemnant.webp">The Resurrection Mystery-73-RainsRemnant.webp</div>
     </a>
   </div>
 </details>
@@ -867,6 +1164,23 @@ Raccolta organizzata dei file multimediali presenti nel database (754 file in 75
   </div>
 </details>
 <details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Documenti/Quest Item</span><span class="sp-media-count">3 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/documenti/quest-item/ghostly-candle.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/documenti/quest-item/ghostly-candle.webp" alt="Ghostly Candle.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Ghostly Candle.webp">Ghostly Candle.webp</div>
+    </a>
+    <a href="/_multimedia/documenti/quest-item/rain's-remnant.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/documenti/quest-item/rain's-remnant.webp" alt="Rain&#x27;s Remnant.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Rain&#x27;s Remnant.webp">Rain&#x27;s Remnant.webp</div>
+    </a>
+    <a href="/_multimedia/documenti/quest-item/vampire-mask.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/documenti/quest-item/vampire-mask.webp" alt="Vampire Mask.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Vampire Mask.webp">Vampire Mask.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
   <summary><span class="sp-media-folder-name">Fazioni</span><span class="sp-media-count">3 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/fazioni/oz-school-of-metallurgy-art.webp" class="sp-media-card" data-no-popover="true">
@@ -914,6 +1228,19 @@ Raccolta organizzata dei file multimediali presenti nel database (754 file in 75
     <a href="/_multimedia/fazioni/purists/purists-1797849611083.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/fazioni/purists/purists-1797849611083.webp" alt="Purists-1797849611083.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="Purists-1797849611083.webp">Purists-1797849611083.webp</div>
+    </a>
+  </div>
+</details>
+<details class="sp-media-group">
+  <summary><span class="sp-media-folder-name">Fazioni/Royal Academy</span><span class="sp-media-count">2 file</span></summary>
+  <div class="sp-media-grid">
+    <a href="/_multimedia/fazioni/royal-academy/royal-academy-01-sp10015.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/royal-academy/royal-academy-01-sp10015.webp" alt="Royal Academy-01-SP10015.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Royal Academy-01-SP10015.webp">Royal Academy-01-SP10015.webp</div>
+    </a>
+    <a href="/_multimedia/fazioni/royal-academy/royal-academy-02-sp10669.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/fazioni/royal-academy/royal-academy-02-sp10669.webp" alt="Royal Academy-02-SP10669.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="Royal Academy-02-SP10669.webp">Royal Academy-02-SP10669.webp</div>
     </a>
   </div>
 </details>
