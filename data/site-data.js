@@ -263,6 +263,17 @@
         "tags": [],
         "summary_it": "",
         "summary_en": ""
+      },
+      {
+        "id": "silver-palace-quest-di-firtho-the-resurrection-mystery-playt",
+        "tappa": 20,
+        "title": "Silver Palace:  Quest di Firtho [The Resurrection Mystery] Playthrough ITA [Patch 1.0]",
+        "youtube_id": "P49xR-rZP7I",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-29",
+        "tags": [],
+        "summary_it": "",
+        "summary_en": ""
       }
     ];
     /*GUIDES_END*/

@@ -13,7 +13,7 @@
     "lexicon": 60,
     "stories": 16,
     "multimedia": 840,
-    "guides": 19
+    "guides": 20
   },
   "cases": [
     {
@@ -19624,6 +19624,13 @@
       "tappa": 19,
       "published_at": "2026-12-26",
       "youtube_id": "j18aJourh7U"
+    },
+    {
+      "id": "silver-palace-quest-di-firtho-the-resurrection-mystery-playt",
+      "title": "Silver Palace:  Quest di Firtho [The Resurrection Mystery] Playthrough ITA [Patch 1.0]",
+      "tappa": 20,
+      "published_at": "2026-12-29",
+      "youtube_id": "P49xR-rZP7I"
     }
   ]
 }
