@@ -2,7 +2,7 @@
 title: Multimedia
 ---
 
-Raccolta organizzata dei file multimediali presenti nel database (832 file in 78 cartelle). Clicca su una categoria per espandere le anteprime:
+Raccolta organizzata dei file multimediali presenti nel database (840 file in 78 cartelle). Clicca su una categoria per espandere le anteprime:
 
 <div class="sp-media-archive">
 <details class="sp-media-group">
@@ -861,7 +861,7 @@ Raccolta organizzata dei file multimediali presenti nel database (832 file in 78
   </div>
 </details>
 <details class="sp-media-group">
-  <summary><span class="sp-media-folder-name">Concetti/Order of Saints/7 Apostles</span><span class="sp-media-count">12 file</span></summary>
+  <summary><span class="sp-media-folder-name">Concetti/Order of Saints/7 Apostles</span><span class="sp-media-count">20 file</span></summary>
   <div class="sp-media-grid">
     <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-1798289015999.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-1798289015999.webp" alt="7 Apostles-1798289015999.webp" loading="lazy" /></div>
@@ -910,6 +910,38 @@ Raccolta organizzata dei file multimediali presenti nel database (832 file in 78
     <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-1798292462413.webp" class="sp-media-card" data-no-popover="true">
       <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-1798292462413.webp" alt="7 Apostles-1798292462413.webp" loading="lazy" /></div>
       <div class="sp-media-name" title="7 Apostles-1798292462413.webp">7 Apostles-1798292462413.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-00.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-00.webp" alt="7 Apostles-KuriHuang-00.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Apostles-KuriHuang-00.webp">7 Apostles-KuriHuang-00.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-01.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-01.webp" alt="7 Apostles-KuriHuang-01.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Apostles-KuriHuang-01.webp">7 Apostles-KuriHuang-01.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-02.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-02.webp" alt="7 Apostles-KuriHuang-02.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Apostles-KuriHuang-02.webp">7 Apostles-KuriHuang-02.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-03.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-03.webp" alt="7 Apostles-KuriHuang-03.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Apostles-KuriHuang-03.webp">7 Apostles-KuriHuang-03.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-04.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-04.webp" alt="7 Apostles-KuriHuang-04.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Apostles-KuriHuang-04.webp">7 Apostles-KuriHuang-04.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-05.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-05.webp" alt="7 Apostles-KuriHuang-05.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Apostles-KuriHuang-05.webp">7 Apostles-KuriHuang-05.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-06.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-06.webp" alt="7 Apostles-KuriHuang-06.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Apostles-KuriHuang-06.webp">7 Apostles-KuriHuang-06.webp</div>
+    </a>
+    <a href="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-07.webp" class="sp-media-card" data-no-popover="true">
+      <div class="sp-media-thumb"><img src="/_multimedia/concetti/order-of-saints/7-apostles/7-apostles-kurihuang-07.webp" alt="7 Apostles-KuriHuang-07.webp" loading="lazy" /></div>
+      <div class="sp-media-name" title="7 Apostles-KuriHuang-07.webp">7 Apostles-KuriHuang-07.webp</div>
     </a>
   </div>
 </details>
