@@ -227,7 +227,35 @@ function imageSize(file) {
 
 // ---------------------------------------------------------------- markdown
 
-const TRAILING_SECTION = /(?:^|\n)(?:#{1,6}[ \t]*)?(?:\*?Data di creazione:?\*?|Post|Video|Immagin[ie](?:\s+e\s+Link)?|Media|Fonti(?:\s+e\s+Crediti)?|Tags?|Links?)[ \t]*(?:\n|$)/i;
+const TRAILING_SECTION = /(?:^|\n)(?:#{1,6}[ \t]*)?(?:\*?Data di creazione:?\*?|Post|Video|Immagin[ie](?:\s+e\s+Link)?|Media|Fonti(?:\s+e\s+Crediti)?|Tags?|Links?|Note (?:Aggiuntive|Extra))[ \t]*(?:\n|$)/i;
+// Una sezione finale (Tags, Data, Immagini...) chiude la prosa solo se dopo ci sono
+// solo metadati. Es. `### Immagini` in 7 Apostles contiene la riga di credito Kuri Huang
+// prima delle immagini: quella prosa non va tagliata.
+function isTrailingMetadata(rest) {
+  const lines = String(rest || '').split(/\r?\n/).map(l => l.trim()).filter(Boolean);
+  return lines.every(line =>
+    /^(?:!\[\[[^\]]*\]\]\s*)+$/.test(line) ||
+    /^(?:!\[[^\]]*\]\([^)]*\)\s*)+$/.test(line) ||
+    /^https?:\/\/\S+$/.test(line) ||
+    /^\[[^\]\n]+\]\([^)\n]+\)$/.test(line) ||
+    /^#[a-zA-Z0-9_-]+(?:\s+#[a-zA-Z0-9_-]+)*$/.test(line) ||
+    /^(?:#{1,6}\s*)?(?:Tags?|Links?|Post|Video|Media|Fonti(?:\s+e\s+Crediti)?|Immagini(?:\s+e\s+Link)?|Immagine|Screenshots|Data di creazione|Note (?:Aggiuntive|Extra)):?\s*$/i.test(line) ||
+    /^\*?Data di creazione:?\*?(?:\s+\d{4}.*)?$/i.test(line) ||
+    /^\d{4}-\d{2}-\d{2}(?:[ T]\d{2}:\d{2})?$/.test(line) ||
+    /^[-—–_*]{3,}$/.test(line)
+  );
+}
+function proseBeforeTrailing(text) {
+  if (!text) return '';
+  const re = new RegExp(TRAILING_SECTION.source, 'gi');
+  let m;
+  while ((m = re.exec(text)) !== null) {
+    // Le note aggiuntive hanno una sezione e un campo propri (Appunti).
+    if (/Note (?:Aggiuntive|Extra)/i.test(m[0])) return text.slice(0, m.index);
+    if (isTrailingMetadata(text.slice(m.index + m[0].length))) return text.slice(0, m.index);
+  }
+  return text;
+}
 // Il confine fra la parte inglese e quella italiana del vault: definito una volta sola,
 // lo usano sia la prosa (splitBilingual) sia l'estrazione delle note.
 const TRADUZIONE_SPLIT = /(?:^|\n)(?:#{1,6}\s*)?Traduzion[ie](?:\s+Italian[ae])?\s*(?:\n|$)/i;
@@ -245,8 +273,13 @@ function cleanObsidianProse(text) {
   t = t.replace(/\[\[(?:[^|\]]*\|)?([^\]]+)\]\]/g, '$1');
   // Il template del vault apre con "#### Informazioni": etichetta di sezione, non prosa.
   t = t.replace(/^#{1,6}[ \t]*Informazioni[ \t]*$/gim, '');
+  // Le sezioni Immagini sono gia' mostrate in galleria: la loro prosa (crediti) resta.
+  t = t.replace(/^#{1,6}[ \t]*(?:Immagini|Immagine|Immagini e Link|Immagini & Link)[ \t]*$/gim, '');
   t = t.replace(/^#{1,6}\s+/gm, '');
   t = t.replace(/^#+\s*$/gm, '');
+  t = t.replace(/^[ \t]*[-—–_*]{3,}[ \t]*$/gm, '');
+  // I link markdown diventano il loro testo (il sito non mostra URL nel corpo).
+  t = t.replace(/\[([^\]\n]+)\]\([^)\n]+\)/g, '$1');
   // Callout e citazioni Obsidian (`> [!quote]- Traduzione`): l'intestazione sparisce,
   // il `>` davanti alle righe e' sintassi di citazione e non si mostra.
   t = t.replace(/^[ \t]*(?:>[ \t]*)+\[![^\]\n]+\][+-]?[^\n]*$/gm, '');
@@ -282,8 +315,7 @@ function splitBilingual(raw) {
   const seg = bilingualSegments(raw);
   // Tag, Link, Data di creazione chiudono la prosa: il taglio non riguarda le note
   const tail = seg.it || seg.en;
-  const cut = tail.match(TRAILING_SECTION);
-  const prose = cut ? tail.slice(0, cut.index) : tail;
+  const prose = proseBeforeTrailing(tail);
   return seg.it
     ? { en: cleanObsidianProse(seg.en), it: cleanObsidianProse(prose) }
     : { en: cleanObsidianProse(prose), it: '' };
@@ -659,6 +691,56 @@ charFolders.forEach(name => {
   // prosa propria e un video. Diventano i filmati extra della tab Media.
   const extraVideos = [];
   const nameRx = name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+
+  // Pagine extra del fascicolo (Character Introduction, Acquaintance Intel,
+  // Concept, Profilo): prosa e immagini che non sono bio, segrete o filmati.
+  const extraPages = [];
+  const pageDates = [];
+  const pageFiles = [];
+  (function walkPages(dir, relDir) {
+    ls(dir, { withFileTypes: true }).forEach(e => {
+      const full = path.join(dir, e.name);
+      const relFile = relDir ? relDir + '/' + e.name : e.name;
+      if (e.isDirectory()) {
+        if (/trailer/i.test(e.name)) return; // i trailer sono gia' dispatch o filmati extra
+        walkPages(full, relFile);
+      } else if (e.name.endsWith('.md')) {
+        pageFiles.push({ full, rel: relFile });
+      }
+    });
+  })(cDir, '');
+  pageFiles.forEach(({ full, rel: relFile }) => {
+    const file = path.basename(relFile);
+    if (/^index\.md$/i.test(file) || /drip/i.test(file) || /hidden/i.test(file)) return;
+    const raw = fs.readFileSync(full, 'utf8');
+    if (!raw.trim()) return;
+    if (/https?:\/\/[^\s)"'>]*youtu/i.test(raw)) return; // gia' in extra_videos o dispatch
+    if (looksLikeStoryDocument(raw)) return; // gia' nei Racconti automatici
+    const pageProse = splitBilingual(raw);
+    const textIt = pageProse.it || pageProse.en;
+    if (!textIt) return;
+    const images = noteImages(raw);
+    const stem = path.basename(file, '.md');
+    const short = stem.toLowerCase().startsWith(name.toLowerCase() + ' ') ? stem.slice(name.length).trim() : stem;
+    let titleIt, titleEn, order;
+    if (/character introduction/i.test(stem)) { titleIt = 'Presentazione'; titleEn = 'Character Introduction'; order = 1; }
+    else if (/acquaintance intel/i.test(stem)) { titleIt = 'Conoscenze'; titleEn = 'Acquaintance Intel'; order = 3; }
+    else if (/prima parte/i.test(stem)) { titleIt = 'Prima Parte'; titleEn = 'First Part'; order = 4; }
+    else if (!short || short.toLowerCase() === name.toLowerCase()) { titleIt = 'Profilo'; titleEn = 'Profile'; order = 2; }
+    else { titleIt = short; titleEn = short; order = 5; }
+    extraPages.push({
+      id: slugify(relFile.replace(/\.md$/i, '')),
+      title_it: titleIt,
+      title_en: titleEn,
+      text_it: textIt,
+      text_en: pageProse.it ? (pageProse.en || '') : '',
+      images,
+      _order: order
+    });
+    pageDates.push(changedAt(full));
+  });
+  extraPages.sort((a, b) => a._order - b._order || a.id.localeCompare(b.id));
+  extraPages.forEach(page => { delete page._order; });
   files.filter(f => f.endsWith('.md') && f !== dripFile && f !== hiddenFile && f.toLowerCase() !== 'index.md').forEach(f => {
     const raw = fs.readFileSync(path.join(cDir, f), 'utf8');
     const linkMatch = raw.match(/https?:\/\/[^\s)"'>]*youtu[^\s)"'>]*/);
@@ -812,10 +894,11 @@ charFolders.forEach(name => {
     official_art: officialArt,
     trailer_url: ytLink,
     extra_videos: extraVideos,
+    pages: extraPages,
     x_url: xLink,
     x_post_url: xLink,
     // ultimo commit del vault sui file del personaggio (drip + pagine nascoste)
-    changed_at: [changedAt(path.join(cDir, dripFile)), hiddenFile ? changedAt(path.join(cDir, hiddenFile)) : '']
+    changed_at: [changedAt(path.join(cDir, dripFile)), hiddenFile ? changedAt(path.join(cDir, hiddenFile)) : '', ...pageDates]
       .filter(Boolean).sort().pop() || '',
     tags
   });
@@ -1198,8 +1281,7 @@ if (fs.existsSync(concettiDir)) {
 // seguono la convenzione del vault: sono italiane.
 const stories = [];
 function storyProse(txt) {
-  const cut = txt.match(TRAILING_SECTION);
-  return (cut ? txt.slice(0, cut.index) : txt).trim();
+  return proseBeforeTrailing(txt).trim();
 }
 function addStory(folder, full, term, raw, category, opts) {
   if (!raw.trim()) return; // file segnaposto vuoti
@@ -1902,6 +1984,7 @@ const MISSING_LINKS = (function () {
   cases.forEach(c => addEntry(c.name, slugify(c.name).replace(/-/g, ' '), c.tags));
   npcs.forEach(n => addEntry(n.name, slugify(n.name).replace(/-/g, ' '), n.tags));
   allFactions.forEach(f => { addEntry(f.name, slugify(f.name).replace(/-/g, ' '), f.tags); addKnown(f.alias || ''); });
+  addKnown('Royalty and Aristocracy');
   lexicon.filter(l => l.category !== 'Eventi Importanti' && l.category !== 'Misteri').forEach(l => addEntry(l.term, slugify(l.term).replace(/-/g, ' '), l.tags));
   dispatches.forEach(d => addEntry(d.title, slugify(d.id || d.title).replace(/-/g, ' '), d.tags));
   stories.filter(s => s.category !== 'Misteri').forEach(s => addEntry(s.title, slugify(s.title).replace(/-/g, ' '), s.tags));

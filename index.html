@@ -1694,12 +1694,21 @@ function buildData() {
     if (c.official_art) gallery.push({ src: c.official_art, label: t('wiki.art.official') });
     uniq([...(c.hidden_imgs || []), c.hidden_img]).forEach(s => gallery.push({ src: s, label: t('wiki.art.hidden') }));
     (c.intel_imgs || []).forEach(s => gallery.push({ src: s, label: t('wiki.art.intel') }));
+    (c.pages || []).forEach(pg => {
+      const label = pick(pg.title_it, pg.title_en);
+      (pg.images || []).forEach((s, i) => {
+        if (!gallery.some(g => g.src === s)) gallery.push({ src: s, label: pg.images.length > 1 ? `${label} ${i + 1}` : label });
+      });
+    });
     add({
       key: 'p-' + slugify(c.name), type: 'personaggio', typeLabel: t('wiki.type.personaggio'), portal: 'personaggi', slug: slugify(c.name), caseId: c.id,
       title: c.name, sub: [pick(c.title_it, c.title_en), c.faction].filter(Boolean).join(' · '), text: pick(c.bio_it, c.bio_en),
       quote: pick(c.quote_it, c.quote_en), tags: c.tags || [], date: c.changed_at || '',
       img: c.profile_img || c.drip_img || c.thumb || '', gallery,
-      extra: { role: c.role || '', faction: c.faction || '', links: [], hiddenStory: pick(c.hidden_story_it, c.hidden_story_en), notes: pick(c.creator_notes_it, c.creator_notes_en) }
+      extra: {
+        role: c.role || '', faction: c.faction || '', links: [], hiddenStory: pick(c.hidden_story_it, c.hidden_story_en), notes: pick(c.creator_notes_it, c.creator_notes_en),
+        pages: (c.pages || []).map(pg => ({ id: pg.id || '', title: pick(pg.title_it, pg.title_en), text: pick(pg.text_it, pg.text_en) }))
+      }
     });
   });
   a.npcs.forEach(n => {
@@ -1785,6 +1794,12 @@ function buildData() {
   const addLink = (alias, e) => { const k = normKey(alias); if (k && !linkMap[k]) linkMap[k] = e.type + '/' + e.slug; };
   entries.forEach(e => { addLink(e.title, e); if (e.extra && e.extra.alias) addLink(e.extra.alias, e); addLink(e.slug.replace(/-/g, ' '), e); });
   entries.forEach(e => (e.tags || []).forEach(t => addLink(t, e)));
+  // Nomi delle cartelle del vault che non coincidono con il titolo della voce.
+  const LINK_ALIASES = { 'royalty and aristocracy': 'Casa Reale & Nobiltà' };
+  Object.keys(LINK_ALIASES).forEach(alias => {
+    const target = entries.find(e => norm(e.title) === norm(LINK_ALIASES[alias]));
+    if (target) addLink(alias, target);
+  });
 
   return {
     entries, media, linkMap,
@@ -2722,6 +2737,12 @@ function renderEntry(type, slug) {
       addSec('descrizione', t('wiki.section.storia'), `<div class="placeholder-box">${esc(tf('wiki.faction.placeholder', { title: e.title }))}</div>`);
     }
     if (e.quote) addSec('citazione', t('wiki.section.citazione'), `<blockquote class="quote-box"><p>${esc(e.quote)}</p><div class="who">— ${esc(e.title)}</div></blockquote>`);
+    if (e.extra && Array.isArray(e.extra.pages)) {
+      e.extra.pages.forEach((pg, i) => {
+        if (!pg.text) return;
+        addSec('pagina-' + (pg.id || i), pg.title || t('wiki.section.descrizione'), `<p>${esc(pg.text)}</p>`);
+      });
+    }
     if (e.type !== 'guida' && e.gallery && e.gallery.length && (e.gallery.length > 1 || e.type === 'dispaccio' || e.type === 'termine')) {
       const foldGallery = e.gallery.length > GALLERY_PREVIEW;
       addSec('galleria', t('wiki.section.galleria'), `<div class="gallery-grid${foldGallery ? ' is-collapsed' : ''}">${galleryHtml(e, false)}${foldGallery ? `<button type="button" class="gallery-more" data-gallery-toggle aria-expanded="false">${esc(tf('wiki.gallery.more', { n: e.gallery.length }))}</button>` : ''}</div>`);
@@ -2991,7 +3012,7 @@ let searchOpen = false, searchBase = '#/', searchQuery = '', searchFilter = 'all
 let SEARCH_INDEX = null;
 function rebuildSearchIndex() {
   SEARCH_INDEX = [
-    ...DATA.entries.map(e => ({ ...e, _all: norm([e.title, e.sub, e.text, e.quote, (e.tags || []).join(' '), e.typeLabel, e.code || ''].join(' ')) })),
+    ...DATA.entries.map(e => ({ ...e, _all: norm([e.title, e.sub, e.text, e.quote, (e.extra && e.extra.pages ? e.extra.pages.map(pg => pg.text || '').join(' ') : ''), (e.tags || []).join(' '), e.typeLabel, e.code || ''].join(' ')) })),
     ...DATA.media.map(m => ({ ...m, _all: norm([m.title, m.sub, (m.tags || []).join(' '), 'media'].join(' ')) }))
   ];
 }
