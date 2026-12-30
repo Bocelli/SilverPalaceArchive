@@ -52,11 +52,10 @@ Il sync non fa push: controlli il risultato su `http://localhost:3000` e pubblic
 
 ## Cosa c'è nel sito
 
-- **Wiki a portali e voci** — Home con ricerca, poi i portali: Personaggi (21 dossier), NPC (20),
-  Fazioni (12, comprese le derivate dai tag), Racconti (5 tra Avvenimenti e Casi, Storia e Quest),
-  Sintesi storia, Glossario (45 termini, luoghi, distretti, concetti), Luoghi, Dispacci (30 post
-  ufficiali), Guide (18 video), Media (403 asset). Ogni voce ha la sua pagina con codice (`P-01`,
-  `D-01`, …), scheda, galleria, collegamenti e tag cliccabili.
+- **Wiki a portali e voci** — Home con ricerca, poi i portali: Personaggi, NPC, Fazioni, Racconti,
+  Sintesi storia, Glossario, Luoghi, Dispacci, Guide, Media. I conteggi aggiornati sono nella home e
+  in `status.html`. Ogni voce ha la sua pagina con codice (`P-01`, `D-01`, …), scheda, galleria,
+  collegamenti e tag cliccabili.
 - **Novità** — le ultime aggiunte del vault: un post apre la sua voce Dispaccio, una guida la sua
   voce Guida, un asset il lightbox.
 - **Ricerca globale** e **sommario tag**: ogni risultato porta alla pagina wiki giusta.

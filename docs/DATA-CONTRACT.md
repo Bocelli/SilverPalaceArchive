@@ -55,6 +55,10 @@ Anche i callout e le citazioni Obsidian non compaiono nella prosa: l'intestazion
 prima non ci sono immagini (es. `Mappe/Silvernia/Silvernia.md`); nelle note italiane con più citazioni
 tradotte (es. `Reliving The Past`, `Silverfist`) resta un'intestazione e la nota non si spezza.
 L'etichetta di sezione `#### Informazioni` del template del vault si toglie dalla prosa.
+Una sezione `Immagini` / `Immagini e Link` chiude la prosa solo se dopo restano solo metadati
+(embed, tag, data, link): se contiene testo (es. i crediti Kuri Huang in `7 Apostles` o il testo
+di un trailer) quel testo resta nella descrizione. `Note Aggiuntive` / `Note Extra` non entrano
+nella prosa: vanno nel campo Appunti. I link markdown diventano il loro testo.
 
 Nei Racconti il sito rende i wikilink, il grassetto (`**…**`) e il corsivo (`*…*`); le anteprime
 (home, portali, ricerca) usano testo semplice senza segni di markdown.
@@ -99,6 +103,7 @@ Se il sync si ferma, scrive `.sync-error.json` (`{ at, message }`, ignorato da g
 | `creator_notes_it` / `creator_notes_en` | string | no | da `###### Note Aggiuntive` nei `.md` della cartella (voce **Appunti** del fascicolo); la lingua dipende dallo spezzone in cui compare la sezione. Se la lingua dell'interfaccia manca, la UI mostra l'originale con l'etichetta della lingua («Testo originale in inglese»), non lo spaccia per traduzione |
 | `trailer_url`, `x_url` | url | no | |
 | `extra_videos[]` | array | no | `{title_it, title_en, youtube_id, url, text_it, text_en}`. Un elemento per ogni altro `.md` della cartella del personaggio che contiene un link YouTube (pagine DEMO, trailer dedicati): la tab Media li elenca sotto al lettore e mostra la prosa della pagina scelta, con la lingua dichiarata |
+| `pages[]` | array | no | `{id, title_it, title_en, text_it, text_en, images[]}`. Pagine extra della cartella del personaggio (Character Introduction, Acquaintance Intel, Prima Parte, Concept, Profilo): il sito le mostra come sezioni della voce e aggiunge le loro immagini alla galleria; il testo entra anche nella ricerca. Le pagine già usate come Racconti automatici o filmati restano fuori |
 | `date` | `YYYY-MM-DD` | no | dal commit del file |
 | `tags[]` | string | sì | |
 
