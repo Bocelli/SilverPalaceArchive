@@ -1,7 +1,7 @@
 {
-  "version": "spvault_sync_a516413623ac",
+  "version": "spvault_sync_19672f4cb312",
   "vault_sha": "94816c38a012eacca5987628b03e917ee4429a7e",
-  "generated_at": "2026-12-29T18:54:41.063Z",
+  "generated_at": "2026-12-30T16:04:16.188Z",
   "drift_count": 0,
   "root_map": {},
   "root_renames": [],
@@ -48,9 +48,31 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "alf-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"Esplosione? Nessuna bomba qui, macché! Solo farina. E il lanciafiamme di Alf.\"\n\nMaid No. 49 di MISS, come si è presentata; una ragazza sprovveduta ma determinata. Nonostante sia sorprendentemente affidabile nel vivo della battaglia, è purtroppo dotata di zero buon senso, dell'incapacità di capire l'atmosfera e di pessime doti nelle faccende domestiche. Faresti bene a tenerla lontana dalla cucina.",
+          "text_en": "\"Explosion? No bombs here, nope! Only flour. And Alf's flamethrower.\"\n\nMaid No. 49 of MISS, as she introduced herself; a clueless yet determined girl. Despite being surprisingly reliable in the heat of battle, she is unfortunately blessed with zero common sense, the inability to read the room, and terrible housekeeping skills. You'd do well to keep her out of the kitchen.",
+          "images": []
+        },
+        {
+          "id": "acquaintance-prima-parte",
+          "title_it": "Prima Parte",
+          "title_en": "First Part",
+          "text_it": "Alf pian piano sta iniziando ad imparare a leggere e a scrivere, si fa domande sui colori, ma anche sui concetti base della vita",
+          "text_en": "",
+          "images": [
+            "_multimedia/Personaggi/In Game Screenshot/Alf Acquaintance/Prima Parte-1797848930908.webp",
+            "_multimedia/Personaggi/In Game Screenshot/Alf Acquaintance/Prima Parte-1797848943705.webp",
+            "_multimedia/Personaggi/In Game Screenshot/Alf Acquaintance/Prima Parte-1797848990710.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
-      "changed_at": "2026-11-18",
+      "changed_at": "2026-12-22",
       "tags": [
         "alf",
         "miss",
@@ -87,9 +109,19 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "argos-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"Il mio livello MISS...? Un gentiluomo non lo rivela mai, temo... Oh, sto solo scherzando. Non è niente di che.\"\n\nUn membro maschile del Maid Institute, Society, and Services; una vera rarità. Apparentemente lavora come un normale barista al Memoir Bar, ma in lui c'è più di quanto sembri a prima vista. Un ottimo conversatore e un tuttofare—a quanto pare, ha una notevole esperienza maturata svolgendo ogni genere di lavoro attorno agli High Peers. Un maestro dello shaker... Potrei proprio andare a ordinargli un bicchierino della staffa stasera.",
+          "text_en": "\"My MISS level...? A gentleman never tells, I'm afraid... Oh, I'm just joking. It's nothing much.\"\n\nA male member of the Maid Institute, Society, and Services; something of a rarity. Seemingly works as a normal bartender at the Memoir Bar, but there's more to him than meets the eye. A rather fine conversationalist, and a jack of all trades—apparently, he has considerable experience from working all kinds of jobs around High Peers. A master of the cocktail shaker... I might just go and order a little nightcap from him tonight.",
+          "images": []
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
-      "changed_at": "2026-11-17",
+      "changed_at": "2026-12-26",
       "tags": [
         "argos",
         "miss"
@@ -125,6 +157,7 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -166,9 +199,21 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "bunsen-acquaintance-intel",
+          "title_it": "Conoscenze",
+          "title_en": "Acquaintance Intel",
+          "text_it": "Consulente presso l'Ufficio per l'Esplorazione delle Frontiere dell'UMI, incaricata di gestire gli \"incidenti da contaminazione speciale\" a Gravelkin e nelle aree circostanti. Per ragioni ignote, il suo corpo è rimasto bloccato in modo permanente all'età di dodici anni. In realtà, è molto più anziana e saggia di quanto il suo aspetto lasci intendere, con un passato lungo e gravoso alle spalle. ...Non resta che sperare che questa \"veterana\" – almeno di nome – presti un po' più di attenzione alla propria salute prima di lanciarsi a salvare chiunque altro.",
+          "text_en": "Adviser to the Office of Frontier Exploration of the United Mining Industry, responsible for handling \"special contamination incidents\" in Gravelkin and its surrounding areas. For reasons unknown, her body has remained permanently frozen at the age of twelve. In truth, she is far older and wiser than her appearance suggests, with a long and weighty past behind her. ...One can only hope that this nominal \"senior\" will pay a little more attention to her own health before setting out to save everyone else.",
+          "images": [
+            "_multimedia/Personaggi/Acquaintance Intel/Bunsen Acquaintance Intel.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
-      "changed_at": "2026-12-18",
+      "changed_at": "2026-12-26",
       "tags": [
         "bunsen",
         "umi"
@@ -204,6 +249,16 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "captain-kaboom-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"La gente dice che i Kabooms portano cattive notizie, ma non è vero. Siamo bravi ragazzi, manteniamo tutto ben illuminato!\"\n\nLeader del Kaboom Team impiegato dalla United Mining Industry, un gruppo incaricato della manutenzione degli Spinotrode a High Peers. Una bambina brusca ma con un lato gentile, piuttosto prepotente e molto protettiva nei confronti dei suoi amici del Kaboom Team, che la apprezzano e la ammirano molto. Più indipendente e matura dei suoi coetanei, eppure in fondo resta una ragazzina estroversa ed energica.",
+          "text_en": "\"People say Kabooms bring bad news, but that's not true. We're good kids, keeping things lit bright!\"\n\nLeader of the Kaboom Team employed by the United Mining Industry, a group tasked with Spinotrode maintenance in High Peers. A brusque child with a gentle side, quite domineering and very protective of her friends in the Kaboom Team, who appreciate and admire her greatly. More independent and mature than others her age, yet she's still an outgoing and energetic kid at heart.",
+          "images": []
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-28",
@@ -270,6 +325,7 @@
           "text_it": "Giungendo su una carrozza forgiata nel ferro e nel fuoco, ha inizio una farsa mascherata. La risposta giace sepolta sotto le ceneri, là dove nessuno la cercherebbe e nessuno le crederebbe.\n\nE così, la ragazza raccontò una fiaba:\n\nBenvenuto nella tua vita—\n\nNon si può più tornare indietro."
         }
       ],
+      "pages": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-28",
@@ -310,6 +366,18 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "cordelia-acquaintance-intel",
+          "title_it": "Conoscenze",
+          "title_en": "Acquaintance Intel",
+          "text_it": "Una studentessa della Oz School of Metallurgy (Scuola di Metallurgia di Oz). In passato a capo dell' Unruly Trio (Trio dei Discoli), sembra piuttosto infastidita dal fatto che i suoi piccoli teppisti abbiano giurato fedeltà a qualcun altro. Si presenta sempre in cerca di uno scontro, sebbene, per certi versi, sia incredibilmente facile da ingannare.",
+          "text_en": "A student at the Oz School of Metallurgy. Formerly the leader of the Unruly Trio, she is apparently rather irked that her little hooligans have sworn allegiance to someone else. She always shows up spoiling for a fight, though she is, in certain respects, remarkably easy to fool.",
+          "images": [
+            "_multimedia/Personaggi/Acquaintance Intel/Cordelia Acquaintance Intel.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -350,6 +418,26 @@
       "official_art": "_multimedia/Personaggi/Official Art/Cynthia Sky Art.jpg",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "cynthia-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"Quel tipetto a strisce è furbo come non mai. Ma quello blu reale e scontroso: ti somiglia proprio! Forse ne chiamerò uno 'Detective'...\"\n\nUna giovane discendente di House Luna, viziata dall'affetto, ma inaspettatamente onesta e di buon cuore. La sua facciata da nobile viziata nasconde il carattere tenero e sensibile che c'è sotto. È giocosa, intelligente e gentile (seppur ingenua) proprio come la maggior parte delle ragazze della sua età, eppure porta con sé una silenziosa solitudine, desiderando amicizia e vicinanza con gli altri.",
+          "text_en": "\"That stripy fellow is smart as anything. But the royal blue, grumpy one: he looks just like you! Perhaps I'll name one 'Detective'...\"\n\nA young descendant of House Luna, spoiled by affection, yet unexpectedly honest and warm-hearted. Her pampered noble persona belies the tender, sensitive character beneath it. She is every bit as playful, clever, and kind (if naive) as most girls her age, yet she carries a quiet loneliness, yearning for friendship and closeness with others.",
+          "images": []
+        },
+        {
+          "id": "cinthyia-sky",
+          "title_it": "Cinthyia Sky",
+          "title_en": "Cinthyia Sky",
+          "text_it": "Stanca della noia delle sue lezioni private, Cynthia è fuggita dagli agi della sua gabbia dorata. È corsa verso le altalene, che si slanciano alte verso un cielo azzurro, dove cavalieri e compagni di peluche vagano in piena libertà. Per oggi, ogni singola casa ospita una miriade di nuvole. Le mascotte dei McBarley pattugliano il cielo, portando con sé dolciumi a non finire per la gioia di tutti. Ehi, non restare lì a bocca aperta, detective! Anche a te è concesso un po’ di divertimento, oggi!",
+          "text_en": "Fleeing the bores of her private lessons, Cynthia escaped the cushy confines of her gilded cage. She skipped toward the swings that soar high into azure skies, where knights and plush companions wander as they please. For today, each and every house is home to clouds galore. McBarley mascots patrol the skies above, bearing endless sweets for all to enjoy. Well, don't just stand there and gawp, Detective! Even you are allowed to have a little fun today!",
+          "images": [
+            "_multimedia/Personaggi/Official Art/Cynthia Sky Art.jpg"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -393,6 +481,21 @@
       "official_art": "_multimedia/Personaggi/Official Art/Detective Field Manual 2.webp",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "detective-concept-design",
+          "title_it": "Concept Design",
+          "title_en": "Concept Design",
+          "text_it": "Concept Design presentato nella live di presentazione della 1.0\n\nArmi fatte di silverium sfruttando le sue caratteristiche di metallo a memoria di forma per mutare e alterare le proprie forme (ricorda le forme che ha assunto). La lama può estendersi fino a 5 metri.\n\nSilverium device donato dalla Queen.\nUsa il silverium per solidificare barriere da usare come armatura in caso di pericolo.\nViene tenuto all'interno del reactor quando non viene utilizzato.\n\nIl dispositivo può dotare il detective di revolver a grosso calibro",
+          "text_en": "",
+          "images": [
+            "_multimedia/Personaggi/Concept Design/Detective Concept Design.webp",
+            "_multimedia/Personaggi/Concept Design/Detective Concept Design 1.webp",
+            "_multimedia/Personaggi/Concept Design/Detective Concept Design 2.webp",
+            "_multimedia/Personaggi/Concept Design/Detective Concept Design 3.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-21",
@@ -437,6 +540,18 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "feys-acquaintance-intel",
+          "title_it": "Conoscenze",
+          "title_en": "Acquaintance Intel",
+          "text_it": "\"Un sacco di riposo potrebbe non farti fare il passo in più, ma di sicuro è bellissimo averlo! Ecco, questo è il tipo di pensiero che non ti porterà mai fuori strada!\"\n\nLa receptionist del Maid Institute, Society, and Services, Maid No. 85. Sebbene reciti piuttosto bene la parte della domestica perfetta quando ce la mette tutta, non dura mai molto a lungo. È astutamente birichina e spesso pigra, eppure in fondo è una brava persona e un'assistente affidabile.",
+          "text_en": "\"Plenty of rest might not take you the extra mile, but it sure feels good to get! Now, that's the sort of thinking that won't steer you wrong!\"\n\nThe Maid Institute, Society, and Services receptionist, Maid No. 85. While she plays the part of a perfect maid quite well when she gives it her all, it never lasts all that long. She's shrewdly mischievous and often lazy, yet at heart, she's a good person and a reliable assistant.",
+          "images": [
+            "_multimedia/Personaggi/Acquaintance Intel/Feys Acquaintance Intel.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -475,9 +590,35 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "firtho-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"La vita non è stata gentile con me. La morte, d'altra parte... è stata un'amica più sincera.\"\n\nLa dottoressa della The Corner Clinic, figlia dello studioso della Royal Academy Erwing e mia amica d'infanzia. È stata afflitta da una patologia cardiaca congenita per tutta la sua giovinezza. Eppure il cuore meccanico che ora batte dentro di lei le concede una nuova possibilità di vita. Mi ha fissato con uno sguardo piuttosto risentito al mio ritorno a Silvernia, forse contrariata dal fatto che me ne sia andato per tre anni senza nemmeno un addio.",
+          "text_en": "\"Life has not been kind to me. Death, on the other hand... has been a truer friend.\"\n\nThe Corner Clinic's doctor, the daughter of the Royal Academy scholar Erwing, and my childhood friend. She was stricken with a congenital heart condition throughout her youth. Yet the mechanical heart that now beats within her allows her a new lease of life. She fixed me with a somewhat resentful gaze upon my return to Silvernia, perhaps disgruntled that I left for three years without so much as a goodbye.",
+          "images": []
+        },
+        {
+          "id": "firtho",
+          "title_it": "Profilo",
+          "title_en": "Profile",
+          "text_it": "È un medico. L'anatomia è la sua specialità. Sa come far parlare i morti.\nAmica d'infanzia dei Detective\n\nNella Main Quest è chiaro che Firtho tiene a noi, ed essere spariti per 3 anni senza farci sentire non gli è piaciuto.",
+          "text_en": "",
+          "images": [
+            "_multimedia/Personaggi/In Game Screenshot/Firtho/Firtho-1798349530019.webp",
+            "_multimedia/Personaggi/In Game Screenshot/Firtho/Firtho-1798349538900.webp",
+            "_multimedia/Personaggi/In Game Screenshot/Firtho/Firtho-1798349469396.webp",
+            "_multimedia/Personaggi/In Game Screenshot/Firtho/Firtho-1798349637661.webp",
+            "_multimedia/Personaggi/In Game Screenshot/Firtho/Firtho-1798349641113.webp",
+            "_multimedia/Personaggi/In Game Screenshot/Firtho/Firtho-1798349644817.webp",
+            "_multimedia/Personaggi/In Game Screenshot/Firtho/Firtho-1798349652515.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
-      "changed_at": "2026-12-18",
+      "changed_at": "2026-12-29",
       "tags": [
         "firtho",
         "thecornerclinic",
@@ -514,9 +655,29 @@
       "official_art": "_multimedia/Personaggi/Official Art/Gratia Launch Celeb.webp",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "gratia-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"Il mio obiettivo è diventare un cavaliere di cui tutti possano essere fieri! Un secondo fine? E che diavolo sarebbe?\"\n\nUn cavaliere coraggioso e retto dell'Order of the Tide che serve come guardia personale della Queen. Pura di cuore e leale fino al midollo, sempre pronta a farsi avanti per aiutare la regina in qualsiasi questione, grande o piccola che sia. Sebbene la sua natura goffa e dal cuore tenero possa a prima vista sembrare poco adatta a un cavaliere, è proprio questo a renderla così straordinaria.",
+          "text_en": "\"My goal is to become a knight that everyone can be proud of! An agenda? What on earth is that?\"\n\nA brave and righteous Order of the Tide knight who serves as a personal guard to the Queen. Pure of heart and loyal to the bone, always quick to step up to help Her Majesty with any matter, big or small. Though her clumsy, soft-hearted nature may at first seem unbecoming of a knight, it's actually that which makes her so remarkable.",
+          "images": []
+        },
+        {
+          "id": "gratia-moonlight",
+          "title_it": "Moonlight",
+          "title_en": "Moonlight",
+          "text_it": "Come ha fatto quella torta di carote a finire nel cielo?\nMi sa che dovrò tirarla giù, così tutti potranno assaporarne la soffice dolcezza nei propri sogni.\n\nLa luna indossa il mantello dorato donatole dal sole e spalanca le sue tasche.\nLa luce che vi ha raccolto trabocca, illuminando i segreti della notte.\n\nMa anche un cavaliere leale può avere un piccolo punto debole.\nDetective, terrò da parte proprio per te la fetta di chiaro di luna più gustosa.",
+          "text_en": "How did that carrot cake end up in the sky? Looks like I will have to pluck it down so everyone can taste its fluffy sweetness in their dreams. The moon dons the golden cape gifted by the sun and opens its pockets wide. Its gathered light spills forth, illuminating the secrets of the night. But even a loyal knight can have a little soft spot. Detective, I'll leave the tastiest sliver of moonlight just for you.",
+          "images": [
+            "_multimedia/Personaggi/Official Art/Gratia Moonlight Post.jpg"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
-      "changed_at": "2026-11-17",
+      "changed_at": "2026-12-09",
       "tags": [
         "gratia",
         "queen",
@@ -553,6 +714,7 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -591,6 +753,16 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "gucia-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "“Mi sono rivista in quelle creature, esistenti in un'ombra tra la vita e la non-vita.”\n\nUna giovane ricercatrice ossessionata dallo studio delle forme di vita di Silverium, solitamente molto impegnata a dare una mano nel negozio dell'usato del suo professore. Decisamente eccentrica e con scarso interesse per la socializzazione o per qualsiasi contatto con il mondo esterno, può essere silenziosa e riservata—a meno che non entrino in gioco argomenti che le interessano. Allora diventa estremamente vivace e loquace.",
+          "text_en": "“I saw myself in those creatures, existing in a shade between life and un-life.”\n\nA junior researcher obsessed with studying Silverium lifeforms, usually very busy helping out at her professor's second-hand shop. A definite eccentric with little interest in socialisation or any contact with the outside world at all, she can be quiet and withdrawn—unless topics that interest her come into play. Then, she's highly animated and talkative.",
+          "images": []
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -630,6 +802,7 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -670,6 +843,18 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "morgane-acquaintance-intel",
+          "title_it": "Conoscenze",
+          "title_en": "Acquaintance Intel",
+          "text_it": "\"I ricordi pesano sull'anima. Sopportali, poiché sono l'unico sentiero verso la verità.\"\n\nUna donna misteriosa che si definisce una guardiana di tombe. L'ho incontrata per la prima volta tre anni fa nel Cognito Sea. Tanto rimane sconosciuto: la sua vera identità, come si guadagni davvero da vivere, persino dove abiti. Tuttavia, posso almeno essere certo che non nutra cattive intenzioni. Sembra che si stia sforzando di tenere nascosto qualcosa, ma... cosa potrebbe essere?",
+          "text_en": "\"Memories weigh upon the soul. Endure them, for they are the only path to truth.\"\n\nA mysterious woman who refers to herself as a gravekeeper. I first encountered her three years ago in the Cognito Sea. So much remains unknown: her true identity, how she really makes a living, even where she lives. However, I can at least be certain that she harbours no ill intentions. It seems she's endeavouring to keep something hidden, but... what could it be?",
+          "images": [
+            "_multimedia/Personaggi/Acquaintance Intel/Morgane Acquaintance Intel.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -713,6 +898,18 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "red-rose-acquaintance-intel",
+          "title_it": "Conoscenze",
+          "title_en": "Acquaintance Intel",
+          "text_it": "\"Nascosti sotto questa gonna rosata non ci sono solo gli steli cinerei che adori... ma anche le punte pungenti di alcune brutte spine.\"\n\nUna nobile assai misteriosa che di solito si può trovare nella Midsummer Night's Ballroom. Una ballerina stella di una certa fama sotto i riflettori, ma anche colei che tira i fili dietro le quinte... Sembra gestire una sorta di giro di assassinii e ha stretti legami con House Flora.",
+          "text_en": "\"Hidden 'neath this rosy skirt are not just the ashen stems you adore... but also the prickling tips of some nasty thorns.\"\n\nA most mysterious noble who can usually be found in the Midsummer Night's Ballroom. A star dancer of some renown under the spotlight, but also the one pulling the strings behind the scenes... Appears to run some kind of assassination business, and has close ties with House Flora.",
+          "images": [
+            "_multimedia/Personaggi/Acquaintance Intel/Red Rose Acquaintance Intel.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-09",
@@ -752,6 +949,16 @@
       "official_art": "_multimedia/Personaggi/Official Art/Rex Launch Celebration.webp",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "rex-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"I tutori della legge non devono mostrare alcuna clemenza per mantenerne l'autorità.\"\n\nUn giovane uomo assegnato dalla Royal Navy (marina reale) alla River Constabulary, nonché il \"temuto\" superiore che Lorin menziona spesso. Un severo assolutista, vive per far rispettare la legge e detesta tutti coloro che la infrangono. La sua passione per l'ordine e la giustizia rasenta l'ossessione, francamente. Non bada alle sciocchezze, ma è innegabile che Silvernia abbia bisogno di lui.",
+          "text_en": "\"Enforcers of the law must show no leniency to maintain its authority.\"\n\nA young man appointed from the Royal Navy to River Constabulary, and the \"dreaded\" superior that Lorin often mentions. A stern absolutist, he lives to uphold the law and detests all who go against it. His passion for order and justice borders on the obsessive, frankly. He's no-nonsense, but it's undeniable that Silvernia needs him.",
+          "images": []
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -792,6 +999,18 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "skink-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"Cosa è più letale: parole velenose che sbocciano nell'ombra, o il coltello del macellaio conficcato nella schiena?\"\n\nUn lizardkin che si aggira nell'ombra a Shadow's End su Middensea, impiegato dai Crag Edgers in un ruolo simile a quello di uno stratega. Il suo aspetto e la sua posizione lo tengono lontano dagli occhi del pubblico, ma si dice che sia dietro a molte delle decisioni e delle operazioni della banda.",
+          "text_en": "\"Which is more deadly: venomous words that bloom in the shadows, or the butcher's knife thrust toward your back?\"\n\nA lizardkin lurking in Shadow's End on Middensea, employed by the Crag Edgers in a role akin to a strategist. His appearance and position keep him out of the public eye, but he is said to be behind many of the gang's decisions and operations.",
+          "images": [
+            "_multimedia/Personaggi/Acquaintance Intel/Skink Acquaintance Intel.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-26",
@@ -833,6 +1052,18 @@
       "official_art": "",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "susan-character-introduction",
+          "title_it": "Presentazione",
+          "title_en": "Character Introduction",
+          "text_it": "\"'Susan dello Sparrow Post è qui e pronta ad aiutare!' ...P—Parlare è difficile. A volte è più facile lasciare che... il mio piccolo u—uccellino parli.\"\n\nUna corriera presso lo Sparrow Post, sempre di corsa per consegnare lettere per gli altri, eppure parla raramente di sé. Esprimere ciò che si intende davvero è una sfida per la maggior parte delle persone, e lo è specialmente per Susan. Lunghi periodi di silenzio hanno affievolito la sua capacità di esprimersi. Ora si sta impegnando molto per recuperare, ma si affida ancora al suo automavian per ricevere assistenza. Abbiate pazienza con lei.",
+          "text_en": "\"'Susan from Sparrow Post is here and ready to help!' ...T—Talking is hard. Sometimes it's easier to let... my little b—bird speak.\"\n\nA courier at the Sparrow Post, forever dashing about to deliver letters for others, yet seldom speaking of herself. Conveying one's true meaning is a challenge for most people, and especially so for Susan. Long stretches of silence have dulled her ability to express herself. She is now working hard to recover, but still relies on her automavian for assistance. Do be patient with her.",
+          "images": [
+            "_multimedia/Personaggi/Acquaintance Intel/Susan Acquaintance Intel.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -873,6 +1104,18 @@
       "official_art": "_multimedia/Personaggi/Official Art/Tinsley Launch Celebration.webp",
       "trailer_url": "",
       "extra_videos": [],
+      "pages": [
+        {
+          "id": "tinsley-acquaintance-intel",
+          "title_it": "Conoscenze",
+          "title_en": "Acquaintance Intel",
+          "text_it": "Tinsley (Studentessa modello)\nAllieva brillante della Scuola di Metallurgia di Oz e autentico prodigio dell'ingegneria meccanica. Ha fatto propri i principi e le formule del mondo fisico, applicando lo stesso rigore analitico anche ai meccanismi del cuore umano. Eppure, dietro tanta logica e precisione, cela ancora un'equazione irrisolta.",
+          "text_en": "Tinsley (Star Student)\nA star pupil of the Oz School of Metallurgy and a prodigy in mechanical engineering. She has mastered the principles and formulae of the physical world, and applies that same analytical rigour to the workings of the human heart. Yet beneath all that logic and precision, she still harbours her own unsolved equation.",
+          "images": [
+            "_multimedia/Personaggi/Acquaintance Intel/Tinsley Acquaintance Intel.webp"
+          ]
+        }
+      ],
       "x_url": "",
       "x_post_url": "",
       "changed_at": "2026-12-18",
@@ -1538,7 +1781,7 @@
       "type": "Lore Trailer",
       "date": "2026-12-28",
       "desc_en": "The printed word, like ivy, creeps across the withered pages. A blackbird alights upon the window lattice, whispering the ending, ever unchanged. Until, at last, those very words find their way into your song. In the fathomless depths of night, only silver and blood murmur to one another: \"The fable shall, in time, be fulfilled.\"",
-      "desc_it": "La parola stampata, come l'edera, striscia sulle pagine ingiallite. Un merlo si posa sull'intelaiatura della finestra e sussurra il finale, che resta immutato. Finché, infine, quelle stesse parole non trovano la via per entrare nel tuo canto. Nell'abisso insondabile della notte, solo l'argento e il sangue si sussurrano a vicenda: \"La favola, col tempo, si compirà\".",
+      "desc_it": "La parola stampata, come l'edera, striscia sulle pagine ingiallite. Un merlo si posa sull'intelaiatura della finestra e sussurra il finale, che resta immutato. Finché, infine, quelle stesse parole non trovano la via per entrare nel tuo canto. Nell'abisso insondabile della notte, solo l'argento e il sangue si sussurrano a vicenda: \"La favola, col tempo, si compirà\".\n\nTesto del Trailer\n\nA story... is an intricate apparatus.\nBound to preordained frames, aligned, entwined.\nPenned into fables, forged into fate.\nPlunging from the peak— Suffering is the most beguiling opening stroke.\n\nUna storia... è un meccanismo complesso.\nVincolata a strutture prestabilite, allineata, intrecciata.\nRinchiusa in favole, fucinata nel destino.\nUna caduta dall'apice: la sofferenza è l'incipit più ammaliante.\n\nDa subito l'idea di come le storie abbiano meccanismi deterministici, eventi prevedibili e senza spazio di \"modifiche\" o casualità, e di come queste partano sempre dalla sofferenza del protagonista \"la caduta dall'alto\"\n\nLike ants, forgotten and forsaken... Yet harbouring imperishable vessels that stake all on a single ploy.\nBurnt to cinders, recast anew.\n\nCome formiche, dimenticate e abbandonate... eppure custodi di vasi imperituri che giocano il tutto per tutto in un'unica mossa.\nRidotte in cenere, poi plasmate di nuovo.\n\nRiferimento a Cinderella. Il riferimento alle formiche dimenticate è la sua condizione di schiavitù e povertà, mentre lo \"stake all\" è il come è servito un avvenimento dove viene messo tutto in gioco per cambiare le cose.\nè interessante come a differenza di tutte le altre fiabe, lei non ha una coppia di aggettivi in contrasto, ma un avvenimento avvenuto completamente diverso, non c'è più la \"fata\" che la aiuta, ma una rinascita violenta.\n\nBeneath the briar blooms the longed-for dream.\nStep forth into the peaceful night... They are immaculate, they are sinful.\n\nSotto i rovi sboccia il sogno tanto agognato.\nAvanza nella notte serena... Sono immacolate, sono peccaminose.\n\nRiferimento alla Bella Addormentata nel Bosco\ncon i rovi che la avvolgono ed il sonno profondo in cui è caduta.\nGli aggettivi usati sono l'essere immacolata e peccaminosa, una specie di scontro tra l'essere perfetti ma allo stesso tempo qualcosa che induce al peccato (le azioni della strega)\n\nScions of freedom, borne on wind and wing, the paradigm of a flawless dream.\nThey are ardent, they are callous.\n\nDiscendenti della libertà, portate dal vento e dalle ali, paradigma di un sogno perfetto.\nSono ardenti, sono spietate.\n\nRiferimento a Peter Pan\nil sogno perfetto è praticamente l'eterna giovinezza.\nIndicare peter pan come Ardenti e Spietati sono gli aggettivi per indicare che sono appassionati (giovani, pieni di vita) ma anche indifferenti a ciò che avviene a tutti gli altri\n\nSojourners from afar, bearing mirages of gold and nectar.\nThey are fervent, they are wary.\n\nViaggiatrici giunte da lontano, portatrici di miraggi d'oro e nettare.\nSono ferventi(entusiasti), sono guardinghe (prudenti).\n\nriferimento al Principe Felice (The Happy Prince)\nI viaggiatori da lontano rappresentano la rodine in viaggio verso l'egitto, ed i miraggi d'oro sono la statua ricoperta d'oro del principe.\nIl concetto è che la ricchezza presente sulla statua del principe è una copertura della miseria che c'è dietro.\nL'essere ferventi è la caratteristica della rondine quando inizia il suo viaggio per donare ai poveri, ma l'essere prudenti è l'avere dubbi su ciò che si fa, soprattutto considerato al sacrificio finale che porta.\n\nA mirror of ambition, where truth is judged by fallacy. They are duplicitous, they are diaphanous.\n\nUno Specchio dell'ambizione, dove la verità è misurata dall'inganno. Sono \"doppia\" (false/ingannevoli) sono diafane(trasparenti/eterei/pallida).\n\nriferimento a Biancaneve (Snow White)\nLo specchio è quello della regina che la riflette.\nL'essere doppio/ingannevole è l'aggettivo per la regina che si maschera, l'essere diafane sono tutti i possibili aggettivi per biancaneve\n\nThe crucible of cornered beasts, where art and blood wager life. They are exquisite, they are sanguinary.\n\nCrogiolo di bestie messe all'angolo, dove l'arte e il sangue scommettono la vita. Sono squisite(raffinate), sono sanguinarie.\n\nriferimento a La Bella e la Bestia (Beauty and the Beast)\nBestie messe all'angolo fa riferimento alla maledizione, ed alla storia della bestia tra arte e la maledizione stessa.\nL'essere raffinati è l'indicatore dell'aristocrazie ma anche della bontà nascosta dietro la bestia, l'essere sanguinari allo stesso tempo è la corruzione di questa.\n\nA faceless panoply, for words bear peril equal to bared fangs.\nThey are supple, they are incisive.\n\nUn'armatura senza volto, poiché le parole celano pericoli pari a zanne scoperte.\nSono flessibili, sono taglienti.\n\nriferimento a Cappuccetto Rosso (Little Red Riding Hood)\nParole e Zanne portano gli stessi pericoli (il lupo che mente/divora la nonna)., ed entrambi gli aggettivi parlano del lupo questa volta, come se il protagonista fosse sempre stato lui, è sia bravo con le parole, che spietato.\n\nAnd that once-told tale, one born for you, that dies for you.\nThey love you, they loathe you.\n\nE quella storia, narrata un tempo — nata per te, e che per te muore.\nTi amano, ti detestano.\n\nriferimento a La Sirenetta (The Little Mermaid)\nParla del sacrificio per un'altra persona (la sirenetta verso il principe), che lei ha cambiato la sua forma (nata per) ed è morta piuttosto che fargli del male trasformandosi in schiuma di mare (muore per)\nL'aggettivo anche parla al principe, la sirenetta lo ama ma allo stesso tempo lo odia per il tradimento ed il rifiuto\n\nReunited once more, I bid thee to join me...\nAs always, as ever.\nWhere the ravens roost... Lost, forevermore.\n\nRiuniti ancora una volta, ti invito a unirti a me...\nCome sempre, come da sempre.\nDove i corvi fanno il nido... Perduti, per l'eternità.\n\nè interessante come il riuniti ancora una volta, come sempre, da sempre, faccia pensare che in realtà Silver Palace sia un loop ricorrente, dove i protagonisti (i corvi) siano persi al suo interno ma stanno cercando di uscire fuori da questa serie di tragedie che si ripetono, cercando di cambiare la storia.",
       "changed_at": "2026-12-28",
       "images": [],
       "cover_img": "https://i.ytimg.com/vi/0f81JRlfDEg/hqdefault.jpg",
@@ -2713,7 +2956,7 @@
     {
       "term": "High Peers & Spinotrode",
       "category": "Mappe & Ambientazione",
-      "def_it": "High Peers. Il gioiello più prezioso di Silvernia: un luogo splendente, tranquillo e prospero. A dominare il distretto si ergono le Spinotrode — particolari reattori dalla sommità conica che trasformano il Silverium in energia elettrica. Esse costituiscono la spina dorsale dell'infrastruttura elettrica della città e sono le artefici delle sue meraviglie moderne. È qui che gli abitanti si dedicano a festeggiamenti e piaceri lussuosi, chiudendo deliberatamente un occhio sulla presenza di non umani che si celano tra loro. High Peers non è priva di ombre, ma il giorno in cui le sue torri dorate crolleranno non è ancora giunto... per ora.",
+      "def_it": "High Peers. Il gioiello più prezioso di Silvernia: un luogo splendente, tranquillo e prospero. A dominare il distretto si ergono le Spinotrode — particolari reattori dalla sommità conica che trasformano il Silverium in energia elettrica. Esse costituiscono la spina dorsale dell'infrastruttura elettrica della città e sono le artefici delle sue meraviglie moderne. È qui che gli abitanti si dedicano a festeggiamenti e piaceri lussuosi, chiudendo deliberatamente un occhio sulla presenza di non umani che si celano tra loro. High Peers non è priva di ombre, ma il giorno in cui le sue torri dorate crolleranno non è ancora giunto... per ora.\n\nDistretto dell'arte e della Nobiltà di Silvernia\nè la facciata della prosperità di Silvernia, con condizioni di vita sicure e positive.\nI residenti sono appassionati di arte e tendono ad essere educati, si vestono in modo adeguato e vivono nel comfort.",
       "def_en": "High Peers. The gleaming, tranquil, and prosperous crowning jewel of Silvernia. Dominating the district stand the Spinotrodes—a type of cone-tipped reactor that convert Silverium into electricity. They are the spinal column of the city's electrical infrastructure and the architects of its modern marvels. This is the place where residents host celebrations and indulge in luxuries while turning a blind eye to the non-humans disguised among them. High Peers is not without its shadows, but the day when the gilded towers fall hasn't arrived... yet.",
       "tags": [
         "highpeers",
@@ -2939,7 +3182,7 @@
     {
       "term": "Collective Nightmares",
       "category": "Concetti Chiave",
-      "def_it": "Incubi collettivi si celano negli angoli bui della città, contaminati dai Puristi. Si tratta di strane lacerazioni nel tessuto della realtà, che deformano strade ed edifici familiari trasformandoli in qualcosa di insolito e pericoloso.\n\n---\n\nTutorial: I Collective Nightmares sono dei Mind Palace corrotti dai Purists, lo capiamo dal loro Marchio che viene mostrato all'ingresso di questi.\n\nPuoi entrarci solamente dopo che lo hai rivelato completamente",
+      "def_it": "Incubi collettivi si celano negli angoli bui della città, contaminati dai Puristi. Si tratta di strane lacerazioni nel tessuto della realtà, che deformano strade ed edifici familiari trasformandoli in qualcosa di insolito e pericoloso.\n\nTutorial: I Collective Nightmares sono dei Mind Palace corrotti dai Purists, lo capiamo dal loro Marchio che viene mostrato all'ingresso di questi.\n\nPuoi entrarci solamente dopo che lo hai rivelato completamente",
       "def_en": "Collective Nightmares Lurk in dark city corners, tainted by the Purists. Strange tears in the fabric of reality that warp familiar streets and buildings into something strange and dangerous",
       "tags": [
         "purists",
@@ -3061,7 +3304,7 @@
     {
       "term": "7 Apostles",
       "category": "Concetti Chiave",
-      "def_it": "Vengono anche chiamate Holy Sisters (Sorelle Sante) dai fedeli, e la gente approfitta dei loro fedeli per truffe ed altri crimini\n\nSembra che ad Aurea Regio anche ci fosse una monarchia con un RE\n\nTra le 7 Sante, quella dell'umiltà sembra più rara? qua fa riferimento alle Figures ma potrebbe essere un indizio per la trama.\n\nNon solo.. sembra ci sia un'ottava Secret Saint\n\n---",
+      "def_it": "Vengono anche chiamate Holy Sisters (Sorelle Sante) dai fedeli, e la gente approfitta dei loro fedeli per truffe ed altri crimini\n\nSembra che ad Aurea Regio anche ci fosse una monarchia con un RE\n\nTra le 7 Sante, quella dell'umiltà sembra più rara? qua fa riferimento alle Figures ma potrebbe essere un indizio per la trama.\n\nNon solo.. sembra ci sia un'ottava Secret Saint\n\nIllustrazioni dei murales delle 7 Sante realizzate da Kuri Huang (Post su X · Profilo X).",
       "def_en": "",
       "tags": [
         "orderofsaints",
