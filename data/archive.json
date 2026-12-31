@@ -13,7 +13,7 @@
     "lexicon": 60,
     "stories": 16,
     "multimedia": 848,
-    "guides": 20
+    "guides": 21
   },
   "cases": [
     {
@@ -20018,6 +20018,13 @@
       "tappa": 20,
       "published_at": "2026-12-29",
       "youtube_id": "P49xR-rZP7I"
+    },
+    {
+      "id": "silver-palace-nuovi-fix-nella-patch-di-oggi",
+      "title": "Silver Palace:  Nuovi FIX nella patch di oggi!",
+      "tappa": 21,
+      "published_at": "2026-12-31",
+      "youtube_id": "CxHdif9brRU"
     }
   ]
 }

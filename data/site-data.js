@@ -274,6 +274,17 @@
         "tags": [],
         "summary_it": "",
         "summary_en": ""
+      },
+      {
+        "id": "silver-palace-nuovi-fix-nella-patch-di-oggi",
+        "tappa": 21,
+        "title": "Silver Palace:  Nuovi FIX nella patch di oggi!",
+        "youtube_id": "CxHdif9brRU",
+        "author": "CatalystOnline",
+        "published_at": "2026-12-31",
+        "tags": [],
+        "summary_it": "",
+        "summary_en": ""
       }
     ];
     /*GUIDES_END*/
